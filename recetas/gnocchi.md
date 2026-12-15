@@ -1,0 +1,54 @@
+# Gnocchi de calabaza, zanahoria y patata con salsa cremosa de tomate
+
+| Planificación | |
+|---|---|
+| Estado | ✅ Receta probada con éxito (prueba del 8 dic) |
+| Cuándo | Asado de verduras el **sáb 19** · masa y formado el **dom 20** |
+| ¿Congela? | Sí, en dos fases. Se cuecen **directamente congelados** |
+| Cantidad 35 pax | ~175 uds (5 por persona) = **receta ×3,3** |
+| Día 31 | Salsa terminada antes, y cocción + mantecado en tandas de ~10 min |
+| Delegable | Emplatar sí, cocer no |
+
+## Ingredientes (×3,3 para 35 pax)
+| Bloque | Ingrediente | Receta base (2 rac.) | ×3,3 |
+|---|---|---|---|
+| Masa | Puré 40 % calabaza-zanahoria / 60 % patata, asado | 335 g | **~1,1 kg** (440 g + 660 g) |
+| Masa | Yema de huevo | 1 | 3–4 |
+| Masa | Harina de repostería (~30 % del puré) | 95–100 g | **~330 g** + extra para la encimera |
+| Masa | Parmigiano, sal, nuez moscada | al gusto | al gusto (probar) |
+| Salsa | Cebolla y ajo | — | 2 cebollas, 3–4 dientes |
+| Salsa | Tomate concentrado | 2 cdas generosas | ~6–7 cdas (~140 g) |
+| Salsa | Desglasado | vino 60–80 ml / vodka 40–50 / ginebra 25–30 | ×3 |
+| Salsa | Agua caliente para triturar | 50–60 ml | ~180 ml |
+| Salsa | Nata para cocinar | 150–200 ml | ~550–600 ml |
+| Servicio | Agua de cocción | sal 10 g/L | olla grande, 10 g/L |
+
+> En crudo, para obtener el puré: ~0,7 kg de calabaza+zanahoria y ~0,9 kg de patata harinosa (el asado reduce un 25–35 % del peso).
+
+## Masa y formado
+1. **Integración mínima, sin amasar.** Puré + yema + queso + sal + nuez moscada, y luego la harina con movimientos envolventes. Para en cuanto desaparezca el blanco.
+2. **Prueba de cocción obligatoria.** Una bolita a hervor suave: cuando flote, 20–30 s. Si va al límite de deshacerse, añade 10–15 g más de harina **por cada receta base** (×3,3 → 35–50 g).
+3. **Formado.** Porciones sobre encimera enharinada (harina o sémola). Rodar con las yemas de los dedos, no con las palmas. Cortar a ~2,3 cm (una moneda de 1 €) y pasar los cortes húmedos por harina.
+
+> **Al triplicar:** haz la masa en **dos tandas** en lugar de una. Una masa grande se trabaja de más al mezclarla y, mientras formas, la última parte se humedece.
+
+## Congelación en dos fases
+- **Fase 1 (2–3 h):** bandeja con papel de horno enharinado, piezas separadas, destapadas. Necesitarás 3–4 bandejas → hazlo por tandas en el cajón reservado (ver `../plan/congelador.md`).
+- **Fase 2:** cuando estén duros como piedras, a bolsas zip sin aire.
+- **Del 20 al 31 son 11 días:** sin problema si la bolsa está bien cerrada y sin aire. Si puedes, usa doble bolsa para que no se resequen con el No Frost.
+
+## Salsa
+1. Sofrito de cebolla y ajo con sal desde el principio, a fuego suave.
+2. Tomate concentrado 2–3 min hasta que tome color rojo teja.
+3. Desglasar (vino, vodka o ginebra) y reducir.
+4. Agua caliente y **triturar antes de la nata**.
+5. Nata a fuego mínimo, 2–3 min a chup-chup. Quedarse un poco corto de sal.
+
+**Antelación para el 31:** los pasos 1–4 se pueden hacer el **30** y guardar en nevera (ya no son 2 h a temperatura ambiente, es un día entero → nevera). El 31 solo se calienta y se añade la nata.
+
+## Servicio el 31 · en tandas
+- Olla **ancha** con mucha agua (≥ 6 L) y sal a 10 g/L, a hervor suave.
+- **Tandas de ~35–45 gnocchi** (7–9 raciones). Si echas más, el agua deja de hervir, los gnocchi se quedan en el fondo y se apelmazan.
+- Cuando floten de forma estable, 20–30 s → espumadera → sartén con la parte de salsa de esa tanda.
+- 2–3 cdas de agua de cocción, vaivén, fuera del fuego, Parmigiano y pimienta (y limón, opcional).
+- ⏱️ ~10 min por tanda → **4–5 tandas**. Planificar en `../plan/dia-31.md` si salen seguidas o repartidas a lo largo del servicio.

@@ -1,0 +1,35 @@
+# Congelador · presupuesto de espacio
+
+**Equipo:** combi con 3 cajones FreezeBox abajo. Calculo **~60–70 L útiles** si están vacíos (por confirmar: mide un cajón por dentro y lo ajustamos).
+
+## Reglas para que quepa todo
+1. **Todo lo líquido o guisado, en bolsas zip planas** (1–1,5 L por bolsa, sin aire). Se congelan tumbadas y luego se archivan de pie como libros. Ocupan la mitad que un táper.
+2. **Deshuesar antes de congelar** (rabo, costilla, carrilleras si aplica). El hueso es volumen muerto.
+3. **Componentes, no platos montados.** Relleno de canelón en manga plana, no canelones en bandeja. Salsa del mac n cheese aparte, no el gratinado.
+4. **Un cajón reservado para bandejas** (fase 1 de croquetas y gnocchi) hasta el día 20. Truco: si quitas el cajón de arriba, la bandeja suele caber sobre el estante de cristal.
+5. **Nunca meter algo caliente.** Primero se enfría en nevera o con baño de hielo (ver `../seguridad.md`). Mete poco cada vez para no subir la temperatura de lo que ya está congelado.
+6. **Etiqueta cada bolsa** con plato, cantidad y fecha. Rotulador permanente y cinta de carrocero.
+
+## Estimación de ocupación
+
+| Producto | Formato | Volumen aprox. | Entra | Sale a descongelar |
+|---|---|---|---|---|
+| Caldo (5 L) | 4–5 bolsas planas | 5,5 L | 16–17 | 29 (nevera) |
+| Rabo deshuesado + jugo | 2–3 bolsas planas | 3 L | 18 | 28 noche |
+| Carrilleras (reserva) | 2 bolsas | 2,5 L | 18 | 30 (solo si se prevé que hagan falta) |
+| Croquetas crudas (~90) | bolsas tras fase 1 | 5 L | 19 | **No**: se fríen congeladas |
+| Crema calabaza (4 L) | 3–4 bolsas planas | 4,5 L | 20 | 29 (nevera) |
+| Gnocchi (~175) | 2 bolsas zip | 2 L | 20 | **No**: se cuecen congelados |
+| Relleno canelón | mangas planas | 2,5 L | 21 | 28 noche |
+| Costilla saam | bolsas planas | 3,5 L | 21 | 29 (nevera) |
+| Salmonete (lomos) | envasado plano | 1,5 L | 22–23 | 30 (nevera, 24 h) |
+| Langostinos | caja | 5 L | 22–23 | 30 (nevera) |
+| Salsa mac n cheese (opcional) | bolsas planas | 2 L | 21 | 29 |
+| **Total** | | **~37 L netos ≈ 50 L con huecos** | | |
+
+✅ Cabe con disciplina de bolsa plana. ❌ No cabría con tápers ni con platos montados.
+
+## Plan B si no cabe
+- Langostino: comprarlo el 29 en lugar de antes (más caro, pero libera 5 L).
+- Caldo: congelarlo **reducido a la mitad** y rehidratarlo el 31 (ahorra ~2,5 L).
+- Pedir prestado un cajón de congelador a un vecino o amigo para lo que no tiene que salir hasta el 30.

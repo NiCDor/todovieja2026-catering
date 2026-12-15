@@ -1,0 +1,16 @@
+# Instrucciones para Claude en este repo
+
+Proyecto: comida/cena de Nochevieja 2026 ("Todovieja 2026") para 30–40 amigos en Madrid.
+
+## Contexto fijo
+- Cocina todo el anfitrión. El día 31 solo hay 1–2 ayudantes y sobre todo para **emplatar**: la cocina es pequeña.
+- Disponibilidad: libre del 15 al 23 dic. Fuera (Guadalajara) del 24 al 28 dic. De vuelta en Madrid el 28 por la tarde. Días de trabajo final: 29, 30 y 31.
+- Frío: un combi con **3 cajones de congelador** (casi vacíos y reservados para esto) y una nevera. El congelador es el cuello de botella → ver `plan/congelador.md`.
+- Objetivo: el 31 con el mínimo trabajo posible, adelantando todo lo que se pueda **sin riesgo alimentario** (`seguridad.md` manda sobre cualquier atajo).
+
+## Convenciones
+- Una ficha por plato en `recetas/`, con la cabecera de planificación (cuándo, ¿congela?, cantidad para 35, quién emplata) arriba y la receta debajo.
+- Cantidades base: **35 comensales**, formato picoteo largo (muchos platos, raciones pequeñas).
+- Estado de cada plato en la tabla del `README.md`: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho y congelado · 🍽️ listo.
+- Si algo cambia en una receta, revisar también `plan/calendario.md`, `compras/` y `plan/congelador.md`.
+- Escribir en español, directo, para leer en el móvil.

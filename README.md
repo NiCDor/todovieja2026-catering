@@ -1,0 +1,44 @@
+# Todovieja 2026 · Cocina
+
+Comida/cena de Nochevieja para 30–40 personas (base de cálculo: **35**).
+
+📅 Calendario → [`plan/calendario.md`](plan/calendario.md) · ❄️ Congelador → [`plan/congelador.md`](plan/congelador.md) · 🛒 Compras → [`compras/compras.md`](compras/compras.md) · 🕛 Día 31 → [`plan/dia-31.md`](plan/dia-31.md) · 🧯 Seguridad → [`seguridad.md`](seguridad.md)
+
+## Menú y estado
+
+Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho y congelado · 🍽️ listo
+
+| # | Plato | Cuándo se hace | ¿Congela? | Cantidad orientativa (35 pax) | Estado |
+|---|---|---|---|---|---|
+| 1 | [Gildas](recetas/gildas.md) | 30 | No | ~55 uds | 🔲 |
+| 2 | [Caldo](recetas/caldo.md) | 16–17 | ✅ Sí | ~5 L (taza de 120–150 ml) | 🔲 vídeo pendiente |
+| 3 | [Mac n cheese](recetas/mac-n-cheese.md) | 30 (salsa puede ir antes) | Salsa sí | ~1,2 kg pasta seca | 🔲 |
+| 4 | [Langostino](recetas/langostino.md) | Compra antes del 23, cocer/descongelar 30–31 | Comprar congelado | ~3 kg (3 uds/pax) | 🔲 |
+| 5 | [Ensaladilla](recetas/ensaladilla.md) | 30 | No | ~3 kg | 🔲 |
+| 6 | [Coronation (chicken)](recetas/coronation.md) | Pollo 29–30, aliño 30 | No | ~2 kg pollo cocido | 🔲 |
+| 7 | [Steak tartar](recetas/steak-tartar.md) | **31**, última hora | No | ~1,2 kg carne limpia | 🔲 |
+| 8 | [Nacho con rabo](recetas/nacho-con-rabo.md) | Rabo 17–18 | ✅ Rabo sí | ~4 kg rabo en crudo | 🔲 |
+| 9 | [Croqueta](recetas/croqueta.md) | 18–19 | ✅ Crudas empanadas | ~90 uds | 🔲 |
+| 10 | [Crema calabaza y zanahoria](recetas/crema-calabaza-zanahoria.md) | 19–20 (con el asado de los gnocchi) | ✅ Sin nata | ~4 L | 🔲 |
+| 11 | [Nigiri de salmonete](recetas/nigiri-salmonete.md) | Pescado comprado y congelado **antes del 23**, montaje 31 | Pescado sí (obligatorio) | 40 uds | 🔲 vídeo pendiente |
+| 12 | [Nigiri de Wagyu](recetas/nigiri-wagyu.md) | 31 | No | 40 uds | 🔲 vídeo pendiente |
+| 13 | [Cogollo](recetas/cogollo.md) | Lavado 30, aliño 31 | No | ~12 cogollos | 🔲 |
+| 14 | [Gnocchi](recetas/gnocchi.md) | 19–20 | ✅ Sí (2 fases) | ~175 uds (5/pax) | 🧪→✅ |
+| 15 | [Canelón](recetas/canelon.md) | Relleno 20–21; montaje 29 | ✅ Relleno sí | ~40 uds | 🔲 |
+| 16 | [Patatas fritas](recetas/patatas-fritas.md) | 31 | — | ~3 kg | 🔲 |
+| 17 | [Crema](recetas/crema.md) | ? | ? | ? | ❓ aclarar qué es |
+| 18 | [Tortilla](recetas/tortilla.md) | 31 mañana | No | 3–4 tortillas grandes | 🔲 |
+| 19 | [Saam de costilla Duroc](recetas/saam-costilla-duroc.md) | Costilla 20–21 | ✅ Sí | ~4 kg costilla | 🔲 |
+| 20 | [Lomo alto](recetas/lomo-alto.md) | 31 | No | ~2,5 kg | 🔲 |
+| R | [Carrilleras (reserva)](recetas/carrilleras.md) | 17–18 (con el rabo) | ✅ Sí | 6–8 piezas | 🔲 |
+
+> Las cantidades son un primer cálculo para picoteo largo con ~20 platos. Hay que validarlas plato a plato.
+
+## Decisiones abiertas
+- [ ] ¿Qué es **"Crema"** (nº 17)? ¿Postre o salsa?
+- [ ] ¿Comida, cena o las dos? ¿A qué hora empieza el servicio el 31? Con eso se cierra el minuto a minuto.
+- [ ] ¿El **cogollo** es un plato aparte o la hoja para el saam?
+- [ ] ¿Hay postres? ¿Los traen los invitados?
+- [ ] Recetas de los vídeos de nigiri y caldo: resumir los puntos clave aquí.
+- [ ] Alergias o intolerancias entre los invitados.
+- [ ] Inventario de cocina: número de fuegos, hornos, freidora, ollas grandes.

@@ -1,0 +1,50 @@
+# Compras
+
+Cantidades provisionales: se irán cerrando según se completen las fichas. Marca 🟢 cuando esté comprado.
+
+## A · Seca y no perecedera (mié 16)
+- [ ] Bolsas zip de congelación (muchas: ~40 de 1 L y ~20 de 3 L), cinta de carrocero, rotulador permanente
+- [ ] Mangas pasteleras desechables (relleno del canelón)
+- [ ] Papel de horno, film y papel de aluminio
+- [ ] Termómetro de nevera y termómetro de cocina (pincho)
+- [ ] Harina de repostería (gnocchi, ~0,5 kg) + harina normal (bechamel)
+- [ ] Pan rallado / panko (croquetas)
+- [ ] Tomate concentrado (gnocchi; 1 lata o tubo de ~140 g)
+- [ ] Pasta para mac n cheese (~1,2 kg), placas de canelón (~40 + margen)
+- [ ] Arroz de sushi, vinagre de arroz, alga nori (si el nigiri la lleva), salsa de soja, wasabi
+- [ ] Totopos/nachos
+- [ ] Gildas: piparras, aceitunas manzanilla, anchoas (o boquerón en vinagre si se prefiere), palillos
+- [ ] Aceite de oliva (mucho), aceite para freír (girasol alto oleico: ~5 L)
+- [ ] Vino blanco y tinto para cocinar
+- [ ] Especias de coronation (curry suave, chutney de mango)
+
+## B · Carne y pescado
+| Qué | Cantidad | Dónde | Encargo | Recogida |
+|---|---|---|---|---|
+| Rabo de toro/vaca | ~4 kg | Carnicería | 15 | 16–17 |
+| Carrilleras | 6–8 piezas | Carnicería | 15 | 16–17 |
+| Costilla Duroc | ~4 kg | Carnicería | 15 | 20–21 |
+| Salmonete (lomos) | ~1 kg limpio (40 lomos) | Pescadería | 15–19 | **22** |
+| Langostino congelado | ~3 kg | Pescadería/súper | — | 22–23 |
+| Lomo alto | ~2,5 kg | Carnicería | 15–23 | 30 |
+| Pieza para tartar (solomillo o tapa) | ~1,3 kg | Carnicería | 15–23 | 30 |
+| Wagyu (nigiri) | ~500 g | Carnicería premium | 15–23 | 30 |
+| Pollo (coronation) | ~3 kg en crudo (muslos deshuesados o pechuga) | — | — | 29 |
+
+## C · Fresca (mar 29)
+- [ ] Calabaza y zanahoria → **NO**: se compran el 19 (ver D)
+- [ ] Patatas: ensaladilla (~2 kg), fritas (~3 kg), tortilla (~2,5 kg)
+- [ ] Huevos (tortilla ~25) + **yemas pasteurizadas** (tartar, mayonesas)
+- [ ] Cogollos (~12) + hojas para el saam
+- [ ] Nata, mantequilla, leche (bechamel del canelón)
+- [ ] Quesos: cheddar/gruyère para el mac, Parmigiano (gnocchi + gratinados)
+- [ ] Hierbas, limones, cebolla, ajo, chalota (tartar)
+- [ ] Encurtidos del tartar (alcaparras, pepinillos), mostaza Dijon, Worcestershire
+
+## D · Para las sesiones del 16–21
+- **Sáb 19 · asado de verduras** (gnocchi ×3,3 + crema 4 L):
+  - Calabaza: ~3,2 kg (0,7 kg para gnocchi junto con zanahoria; ~2,5 kg para la crema)
+  - Zanahoria: ~1,3 kg
+  - Patata harinosa para gnocchi: ~0,9 kg
+- **Dom 20 · gnocchi**: 4 huevos (yemas), ~120 g de Parmigiano, nuez moscada
+- **Salsa de los gnocchi** (×3; se hace el 31 o su base el 30): 2 cebollas, ajo, ~140 g de tomate concentrado, ~200 ml de vino blanco, ~600 ml de nata
