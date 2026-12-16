@@ -130,4 +130,5 @@ Por teléfono: encargar el **salmonete en lomos con piel (~35 lomos, ~18 salmone
 - [ ] Sushi: dashi o kombu + katsuobushi, wasabi bueno
 - [ ] Saam: chipotle en adobo, bolsas de vacío
 - [ ] Coronation: curry suave, chutney de mango
+- [ ] **Chuches** para toda la partida (salen en la web como "Power-up"), y algún bol para ponerlas
 - [ ] Vinagre blanco (patatas fritas, ~90 ml)

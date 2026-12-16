@@ -5,7 +5,7 @@
 |---|---|
 | **14:00** | Empieza a llegar gente → **sale el primer plato** |
 | ~15:00 | Llegan los rezagados: los primeros platos tienen que **seguir disponibles** para ellos |
-| ~17:30–18:00 | **Postre de la comida** (tarta de queso). A partir de las 18:00 la gente presiona para "merendar" |
+| ~17:30–18:00 | **Postre de la comida** (bizcocho de chocolate de Clara). A partir de las 18:00 la gente presiona para "merendar" |
 | **~22:00** | Cena |
 | **23:30** | **Límite duro: postres terminados** |
 | 00:00 | Uvas |
@@ -13,7 +13,7 @@
 ## Orden de servicio ✅ (propuesta del 16 dic, noche)
 **Criterios:** de lo ligero a lo intenso, **pescados antes que carnes**, algo fresco o ácido entre bloques para limpiar el paladar, y **lo más fuerte y pesado al final**. Lo que aguanta y es de picoteo, al principio (espera a los rezagados).
 
-### Comida (14:00–17:30) · 15 bocados para adultos + tarta · menú aparte para ~10 niños
+### Comida (14:00–17:30) · 15 bocados para adultos + bizcocho · menú aparte para ~10 niños
 | Hora aprox. | Bloque | Platos | Por qué |
 |---|---|---|---|
 | **14:00** | 1 · Bienvenida y picoteo | **Caldo** en copita · **gildas** | Algo caliente y bebible para abrir, y el ácido de la gilda despierta el apetito. Las dos aguantan a los rezagados |
@@ -26,7 +26,7 @@
 | ~16:15 | 🥬 Limpia | **Cogollo** con vinagreta de miso y naranja | Ácido y crujiente antes de las carnes |
 | ~16:30 | 6 · Carnes | **Steak tartar** → **nacho con rabo** | Del crudo fresco al guiso picante |
 | ~17:00 | 7 · Final contundente | **Canelón**, uno por cucharita, horneado en la cuchara | Lo más pesado, al final. 3–4 min de reposo antes de sacarlo |
-| ~17:30 | Postre | **Tarta de queso de Clara** | |
+| ~17:30 | Postre | **Bizcocho de chocolate de Clara** | |
 
 - **Menú de niños (~10):** tortilla y croqueta muy pronto → **mac n cheese** como plato, en bandeja grande, cortado y servido en platos (no en bocados). **13:50** fuera de la nevera → **14:20** al horno → **14:55** fuera (5 min de reposo) → **15:00** comiendo.
 - **Nigiris de golpe:** las dos tandas de arroz (250 g + 250 g) se cuecen seguidas, o una de 500 g si la prueba del lun 21 sale bien con esa cantidad. Ver `../recetas/sushi-base.md`.
@@ -40,7 +40,7 @@
 | 3 | **Gnocchi** | Cremoso y amable |
 | 4 | **Lomo alto + patatas fritas**, juntos | Carne con patatas: se sirven a la vez y el horno y la freidora van en paralelo |
 | 5 | **Saam de costilla** | Lo más intenso (chipotle y glaseado) y la cebolla encurtida limpia: cierra lo salado |
-| 6 | Postre de la noche | Antes de las 23:30 |
+| 6 | **Tarta de queso de Toti** | Antes de las 23:30 |
 
 - Carrilleras (reserva): solo si alguien se queda con hambre.
 
@@ -78,7 +78,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 | 16:15 | | _Cogollo de miso y naranja (aliñar al momento)_ |
 | 16:20 | **Canelones al horno** en sus cucharas (vigilar desde los 15 min) | _Steak tartar en pan pergamino · nachos con rabo_ |
 | ~16:45 | **Canelones fuera**, 3–4 min de reposo | _Canelones a la mesa_ |
-| 17:30 | | _Tarta de queso de Clara_ |
+| 17:30 | | _Bizcocho de chocolate de Clara_ |
 
 ### Tarde (18:00–21:30)
 - [ ] _Recoger y lavar el menaje_ · **lavar y secar las ~40 cucharitas** (son las de los gnocchi)
@@ -95,6 +95,6 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 | 3 | **Gnocchi**: cocer congelados en tandas → a la salsa | _A las cucharitas_ |
 | 4 | **Lomo alto**: sellar 30 s por lado → reposo 5 min → cortar fino · **patatas fritas** (3 min 30 s, congeladas) → a fuentes | _Plato caliente y servir al momento_ |
 | 5 | **Saam** | _Montar en hoja de cogollo con mayonesa de chipotle y cebolla encurtida_ |
-| 6 | | _Postre antes de las 23:30_ |
+| 6 | | _Tarta de queso de Toti, antes de las 23:30_ |
 
 ## Ayudantes (1–2) → ver `../delegados/`

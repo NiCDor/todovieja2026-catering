@@ -10,7 +10,7 @@ Comida/cena de Nochevieja para 30–40 personas (base de cálculo: **35**).
 
 ## Menú y estado
 
-**Reparto:** todos los platos van en la **comida**, salvo 🌙 **cena** = cogollo (2ª versión, abreapetito), crema de calabaza, gnocchi, patatas fritas, saam y lomo alto (+ postre de la noche). Ver `plan/dia-31.md`.
+**Reparto:** todos los platos van en la **comida**, salvo 🌙 **cena** = cogollo (2ª versión, abreapetito), crema de calabaza, gnocchi, patatas fritas, saam y lomo alto (+ tarta de queso de Toti). Ver `plan/dia-31.md`.
 
 
 Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho y congelado · 🍽️ listo
@@ -38,8 +38,9 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | 21 | [Tomate de invierno](recetas/tomate.md) (comida) | Aceite de albahaca el 19 → ❄️ · tomate 29–30 · cortar el 31 | Aceite sí | 1 cuarto por persona → ~9 tomates pequeños tipo Raf | ✅ |
 | 22 | [Cracker de nori con salmón](recetas/cracker-nori-salmon.md) | Salmón el 29 · montar al momento el 31 | No | 40 crackers (4 paquetes de 10) + 2 paquetes de salmón ahumado | ✅ |
 | 20 | 🌙 [Lomo alto](recetas/lomo-alto.md) | 31 (sellado inverso, horno a 120 °C) | No | 2–3 piezas de ~0,5 kg | ✅ |
-| P1 | Tarta de queso (postre de la comida) | **Segura: la hace Clara.** Suele hacerla en el último momento: mejor la noche del 30 que el 31 por la mañana (horno) | — | 35 porciones | ✅ delegada |
-| P2 | Postre de la noche | ? | ? | 35 bocados | 🔲 abierto (peor caso: panettone comprado; o una 2ª tarta de Clara) |
+| P1 | **Bizcocho de chocolate de Clara** (postre de la comida) | Lo hace Clara · ¿cuándo? (pendiente: hueco de horno) | — | 35 porciones | ✅ delegado |
+| P2 | 🌙 **Tarta de queso de Toti** (postre de la cena) | Noche del 30 (el 31 por la mañana el horno está ocupado) | — | 35 porciones | ✅ |
+| P3 | **Chuches** (todo el día) | Comprar con los secos | — | Boles a mano | 🔲 comprar |
 | R | [Carrilleras (reserva)](recetas/carrilleras.md) | **sáb 19** (con el rabo) | ✅ Sí | 1,5 kg de ternera (plato aparte) | ✅ |
 
 > **Regla de cantidades (16 dic):** **35 personas, 1 bocado por persona y plato, sin repetir** (1 croqueta, 1 nigiri de cada, 1 cuarto de cogollo…). Si cambia el número de invitados, se reescala todo en proporción.
@@ -49,7 +50,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 ## Decisiones abiertas
 - [x] Horarios: comida desde las 14:00 (rezagados hasta ~15:00), postre ~17:30–18:00, cena ~22:00, **postres terminados a las 23:30**, uvas a las 00:00 → ver `plan/dia-31.md`
 - [x] Reparto comida/cena decidido (cena: crema de calabaza, gnocchi, patatas, saam y lomo alto)
-- [ ] Postres: tarta de queso ✅ (la hace la mujer del anfitrión) · decidir el de la noche
+- [x] Postres (16 dic): comida → **bizcocho de chocolate de Clara** · cena → **tarta de queso de Toti** (así se llama en casa)
 - [ ] Sushi: **13 g de shari por nigiri → 500 g de arroz en seco (2 tandas de 250 g)** · prueba el lun 21 · corte y origen del wagyu.
 - [ ] Ideas sin decidir en [`ideas/`](ideas/) (huevos rellenos, spanakopita…).
 - [ ] Alergias o intolerancias entre los invitados.

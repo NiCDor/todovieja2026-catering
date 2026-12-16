@@ -199,7 +199,8 @@
           ["20:15", "Estación del 31: copitas, cucharitas, palillos, bandejas, tabla del lomo, termo del caldo. Una nota en cada bandeja", "otro"]
         ]},
         {"nombre": "Noche", "tareas": [
-          ["—", "Tarta de queso de Clara (el 31 por la mañana el horno está ocupado)", "cocina"],
+          ["—", "Tarta de queso de Toti (el 31 por la mañana el horno está ocupado)", "cocina"],
+          ["—", "Bizcocho de chocolate de Clara: hueco de horno acordado con Clara", "cocina"],
           ["—", "Repasar la hoja del 31 con los ayudantes", "otro"]
         ]}
       ]
@@ -216,7 +217,7 @@
       ["12:45", "Tortillas: patata al horno tapada (~150 °C) → al huevo pasteurizado → reposo 5–10 min → cuajar (un padrenuestro por lado) → reposo → 12 cuadrados", ""],
       ["13:30", "Salar el lomo alto → nevera", ""],
       ["13:40", "", "Sacar las gildas (20 min antes)"],
-      ["13:50", "Mac and cheese fuera de la nevera", "Cortar los tomates en cuartos, al momento"]
+      ["13:50", "Mac and cheese fuera de la nevera", "Cortar los tomates en cuartos, al momento · chuches a los boles"]
     ],
     "comida": [
       ["14:00", "Caldo a las copitas", "Gildas · copitas de caldo"],
@@ -231,7 +232,7 @@
       ["16:15", "", "Cogollo de miso y naranja (aliñar al momento)"],
       ["16:20", "Canelones al horno en sus cucharas (vigilar desde los 15 min)", "Steak tartar en pan pergamino · nachos con rabo"],
       ["16:45", "Canelones fuera, 3–4 min de reposo", "Canelones a la mesa"],
-      ["17:30", "", "Tarta de queso de Clara"]
+      ["17:30", "", "Bizcocho de chocolate de Clara"]
     ],
     "tarde": [
       ["18:00", "", "Recoger y lavar el menaje · lavar y secar las ~40 cucharitas (son las de los gnocchi)"],
@@ -245,7 +246,7 @@
       ["22:20", "Gnocchi: cocer congelados en tandas → a la salsa", "A las cucharitas"],
       ["22:40", "Lomo alto: sellar 30 s por lado → reposo 5 min → cortar fino · patatas fritas (3 min 30 s, congeladas) → fuentes", "Plato caliente y servir al momento"],
       ["23:00", "Saam", "Montar en hoja de cogollo con mayonesa de chipotle y cebolla encurtida"],
-      ["23:15", "", "Postre de la noche · todo terminado a las 23:30"]
+      ["23:15", "", "Tarta de queso de Toti · todo terminado a las 23:30"]
     ],
     "reglas": [
       "Regla de 2 h: bandejas pequeñas y reponer desde la nevera. Lo que lleve 2 h fuera, se tira.",

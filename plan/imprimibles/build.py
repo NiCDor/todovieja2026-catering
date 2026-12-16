@@ -51,7 +51,7 @@ def tabla31(titulo, filas):
 def hojas31(num, total):
     x = D["dia31"]
     hora = ('<div class="hito"><span><b>14:00</b> llegan</span><span><b>15:00</b> niños comen</span>'
-            '<span><b>17:30</b> tarta</span><span><b>22:00</b> cena</span><span><b>23:30</b> postres fuera</span><span><b>00:00</b> uvas</span></div>')
+            '<span><b>17:30</b> bizcocho</span><span><b>22:00</b> cena</span><span><b>23:15</b> tarta Toti</span><span><b>00:00</b> uvas</span></div>')
     reglas = "".join(f"<li>{e(r)}</li>" for r in x["reglas"])
     pags = [
         ("Mañana · de 9:00 a 13:50", "Respira: todo lo demás ya está hecho", tabla31("Mañana", x["manana"]), pie()),
@@ -173,8 +173,8 @@ def resumen():
     tarjetas += (f'<article class="dia dia-d"><header><span class="fase">Día D</span><h3>Jue 31</h3><p class="fr">Comida desde las 14:00 · cena a las 22:00</p>'
                  f'<div class="carga">{"<i class=on></i>" * 5}</div></header><p class="rs">Solo cuajar, hornear, freír y montar: {n31} tareas entre el anfitrión y 1–2 ayudantes</p></article>')
     linea = [("09:00", "Últimos cortes y la tortilla", 0), ("14:00", "Llegan: caldo, gildas, tortilla", 1), ("15:00", "Comen los niños", 1),
-             ("15:50", "Nigiris, de golpe", 1), ("16:45", "Jefe final: canelón", 1), ("17:30", "Tarta de queso", 2),
-             ("22:00", "Cena", 1), ("23:30", "Postres fuera", 2), ("00:00", "Uvas", 3)]
+             ("15:50", "Nigiris, de golpe", 1), ("16:45", "Jefe final: canelón", 1), ("17:30", "Bizcocho de chocolate", 2),
+             ("22:00", "Cena", 1), ("23:15", "Tarta de queso de Toti", 2), ("00:00", "Uvas", 3)]
     hitos = "".join(f'<li class="k{k}"><b>{h}</b><span>{e(t)}</span></li>' for h, t, k in linea)
     return f'''<title>Plan de cocina Todovieja</title>
 <meta name="claude:search" content="Vista de pájaro del plan de cocina de una comida y cena de Nochevieja para 35 personas, al estilo de un videojuego de 8 bits. Muestra cada día de preparación del 17 al 31 de diciembre como un nivel, con su carga de trabajo, un resumen y la lista de tareas desplegable, y la línea de tiempo del día 31.">
