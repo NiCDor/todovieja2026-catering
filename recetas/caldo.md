@@ -20,16 +20,16 @@
 - **½ cabeza de ajo**, cortada en horizontal y con piel
 - 2–3 cdas de vinagre de sidra (del vídeo)
 - 2 hojas de laurel y 1 cdta de pimienta en grano: **solo las últimas 3–4 h** (en cocciones largas amargan o dan un fondo medicinal)
-- **Sin calabaza** (endulza y enturbia)
+- Calabaza: **sí, un trozo** (decisión del 16: da dulzor y cuerpo, y el punto turbio se busca). Si queda dulce, corregir al final con sal o unas gotas de vinagre
 - Sal: solo al final
 
 ## Elaboración
 1. **Horno a 200 °C con ventilador, a media altura.** Huesos sin sal ni aceite, **45–50 min**. Darles la vuelta a mitad. Buscas un marrón oscuro, nada de negro; si algo se quema, se quita.
 2. **Patas de pollo: crudas y directas a la olla.** El rabo de cerdo sí va al horno.
 3. **Verduras y cebolla**: entran a falta de **25 min**, con un hilo de aceite y sin sal. **Ajo**: a falta de 15 min. Que tapen parte de los huesos no importa.
-4. Todo a la olla. Desglasar la bandeja con agua caliente, rascar el fondo y echarlo también.
+4. Todo a la olla, también la cebolla con su piel. Desglasar la bandeja caliente con **~150 ml de vino blanco**: rascar con cuchara de madera todo lo marrón (lo negro se deja pegado, amarga), hervir 1 min y a la olla.
 5. Agua **fría** hasta cubrir 3–4 cm + vinagre → reposar 30 min → subir despacio, espumar los primeros 15–20 min.
-6. **Hervor mínimo, que apenas tiemble.** El vídeo pide 12–24 h, pero para tomar en taza y con patas y rabo (que dan gelatina rápido) **bastan 4–8 h**. Ten en cuenta:
+6. Fuego medio y **espumar antes de que rompa a hervir** (la espuma es proteína coagulada: enturbia, da un regusto terroso y puede atascar la válvula de la exprés). Después, **hervor mínimo, que apenas tiemble.** El vídeo pide 12–24 h, pero para tomar en taza y con patas y rabo (que dan gelatina rápido) **bastan 4–8 h**. Ten en cuenta:
    - Si las verduras ya van desde el principio (porque se asaron), sácalas a las **3–4 h** para que no amarguen.
    - **No dejes un fuego de gas encendido de noche sin vigilancia.** Para pasar de ~10 h, usa inducción o vitro al mínimo, o una olla lenta.
    - Si hierve a borbotones, la grasa emulsiona: el caldo se enturbia y luego no desgrasa bien.

@@ -1,0 +1,28 @@
+# Session log
+
+Registro de sesiones de trabajo con Claude. Para retomar en un chat nuevo: *"lee el repo NiCDor/todovieja2026-catering, empieza por SESSION_LOG.md y CLAUDE.md"*.
+
+---
+
+## 2026-12-15 · Arranque
+- Repo creado con la estructura: menú, calendario, congelador, compras, seguridad y delegados.
+- Contexto fijo en `CLAUDE.md`: 35 pax, fuera del 24 al 28, congelador de 3 cajones y 1–2 ayudantes solo para emplatar.
+
+## 2026-12-16 · Caldo, tanda 1 + recetas de referencia
+**Hecho**
+- Caldo tanda 1 en marcha: huesos 50 min a 200 °C con ventilador (alguna punta negra hacia el final), verduras en los últimos 25 min, ajo en los últimos 15, desglasado con vino blanco. Jengibre ~50 g (sobra: la próxima vez 20–30 g). Con calabaza.
+- Huesos de la tanda 2 → congelador.
+- Fichas cerradas: canelón (Ruscalleda al 60 %), mac n cheese (×2,5, no se congela), carrilleras de ternera 1,5 kg (plato aparte de reserva), base de sushi (shari con método propio en olla exprés, nikiri), nigiri de salmonete (aburi) y de wagyu (cortado en carnicería el 30 por la tarde o el 31 por la mañana).
+- Fuentes originales en `recetas/fuentes/` (incluye el cuaderno de prácticas de arroz y el PDF de los gnocchi).
+
+**Decisiones**
+- **Todo el día de pie**: cada plato en formato de un bocado o de una mano.
+- Caldo solo como aperitivo, en copitas: ~20 cl por persona → **~7 L → 3 tandas** (olla de 6,8 L ≈ 2,5 L por tanda).
+- Las carrilleras se hacen con la receta de diegodoal + la salsa triturada de avozmechef.
+
+**Pendiente (próximos pasos)**
+- [ ] Terminar la tanda 1: ~1 h a presión (o 4–5 h a fuego lento) → despresurización natural → colar → baño de hielo → nevera → desgrasar mañana → bolsas → ❄️. Anotar los litros que salgan.
+- [ ] **Jue 17: rabo + carrilleras** → falta la receta del rabo.
+- [ ] Pasar a la nevera los huesos de la tanda 2 la noche antes de hacerla.
+- [ ] Respuestas a las preguntas abiertas (README → Decisiones abiertas).
+- [ ] Prueba de shari con 350 g antes del 23.
