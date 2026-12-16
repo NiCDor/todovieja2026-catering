@@ -37,6 +37,8 @@ Registro de sesiones de trabajo con Claude. Para retomar en un chat nuevo: *"lee
 
 - **Reparto decidido:** cena = crema de calabaza, gnocchi, patatas fritas, saam y lomo alto (+ postre de la noche). Todo lo demás, incluida la tortilla, en la comida.
 
+- Cogollo en los dos servicios: comida con vinagreta de miso, naranja y sésamo; cena (abreapetito) con vinagreta de manzana, mostaza a la antigua, miel y agua.
+
 **Pendiente (próximos pasos)**
 - [ ] Terminar la tanda 1: ~1 h a presión (o 4–5 h a fuego lento) → despresurización natural → colar → baño de hielo → nevera → desgrasar mañana → bolsas → ❄️. Anotar los litros que salgan.
 - [ ] **Jue 17: rabo + carrilleras** (las dos fichas están listas).

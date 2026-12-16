@@ -42,7 +42,7 @@ Carnicería habitual: **Cárnico (c/ Eloy Gonzalo, Madrid)**.
 - [ ] Calabaza y zanahoria → **NO**: se compran el 19 (ver D)
 - [ ] Patatas: ensaladilla (~2 kg), fritas (~3 kg), tortilla (~2,5 kg)
 - [ ] Huevos (tortilla ~25) + **yemas pasteurizadas** (tartar, mayonesas)
-- [ ] Cogollos (~12) + hojas para el saam
+- [ ] Cogollos (~10) + hojas para el saam · naranjas (zumo) · miso blanco · aceite de sésamo tostado · vinagre de manzana · mostaza a la antigua · miel
 - [ ] Nata, mantequilla, leche (bechamel del canelón)
 - [ ] Quesos en pieza (rallar en casa): cheddar maduro 750 g, mozzarella baja humedad 310 g, Parmesano ~400 g (mac + gnocchi + canelón), Emmental ~200 g (canelón)
 - [ ] Leche entera ~2,5 L (mac + bechamel), nata ~1,5 L, panko

@@ -13,9 +13,10 @@
 ## Reparto comida / cena ✅ (decidido el 16 dic)
 **Comida (14:00–18:00), 15 platos:** gildas, caldo, mac n cheese, langostino, ensaladilla, coronation, steak tartar, nacho con rabo, croqueta, nigiri de salmonete, nigiri de wagyu, cogollo, canelón, **tortilla** → tarta de queso.
 
-**Cena (22:00–23:30), 5 platos + postre:** **crema de calabaza y zanahoria**, **gnocchi**, patatas fritas, saam de costilla Duroc, lomo alto → postre de la noche.
+**Cena (22:00–23:30), 6 platos + postre:** **cogollo con vinagreta de manzana y mostaza** (abreapetito), **crema de calabaza y zanahoria**, **gnocchi**, patatas fritas, saam de costilla Duroc, lomo alto → postre de la noche.
 - La tortilla baja a la comida y los gnocchi suben a la cena: se hacen al momento, en tandas de 10 min, y así descargan la comida, que es cuando más prisa hay.
 - El canelón se queda en la comida (solo hay que gratinarlo), y el horno queda libre por la noche para el lomo alto.
+- **La cena abre con algo fresco y ácido** (cogollo) para despertar el apetito, porque la gente llega sin mucha hambre.
 - **Criterio: algo bebible para abrir cada servicio.** La comida empieza con el caldo (copitas) y la cena con la crema de calabaza (vasitos).
 - Carrilleras (reserva): en la cena, si hace falta.
 
