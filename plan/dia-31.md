@@ -48,26 +48,51 @@
 - **Regla de 2 h:** no se saca todo a las 14:00 para que dure hasta las 16:00. Se sacan **bandejas pequeñas y se repone desde la nevera**; lo que lleve 2 h fuera, se tira. El langostino crudo va sobre hielo y como mucho 1 h fuera.
 - Horno: **mac n cheese de 14:20 a 14:55**, canelón hacia las 16:30, y libre por la noche para el lomo alto.
 
-## Mañana del 31 (anfitrión solo)
-- [ ] Tortillas: templar la patata del 30 en el horno (tapada, ~150 °C) → al huevo pasteurizado → reposo → cuajar → 12 cuadrados por tortilla
-- [ ] ~13:30 · salar el lomo alto → nevera
-- [ ] Calentar el caldo (que hierva) y mantenerlo en fuego mínimo
-- [ ] Regenerar el rabo para los nachos
-- [ ] Hornos: canelones y mac n cheese
-- [ ] **Arroz de sushi, ~1 h 15 antes de cada pase de nigiris** (**2 tandas de 250 g** en olla exprés; 13 g de shari por nigiri): lavar + escurrir 15 min → remojo 15–20 min → olla 5 min + 10 min de despresurización → aliñar → reposo de 15–30 min tapado con paño húmedo (ver `../recetas/sushi-base.md`)
-- [ ] Steak tartar: picar a cuchillo y aliñar **en la última hora** antes de servirlo
+## Lo único que queda el 31
+Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión; en _cursiva_, lo que pueden hacer los ayudantes.**
 
-## Durante la comida
-- Frituras al momento: croquetas (congeladas, 170–180 °C)
-- Nigiris: bolear el shari → cortar → montar, aburi y nikiri → 2 pases (⏱️ ~45 min tuyos en total)
+### Mañana (9:00–13:45)
+- [ ] 9:00 · Repaso: sacar a la vista la lista de bandejas del 30
+- [ ] **Wagyu**: cortar las láminas al tamaño de cada nigiri → nevera
+- [ ] **Rabo**: regenerar en el fuego → en caliente hasta el servicio
+- [ ] **Caldo**: calentar hasta que hierva + toque de jerez → fuego mínimo
+- [ ] 12:45 · **Tortillas**: templar la patata en el horno (tapada, ~150 °C) → al huevo pasteurizado → reposo de 5–10 min → cuajar (1 padrenuestro por lado) → reposo → cortar en 12 cuadrados
+- [ ] 13:30 · **Salar el lomo alto** → nevera
+- [ ] 13:50 · Sacar el mac n cheese de la nevera
+- [ ] _Cortar los tomates en cuartos (al momento de servir) · sacar las gildas 20 min antes_
 
-## Tarde (18:00–21:00)
-- [ ] Recoger, lavar el menaje, reiniciar la cocina
-- [ ] **Lavar y secar las ~40 cucharitas del canelón**: son las de los gnocchi de la cena
-- [ ] Costilla del saam: regenerar y glasear
-- [ ] Lomo alto: horno a 120 °C hasta 40 °C dentro → sellar 30 s por lado → reposo 5 min → cortar fino → plato caliente
-- [ ] Crema de calabaza: calentar hasta que hierva → servir en copitas
-- [ ] Gnocchi: salsa terminada → tandas de ~35–45, 10 min cada una
-- [ ] Patatas fritas: fritura final a **200 °C, 3 min 30 s**, directamente congeladas, en tandas
+### Comida (14:00–17:30) · ver el orden de servicio arriba
+| Hora | Anfitrión | Ayudantes |
+|---|---|---|
+| 14:00 | Caldo a copitas | _Gildas · copitas de caldo_ |
+| 14:15 | **Freír croquetas** (170–180 °C) | _Tortilla y croquetas a las bandejas_ |
+| 14:20 | **Mac n cheese al horno** (25–30 min) | |
+| ~14:35 | **Arroz de sushi**: lavar, remojo, olla (2 tandas seguidas o 1 de 500 g) → aliñar → reposo | _Ensaladilla sobre corteza + sal de anchoa · coronation en tartaleta_ |
+| 14:55 | **Mac n cheese fuera** → reposo | |
+| **15:00** | | _Mac n cheese de los niños, en platos_ |
+| 15:15 | | _Tomate con aceite de albahaca y sal_ |
+| 15:30 | **Steak tartar**: picar y aliñar (última hora) | _Langostino crudo con limón, AOVE y Maldon · crackers de nori al momento_ |
+| 15:50 | **Nigiris, de golpe**: bolear, montar, soplete, nikiri | |
+| 16:15 | | _Cogollo de miso y naranja (aliñar al momento)_ |
+| 16:20 | **Canelones al horno** en sus cucharas (vigilar desde los 15 min) | _Steak tartar en regañá · nachos con rabo_ |
+| ~16:45 | **Canelones fuera**, 3–4 min de reposo | _Canelones a la mesa_ |
+| 17:30 | | _Tarta de queso de Clara_ |
+
+### Tarde (18:00–21:30)
+- [ ] _Recoger y lavar el menaje_ · **lavar y secar las ~40 cucharitas** (son las de los gnocchi)
+- [ ] _Calentar la crema hasta que hierva_ · _calentar la salsa de los gnocchi_
+- [ ] **Saam**: regenerar la costilla y glasear con la reducción
+- [ ] 21:00 · **Lomo alto** al horno a 120 °C con sonda (meter dentro la tabla o los platos al final para que se calienten)
+- [ ] Aceite de freír a 200 °C para las patatas
+
+### Cena (22:00–23:30)
+| Orden | Anfitrión | Ayudantes |
+|---|---|---|
+| 1 | | _Cogollo con vinagreta de manzana y mostaza_ |
+| 2 | | _Crema en copitas_ |
+| 3 | **Gnocchi**: cocer congelados en tandas → a la salsa | _A las cucharitas_ |
+| 4 | **Lomo alto**: sellar 30 s por lado → reposo 5 min → cortar fino · **patatas fritas** (3 min 30 s, congeladas) | _Plato caliente y servir al momento_ |
+| 5 | **Saam** | _Montar en hoja de cogollo con mayonesa de chipotle y cebolla encurtida_ |
+| 6 | | _Postre antes de las 23:30_ |
 
 ## Ayudantes (1–2) → ver `../delegados/`

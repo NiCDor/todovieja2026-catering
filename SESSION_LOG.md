@@ -92,6 +92,8 @@ Registro de sesiones de trabajo con Claude.
 - **Canelón:** un canelón mini por cucharita, montado la víspera en la bandeja del horno y horneado en la propia cuchara (3–4 min de reposo antes de servir). Las mismas ~40 cucharitas se lavan por la tarde y sirven para los gnocchi de la cena.
 - **Mac n cheese solo para los niños (~10):** en bandeja, cortado y en platos. **Los niños comen a las 15:00 en punto** (horno 14:20 → fuera 14:55). Antes, tortilla y croqueta para todos a medida que llegan.
 
+- **Plan de ejecución del 27 al 31 rehecho para que el 31 sea mínimo**: el 28–30 se adelanta todo lo que aguanta en nevera (salsa de los gnocchi, langostinos pelados, salmón cortado, gildas, vinagretas, saam, canelones en cuchara). El 31 queda en una tabla hora a hora con reparto anfitrión/ayudantes en `plan/dia-31.md`.
+
 **Pendiente (próximos pasos)**
 - [ ] Cracker de nori: confirmar que va en la comida (provisional). Los crackers se compran en la tienda china junto al Mercado de los Mostenses.
 - [ ] Esta noche: huesos de la tanda 2 a la nevera.

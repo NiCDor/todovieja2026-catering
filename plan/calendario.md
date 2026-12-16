@@ -77,38 +77,50 @@
 ---
 
 ## Fase fresco
+**Objetivo: que el 31 solo quede calentar, hornear, freír, cuajar y montar.** Todo lo que aguanta en nevera se adelanta al 28–30, y el 30 se reparte para que no sea un muro.
+
+> ⚠️ **Nevera:** del 28 al 31 hay mucho líquido (crema ~7 L + caldo ~7 L). Vaciar la nevera antes del 24 y, si no cabe, sacar a una nevera portátil con acumuladores lo que lo permite (bebidas, encurtidos, huevos sin pasteurizar, quesos curados). Ver `../seguridad.md`.
 
 ### Dom 27 · Tarde (desde las ~17:00)
-- [ ] Pasar a la nevera: rabo y relleno del canelón
+- [ ] Pasar a la nevera: **rabo** y **relleno del canelón** (se usan el 30–31)
 - [ ] **Afilar los cuchillos** (el cebollero y alguno pequeño de reserva)
-- [ ] Repasar la lista de compras del 28–29
+- [ ] Repasar la compra del 28 y el 29
 
 ### Lun 28 · Mañana y tarde
-- [ ] Mañana: **Frutería San Miguel** → calabaza, zanahoria, puerro y ajo para la crema
-- [ ] **Crema de calabaza**, tandas en olla exprés (~7 L si va en copita como el caldo → varias tandas) → enfriar rápido → nevera. Sigue el 29 si no da tiempo
-- [ ] Confirmar en Cárnico los encargos del 30 (lomo alto, wagyu, tartar y croquetas)
+- [ ] Mañana · **compra**: Frutería San Miguel (crema: calabaza, zanahoria, puerro, ajo) + **Lidl o Mercadona** (boquerones, lácteos, quesos, caldo comprado para la crema, lo que falte de secos)
+- [ ] **Crema de calabaza**, tandas en olla exprés → enfriar rápido → nevera (sigue el 29 si no da tiempo)
+- [ ] **Nikiri y sushi-zu** (aguantan semanas)
+- [ ] Llamar a Cárnico: confirmar los encargos del 30 (lomo alto, wagyu fileteado, tartar, croquetas) y el pollo del 29
+- [ ] Noche: pasar a la nevera **el caldo** y la **costilla del saam** (sin abrir la bolsa)
 
 ### Mar 29 · Mañana y tarde
-- [ ] Pasar a la nevera: caldo y costilla del saam (sin abrir la bolsa)
-- [ ] Mañana: **compra fresca** → Frutería San Miguel (patatas, huevos, cogollos, limones, hierbas), **Lidl o Mercadona** (boquerones en vinagre, bonito, quesos, lácteos) y Cárnico (pollo del coronation)
-- [ ] Resto de la crema de calabaza (si quedó alguna tanda)
-- [ ] **Canelones**: bechamel + enrollar → **cada uno en su cucharita**, sobre la bandeja del horno → film → nevera (se hornean y gratinan el 31 en las mismas cucharas)
-- [ ] Coronation: asar el pollo + base de curry reducida → nevera
+- [ ] Mañana · **compra fresca**: Frutería San Miguel (patatas Kennebec para la tortilla, patatas y zanahoria de la ensaladilla, **huevos**, cogollos, **tomates Raf**, **salmón ahumado**, limones, hierbas) + Cárnico (pollo del coronation)
+- [ ] Resto de la crema (si quedó alguna tanda)
+- [ ] **Coronation**: asar el pollo + base de curry reducida → nevera
+- [ ] **Gildas** (100) → táper en nevera, en capas con papel
+- [ ] **Sal de anchoa** → táper seco, fuera de la nevera
+- [ ] **Las dos vinagretas** del cogollo → nevera
+- [ ] **Saam**: bolsas al roner (~60 °C) → sacar el jugo → clarificar y reducir → nevera · deshuesar la costilla · mayonesa de chipotle
+- [ ] Noche: pasar a la nevera los **langostinos**, el **salmonete** y el **aceite de albahaca**
 
-### Mié 30 · Mañana y tarde (el día más cargado)
-- [ ] 9:00 · **Pasteurizar los huevos en el roner**: 57 °C, 75 min, con cáscara → agua con hielo → nevera. Para la tortilla (~12) y la mayonesa de la ensaladilla
-- [ ] Pasar a la nevera el salmonete, los langostinos (24 h) y el **aceite de albahaca**
-- [ ] **Patata de la tortilla**: pelar al pelador, freír en AOVE a 180 °C casi sin dorar → guardar con su aceite en táper hermético → nevera
-- [ ] **Ensaladilla** (con huevo pasteurizado) → nevera de un día para otro · **sal de anchoa** → táper seco · **freír las cortezas de trigo** → bolsas
-- [ ] **Gildas** (100) → táper en nevera
+### Mié 30 · Mañana y tarde · la víspera
+**Mañana**
+- [ ] 9:00 · **Huevos pasteurizados en el roner**: 57 °C, 75 min, con cáscara → agua con hielo → nevera (tortilla ~12 + mayonesa de la ensaladilla)
+- [ ] Mientras: **patata de la tortilla** (pelador, AOVE a 180 °C, casi sin dorar) → táper con su aceite → nevera
+- [ ] **Ensaladilla** con mayonesa de huevo pasteurizado → nevera · **freír las cortezas de trigo** → bolsas
+- [ ] **Salsa de los gnocchi**, terminada → nevera (el 31 solo se calienta)
 - [ ] **Coronation**: mezclar la salsa con el pollo → nevera
-- [ ] Tarde: recoger en Cárnico el **lomo alto**, la **carne del tartar**, las **croquetas** y el **wagyu cortado fino**
-- [ ] Tartar: picar los encurtidos y preparar el aliño seco
-- [ ] **Mac n cheese**: montar en bandejas → nevera (se gratina el 31)
-- [ ] Saam: calentar las bolsas en el roner (~60 °C) → sacar el jugo → clarificar y reducir → nevera · deshuesar la costilla · mayonesa de chipotle
-- [ ] Lavar y secar los cogollos · las dos vinagretas
-- [ ] Sushi: **nikiri** y sushi-zu
-- [ ] **Tarta de queso de Clara: mejor esta noche que el 31 por la mañana**, para no pelear por el horno
+
+**Tarde**
+- [ ] Recoger en **Cárnico**: lomo alto, carne del tartar, croquetas y wagyu fileteado
+- [ ] **Canelones**: placas + bechamel → **cada canelón en su cucharita**, en la bandeja del horno → film → nevera
+- [ ] **Mac n cheese**: montar en la bandeja → nevera
+- [ ] **Pelar los langostinos** → nevera, tapados
+- [ ] **Cortar el salmón ahumado** en trozos → nevera, tapado
+- [ ] **Tartar**: picar los encurtidos y preparar el aliño seco
+- [ ] Lavar y secar los **cogollos** y cortarlos en cuartos → nevera con papel húmedo
+- [ ] **Preparar la estación del 31**: copitas, cucharitas, palillos, bandejas, tabla del lomo, termo del caldo. Dejar cada bandeja con una nota de qué va en ella
+- [ ] **Tarta de queso de Clara: esta noche** (el 31 por la mañana el horno está ocupado)
 - [ ] Repasar `dia-31.md` con los ayudantes
 
 ### Jue 31 · Servicio
