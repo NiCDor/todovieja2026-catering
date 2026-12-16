@@ -3,7 +3,7 @@
 | Planificación | |
 |---|---|
 | Estado | ✅ Decidido (16 dic) · falta el servicio (comida o cena) |
-| Cuándo | Crackers y furikake: **vie 18** · salmón: **29** (aguanta pocos días) · montar **al momento** el 31 |
+| Cuándo | Crackers (Mostenses) antes del 23 · furikake el **vie 18** · salmón: **29** (aguanta pocos días) · montar **al momento** el 31 |
 | ¿Congela? | No |
 | Cantidad 35 pax | **1 cracker por persona + margen → 4 paquetes de 10 (40)** |
 | Delegable | Montar y servir: sí |
@@ -11,7 +11,7 @@
 Plato muy fácil: todo comprado.
 
 ## Ingredientes
-- **Crackers de alga nori**, individuales: 4 paquetes de 10
+- **Crackers de alga nori**, individuales: 4 paquetes de 10 (tienda china junto al Mercado de los Mostenses)
 - **Salmón ahumado:** 2 paquetes (Frutería San Miguel), a la nevera, comprado el 29
 - **Furikake** (Black Pepper Co, c/ Meléndez Valdés)
 

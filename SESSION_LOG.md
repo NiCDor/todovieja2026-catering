@@ -91,7 +91,7 @@ Registro de sesiones de trabajo con Claude.
 - **Orden de servicio** de la comida y la cena en `plan/dia-31.md`: de lo ligero a lo intenso, pescados antes que carnes, limpiadores entre bloques (tomate y cogollo), tortilla pronto, nigiris de golpe y lo más pesado al final.
 
 **Pendiente (próximos pasos)**
-- [ ] Cracker de nori: ¿comida o cena?, ¿dónde se compran los crackers?
+- [ ] Cracker de nori: confirmar que va en la comida (provisional). Los crackers se compran en la tienda china junto al Mercado de los Mostenses.
 - [ ] Esta noche: huesos de la tanda 2 a la nevera.
 - [ ] Jue 17: desgrasar la tanda 1 · prueba del caldo de pollo asado · carrilleras a la nevera.
 - [ ] Vie 18: caldo tanda 2 · ruta de compras y encargos en Cárnico · patatas fritas · encargar el salmonete en Ayala.

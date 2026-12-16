@@ -50,6 +50,7 @@
 - [ ] **Aceite de albahaca** para el tomate (15 min) → porciones → ❄️
 - [ ] Rabo y carrilleras: enfriar → nevera
 - [ ] Comprar el **soplete** (o pedirlo por internet antes)
+- [ ] Si hay hueco: **crackers de nori** en la tienda china junto al Mercado de los Mostenses (si no, cualquier día antes del 23)
 
 ### Dom 20 · Probablemente fuera
 - Nada. Si al final no os vais: adelantar el trabajo del lunes.

@@ -9,6 +9,7 @@
 | **Hermanos Ortiz** (encurtidos, c/ Fernando el Católico, junto al Mercado de Vallehermoso) | Aceitunas rellenas de anchoa y piparras dulces |
 | **Típicos Market** (c/ Galileo) | Totopos (+ lo que surja) |
 | **Black Pepper Co** (c/ Meléndez Valdés, junto a Típicos Market) | Furikake, sésamo umeboshi |
+| **Tienda china junto al Mercado de los Mostenses** | Crackers de alga nori |
 | **Frutería San Miguel** (Conde Duque) | **Todo lo fresco**: verdura, patatas, huevos, cogollos, limones, hierbas |
 | **Lidl / Mercadona** | Botes y secos: bonito (Lidl, el que mejor queda; Mercadona también vale), boquerones en vinagre (Mercadona), **aceite de freír** (queda poco) y AOVE, quesos (el comté de aquí: el de la quesería de Conde Duque es demasiado caro para un plato con tantos ingredientes) |
 | **Mercado de Ayala** (en metro, ~2 h ida y vuelta) | Costilla Duroc (solo está aquí) · salmonete en lomos (si se compra aquí) |
@@ -40,7 +41,8 @@
 - [ ] **Furikake** (crackers de nori)
 - [ ] **Sésamo umeboshi**
 
-**Crackers de nori individuales: 4 paquetes de 10** (aguantan; comprarlos en cuanto se pueda)
+**Tienda china junto al Mercado de los Mostenses** (cualquier día antes del 23; aguantan)
+- [ ] **Crackers de nori individuales: 4 paquetes de 10**
 
 Por teléfono: encargar el **salmonete en lomos con piel (~35 lomos, ~18 salmonetes)** en la pescadería del Mercado de Ayala para el mar 22.
 
