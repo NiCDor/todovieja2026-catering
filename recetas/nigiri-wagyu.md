@@ -3,7 +3,7 @@
 | Planificación | |
 |---|---|
 | Estado | ✅ Técnica definida · pendiente de elegir el corte |
-| Cuándo | Recoger **el 30** · cortar y formar **el 31** |
+| Cuándo | Cortada en la carnicería **el 30 por la tarde o el 31 por la mañana** · formar **el 31** |
 | ¿Congela? | No hace falta (pieza entera de carne y sellada por fuera) |
 | Cantidad 35 pax | 40 uds → **~600 g limpios** (12–15 g por lámina) |
 | Delegable | No |
@@ -11,9 +11,12 @@
 Arroz, nikiri y estación → [`sushi-base.md`](sushi-base.md).
 
 ## Elaboración
-1. **Pieza entera** (lomo alto/bajo o picaña de wagyu o cruce). Nunca fileteada de carnicería: si te la dan cortada, la superficie de cada filete ha estado expuesta.
-2. 30 de diciembre: limpiar, dar forma de bloque rectangular (saku) y guardar en nevera envuelta en papel.
-3. 31 de diciembre: **cortar muy fino y a contrafibra** (sogizukuri, cuchillo a 30–45°), láminas de 7–8 cm. Con la carne fría se corta mejor; se atempera después, ya en láminas.
+1. **Idea del anfitrión: que lo corten muy fino en la carnicería**, con cortafiambres. Es viable si se cumple esto:
+   - Que lo corten **el 30 por la tarde o el 31 por la mañana**, no antes. La carne laminada tiene mucha superficie expuesta y aguanta poco.
+   - Láminas de **7–8 cm y ~12–15 g**, a contrafibra, separadas con papel, en bandeja plana.
+   - Que vaya directamente a la nevera (≤ 4 °C) y salga 15 min antes de formar.
+   - Alternativa: comprar la pieza entera, darle forma de bloque (saku), dejarla 30–40 min en el congelador para que endurezca y cortarla tú con el cuchillo de sushi.
+2. Pieza de lomo alto o bajo, o de picaña, de wagyu o de cruce.
 4. Formar el nigiri → **aburi** con soplete unos segundos hasta que la grasa infiltrada brille y empiece a fundirse.
 5. Acabado: una pincelada de nikiri (o unas escamas de sal + cebollino), y servir al momento.
 
