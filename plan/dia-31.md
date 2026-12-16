@@ -53,6 +53,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 
 ### Mañana (9:00–13:45)
 - [ ] 9:00 · Repaso: sacar a la vista la lista de bandejas del 30
+- [ ] **Langostinos**: pelar → nevera sobre hielo (se sirven crudos: lo más tarde posible)
 - [ ] **Wagyu**: cortar las láminas al tamaño de cada nigiri → nevera
 - [ ] **Rabo**: regenerar en el fuego → en caliente hasta el servicio
 - [ ] **Caldo**: calentar hasta que hierva + toque de jerez → fuego mínimo

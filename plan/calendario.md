@@ -101,10 +101,11 @@
 - [ ] **Sal de anchoa** → táper seco, fuera de la nevera
 - [ ] **Las dos vinagretas** del cogollo → nevera
 - [ ] **Saam**: bolsas al roner (~60 °C) → sacar el jugo → clarificar y reducir → nevera · deshuesar la costilla · mayonesa de chipotle
-- [ ] Noche: pasar a la nevera los **langostinos**, el **salmonete** y el **aceite de albahaca**
+- [ ] Noche: pasar a la nevera el **salmonete** y el **aceite de albahaca**
 
 ### Mié 30 · Mañana y tarde · la víspera
 **Mañana**
+- [ ] 9:00 · Pasar los **langostinos** a la nevera (24 h; se sirven crudos, así que no antes)
 - [ ] 9:00 · **Huevos pasteurizados en el roner**: 57 °C, 75 min, con cáscara → agua con hielo → nevera (tortilla ~12 + mayonesa de la ensaladilla)
 - [ ] Mientras: **patata de la tortilla** (pelador, AOVE a 180 °C, casi sin dorar) → táper con su aceite → nevera
 - [ ] **Ensaladilla** con mayonesa de huevo pasteurizado → nevera · **freír las cortezas de trigo** → bolsas
@@ -115,7 +116,6 @@
 - [ ] Recoger en **Cárnico**: lomo alto, carne del tartar, croquetas y wagyu fileteado
 - [ ] **Canelones**: placas + bechamel → **cada canelón en su cucharita**, en la bandeja del horno → film → nevera
 - [ ] **Mac n cheese**: montar en la bandeja → nevera
-- [ ] **Pelar los langostinos** → nevera, tapados
 - [ ] **Cortar el salmón ahumado** en trozos → nevera, tapado
 - [ ] **Tartar**: picar los encurtidos y preparar el aliño seco
 - [ ] Lavar y secar los **cogollos** y cortarlos en cuartos → nevera con papel húmedo
