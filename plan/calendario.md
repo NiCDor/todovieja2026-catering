@@ -24,10 +24,9 @@ Principio: **todo lo que congela bien se hace del 16 al 23**. Del 29 al 31 solo 
 - [ ] **Caldo, tanda 2** (huesos descongelados en nevera desde el 17)
 - [ ] Deshuesar y desmigar el rabo, reducir el jugo → bolsas planas → ❄️
 - [ ] Carrilleras → bolsas → ❄️
-- [ ] **Masa de croqueta** (con caldo y/o recortes de rabo si encaja) → film a piel → nevera toda la noche
 
-### Sáb 19 · Croquetas + horno de verduras
-- [ ] Bolear y empanar las croquetas → bandeja → ❄️ fase 1 (2–3 h) → bolsas
+### Sáb 19 · Horno de verduras
+- [ ] (Croquetas: se compran en Cárnico → ya no hay sesión de croquetas)
 - [ ] **Asar calabaza y zanahoria en una sola tanda** para los gnocchi (purés) y la crema. Asar las patatas de los gnocchi
 - [ ] Hacer la crema de calabaza y zanahoria **sin nata** → enfriar
 

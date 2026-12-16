@@ -25,6 +25,8 @@ Registro de sesiones de trabajo con Claude. Para retomar en un chat nuevo: *"lee
 
 - Horarios del 31 fijados (ver `plan/dia-31.md`). El menú se reparte entre comida y cena. Postres: tarta de queso + otro para la noche.
 
+- Croquetas: **se compran** en Cárnico (c/ Eloy Gonzalo), la carnicería habitual. Se libera la sesión de croquetas del 18–19.
+
 **Pendiente (próximos pasos)**
 - [ ] Terminar la tanda 1: ~1 h a presión (o 4–5 h a fuego lento) → despresurización natural → colar → baño de hielo → nevera → desgrasar mañana → bolsas → ❄️. Anotar los litros que salgan.
 - [ ] **Jue 17: rabo + carrilleras** (las dos fichas están listas).

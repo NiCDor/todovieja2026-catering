@@ -20,7 +20,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | 6 | [Coronation (chicken)](recetas/coronation.md) | Pollo 29–30, aliño 30 | No | ~2 kg pollo cocido | 🔲 |
 | 7 | [Steak tartar](recetas/steak-tartar.md) | **31**, última hora | No | ~1,2 kg carne limpia | 🔲 |
 | 8 | [Nacho con rabo](recetas/nacho-con-rabo.md) | Rabo 17–18 | ✅ Rabo sí | ~90 nachos (~4 kg de rabo en crudo) | ✅ |
-| 9 | [Croqueta](recetas/croqueta.md) | 18–19 | ✅ Crudas empanadas | ~90 uds | 🔲 |
+| 9 | [Croqueta](recetas/croqueta.md) | **Se compra** (Cárnico) · se fríe el 31 | Según cómo vengan | ~90 uds (~8 bandejas) | ✅ comprada |
 | 10 | [Crema calabaza y zanahoria](recetas/crema-calabaza-zanahoria.md) | 19–20 (con el asado de los gnocchi) | ✅ Sin nata | ~4 L | 🔲 |
 | 11 | [Nigiri de salmonete](recetas/nigiri-salmonete.md) · [base sushi](recetas/sushi-base.md) | Congelar **el 22**, montaje 31 | Pescado sí (obligatorio) | 40 uds (~20 salmonetes) | ✅ técnica |
 | 12 | [Nigiri de Wagyu](recetas/nigiri-wagyu.md) | Recoger 30, montaje 31 | No | 40 uds (~600 g) | ✅ técnica |
