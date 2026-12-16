@@ -21,13 +21,17 @@
 
 > 65 °C durante 12–18 h pasteuriza la carne de sobra. El riesgo está después: no dejarla templada, enfriar rápido y nunca abrir la bolsa hasta el día que se use.
 
-## Jugo → reducción (salsa)
-- Abrir las bolsas el 31 (o el 30, una vez descongeladas) y **colar el jugo**.
-- **Clarificar:** llevar a hervor; las proteínas cuajan → colar por un paño o un colador fino.
-- Reducir hasta que **nape y brille**. Lleva mucha gelatina: no hace falta espesante. Ajustar con un toque de soja, miel o vinagre de arroz si pide equilibrio.
+## Jugo → reducción (salsa) · **el 30** ✅
+Decidido: **se congela todo junto** (carne + jugo en la misma bolsa) y el jugo se saca **el día antes**, no recién cocinado ni el mismo 31.
+1. **30 de diciembre** (bolsas ya descongeladas en nevera desde el 29): el jugo frío es **gelatina**, así que hay que calentar las bolsas cerradas en el roner a ~60 °C, 30–45 min, hasta que se vuelva líquido.
+2. Abrir → **colar el jugo** a un cazo → la carne, a un táper en la nevera (o deshuesarla ya, en templado se hace mejor).
+3. **Clarificar:** llevar el jugo a hervor; las proteínas cuajan → colar por un paño o un colador fino.
+4. Reducir hasta que **nape y brille** (mucha gelatina: no necesita espesante). Equilibrar con un toque de soja, miel o vinagre de arroz si hace falta → frasco en nevera.
+- Así, el 31 solo hay que calentar la reducción y glasear.
+- ¿Por qué no sacar el jugo en caliente al terminar la cocción? Habría que abrir y volver a envasar carne caliente y con líquido (difícil con la envasadora y más manipulación). Congelado todo junto, la bolsa no se abre hasta el 30.
 
 ## 31 · Regenerar
-- Deshuesar → porcionar en bocados → glasear con la reducción → **soplete o grill** para caramelizar. Servir templado.
+- (Si no se hizo el 30) deshuesar → porcionar en bocados → glasear con la reducción → **soplete o grill** para caramelizar. Servir templado.
 
 ## Mayonesa de chipotle (si da tiempo)
 - Mayonesa (comercial o con huevo pasteurizado) + **chipotle en adobo** triturado (empezar con 1 chipotle por cada 150 g de mayo y probar) + unas gotas de lima o limón. Se hace el **30** y se guarda en manga o biberón en la nevera.
@@ -48,5 +52,5 @@ Decidido el 16 dic: **cebolla roja encurtida**, la clásica.
 - Escurrir bien al montar (que no moje la hoja).
 
 ## Dudas
-- ¿Tienes **roner** (termocirculador) y envasadora al vacío?
+- [x] Roner y envasadora al vacío: **sí**
 - ¿Qué tiempo y temperatura exactos da el libro de Roca?

@@ -72,7 +72,7 @@ Principio: **todo lo que congela bien se hace del 16 al 23**. Del 29 al 31 solo 
 - [ ] Tartar: picar los encurtidos y preparar el aliño seco
 - [ ] **Gildas**: montar → táper en nevera
 - [ ] **Mac n cheese**: montar en bandejas → nevera (se gratina el 31)
-- [ ] Saam: mayonesa de chipotle
+- [ ] Saam: calentar las bolsas en el roner (~60 °C) → sacar el jugo → clarificar y reducir → nevera · deshuesar la costilla · mayonesa de chipotle
 - [ ] Lavar y secar los cogollos (~10) · **vinagreta de miso y naranja** (comida) y **vinagreta de manzana y mostaza** (cena)
 - [ ] Sushi: **salsa nikiri** y sushi-zu (aliño del arroz) · afilar el cuchillo · limpiar el wagyu en bloque
 - [ ] Repasar `dia-31.md` con los ayudantes
