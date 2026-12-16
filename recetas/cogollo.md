@@ -42,7 +42,7 @@ Proporción de partida (~180 ml, para 4 cogollos):
 | Sal y pimienta | al gusto |
 
 - Batir el vinagre con la mostaza, la miel, el agua y la sal, y emulsionar con el aceite. Tiene que quedar **suave, que no pique**.
-- **Queso por encima: por decidir.** El parmesano funciona, pero **repite con los gnocchi** en el mismo servicio. Alternativas que casan con manzana y mostaza: **Idiazábal** (ahumado), **manchego curado** en lascas o un **azul suave** desmigado (gorgonzola dolce).
+- **Queso por encima: parmesano en lascas** ✅ (decidido el 16: da igual que repita con los gnocchi, y hay mucho en casa).
 
 ## Conservación
 Las dos vinagretas se hacen el 30 y se guardan en frascos en la nevera (aguantan sin problema). Agitar antes de usar; si la de miso se espesa, aflojarla con un poco de zumo.

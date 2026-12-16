@@ -3,7 +3,7 @@
 | Planificación | |
 |---|---|
 | Estado | ✅ Receta definida |
-| Cuándo | Guiso del rabo **jue 17** (junto con las carrilleras) · deshuesar **vie 18** · montaje **31** al momento |
+| Cuándo | Comprar el rabo el **vie 18** · guisar el **sáb 19** (con las carrilleras) · deshuesar el **dom 20** · montaje el **31** al momento |
 | ¿Congela? | Sí: rabo deshuesado y desmigado con su salsa reducida, en una bolsa plana (~1 L) |
 | Cantidad 35 pax | 35 nachos → **1 kg de rabo de toro en crudo** |
 | Delegable | **Montaje sí** (totopo + rabo caliente + jalapeño) |

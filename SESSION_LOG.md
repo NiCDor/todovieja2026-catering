@@ -49,19 +49,20 @@ Registro de sesiones de trabajo con Claude.
 - Saam: hay roner y envasadora. Se congela la costilla con su jugo y la reducción se hace el 30.
 
 - Espumar con una cuchara normal o un cucharón (no con espumadera) y un bol de agua al lado para enjuagarla.
+- **Gnocchi: 1 por persona** (receta base ×1). **Cogollo de la cena con parmesano.** Objetivo general: probar mucho sin llenarse.
+- Calendario reorganizado: el 17 queda libre (trabajo + yoga). Rabo y carrilleras el 19, gnocchi el 20, costilla del 20 al 21, canelón el 21.
 - Cierre de la sesión del 16 a las ~20:45, con el caldo a presión. Todo lo hablado está en el repo.
 
 **Pendiente (próximos pasos)**
 - [ ] Terminar la tanda 1: ~1 h a presión (o 4–5 h a fuego lento) → despresurización natural → colar → baño de hielo → nevera → desgrasar mañana → bolsas → ❄️. Anotar los litros que salgan.
-- [ ] **Jue 17: rabo + carrilleras** (las dos fichas están listas).
+- [ ] Jue 17 (día corto): solo desgrasar y congelar el caldo. Rabo y carrilleras **pasan al sáb 19**; el rabo se compra el vie 18.
 - [ ] Ajustar a la regla de 35 bocados las tablas de compras y de congelador
 - [ ] Pasar a la nevera los huesos de la tanda 2 la noche antes de hacerla.
 - [ ] Comprar el soplete.
 - [x] Saam: libro de Roca → **65 °C, 18 h**.
 - [ ] Saam: referencia de cantidad de costilla.
 - [ ] Recetas que faltan: gildas, ensaladilla, tortilla, crema de calabaza, lomo alto.
-- [ ] Queso del cogollo de la cena (parmesano repite con los gnocchi; alternativas: Idiazábal, manchego curado o gorgonzola dolce) · origen y corte del wagyu · postre de la noche.
-- [ ] Confirmar gnocchi: ~105 (3 por bocado, receta ×2).
-- [ ] Confirmar si el kilo de rabo de toro ya está comprado (para el 17).
+- [ ] Origen y corte del wagyu · postre de la noche.
+- [ ] ¿Cuándo se compraron las carrilleras? Si no aguantan hasta el sáb 19, congelarlas crudas.
 - [ ] Referencias reales de cantidad del anfitrión (los bocados son muy pequeños).
 - [ ] Prueba de shari con 350 g antes del 23.

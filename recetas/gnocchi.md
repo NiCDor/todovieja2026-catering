@@ -5,13 +5,13 @@
 | Planificación | |
 |---|---|
 | Estado | ✅ Receta probada con éxito (prueba del 8 dic) |
-| Cuándo | Asado de verduras el **sáb 19** · masa y formado el **dom 20** |
+| Cuándo | Asado de verduras el **sáb 19** · masa y formado el **dom 20** (con ×1, menos de 1 h) |
 | ¿Congela? | Sí, en dos fases. Se cuecen **directamente congelados** |
-| Cantidad 35 pax | ~175 uds (5 por persona) = **receta ×3,3** |
+| Cantidad 35 pax | **1 por persona** → ~50 uds = **receta ×1** |
 | Día 31 | **Cena** · salsa terminada antes, y cocción + mantecado en tandas de ~10 min |
 | Delegable | Emplatar sí, cocer no |
 
-> ⚖️ **Reescalado a 35 bocados (16 dic):** 1 bocado = cucharita o vasito con **~3 gnocchi** → ~105 uds → **receta ×2** (puré ~670 g, harina ~200 g, 2 yemas; salsa ×2). La tabla de abajo está a ×3,3: usarla en proporción.
+> ⚖️ **Cantidad definitiva (16 dic): 1 gnocchi por persona**, servido en cucharita con su salsa → 35 + margen = ~50 uds → **la receta base tal cual (×1)**: 335 g de puré, 95–100 g de harina, 1 yema; salsa ×1 (o ×1,5 para ir holgado). La tabla de abajo (×3,3) queda solo como referencia.
 
 ## Ingredientes (×3,3 para 35 pax)
 | Bloque | Ingrediente | Receta base (2 rac.) | ×3,3 |

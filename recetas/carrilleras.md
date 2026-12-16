@@ -4,7 +4,7 @@
 |---|---|
 | Estado | ✅ Decidido: **ternera, 1,5 kg** (ya comprada) |
 | Papel | **Plato aparte de reserva**, no es de los principales. Se deja hecho por si alguien se queda con hambre |
-| Cuándo | **Jue 17–vie 18**, a la vez que el rabo (comparten sofrito y vino; ambos en cocción larga) |
+| Cuándo | **Sáb 19**, a la vez que el rabo (comparten sofrito y vino) · a bolsas el **dom 20**. ⚠️ Ya están compradas: si no aguantan hasta el 19 en la nevera, **congelarlas crudas** |
 | ¿Congela? | Sí, con su salsa, en bolsas planas (~2 L) |
 | Cantidad | 1,5 kg en crudo ≈ 4–5 piezas → **~10–12 raciones de picoteo** si se cortan |
 | Delegable | — |

@@ -22,13 +22,13 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | 5 | [Ensaladilla](recetas/ensaladilla.md) | 30 | No | 35 bocados → ~1,75 kg | 🔲 |
 | 6 | [Coronation chicken](recetas/coronation.md) | Pollo y base 29, mezcla 30 | No | 35 tartaletas (receta ×3,5) | ✅ |
 | 7 | [Steak tartar](recetas/steak-tartar.md) | **31**, última hora | No | 35 montaditos → ~1,05 kg de carne limpia (×4,2) | ✅ |
-| 8 | [Nacho con rabo](recetas/nacho-con-rabo.md) | Rabo 17–18 | ✅ Rabo sí | 35 nachos → **1 kg de rabo de toro en crudo** (dato probado por el anfitrión) | ✅ |
+| 8 | [Nacho con rabo](recetas/nacho-con-rabo.md) | Rabo **sáb 19** (con las carrilleras) | ✅ Rabo sí | 35 nachos → **1 kg de rabo de toro en crudo** (dato probado por el anfitrión) | ✅ |
 | 9 | [Croqueta](recetas/croqueta.md) | **Se compra fresca** (Cárnico) el 29–30 · se fríe el 31 | No | 35 (3 bandejas) | ✅ comprada |
 | 10 | 🌙 [Crema calabaza y zanahoria](recetas/crema-calabaza-zanahoria.md) | 19–20 (con el asado de los gnocchi) | ✅ Sin nata | 35 vasitos → ~3 L | 🔲 |
 | 11 | [Nigiri de salmonete](recetas/nigiri-salmonete.md) · [base sushi](recetas/sushi-base.md) | Congelar **el 22**, montaje 31 | Pescado sí (obligatorio) | 35 uds (~18 salmonetes) | ✅ técnica |
 | 12 | [Nigiri de Wagyu](recetas/nigiri-wagyu.md) | Cortado el 30–31, montaje 31 | No | 35 uds (~450 g) | ✅ técnica |
 | 13 | [Cogollo](recetas/cogollo.md) · comida (miso y naranja) **+ 🌙 cena** (manzana y mostaza) | Lavado y vinagretas el 30, aliño al momento | No | 35 cuartos en cada servicio → ~9 + ~9 cogollos (+ hojas del saam) | ✅ |
-| 14 | 🌙 [Gnocchi](recetas/gnocchi.md) | 19–20 | ✅ Sí (2 fases) | 35 bocados de ~3 gnocchi → ~105 uds (receta ×2) | 🧪→✅ |
+| 14 | 🌙 [Gnocchi](recetas/gnocchi.md) | 19–20 | ✅ Sí (2 fases) | **1 gnocchi por persona** (en cucharita) → ~50 uds con margen = **receta base ×1** | 🧪→✅ |
 | 15 | [Canelón](recetas/canelon.md) | Relleno 21; montaje 29 | ✅ Relleno sí | 35 uds (Ruscalleda al ~52 %) | ✅ |
 | 16 | 🌙 [Patatas fritas](recetas/patatas-fritas.md) | Método Diego Doal: día 1 el 18 → ❄️ · fritura el 31 (cena) | ✅ Sí | 35 cucuruchos pequeños → ~2 kg de patata | ✅ |
 | 18 | [Tortilla](recetas/tortilla.md) | 31 mañana | No | 35 pinchos → 2 tortillas grandes | 🔲 |
@@ -36,9 +36,10 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | 20 | 🌙 [Lomo alto](recetas/lomo-alto.md) | 31 | No | 35 bocados → ~1,6 kg | 🔲 |
 | P1 | Tarta de queso (postre de la comida) | 29–30 · **la hace la mujer del anfitrión** | — | 35 porciones (2 tartas) | ✅ delegada |
 | P2 | Postre de la noche | ? | ? | 35 bocados | 🔲 por decidir |
-| R | [Carrilleras (reserva)](recetas/carrilleras.md) | 17–18 (con el rabo) | ✅ Sí | 1,5 kg de ternera (plato aparte) | ✅ |
+| R | [Carrilleras (reserva)](recetas/carrilleras.md) | **sáb 19** (con el rabo) | ✅ Sí | 1,5 kg de ternera (plato aparte) | ✅ |
 
 > **Regla de cantidades (16 dic):** **35 personas, 1 bocado por persona y plato, sin repetir** (1 croqueta, 1 nigiri de cada, 1 cuarto de cogollo…). Si cambia el número de invitados, se reescala todo en proporción.
+> 🎯 **Objetivo: que la gente pruebe muchas cosas sin llenarse.** Ej.: 1 gnocchi por persona, 1 croqueta, 1 nigiri de cada.
 > ⚠️ **Los bocados son MUY pequeños.** Las cantidades de la tabla son estimaciones mías y probablemente salgan altas. **Mandan las referencias reales del anfitrión** (p. ej., 1 kg de rabo de toro da para 35 nachos o más).
 
 ## Decisiones abiertas
