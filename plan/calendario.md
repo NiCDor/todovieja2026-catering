@@ -92,7 +92,7 @@
 - [ ] Pasar a la nevera: caldo y costilla del saam (sin abrir la bolsa)
 - [ ] Mañana: **compra fresca** → Frutería San Miguel (patatas, huevos, cogollos, limones, hierbas), **Lidl o Mercadona** (boquerones en vinagre, bonito, quesos, lácteos) y Cárnico (pollo del coronation)
 - [ ] Resto de la crema de calabaza (si quedó alguna tanda)
-- [ ] **Canelones**: bechamel + enrollar → bandejas tapadas en nevera (se gratinan el 31)
+- [ ] **Canelones**: bechamel + enrollar → **cada uno en su cucharita**, sobre la bandeja del horno → film → nevera (se hornean y gratinan el 31 en las mismas cucharas)
 - [ ] Coronation: asar el pollo + base de curry reducida → nevera
 
 ### Mié 30 · Mañana y tarde (el día más cargado)

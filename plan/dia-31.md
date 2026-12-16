@@ -25,7 +25,7 @@
 | ~15:50 | 5 · Nigiris, de golpe | **Salmonete + wagyu**, los dos a la vez | Un solo pase: el wagyu hace de puente del pescado a la carne |
 | ~16:15 | 🥬 Limpia | **Cogollo** con vinagreta de miso y naranja | Ácido y crujiente antes de las carnes |
 | ~16:30 | 6 · Carnes | **Steak tartar** → **nacho con rabo** | Del crudo fresco al guiso picante |
-| ~17:00 | 7 · Final contundente | **Canelón** | Lo más pesado, al final |
+| ~17:00 | 7 · Final contundente | **Canelón**, uno por cucharita, horneado en la cuchara | Lo más pesado, al final. 3–4 min de reposo antes de sacarlo |
 | ~17:30 | Postre | **Tarta de queso de Clara** | |
 
 - **Menú de niños (~10):** tortilla y croqueta muy pronto → **mac n cheese** como plato, en bandeja grande, cortado y servido en platos (no en bocados). **13:50** fuera de la nevera → **14:20** al horno → **14:55** fuera (5 min de reposo) → **15:00** comiendo.
@@ -63,6 +63,7 @@
 
 ## Tarde (18:00–21:00)
 - [ ] Recoger, lavar el menaje, reiniciar la cocina
+- [ ] **Lavar y secar las ~40 cucharitas del canelón**: son las de los gnocchi de la cena
 - [ ] Costilla del saam: regenerar y glasear
 - [ ] Lomo alto: horno a 120 °C hasta 40 °C dentro → sellar 30 s por lado → reposo 5 min → cortar fino → plato caliente
 - [ ] Crema de calabaza: calentar hasta que hierva → servir en copitas

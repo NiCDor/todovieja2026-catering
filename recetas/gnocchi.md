@@ -11,6 +11,8 @@
 | Día 31 | **Cena** · salsa terminada antes, y cocción + mantecado en tandas de ~10 min |
 | Delegable | Emplatar sí, cocer no |
 
+> 🥄 **Cucharas (16 dic):** se usan **las mismas ~40 cucharitas del canelón** (no hay 80). El canelón sale en la comida; por la tarde se lavan y secan, y en la cena van los gnocchi.
+
 > ⚖️ **Cantidad definitiva (16 dic): 1 gnocchi por persona**, servido en cucharita con su salsa → 35 + margen = ~50 uds → **la receta base tal cual (×1)**: 335 g de puré, 95–100 g de harina, 1 yema; salsa ×1 (o ×1,5 para ir holgado). La tabla de abajo (×3,3) queda solo como referencia.
 
 ## Ingredientes (×3,3 para 35 pax)

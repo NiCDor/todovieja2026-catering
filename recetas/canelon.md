@@ -52,12 +52,12 @@ Pasar las mangas a la nevera.
 ### Mar 29 · Montaje
 1. Placas: cocer, cortar en agua con hielo y sal, y extender sobre un trapo tapado.
 2. Bechamel.
-3. Rellenar con la manga (rápido y regular) → bandejas con una capa fina de bechamel en la base → cubrir con bechamel → film en contacto → nevera.
+3. Rellenar con la manga (rápido y regular). **Cada canelón mini, montado ya en su cucharita** (las ~40 de casa), con su bechamel por encima → cucharas en la bandeja del horno → film → nevera. Y te olvidas hasta el 31.
    - El queso **no** se pone hasta el 31.
 
 ### Jue 31 · Horno
-Queso por encima → horno a 180 °C hasta que **el centro pase de 75 °C** (~25–30 min, tapado con aluminio los primeros 15) → grill para gratinar.
+Queso por encima → horno a 180 °C, **en las mismas cucharas**, hasta que **el centro pase de 75 °C** (canelón mini en cuchara: vigilar desde los ~15 min, tapado con aluminio al principio) → grill para gratinar → **reposo de 3–4 min antes de sacar la bandeja**, para que las cucharas se puedan coger sin quemarse. Así se ha hecho otras veces y funciona.
 
 ## Dudas
-- ¿Bandejas individuales (1 canelón por plato) o bandeja grande para que se sirvan?
+- ✅ Decidido (16 dic): **un canelón mini por cucharita**, horneado en la propia cuchara.
 - Si sobra relleno: croquetas de canelón (mismo relleno + bechamel espesa).

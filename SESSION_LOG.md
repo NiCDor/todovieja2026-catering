@@ -89,6 +89,7 @@ Registro de sesiones de trabajo con Claude.
 - **Plato nuevo: cracker de nori** con salmón ahumado (2 paquetes, San Miguel, el 29) y furikake (Black Pepper Co). 4 paquetes de 10. Miso: ya hay en casa.
 
 - **Orden de servicio** de la comida y la cena en `plan/dia-31.md`: de lo ligero a lo intenso, pescados antes que carnes, limpiadores entre bloques (tomate y cogollo), tortilla y croqueta muy pronto, nigiris de golpe y lo más pesado al final.
+- **Canelón:** un canelón mini por cucharita, montado la víspera en la bandeja del horno y horneado en la propia cuchara (3–4 min de reposo antes de servir). Las mismas ~40 cucharitas se lavan por la tarde y sirven para los gnocchi de la cena.
 - **Mac n cheese solo para los niños (~10):** en bandeja, cortado y en platos. **Los niños comen a las 15:00 en punto** (horno 14:20 → fuera 14:55). Antes, tortilla y croqueta para todos a medida que llegan.
 
 **Pendiente (próximos pasos)**
