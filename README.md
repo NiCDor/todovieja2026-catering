@@ -4,6 +4,8 @@ Comida/cena de Nochevieja para 30–40 personas (base de cálculo: **35**).
 
 > 🧍 **Todo el día de pie:** comida y cena. Cada plato, en formato de un bocado o de una mano (vasito, cucharita, tosta, brocheta, cazuelita).
 
+🍽️ **Orden de servicio de la comida y la cena** → [`plan/dia-31.md`](plan/dia-31.md)
+
 📅 Calendario → [`plan/calendario.md`](plan/calendario.md) · ❄️ Congelador → [`plan/congelador.md`](plan/congelador.md) · 🛒 Compras → [`compras/compras.md`](compras/compras.md) · 🕛 Día 31 → [`plan/dia-31.md`](plan/dia-31.md) · 🧯 Seguridad → [`seguridad.md`](seguridad.md)
 
 ## Menú y estado

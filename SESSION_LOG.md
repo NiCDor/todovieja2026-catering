@@ -88,6 +88,8 @@ Registro de sesiones de trabajo con Claude.
 
 - **Plato nuevo: cracker de nori** con salmón ahumado (2 paquetes, San Miguel, el 29) y furikake (Black Pepper Co). 4 paquetes de 10. Miso: ya hay en casa.
 
+- **Orden de servicio** de la comida y la cena en `plan/dia-31.md`: de lo ligero a lo intenso, pescados antes que carnes, limpiadores entre bloques (tomate y cogollo), tortilla pronto, nigiris de golpe y lo más pesado al final.
+
 **Pendiente (próximos pasos)**
 - [ ] Cracker de nori: ¿comida o cena?, ¿dónde se compran los crackers?
 - [ ] Esta noche: huesos de la tanda 2 a la nevera.

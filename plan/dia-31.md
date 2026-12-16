@@ -10,21 +10,41 @@
 | **23:30** | **Límite duro: postres terminados** |
 | 00:00 | Uvas |
 
-## Reparto comida / cena ✅ (decidido el 16 dic)
-**Comida (14:00–18:00), 15 platos:** gildas, caldo, mac n cheese, langostino, ensaladilla, coronation, steak tartar, nacho con rabo, croqueta, nigiri de salmonete, nigiri de wagyu, cogollo, canelón, **tortilla** → tarta de queso.
+## Orden de servicio ✅ (propuesta del 16 dic, noche)
+**Criterios:** de lo ligero a lo intenso, **pescados antes que carnes**, algo fresco o ácido entre bloques para limpiar el paladar, y **lo más fuerte y pesado al final**. Lo que aguanta y es de picoteo, al principio (espera a los rezagados).
 
-**Cena (22:00–23:30), 6 platos + postre:** **cogollo con vinagreta de manzana y mostaza** (abreapetito), **crema de calabaza y zanahoria**, **gnocchi**, patatas fritas, saam de costilla Duroc, lomo alto → postre de la noche.
-- La tortilla baja a la comida y los gnocchi suben a la cena: se hacen al momento, en tandas de 10 min, y así descargan la comida, que es cuando más prisa hay.
-- El canelón se queda en la comida (solo hay que gratinarlo), y el horno queda libre por la noche para el lomo alto.
-- **La cena abre con algo fresco y ácido** (cogollo) para despertar el apetito, porque la gente llega sin mucha hambre.
-- **Criterio: algo bebible para abrir cada servicio.** La comida empieza con el caldo (copitas) y la cena con la crema de calabaza (vasitos).
-- Carrilleras (reserva): en la cena, si hace falta.
+### Comida (14:00–17:30) · 16 bocados + tarta
+| Hora aprox. | Bloque | Platos | Por qué |
+|---|---|---|---|
+| **14:00** | 1 · Bienvenida y picoteo | **Caldo** en copita · **gildas** | Algo caliente y bebible para abrir, y el ácido de la gilda despierta el apetito. Las dos aguantan a los rezagados |
+| ~14:30 | 2 · Tortilla | **Tortilla** (3 × 12 cuadrados) | Pronto, como quieres: la sacas y te la quitas de encima |
+| ~14:45 | 3 · Las dos ensaladillas | **Ensaladilla** · **coronation** | Frías, desde la nevera y en bandejas pequeñas (regla de 2 h) |
+| ~15:15 | 🍅 Limpia | **Tomate** con aceite de albahaca | Fresco y limpio antes del pescado |
+| ~15:30 | 4 · Pescados | **Langostino crudo** → **cracker de nori con salmón** | De lo más delicado (langostino con limón) a lo más ahumado |
+| ~15:50 | 5 · Nigiris, de golpe | **Salmonete + wagyu**, los dos a la vez | Un solo pase: el wagyu hace de puente del pescado a la carne |
+| ~16:15 | 🥬 Limpia | **Cogollo** con vinagreta de miso y naranja | Ácido y crujiente antes de las carnes |
+| ~16:30 | 6 · Carnes | **Steak tartar** → **croqueta** → **nacho con rabo** | Del crudo fresco al frito y al guiso picante |
+| ~17:00 | 7 · Final contundente | **Canelón** → **mac n cheese** | Lo más pesado, al final |
+| ~17:30 | Postre | **Tarta de queso de Clara** | |
 
-## Orden de salida en la comida (principio)
-1. **14:00–15:00 · platos que aguantan y esperan a los rezagados** (el langostino crudo, pelado en tandas, sobre hielo y como mucho 1 h fuera): fríos y en tandas desde la nevera (gildas, langostino, ensaladilla, coronation, cogollo) + caldo caliente en copitas.
-   - ⚠️ **Regla de 2 h:** no se saca todo a las 14:00 para que dure hasta las 16:00. Se sacan **bandejas pequeñas y se repone desde la nevera**; lo que lleve 2 h fuera, se tira.
-2. **~15:00 en adelante · platos al momento, cuando ya está todo el mundo:** croquetas, nachos, tortilla, nigiris (2 pases), tartar, mac n cheese y canelón del horno.
-3. **~17:30 · tarta de queso.**
+- **Nigiris de golpe:** las dos tandas de arroz (250 g + 250 g) se cuecen seguidas, o una de 500 g si la prueba del lun 21 sale bien con esa cantidad. Ver `../recetas/sushi-base.md`.
+- _El cracker de nori va en la comida provisionalmente: confirmar._
+
+### Cena (22:00–23:30) · 6 bocados + postre
+| Orden | Platos | Por qué |
+|---|---|---|
+| 1 | **Cogollo** con vinagreta de manzana y mostaza | Abreapetito: la gente llega sin hambre |
+| 2 | **Crema de calabaza** en copita | Caliente y suave, lo bebible de la cena |
+| 3 | **Gnocchi** | Cremoso y amable |
+| 4 | **Lomo alto + patatas fritas**, juntos | Carne con patatas: se sirven a la vez y el horno y la freidora van en paralelo |
+| 5 | **Saam de costilla** | Lo más intenso (chipotle y glaseado) y la cebolla encurtida limpia: cierra lo salado |
+| 6 | Postre de la noche | Antes de las 23:30 |
+
+- Carrilleras (reserva): solo si alguien se queda con hambre.
+
+### Notas de logística
+- **Regla de 2 h:** no se saca todo a las 14:00 para que dure hasta las 16:00. Se sacan **bandejas pequeñas y se repone desde la nevera**; lo que lleve 2 h fuera, se tira. El langostino crudo va sobre hielo y como mucho 1 h fuera.
+- El horno queda libre por la noche para el lomo alto (canelón y mac n cheese salen en la comida).
 
 ## Mañana del 31 (anfitrión solo)
 - [ ] Tortillas: templar la patata del 30 en el horno (tapada, ~150 °C) → al huevo pasteurizado → reposo → cuajar → 12 cuadrados por tortilla
