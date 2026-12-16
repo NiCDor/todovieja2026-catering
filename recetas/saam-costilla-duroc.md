@@ -9,6 +9,8 @@
 | Delegable | Montar: sí |
 
 ## Notas técnicas y de planificación
+**Base: una hoja de cogollo** (las exteriores de los cogollos del plato de cogollo, ver [cogollo](cogollo.md)). Hoja + costilla + salsa: un bocado de pie.
+
 Cocción larga (horno o baja temperatura), deshuesar y congelar con su jugo. El 31: regenerar y glasear o pasar por el grill. Las salsas (ssamjang…) y los encurtidos se hacen el 22.
 
 ## Ingredientes

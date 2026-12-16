@@ -6,11 +6,13 @@
 | Papel | Comida: la verdura del mediodía. Cena: **abreapetito**, de los primeros platos |
 | Cuándo | Lavar y secar **el 30** · vinagretas **el 30** · aliñar **al momento** el 31 |
 | ¿Congela? | No |
-| Cantidad 35 pax | Comida: ~6 cogollos · Cena: ~4 cogollos (menos hambre) |
+| Cantidad 35 pax | Comida: **~9 cogollos** (36 cuartos, 1 por persona) · Cena: **~6–7** (menos hambre) · + **~40 hojas** para el saam → comprar **~3 bandejas de 6** |
 | Delegable | **Sí**: montar y aliñar |
 
 ## Formato de pie
-Hojas sueltas a modo de **barquita** (una hoja = un bocado), con la vinagreta dentro, en bandeja. O cogollo en octavos con palillo. Aliñar justo antes de sacar: si no, la hoja se ablanda.
+- **Cogollo (plato):** cada cogollo **cortado en cuatro a lo largo** → 1 cuarto por persona, se coge por el tronco. Aliñar justo antes de sacar.
+- **Saam:** se usa **una sola hoja** de cogollo como base (ver [saam](saam-costilla-duroc.md)).
+- **Aprovechamiento:** las 2–3 hojas exteriores de cada cogollo (más grandes y abiertas) son las mejores para el saam, y el corazón queda más compacto para los cuartos. Separarlas al lavar el 30.
 
 ## Comida · vinagreta fina de miso, naranja y sésamo
 Proporción de partida (~250 ml, para 6 cogollos):

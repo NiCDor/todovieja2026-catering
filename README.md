@@ -27,7 +27,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | 10 | 🌙 [Crema calabaza y zanahoria](recetas/crema-calabaza-zanahoria.md) | 19–20 (con el asado de los gnocchi) | ✅ Sin nata | ~4 L | 🔲 |
 | 11 | [Nigiri de salmonete](recetas/nigiri-salmonete.md) · [base sushi](recetas/sushi-base.md) | Congelar **el 22**, montaje 31 | Pescado sí (obligatorio) | 40 uds (~20 salmonetes) | ✅ técnica |
 | 12 | [Nigiri de Wagyu](recetas/nigiri-wagyu.md) | Recoger 30, montaje 31 | No | 40 uds (~600 g) | ✅ técnica |
-| 13 | [Cogollo](recetas/cogollo.md) · comida (miso y naranja) **+ 🌙 cena** (manzana y mostaza) | Lavado y vinagretas el 30, aliño al momento | No | ~6 + ~4 cogollos | ✅ |
+| 13 | [Cogollo](recetas/cogollo.md) · comida (miso y naranja) **+ 🌙 cena** (manzana y mostaza) | Lavado y vinagretas el 30, aliño al momento | No | ~9 + ~6–7 cogollos en cuartos (3 bandejas de 6) | ✅ |
 | 14 | 🌙 [Gnocchi](recetas/gnocchi.md) | 19–20 | ✅ Sí (2 fases) | ~175 uds (5/pax) | 🧪→✅ |
 | 15 | [Canelón](recetas/canelon.md) | Relleno 21; montaje 29 | ✅ Relleno sí | ~40 uds (Ruscalleda al 60 %) | ✅ |
 | 16 | 🌙 [Patatas fritas](recetas/patatas-fritas.md) | Método Diego Doal: día 1 el 18 → ❄️ · fritura el 31 (cena) | ✅ Sí | ~3 kg | ✅ |
@@ -43,7 +43,6 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 ## Decisiones abiertas
 - [x] Horarios: comida desde las 14:00 (rezagados hasta ~15:00), postre ~17:30–18:00, cena ~22:00, **postres terminados a las 23:30**, uvas a las 00:00 → ver `plan/dia-31.md`
 - [x] Reparto comida/cena decidido (cena: crema de calabaza, gnocchi, patatas, saam y lomo alto)
-- [ ] ¿El saam lleva hoja (lechuga, perilla…)? El cogollo ya es plato propio.
 - [ ] Postres: tarta de queso ✅ (la hace la mujer del anfitrión) · decidir el de la noche
 - [ ] Sushi: prueba del arroz con 350 g antes del 23 · capacidad de la olla exprés · corte y origen del wagyu.
 - [ ] Ideas sin decidir en [`ideas/`](ideas/) (huevos rellenos, spanakopita…).
