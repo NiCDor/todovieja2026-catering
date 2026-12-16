@@ -17,7 +17,7 @@ Cantidades provisionales: se irán cerrando según se completen las fichas. Marc
 - [x] 🟢 **Pedido Nishikidori #48694:** arroz Nanatsuboshi 2 kg + Koshihikari 1 kg, vinagre de arroz y ume, shiro shoyu, uzukuchi, mirin, yuzu, nori
 - [ ] Falta para el sushi: dashi (o kombu + katsuobushi), katsuobushi, wasabi bueno, vieiras secas (opcional)
 - [ ] Gas para el soplete (nigiris + saam)
-- [ ] Saam: chipotle en adobo, rábanos rojos, vinagre de arroz, bolsas de vacío
+- [ ] Saam: chipotle en adobo, 2 cebollas rojas, vinagre de manzana, bolsas de vacío
 - [ ] Totopos grandes y gruesos: 2 bolsas · jalapeños en rodajas (Mercadona)
 - [ ] Gildas: piparras, aceitunas manzanilla, anchoas (o boquerón en vinagre si se prefiere), palillos
 - [ ] Aceite de oliva (mucho), aceite para freír (girasol alto oleico: ~5 L; tener en cuenta las dos frituras de las patatas)

@@ -41,7 +41,7 @@ Principio: **todo lo que congela bien se hace del 16 al 23**. Del 29 al 31 solo 
 
 ### Mar 22 · Pescado y marisco
 - [ ] **Salmonete** (~20–22): comprar, sacar lomos con piel, quitar espinas, secar, envasar en plano → ❄️ **el mismo día** (necesita ≥ 5 días; estará listo el 27)
-- [ ] Salsas estables: ssamjang u otras del saam, encurtidos rápidos (aguantan 2 semanas en nevera)
+- [ ] **Cebolla roja encurtida** para el saam (aguanta 2–3 semanas en nevera)
 
 ### Antes del 23 · Prueba de arroz
 - [ ] **Prueba 3 del shari con 350 g** en olla exprés (fórmula objetivo, ver `../recetas/sushi-base.md`)
@@ -72,7 +72,7 @@ Principio: **todo lo que congela bien se hace del 16 al 23**. Del 29 al 31 solo 
 - [ ] Tartar: picar los encurtidos y preparar el aliño seco
 - [ ] **Gildas**: montar → táper en nevera
 - [ ] **Mac n cheese**: montar en bandejas → nevera (se gratina el 31)
-- [ ] Saam: mayonesa de chipotle + encurtido rápido de rábano
+- [ ] Saam: mayonesa de chipotle
 - [ ] Lavar y secar los cogollos (~10) · **vinagreta de miso y naranja** (comida) y **vinagreta de manzana y mostaza** (cena)
 - [ ] Sushi: **salsa nikiri** y sushi-zu (aliño del arroz) · afilar el cuchillo · limpiar el wagyu en bloque
 - [ ] Repasar `dia-31.md` con los ayudantes
