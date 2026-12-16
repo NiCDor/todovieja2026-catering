@@ -30,7 +30,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | 18 | [Tortilla](recetas/tortilla.md) | 31 mañana | No | 3–4 tortillas grandes | 🔲 |
 | 19 | [Saam de costilla Duroc](recetas/saam-costilla-duroc.md) | Costilla 20–21 | ✅ Sí | ~4 kg costilla | 🔲 |
 | 20 | [Lomo alto](recetas/lomo-alto.md) | 31 | No | ~2,5 kg | 🔲 |
-| R | [Carrilleras (reserva)](recetas/carrilleras.md) | 17–18 (con el rabo) | ✅ Sí | 12–16 de cerdo (propuesta) | 🔲 ¿cerdo o ternera? |
+| R | [Carrilleras (reserva)](recetas/carrilleras.md) | 17–18 (con el rabo) | ✅ Sí | 1,5 kg de ternera (plato aparte) | ✅ |
 
 > Las cantidades son un primer cálculo para picoteo largo con ~20 platos. Hay que validarlas plato a plato.
 
@@ -40,7 +40,6 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 - [ ] ¿El **cogollo** es un plato aparte o la hoja para el saam?
 - [ ] ¿Hay postres? ¿Los traen los invitados?
 - [ ] Receta del vídeo de nigiris: resumir los puntos clave (caldo ✅).
-- [ ] Carrilleras: ¿cerdo (recomendado) o ternera?
 - [ ] Ideas sin decidir en [`ideas/`](ideas/) (huevos rellenos, spanakopita…).
 - [ ] Alergias o intolerancias entre los invitados.
 - [ ] Inventario de cocina: número de fuegos, hornos, freidora, ollas grandes.

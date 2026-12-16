@@ -1,43 +1,38 @@
-# Carrilleras (reserva)
+# Carrilleras de ternera (reserva)
 
 | Planificación | |
 |---|---|
-| Estado | 🔲 Falta decidir: cerdo o ternera |
-| Papel | **Backup** por si alguien se queda con hambre. Solo se descongelan si el 29 se prevé que hagan falta |
-| Cuándo | **Jue 17–vie 18**, en la misma sesión que el rabo (mismo sofrito y vino) |
-| ¿Congela? | Sí, con su salsa, en bolsas planas (~2,5 L) |
-| Cantidad | 6–8 piezas de ternera o 12–16 de cerdo |
+| Estado | ✅ Decidido: **ternera, 1,5 kg** (ya comprada) |
+| Papel | **Plato aparte de reserva**, no es de los principales. Se deja hecho por si alguien se queda con hambre |
+| Cuándo | **Jue 17–vie 18**, a la vez que el rabo (comparten sofrito y vino; ambos en cocción larga) |
+| ¿Congela? | Sí, con su salsa, en bolsas planas (~2 L) |
+| Cantidad | 1,5 kg en crudo ≈ 4–5 piezas → **~10–12 raciones de picoteo** si se cortan |
 | Delegable | — |
 
-**Fuentes:** [ternera con PX (diegodoal)](fuentes/carrilleras-ternera-diegodoal.md) · [cerdo vs. ternera (avozmechef)](fuentes/carrilleras-cerdo-vs-ternera-avozmechef.md).
+**Fuentes:** [ternera con PX (diegodoal)](fuentes/carrilleras-ternera-diegodoal.md) (base, pensada justo para 1–1,5 kg) · [cerdo vs. ternera (avozmechef)](fuentes/carrilleras-cerdo-vs-ternera-avozmechef.md) (tiempos y salsa triturada).
 
-## Cerdo o ternera: recomendación
-Para un backup, **cerdo**:
-- Piezas de 150–200 g → **raciones pequeñas y flexibles**: sacas solo las que hagan falta.
-- **1 h 15–1 h 30** de cocción frente a 2 h 30–3 h de la ternera: cabe en la misma tarde que el rabo.
-- Si el rabo es de toro o de vaca, la carrillera de cerdo aporta otro sabor en vez de repetir guiso de ternera.
-
-## Receta propuesta (fusión de las dos fuentes)
-Base de avozmechef (más salsa, triturada y fina) + el toque de diegodoal (tomate concentrado + PX).
-
-| Ingrediente | 12–16 carrilleras de cerdo |
+## Ingredientes (1,5 kg)
+| Ingrediente | Cantidad |
 |---|---|
-| Carrilleras de cerdo limpias (sin telas gruesas, sin quitar el colágeno interno) | 12–16 (~2,5 kg) |
-| Cebolla | 3–4 |
-| Zanahoria | 3 |
-| Ajo | 6 dientes |
-| Tomate concentrado | 2 cdas |
+| Carrilleras de ternera limpias (sin telas gruesas, sin quitar el colágeno interno) | 1,5 kg |
+| Cebolla grande | 1–2 |
+| Zanahoria | 2 |
+| Ajo | 4 dientes |
+| Tomate maduro, sin piel ni pepitas | 1 |
+| Tomate concentrado | 1 cda |
 | Pedro Ximénez | un chorrito generoso |
-| Vino tinto | 750 ml |
-| Caldo (del caldo de huesos o uno comercial) | ~1 L |
-| Laurel, tomillo, AOVE, sal y pimienta | — |
+| Vino tinto seco (o verdejo) | 500 ml |
+| Caldo (sobrante del caldo de huesos o comercial) | 500–700 ml, hasta cubrir |
+| Laurel, tomillo fresco, AOVE, sal y pimienta | — |
 
-1. Salpimentar y **sellar por tandas** a fuego fuerte hasta que estén bien doradas. Retirar.
-2. Sofreír la verdura 10–15 min con una pizca de sal hasta que esté pochada y algo caramelizada.
-3. Hacer hueco y tostar el concentrado 15 s → PX → rascar el fondo → vino tinto, 5–8 min hasta que se evapore el alcohol.
-4. Carrilleras + jugos + laurel + tomillo + caldo hasta cubrir → tapado y a fuego muy suave **1 h 15–1 h 30** (que no ofrezcan resistencia al pincharlas).
-5. Sacar las carrilleras → **triturar la verdura con el líquido y colar** → reducir hasta que nape.
+## Elaboración
+1. Salpimentar y **sellar a fuego fuerte**, ~2 min por lado, hasta que estén muy doradas. Retirar.
+2. Cebolla, zanahoria y ajo con una pizca de sal, 5–10 min.
+3. Hacer hueco y tostar el concentrado 15 s → tomate picado 1 min → PX → rascar el fondo 1 min.
+4. Carrilleras + laurel + tomillo + vino + caldo hasta cubrir → hervor → tapado a fuego mínimo **2 h 30–3 h** (ternera), hasta que un utensilio sin filo las atraviese sin resistencia.
+5. Sacar las carrilleras → **triturar la verdura con el líquido y colar** → reducir a la mitad hasta que nape y brille.
 6. Carrilleras a la salsa → **enfriar rápido** → bolsas planas → ❄️.
-7. Si se usan el 31: descongelar en nevera desde el 29–30, calentar tapadas hasta que hiervan.
 
-> El caldo de huesos es para tomar, pero si sobra (la idea es que sobre) puede ir aquí.
+## Si hacen falta el 31
+- Decidir el **29**: si hay pinta de necesitarlas, pasar a la nevera (24–36 h).
+- Calentar tapadas hasta que hiervan. Se pueden servir cortadas en trozos con su salsa y pan, o deshilachadas sobre pan o nachos.

@@ -23,7 +23,7 @@ Cantidades provisionales: se irán cerrando según se completen las fichas. Marc
 | Qué | Cantidad | Dónde | Encargo | Recogida |
 |---|---|---|---|---|
 | Rabo de toro/vaca | ~4 kg | Carnicería | 15 | 16–17 |
-| Carrilleras (cerdo, propuesta) | 12–16 piezas (~2,5 kg) | Carnicería | 15 | 16–17 |
+| Carrilleras de ternera | 1,5 kg | — | — | 🟢 comprado |
 | Costilla Duroc | ~4 kg | Carnicería | 15 | 20–21 |
 | Salmonete (lomos) | ~1 kg limpio (40 lomos) | Pescadería | 15–19 | **22** |
 | Langostino congelado | ~3 kg | Pescadería/súper | — | 22–23 |
