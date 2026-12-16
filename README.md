@@ -34,6 +34,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | 18 | [Tortilla](recetas/tortilla.md) | Huevos pasteurizados y patata el 30 · cuajar el 31 | No | **3 tortillas × 12 cuadrados** | ✅ |
 | 19 | 🌙 [Saam de costilla Duroc](recetas/saam-costilla-duroc.md) | Baja temperatura (**65 °C, 18 h**) el 20–21 → ❄️ | ✅ Sí, al vacío | 35 hojas → ~1,5 kg de costilla (Mercado de Ayala) | ✅ |
 | 21 | [Tomate de invierno](recetas/tomate.md) (comida) | Aceite de albahaca el 19 → ❄️ · tomate 29–30 · cortar el 31 | Aceite sí | 1 cuarto por persona → ~9 tomates pequeños tipo Raf | ✅ |
+| 22 | [Cracker de nori con salmón](recetas/cracker-nori-salmon.md) | Salmón el 29 · montar al momento el 31 | No | 40 crackers (4 paquetes de 10) + 2 paquetes de salmón ahumado | ✅ |
 | 20 | 🌙 [Lomo alto](recetas/lomo-alto.md) | 31 (sellado inverso, horno a 120 °C) | No | 2–3 piezas de ~0,5 kg | ✅ |
 | P1 | Tarta de queso (postre de la comida) | **Segura: la hace Clara.** Suele hacerla en el último momento: mejor la noche del 30 que el 31 por la mañana (horno) | — | 35 porciones | ✅ delegada |
 | P2 | Postre de la noche | ? | ? | 35 bocados | 🔲 abierto (peor caso: panettone comprado; o una 2ª tarta de Clara) |

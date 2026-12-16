@@ -86,7 +86,10 @@ Registro de sesiones de trabajo con Claude.
 - Patatas: **Agria** para las fritas (Diego Doal) · **Kennebec** para la tortilla (plan B: **Spunta**).
 - **Plato nuevo: tomate de invierno** (tipo Raf, pequeño, en cuartos; 1 cuarto por persona → ~9 tomates). Va en la **comida**, aliñado con **aceite de albahaca** casero (AOVE verde intenso de San Miguel), que se hace el sáb 19 y se congela.
 
+- **Plato nuevo: cracker de nori** con salmón ahumado (2 paquetes, San Miguel, el 29) y furikake (Black Pepper Co). 4 paquetes de 10. Miso: ya hay en casa.
+
 **Pendiente (próximos pasos)**
+- [ ] Cracker de nori: ¿comida o cena?, ¿dónde se compran los crackers?
 - [ ] Esta noche: huesos de la tanda 2 a la nevera.
 - [ ] Jue 17: desgrasar la tanda 1 · prueba del caldo de pollo asado · carrilleras a la nevera.
 - [ ] Vie 18: caldo tanda 2 · ruta de compras y encargos en Cárnico · patatas fritas · encargar el salmonete en Ayala.

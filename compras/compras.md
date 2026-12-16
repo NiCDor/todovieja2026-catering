@@ -8,12 +8,13 @@
 | **Cárnico** (c/ Eloy Gonzalo) | **Toda la carne** y las croquetas |
 | **Hermanos Ortiz** (encurtidos, c/ Fernando el Católico, junto al Mercado de Vallehermoso) | Aceitunas rellenas de anchoa y piparras dulces |
 | **Típicos Market** (c/ Galileo) | Totopos (+ lo que surja) |
+| **Black Pepper Co** (c/ Meléndez Valdés, junto a Típicos Market) | Furikake, sésamo umeboshi |
 | **Frutería San Miguel** (Conde Duque) | **Todo lo fresco**: verdura, patatas, huevos, cogollos, limones, hierbas |
 | **Lidl / Mercadona** | Botes y secos: bonito (Lidl, el que mejor queda; Mercadona también vale), boquerones en vinagre (Mercadona), **aceite de freír** (queda poco) y AOVE, quesos (el comté de aquí: el de la quesería de Conde Duque es demasiado caro para un plato con tantos ingredientes) |
 | **Mercado de Ayala** (en metro, ~2 h ida y vuelta) | Costilla Duroc (solo está aquí) · salmonete en lomos (si se compra aquí) |
 | Pescadería alternativa | Mercado de Vallehermoso o de Barceló |
 
-🚶 **Ruta de siempre:** Cárnico → Hermanos Ortiz → vuelta por Galileo (Típicos Market) → casa.
+🚶 **Ruta de siempre:** Cárnico → Hermanos Ortiz → vuelta por Galileo (Típicos Market + Black Pepper Co) → casa.
 
 ---
 
@@ -34,6 +35,12 @@
 
 **Típicos Market**
 - [ ] Totopos grandes y gruesos: 2 bolsas
+
+**Black Pepper Co**
+- [ ] **Furikake** (crackers de nori)
+- [ ] **Sésamo umeboshi**
+
+**Crackers de nori individuales: 4 paquetes de 10** (aguantan; comprarlos en cuanto se pueda)
 
 Por teléfono: encargar el **salmonete en lomos con piel (~35 lomos, ~18 salmonetes)** en la pescadería del Mercado de Ayala para el mar 22.
 
@@ -70,6 +77,7 @@ Por teléfono: encargar el **salmonete en lomos con piel (~35 lomos, ~18 salmone
 - [ ] Zanahoria (ensaladilla)
 - [ ] **Huevos: ~12 para la tortilla + 3 duros y 1 para la mayonesa por tanda de ensaladilla + margen** (se pasteurizan el 30 en el roner)
 - [ ] **Tomate tipo Raf de invierno, pequeño: ~10–11** (fuera de la nevera)
+- [ ] **Salmón ahumado: 2 paquetes** (crackers de nori) → nevera
 - [ ] Cogollos (~3 bandejas de 6), naranjas, limones, hierbas, cebolla, ajo, chalota
 
 **Lidl / Mercadona**
@@ -79,7 +87,7 @@ Por teléfono: encargar el **salmonete en lomos con piel (~35 lomos, ~18 salmone
 - [ ] Quesos del mac n cheese (cheddar maduro, mozzarella baja humedad) y Emmental del canelón
 - [ ] Yogur griego, mermelada de albaricoque, almendra laminada (coronation) · ~40 tartaletas
 - [ ] Tartar: pepinillos, alcaparras, Dijon, Worcestershire, Tabasco, ~40 regañás
-- [ ] Miso blanco, aceite de sésamo tostado, mostaza a la antigua, miel, vinagre de manzana (vinagretas del cogollo)
+- [ ] Aceite de sésamo tostado, mostaza a la antigua, miel, vinagre de manzana (vinagretas del cogollo)
 
 **Cárnico**
 - [ ] Pollo del coronation (encargado)
@@ -94,6 +102,7 @@ Por teléfono: encargar el **salmonete en lomos con piel (~35 lomos, ~18 salmone
 - [x] Langostino mediterráneo crudo ultracongelado (~35)
 - [x] Pedido Nishikidori #48694: arroz Nanatsuboshi 2 kg + Koshihikari 1 kg, vinagre de arroz y ume, shiro shoyu, uzukuchi, mirin, yuzu, nori
 - [x] Parmesano (mucho, en casa)
+- [x] Miso (ya hay en casa)
 
 ## Material y secos (cuando se pueda)
 - [ ] **Soplete** (nigiris + saam): cabezal que se enrosca a cartucho de gas (tipo Iwatani o Bernzomatic), ~30–40 € + cartuchos

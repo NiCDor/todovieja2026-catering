@@ -1,0 +1,20 @@
+# Cracker de nori con salmón ahumado
+
+| Planificación | |
+|---|---|
+| Estado | ✅ Decidido (16 dic) · falta el servicio (comida o cena) |
+| Cuándo | Crackers y furikake: **vie 18** · salmón: **29** (aguanta pocos días) · montar **al momento** el 31 |
+| ¿Congela? | No |
+| Cantidad 35 pax | **1 cracker por persona + margen → 4 paquetes de 10 (40)** |
+| Delegable | Montar y servir: sí |
+
+Plato muy fácil: todo comprado.
+
+## Ingredientes
+- **Crackers de alga nori**, individuales: 4 paquetes de 10
+- **Salmón ahumado:** 2 paquetes (Frutería San Miguel), a la nevera, comprado el 29
+- **Furikake** (Black Pepper Co, c/ Meléndez Valdés)
+
+## Montaje (día 31)
+1. Cortar el salmón en trozos finos (puede hacerse esa mañana y guardarlo tapado en la nevera).
+2. **Montar justo antes de servir**, para que el cracker no se ablande: trozo de salmón sobre el cracker → furikake por encima.
