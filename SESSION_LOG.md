@@ -32,6 +32,9 @@ Registro de sesiones de trabajo con Claude. Para retomar en un chat nuevo: *"lee
 - Langostino: ya comprado (mediterráneo, crudo, ultracongelado, ~35). Se sirve crudo con ralladura de limón, AOVE y Maldon.
 - Patatas fritas: receta de Diego Doal pendiente de recibir (la ficha ya tiene el método).
 
+- Tarta de queso: la hace la mujer del anfitrión. Coordinar el hueco de horno y de nevera del 29–30.
+- Steak tartar y coronation salen del vídeo de aperitivos de Diego Doal; hay que volver a pedir esas dos recetas a Gemini.
+
 **Pendiente (próximos pasos)**
 - [ ] Terminar la tanda 1: ~1 h a presión (o 4–5 h a fuego lento) → despresurización natural → colar → baño de hielo → nevera → desgrasar mañana → bolsas → ❄️. Anotar los litros que salgan.
 - [ ] **Jue 17: rabo + carrilleras** (las dos fichas están listas).
