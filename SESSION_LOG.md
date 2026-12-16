@@ -117,5 +117,5 @@ Registro de sesiones de trabajo con Claude.
 - Horas de las hojas: orientativas, colocadas dentro de las franjas de `plan/calendario.md`. Añadido el sáb 19 a las 11:00: desgrasar y congelar el caldo de la tanda 2 (en el calendario no tenía día).
 
 **Pendiente**
-- [ ] Mergear el PR #1 de `claraynico` para publicar el menú.
+- [x] PR #1 de `claraynico` mergeado (16 dic, 23:00): menú publicado en la web (v1.28).
 - [ ] Cuando se decida el postre de la noche, cambiarlo en `CONFIG.menu` de la web y en el README.
