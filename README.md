@@ -22,7 +22,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | 5 | [Ensaladilla](recetas/ensaladilla.md) | 30 | No | 35 bocados → ~1,75 kg | 🔲 |
 | 6 | [Coronation chicken](recetas/coronation.md) | Pollo y base 29, mezcla 30 | No | 35 tartaletas (receta ×3,5) | ✅ |
 | 7 | [Steak tartar](recetas/steak-tartar.md) | **31**, última hora | No | 35 montaditos → ~1,05 kg de carne limpia (×4,2) | ✅ |
-| 8 | [Nacho con rabo](recetas/nacho-con-rabo.md) | Rabo 17–18 | ✅ Rabo sí | 35 nachos → ~2 kg de rabo en crudo | ✅ |
+| 8 | [Nacho con rabo](recetas/nacho-con-rabo.md) | Rabo 17–18 | ✅ Rabo sí | 35 nachos → **1 kg de rabo de toro en crudo** (dato probado por el anfitrión) | ✅ |
 | 9 | [Croqueta](recetas/croqueta.md) | **Se compra fresca** (Cárnico) el 29–30 · se fríe el 31 | No | 35 (3 bandejas) | ✅ comprada |
 | 10 | 🌙 [Crema calabaza y zanahoria](recetas/crema-calabaza-zanahoria.md) | 19–20 (con el asado de los gnocchi) | ✅ Sin nata | 35 vasitos → ~3 L | 🔲 |
 | 11 | [Nigiri de salmonete](recetas/nigiri-salmonete.md) · [base sushi](recetas/sushi-base.md) | Congelar **el 22**, montaje 31 | Pescado sí (obligatorio) | 35 uds (~18 salmonetes) | ✅ técnica |
@@ -39,6 +39,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | R | [Carrilleras (reserva)](recetas/carrilleras.md) | 17–18 (con el rabo) | ✅ Sí | 1,5 kg de ternera (plato aparte) | ✅ |
 
 > **Regla de cantidades (16 dic):** **35 personas, 1 bocado por persona y plato, sin repetir** (1 croqueta, 1 nigiri de cada, 1 cuarto de cogollo…). Si cambia el número de invitados, se reescala todo en proporción.
+> ⚠️ **Los bocados son MUY pequeños.** Las cantidades de la tabla son estimaciones mías y probablemente salgan altas. **Mandan las referencias reales del anfitrión** (p. ej., 1 kg de rabo de toro da para 35 nachos o más).
 
 ## Decisiones abiertas
 - [x] Horarios: comida desde las 14:00 (rezagados hasta ~15:00), postre ~17:30–18:00, cena ~22:00, **postres terminados a las 23:30**, uvas a las 00:00 → ver `plan/dia-31.md`

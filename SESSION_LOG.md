@@ -39,7 +39,7 @@ Registro de sesiones de trabajo con Claude. Para retomar en un chat nuevo: *"lee
 
 - Cogollo en los dos servicios: comida con vinagreta de miso, naranja y sésamo; cena (abreapetito) con vinagreta de manzana, mostaza a la antigua, miel y agua.
 
-- **Regla de cantidades:** 35 personas, **1 bocado por persona y plato, sin repetir**. Tabla del README reescalada; las fichas detalladas llevan una nota con el factor nuevo.
+- **Regla de cantidades:** 35 personas, **1 bocado por persona y plato, sin repetir**. Tabla del README reescalada. **Los bocados son muy pequeños:** 1 kg de rabo de toro da para 35+ nachos (dato real). Ante la duda, a la baja; las fichas detalladas llevan una nota con el factor nuevo.
 
 **Pendiente (próximos pasos)**
 - [ ] Terminar la tanda 1: ~1 h a presión (o 4–5 h a fuego lento) → despresurización natural → colar → baño de hielo → nevera → desgrasar mañana → bolsas → ❄️. Anotar los litros que salgan.

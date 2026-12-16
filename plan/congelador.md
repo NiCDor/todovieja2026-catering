@@ -16,7 +16,7 @@
 |---|---|---|---|---|
 | Caldo (~7 L, 3 tandas) | 7 bolsas planas | 7,5 L | 17, 19 y ~21 | 29 (nevera) |
 | Huesos crudos de la tanda 2 (temporal) | bolsas | ~4 L | 16 | 17 (nevera) → se liberan el 18 |
-| Rabo deshuesado + jugo | 2–3 bolsas planas | 3 L | 18 | 28 noche |
+| Rabo deshuesado + jugo (1 kg en crudo) | 1 bolsa plana | 1 L | 18 | 28 noche |
 | Carrilleras de ternera (reserva) | 2 bolsas | 2 L | 18 | 30 (solo si se prevé que hagan falta) |
 | Crema calabaza (4 L) | 3–4 bolsas planas | 4,5 L | 20 | 29 (nevera) |
 | Patatas fritas (triple cocción) | 2–3 bolsas | 4 L | 18 | **No**: se fríen congeladas |

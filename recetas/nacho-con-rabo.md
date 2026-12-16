@@ -4,11 +4,11 @@
 |---|---|
 | Estado | ✅ Receta definida |
 | Cuándo | Guiso del rabo **jue 17** (junto con las carrilleras) · deshuesar **vie 18** · montaje **31** al momento |
-| ¿Congela? | Sí: rabo deshuesado y desmigado con su salsa reducida, en bolsas planas (~3 L) |
-| Cantidad 35 pax | ~90 nachos (2–3 por persona) → ~4 kg de rabo en crudo (~1,5 kg de carne) |
+| ¿Congela? | Sí: rabo deshuesado y desmigado con su salsa reducida, en una bolsa plana (~1 L) |
+| Cantidad 35 pax | 35 nachos → **1 kg de rabo de toro en crudo** |
 | Delegable | **Montaje sí** (totopo + rabo caliente + jalapeño) |
 
-> ⚖️ **Reescalado a 35 nachos (16 dic):** ~20 g de carne por nacho → ~0,7 kg de carne → **~2 kg de rabo en crudo**.
+> ⚖️ **Cantidad real (dato del anfitrión, 16 dic):** **1 kg de rabo de toro en crudo da para 35 nachos o más.** Bocado pequeño. Sustituye a los cálculos anteriores.
 
 ## Rabo
 **Misma receta que las [carrilleras](carrilleras.md), con vino tinto**: sellar, sofrito, tomate concentrado, PX, vino tinto, caldo hasta cubrir y cocción larga. Diferencias:
