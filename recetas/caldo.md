@@ -36,10 +36,12 @@
 7. Colar → **enfriar rápido** (baño de hielo en el fregadero, < 2 h hasta < 10 °C) → nevera toda la noche → retirar la capa de grasa → bolsas planas → ❄️.
    - Fuera (terraza) solo vale para **terminar** de enfriar, con la olla ya fría al tacto, tapada, si la noche está por debajo de 4–5 °C, y entrándola antes de que le dé el sol. Una olla caliente tarda horas en bajar al aire libre.
 8. Sal al recalentar el 31 (que hierva antes de servir).
+9. **Toque de jerez el 31:** oloroso (más redondo) o **manzanilla** (la que hay en casa: más seca y salina). Un chorrito por litro al calentar, añadido poco a poco y probando. Si se quiere quitar el punto alcohólico, 1 min de hervor suave después de echarlo. **No echarlo durante la cocción** (se pierde el aroma).
 
 ## Notas de la tanda 1 (16 dic)
 - Horno a 200 °C con ventilador. Al final empezaron a salir puntitas negras → **bajar a 170 °C los últimos minutos** y quitar lo negro antes de pasar a la olla. Próxima tanda: 190 °C, o vigilar a partir del minuto 30.
 - Huesos 40 min + 10 min más a 200 °C para más color (el rabo y los codillos seguían claros). Se quiere un caldo **potente**.
 - Olla exprés de 22 × 18 cm (~6,8 L): carga hasta ⅔ como máximo → ~3 L de agua → ~2,5 L de caldo.
+- **Tanda 1, hecha a presión:** fuego a 7–8 hasta que sube la válvula → 2–3 durante **1 h**. Con 1 h a presión, **laurel (2 hojas) y pimienta (1 cdta rasa) se echan antes de cerrar** (lo de añadirlos al final era para cocciones de muchas horas). Espumar hasta que la espuma sale poca y blanca (~10–15 min). Sin sal.
 - **Opción a presión:** hervir y espumar con la olla abierta → cerrar → ~1 h a presión → **despresurización natural** (sin abrir la válvula: si no, se enturbia) → abrir en cuanto baje la válvula (si se enfría del todo hace vacío y la tapa se pega) → colar → baño de hielo.
 - _(Anotar aquí cuántos litros salen, cuántas horas de cocción y si gelifica en nevera.)_

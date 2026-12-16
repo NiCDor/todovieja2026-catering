@@ -16,7 +16,7 @@ Cantidades provisionales: se irán cerrando según se completen las fichas. Marc
 - [ ] Vinagre de sidra (caldo), brandy, Jerez dulce y Jerez seco (canelón), Pedro Ximénez (carrilleras), manteca de cerdo
 - [x] 🟢 **Pedido Nishikidori #48694:** arroz Nanatsuboshi 2 kg + Koshihikari 1 kg, vinagre de arroz y ume, shiro shoyu, uzukuchi, mirin, yuzu, nori
 - [ ] Falta para el sushi: dashi (o kombu + katsuobushi), katsuobushi, wasabi bueno, vieiras secas (opcional)
-- [ ] Gas para el soplete (nigiris + saam)
+- [ ] **Soplete** (nigiris + saam): cabezal que se enrosca a un cartucho de gas (tipo Iwatani o Bernzomatic), mejor que los recargables pequeños. Leroy Merlin, ferretería grande o Amazon, ~30–40 €. + cartuchos de gas de camping
 - [ ] Saam: chipotle en adobo, 2 cebollas rojas, vinagre de manzana, bolsas de vacío
 - [ ] Totopos grandes y gruesos: 2 bolsas · jalapeños en rodajas (Mercadona)
 - [ ] Gildas: piparras, aceitunas manzanilla, anchoas (o boquerón en vinagre si se prefiere), palillos

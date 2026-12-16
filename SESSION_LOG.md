@@ -43,10 +43,17 @@ Registro de sesiones de trabajo con Claude. Para retomar en un chat nuevo: *"lee
 
 - Saam: costilla Duroc del Mercado de Ayala, a baja temperatura (65 °C, 12–18 h, libro de Roca), con el jugo reducido, mayo de chipotle y **cebolla roja encurtida** (vinagre de manzana y agua, se hace el 22). Base: hoja de cogollo.
 
+- Caldo tanda 1: a presión 1 h, con laurel y pimienta desde antes de cerrar, sin sal. Jerez (manzanilla u oloroso) el 31 al calentarlo.
+- Saam: hay roner y envasadora. Se congela la costilla con su jugo y la reducción se hace el 30.
+
 **Pendiente (próximos pasos)**
 - [ ] Terminar la tanda 1: ~1 h a presión (o 4–5 h a fuego lento) → despresurización natural → colar → baño de hielo → nevera → desgrasar mañana → bolsas → ❄️. Anotar los litros que salgan.
 - [ ] **Jue 17: rabo + carrilleras** (las dos fichas están listas).
 - [ ] Ajustar a la regla de 35 bocados las tablas de compras y de congelador
 - [ ] Pasar a la nevera los huesos de la tanda 2 la noche antes de hacerla.
-- [ ] Respuestas a las preguntas abiertas (README → Decisiones abiertas).
+- [ ] Comprar el soplete.
+- [ ] Saam: tiempo exacto en el libro de Roca y referencia de cantidad de costilla.
+- [ ] Recetas que faltan: gildas, ensaladilla, tortilla, crema de calabaza, lomo alto.
+- [ ] Queso del cogollo de la cena · origen y corte del wagyu · postre de la noche.
+- [ ] Referencias reales de cantidad del anfitrión (los bocados son muy pequeños).
 - [ ] Prueba de shari con 350 g antes del 23.
