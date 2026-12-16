@@ -52,7 +52,8 @@ Registro de sesiones de trabajo con Claude. Para retomar en un chat nuevo: *"lee
 - [ ] Ajustar a la regla de 35 bocados las tablas de compras y de congelador
 - [ ] Pasar a la nevera los huesos de la tanda 2 la noche antes de hacerla.
 - [ ] Comprar el soplete.
-- [ ] Saam: tiempo exacto en el libro de Roca y referencia de cantidad de costilla.
+- [x] Saam: libro de Roca → **65 °C, 18 h**.
+- [ ] Saam: referencia de cantidad de costilla.
 - [ ] Recetas que faltan: gildas, ensaladilla, tortilla, crema de calabaza, lomo alto.
 - [ ] Queso del cogollo de la cena · origen y corte del wagyu · postre de la noche.
 - [ ] Referencias reales de cantidad del anfitrión (los bocados son muy pequeños).

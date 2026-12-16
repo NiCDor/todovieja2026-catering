@@ -36,7 +36,7 @@ Principio: **todo lo que congela bien se hace del 16 al 23**. Del 29 al 31 solo 
 - [ ] Crema → bolsas planas → ❄️
 
 ### Lun 21 · Costilla + relleno canelón
-- [ ] **Costilla Duroc** (Mercado de Ayala, comprada el 19–20): al vacío a 65 °C, 12–18 h (empezar la noche del 20) → enfriar en agua con hielo en la bolsa → ❄️ en la misma bolsa
+- [ ] **Costilla Duroc** (Mercado de Ayala, comprada el 19–20): al vacío a **65 °C, 18 h** (p. ej., de las 18:00 del 20 a las 12:00 del 21) → enfriar en agua con hielo en la bolsa → ❄️ en la misma bolsa
 - [ ] **Relleno de canelón** → mangas planas → ❄️
 
 ### Mar 22 · Pescado y marisco

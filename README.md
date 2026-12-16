@@ -32,7 +32,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | 15 | [Canelón](recetas/canelon.md) | Relleno 21; montaje 29 | ✅ Relleno sí | 35 uds (Ruscalleda al ~52 %) | ✅ |
 | 16 | 🌙 [Patatas fritas](recetas/patatas-fritas.md) | Método Diego Doal: día 1 el 18 → ❄️ · fritura el 31 (cena) | ✅ Sí | 35 cucuruchos pequeños → ~2 kg de patata | ✅ |
 | 18 | [Tortilla](recetas/tortilla.md) | 31 mañana | No | 35 pinchos → 2 tortillas grandes | 🔲 |
-| 19 | 🌙 [Saam de costilla Duroc](recetas/saam-costilla-duroc.md) | Baja temperatura (65 °C, 12–18 h) el 20–21 → ❄️ | ✅ Sí, al vacío | 35 hojas → ~1,5 kg de costilla (Mercado de Ayala) | 🧪 |
+| 19 | 🌙 [Saam de costilla Duroc](recetas/saam-costilla-duroc.md) | Baja temperatura (**65 °C, 18 h**) el 20–21 → ❄️ | ✅ Sí, al vacío | 35 hojas → ~1,5 kg de costilla (Mercado de Ayala) | ✅ |
 | 20 | 🌙 [Lomo alto](recetas/lomo-alto.md) | 31 | No | 35 bocados → ~1,6 kg | 🔲 |
 | P1 | Tarta de queso (postre de la comida) | 29–30 · **la hace la mujer del anfitrión** | — | 35 porciones (2 tartas) | ✅ delegada |
 | P2 | Postre de la noche | ? | ? | 35 bocados | 🔲 por decidir |

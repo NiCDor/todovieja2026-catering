@@ -2,10 +2,10 @@
 
 | Planificación | |
 |---|---|
-| Estado | 🧪 Técnica decidida · tiempos por confirmar en el libro de Joan Roca (baja temperatura) |
+| Estado | ✅ Técnica cerrada: **65 °C, 18 h** (libro de Joan Roca) |
 | Servicio | **Cena** |
 | Producto | **Costilla de cerdo Duroc**, del **Mercado de Ayala** (no se ha visto en otro sitio) |
-| Cuándo | Comprar el **~19–20** · baja temperatura el **20–21** (12–18 h) → enfriar → ❄️ en la misma bolsa · regenerar y glasear el **31** |
+| Cuándo | Comprar el **~19–20** · baja temperatura el **20–21** (18 h) → enfriar → ❄️ en la misma bolsa · regenerar y glasear el **31** |
 | ¿Congela? | **Sí**, envasada al vacío y en plano |
 | Cantidad 35 pax | 35 bocados muy pequeños (~15–20 g de carne) → **~1,5 kg de costilla con hueso** (ajustar con tu referencia) |
 | Delegable | **Montaje sí** (hoja + costilla + mayo + cebolla encurtida) |
@@ -15,11 +15,11 @@
 
 ## Costilla a baja temperatura
 1. Salar (y especiar, si el libro lo pide) → envasar al vacío **en plano**, en porciones.
-2. **65 °C, 12–18 h** (⚠️ confirmar en el libro de Roca: tiempo, salmuera o marinado previo).
+2. **65 °C, 18 h** (libro de Joan Roca). Si empieza a las 18:00 del 20, sale a las 12:00 del 21.
 3. **Al terminar, enfriar en agua con hielo en la misma bolsa** (≥ 30 min, hasta que esté fría por dentro) → **congelar en la misma bolsa**. Es la forma más segura: no se abre ni se manipula entre la cocción y el congelador.
 4. Descongelar en nevera desde el **29** (24–36 h).
 
-> 65 °C durante 12–18 h pasteuriza la carne de sobra. El riesgo está después: no dejarla templada, enfriar rápido y nunca abrir la bolsa hasta el día que se use.
+> 65 °C durante 18 h pasteuriza la carne de sobra. El riesgo está después: no dejarla templada, enfriar rápido y nunca abrir la bolsa hasta el día que se use.
 
 ## Jugo → reducción (salsa) · **el 30** ✅
 Decidido: **se congela todo junto** (carne + jugo en la misma bolsa) y el jugo se saca **el día antes**, no recién cocinado ni el mismo 31.
@@ -53,4 +53,4 @@ Decidido el 16 dic: **cebolla roja encurtida**, la clásica.
 
 ## Dudas
 - [x] Roner y envasadora al vacío: **sí**
-- ¿Qué tiempo y temperatura exactos da el libro de Roca?
+- [x] Libro de Roca: **18 h a 65 °C**
