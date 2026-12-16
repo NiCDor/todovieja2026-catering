@@ -67,9 +67,9 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 | Hora | Anfitrión | Ayudantes |
 |---|---|---|
 | 14:00 | Caldo a copitas | _Gildas · copitas de caldo_ |
-| 14:15 | **Freír croquetas** (170–180 °C) | _Tortilla y croquetas a las bandejas_ |
+| 14:15 | **Freír croquetas** (170–180 °C) | _Tortilla sobre cracker de maíz · croquetas a las bandejas_ |
 | 14:20 | **Mac n cheese al horno** (25–30 min) | |
-| ~14:35 | **Arroz de sushi**: lavar, remojo, olla (2 tandas seguidas o 1 de 500 g) → aliñar → reposo | _Ensaladilla sobre corteza + sal de anchoa · coronation en tartaleta_ |
+| ~14:35 | **Arroz de sushi**: lavar, remojo, olla (2 tandas seguidas o 1 de 500 g) → aliñar → reposo | _Ensaladilla sobre corteza + sal de anchoa · coronation sobre pan de semillas_ |
 | 14:55 | **Mac n cheese fuera** → reposo | |
 | **15:00** | | _Mac n cheese de los niños, en platos_ |
 | 15:15 | | _Tomate con aceite de albahaca y sal_ |

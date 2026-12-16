@@ -1,5 +1,7 @@
 # Langostino crudo con limón
 
+> 🖐️ **Servicio (16 dic):** en bandeja, directamente con el aceite; la gente lo coge **por la cola**. Sin base.
+
 | Planificación | |
 |---|---|
 | Estado | ✅ Receta definida · 🟢 langostino ya comprado |

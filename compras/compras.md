@@ -12,6 +12,8 @@
 | **Tienda china junto al Mercado de los Mostenses** | Crackers de alga nori |
 | **Frutería San Miguel** (Conde Duque) | **Todo lo fresco**: verdura, patatas, huevos, cogollos, limones, hierbas |
 | **Lidl / Mercadona** | Botes y secos: bonito (Lidl, el que mejor queda; Mercadona también vale), boquerones en vinagre (Mercadona), **aceite de freír** (queda poco) y AOVE, quesos (el comté de aquí: el de la quesería de Conde Duque es demasiado caro para un plato con tantos ingredientes) |
+| **Panic** (panadería) | Pan de semillas rebanado (coronation). **Encargar con antelación**: se agota |
+| **Covirán** (a 100 m de casa) | Crackers de maíz (base de la tortilla) |
 | **Mercado de Ayala** (en metro, ~2 h ida y vuelta) | Costilla Duroc (solo está aquí) · salmonete en lomos (si se compra aquí) |
 | Pescadería alternativa | Mercado de Vallehermoso o de Barceló |
 
@@ -74,6 +76,9 @@ Por teléfono: encargar el **salmonete en lomos con piel (~35 lomos, ~18 salmone
 - [ ] Hay que decidir el número de tandas: a 20 cl por persona salen ~7 L
 
 ## Mar 29 · Compra fresca
+**Covirán** (10 min)
+- [ ] **Crackers de maíz** para ~36 cuadrados de tortilla
+
 **Frutería San Miguel**
 - [ ] Patatas: **tortilla ~2 kg** (Kennebec; si no hay, **Spunta**) · **fritas: Agria** (se compran el vie 18) · **ensaladilla**: 3 medianas o 2 grandes por tanda (ver ficha para 35)
 - [ ] Zanahoria (ensaladilla)
@@ -87,14 +92,17 @@ Por teléfono: encargar el **salmonete en lomos con piel (~35 lomos, ~18 salmone
 - [ ] Comté (~200 g) para el cogollo · **parmesano NO: hay mucho en casa y se quiere gastar**
 - [ ] Lácteos: leche entera ~2,5 L, nata, mantequilla (mac n cheese y bechamel)
 - [ ] Quesos del mac n cheese (cheddar maduro, mozzarella baja humedad) y Emmental del canelón
-- [ ] Yogur griego, mermelada de albaricoque, almendra laminada (coronation) · ~40 tartaletas
+- [ ] Yogur griego, mermelada de albaricoque, almendra laminada (coronation)
 - [ ] Tartar: pepinillos, alcaparras, Dijon, Worcestershire, Tabasco, ~40 regañás
 - [ ] Aceite de sésamo tostado, mostaza a la antigua, miel, vinagre de manzana (vinagretas del cogollo)
 
 **Cárnico**
 - [ ] Pollo del coronation (encargado)
 
-## Mié 30 · Recoger en Cárnico (tarde)
+## Mié 30 · Recoger (tarde)
+- [ ] **Panic**: pan de semillas rebanado (encargado)
+
+**Cárnico**
 - [ ] Lomo alto · croquetas · wagyu fileteado (el tartar, **no**: se recoge el 31)
 
 ---

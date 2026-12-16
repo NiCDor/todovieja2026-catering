@@ -27,11 +27,11 @@
 | Yogur griego | 3 cdas | ~12 cdas (~200 g) |
 | Mermelada de albaricoque | 1–2 cdas | 4–8 cdas |
 | Dijon | 1 cdta | 4 cdtas |
-| Base | tosta, brioche o tartaleta | **~40 tartaletas** (lo más cómodo de pie) |
+| Base | **pan de semillas rebanado de Panic** (decidido el 16 dic) | ~40 trozos. **Encargarlo con antelación**: se agota |
 | Topping | almendra laminada tostada, cilantro o cebollino | almendra + cebollino |
 
 ## Elaboración
 1. **29 de diciembre:** asar los muslos y contramuslos → enfriar rápido → desmenuzar → nevera.
 2. **29 de diciembre:** pochar la cebolla → concentrado + curry + pimentón 1 min → vino blanco → caldo → **reducir hasta que quede una pasta densa** → **enfriar del todo** (si se mezcla caliente con la mayonesa, se corta).
 3. **30 de diciembre:** mayonesa + yogur + mermelada + Dijon + la pasta de curry fría → pollo → probar de sal (y unas gotas de limón si hace falta) → nevera tapado.
-4. **31 de diciembre:** rellenar las tartaletas **justo antes** de sacarlas (si no, se reblandecen) → almendra y cebollino → en tandas desde la nevera (regla de 2 h).
+4. **31 de diciembre:** montar sobre el pan **justo antes** de sacarlas (si no, se reblandecen) → almendra y cebollino → en tandas desde la nevera (regla de 2 h).

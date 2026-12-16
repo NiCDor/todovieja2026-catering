@@ -50,6 +50,7 @@
 - [ ] **Aceite de albahaca** para el tomate (15 min) → porciones → ❄️
 - [ ] Rabo y carrilleras: enfriar → nevera
 - [ ] Comprar el **soplete** (o pedirlo por internet antes)
+- [ ] **Prueba**: un trozo de tortilla sobre cracker de maíz, para ver si encaja
 - [ ] Si hay hueco: **crackers de nori** en la tienda china junto al Mercado de los Mostenses (si no, cualquier día antes del 23)
 
 ### Dom 20 · Probablemente fuera
@@ -90,10 +91,12 @@
 - [ ] Mañana · **compra**: Frutería San Miguel (crema: calabaza, zanahoria, puerro, ajo) + **Lidl o Mercadona** (boquerones, lácteos, quesos, caldo comprado para la crema, lo que falte de secos)
 - [ ] **Crema de calabaza**, tandas en olla exprés → enfriar rápido → nevera (sigue el 29 si no da tiempo)
 - [ ] **Nikiri y sushi-zu** (aguantan semanas)
+- [ ] **Encargar en Panic el pan de semillas rebanado** para recoger el 30
 - [ ] Llamar a Cárnico: confirmar los encargos del 30 (lomo alto, wagyu fileteado, croquetas), el pollo del 29 y **el tartar cortado a cuchillo para el 31 a primera hora** (preguntar a qué hora abren el 31; se recoge en el paseo de Laika)
 - [ ] Noche: pasar a la nevera **el caldo** y la **costilla del saam** (sin abrir la bolsa)
 
 ### Mar 29 · Mañana y tarde
+- [ ] **Covirán**: crackers de maíz (tortilla)
 - [ ] Mañana · **compra fresca**: Frutería San Miguel (patatas Kennebec para la tortilla, patatas y zanahoria de la ensaladilla, **huevos**, cogollos, **tomates Raf**, **salmón ahumado**, limones, hierbas) + Cárnico (pollo del coronation)
 - [ ] Resto de la crema (si quedó alguna tanda)
 - [ ] **Coronation**: asar el pollo + base de curry reducida → nevera
@@ -113,7 +116,7 @@
 - [ ] **Coronation**: mezclar la salsa con el pollo → nevera
 
 **Tarde**
-- [ ] Recoger en **Cárnico**: lomo alto, croquetas y wagyu fileteado (el tartar se recoge el 31)
+- [ ] Recoger en **Cárnico**: lomo alto, croquetas y wagyu fileteado (el tartar se recoge el 31) · **pan de Panic**
 - [ ] **Canelones**: placas + bechamel → **cada canelón en su cucharita**, en la bandeja del horno → film → nevera
 - [ ] **Mac n cheese**: montar en la bandeja → nevera
 - [ ] **Cortar el salmón ahumado** en trozos → nevera, tapado

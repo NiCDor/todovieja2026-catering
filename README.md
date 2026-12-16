@@ -22,7 +22,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | 3 | [Mac n cheese](recetas/mac-n-cheese.md) 👧 **solo niños** | 30 · horno 14:20 del 31 → niños comen a las 15:00 | No | Bandeja para ~10 niños, en platos → ~700 g de pasta seca | ✅ |
 | 4 | [Langostino crudo](recetas/langostino.md) | Ya comprado · nevera el 30 · montar el 31 | Ya congelado | 35 uds | ✅ 🟢 |
 | 5 | [Ensaladilla](recetas/ensaladilla.md) | 30 | No | 35 bocados sobre corteza de trigo, con sal de anchoa | ✅ |
-| 6 | [Coronation chicken](recetas/coronation.md) | Pollo y base 29, mezcla 30 | No | 35 tartaletas (receta ×3,5) | ✅ |
+| 6 | [Coronation chicken](recetas/coronation.md) | Pollo y base 29, mezcla 30 | No | 35 bocados sobre pan de semillas de Panic (receta ×3,5) | ✅ |
 | 7 | [Steak tartar](recetas/steak-tartar.md) | **31**, última hora | No | 35 montaditos → ~1,05 kg de carne limpia (×4,2) | ✅ |
 | 8 | [Nacho con rabo](recetas/nacho-con-rabo.md) | Rabo **sáb 19** (con las carrilleras) | ✅ Rabo sí | 35 nachos → **1 kg de rabo de toro en crudo** (dato probado por el anfitrión) | ✅ |
 | 9 | [Croqueta](recetas/croqueta.md) | **Se compra fresca** (Cárnico) el 29–30 · se fríe el 31 | No | 35 (3 bandejas) | ✅ comprada |
@@ -53,5 +53,10 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 - [ ] Sushi: **13 g de shari por nigiri → 500 g de arroz en seco (2 tandas de 250 g)** · prueba el lun 21 · corte y origen del wagyu.
 - [ ] Ideas sin decidir en [`ideas/`](ideas/) (huevos rellenos, spanakopita…).
 - [ ] Alergias o intolerancias entre los invitados.
-- [ ] **Formato de pie, plato a plato:** decidir el recipiente o soporte de cada uno (p. ej. gnocchi en cucharita o vasito, canelón cortado en dos, lomo alto sobre pan, tartar en tosta, crema en vasito, mac n cheese en cazuelita o en bocado gratinado y cortado). Y cuántos vasitos, cucharitas y platitos hacen falta.
+- [x] **Formato de pie, plato a plato (16 dic):** sin cubiertos, todo con la mano.
+  - Sobre una base que se come: **ensaladilla** → corteza de trigo frita · **coronation** → pan de semillas de Panic · **tortilla** → cracker de maíz (Covirán) · **salmón** → cracker de nori · **nacho** → totopo · **tartar** → regañá (por confirmar)
+  - En cucharita (las mismas ~40): **canelón** (comida) → se lavan → **gnocchi** (cena)
+  - Con la mano: **langostino** (por la cola, en bandeja con el aceite), **nigiris**, **lomo alto**, **saam** (en hoja de cogollo), **cogollo**, **croqueta**, **gildas** (palillo corto)
+  - Copitas o vasitos: **caldo** y **crema** (los prepara Clara)
+  - Platos: **mac n cheese** de los niños
 - [ ] Inventario de cocina: número de fuegos, hornos, freidora, ollas grandes.

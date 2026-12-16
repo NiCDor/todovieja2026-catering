@@ -35,4 +35,4 @@ El problema de otros años: freír, cuajar y servir todo en el momento.
 ## Día 31 · corte y servicio
 - **Trozos más pequeños que otros años** (la gente decía que eran grandes): **12 por tortilla, en cuadrícula de 3 × 4**, en lugar de 8 en cuñas.
 - Idea: con una **sartén cuadrada** salen 12 cuadrados iguales, sin bordes curvos.
-- Ya no se sirven en tenedor: cada cuadrado con palillo o sobre la mano.
+- Ya no se sirven en tenedor: **cada cuadrado sobre un cracker de maíz** (Covirán, a 100 m de casa). Es nuevo: crujiente y cómodo; el punto de maíz cambia algo el sabor puro de la tortilla. **Probarlo antes.**
