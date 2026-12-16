@@ -47,6 +47,7 @@
 - [ ] Mañana temprano: **Frutería San Miguel** (verdura y patata de los gnocchi) + **Lidl o Mercadona** (bonito, aceite de freír y AOVE)
 - [ ] Mañana: **rabo y carrilleras**, mismo sofrito y vino tinto. Rabo 3–4 h, carrilleras 2 h 30–3 h. En paralelo, en el horno: **asar la calabaza, la zanahoria y las patatas de los gnocchi**
 - [ ] Tarde: **gnocchi** (receta ×1, ~50 uds) → bandeja → ❄️ fase 1 → bolsa
+- [ ] **Aceite de albahaca** para el tomate (15 min) → porciones → ❄️
 - [ ] Rabo y carrilleras: enfriar → nevera
 - [ ] Comprar el **soplete** (o pedirlo por internet antes)
 
@@ -95,7 +96,7 @@
 
 ### Mié 30 · Mañana y tarde (el día más cargado)
 - [ ] 9:00 · **Pasteurizar los huevos en el roner**: 57 °C, 75 min, con cáscara → agua con hielo → nevera. Para la tortilla (~12) y la mayonesa de la ensaladilla
-- [ ] Pasar a la nevera el salmonete y los langostinos (24 h)
+- [ ] Pasar a la nevera el salmonete, los langostinos (24 h) y el **aceite de albahaca**
 - [ ] **Patata de la tortilla**: pelar al pelador, freír en AOVE a 180 °C casi sin dorar → guardar con su aceite en táper hermético → nevera
 - [ ] **Ensaladilla** (con huevo pasteurizado) → nevera de un día para otro · **sal de anchoa** → táper seco · **freír las cortezas de trigo** → bolsas
 - [ ] **Gildas** (100) → táper en nevera
