@@ -121,3 +121,4 @@ Registro de sesiones de trabajo con Claude.
 - [ ] Cuando se decida el postre de la noche, cambiarlo en `CONFIG.menu` de la web y en el README.
 - **Postres (16 dic, 23:05):** comida → **bizcocho de chocolate de Clara**, lo hace ella **el 30** · cena → **tarta de queso de Toti** (así se llama, no "de Clara"), noche del 30. Cambiado en la web (v1.29), README, `dia-31.md`, calendario, hojas y vista de pájaro.
 - **Chuches** para toda la partida: en la web como "Power-up" bajo el menú (v1.30), en compras (material y secos) y en la hoja del 31 (13:50, a los boles).
+- **Menú de cócteles del tardeo** en la web (v1.31): pestaña "Cócteles" entre Comida y Cena, con "Próximamente..." y cuatro bloques "?" para generar expectación. Pendiente: decidir los cócteles y cambiarlo en `CONFIG.menu` (quitar `pronto:true`).
