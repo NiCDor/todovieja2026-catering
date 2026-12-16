@@ -16,6 +16,7 @@
 **Cena (22:00–23:30), 5 platos + postre:** **crema de calabaza y zanahoria**, **gnocchi**, patatas fritas, saam de costilla Duroc, lomo alto → postre de la noche.
 - La tortilla baja a la comida y los gnocchi suben a la cena: se hacen al momento, en tandas de 10 min, y así descargan la comida, que es cuando más prisa hay.
 - El canelón se queda en la comida (solo hay que gratinarlo), y el horno queda libre por la noche para el lomo alto.
+- **Criterio: algo bebible para abrir cada servicio.** La comida empieza con el caldo (copitas) y la cena con la crema de calabaza (vasitos).
 - Carrilleras (reserva): en la cena, si hace falta.
 
 ## Orden de salida en la comida (principio)
