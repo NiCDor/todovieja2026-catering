@@ -3,7 +3,7 @@
 | Planificación | |
 |---|---|
 | Estado | 🔲 Receta pendiente |
-| Cuándo | 31 mañana |
+| Cuándo | 31 por la mañana · se sirve en la **comida** |
 | ¿Congela? | No |
 | Cantidad 35 pax | 3–4 tortillas grandes |
 | Delegable | Cortar y emplatar: sí |

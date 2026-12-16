@@ -8,7 +8,7 @@
 | Cuándo | Asado de verduras el **sáb 19** · masa y formado el **dom 20** |
 | ¿Congela? | Sí, en dos fases. Se cuecen **directamente congelados** |
 | Cantidad 35 pax | ~175 uds (5 por persona) = **receta ×3,3** |
-| Día 31 | Salsa terminada antes, y cocción + mantecado en tandas de ~10 min |
+| Día 31 | **Cena** · salsa terminada antes, y cocción + mantecado en tandas de ~10 min |
 | Delegable | Emplatar sí, cocer no |
 
 ## Ingredientes (×3,3 para 35 pax)

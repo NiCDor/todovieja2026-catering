@@ -8,6 +8,9 @@ Comida/cena de Nochevieja para 30–40 personas (base de cálculo: **35**).
 
 ## Menú y estado
 
+**Reparto:** todos los platos van en la **comida**, salvo 🌙 **cena** = gnocchi, patatas fritas, saam y lomo alto (+ postre de la noche). Ver `plan/dia-31.md`.
+
+
 Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho y congelado · 🍽️ listo
 
 | # | Plato | Cuándo se hace | ¿Congela? | Cantidad orientativa (35 pax) | Estado |
@@ -25,12 +28,12 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | 11 | [Nigiri de salmonete](recetas/nigiri-salmonete.md) · [base sushi](recetas/sushi-base.md) | Congelar **el 22**, montaje 31 | Pescado sí (obligatorio) | 40 uds (~20 salmonetes) | ✅ técnica |
 | 12 | [Nigiri de Wagyu](recetas/nigiri-wagyu.md) | Recoger 30, montaje 31 | No | 40 uds (~600 g) | ✅ técnica |
 | 13 | [Cogollo](recetas/cogollo.md) | Lavado 30, aliño 31 | No | ~12 cogollos | 🔲 |
-| 14 | [Gnocchi](recetas/gnocchi.md) | 19–20 | ✅ Sí (2 fases) | ~175 uds (5/pax) | 🧪→✅ |
+| 14 | 🌙 [Gnocchi](recetas/gnocchi.md) | 19–20 | ✅ Sí (2 fases) | ~175 uds (5/pax) | 🧪→✅ |
 | 15 | [Canelón](recetas/canelon.md) | Relleno 21; montaje 29 | ✅ Relleno sí | ~40 uds (Ruscalleda al 60 %) | ✅ |
-| 16 | [Patatas fritas](recetas/patatas-fritas.md) | Método Diego Doal: día 1 el 18 → ❄️ · fritura el 31 (cena) | ✅ Sí | ~3 kg | ✅ |
+| 16 | 🌙 [Patatas fritas](recetas/patatas-fritas.md) | Método Diego Doal: día 1 el 18 → ❄️ · fritura el 31 (cena) | ✅ Sí | ~3 kg | ✅ |
 | 18 | [Tortilla](recetas/tortilla.md) | 31 mañana | No | 3–4 tortillas grandes | 🔲 |
-| 19 | [Saam de costilla Duroc](recetas/saam-costilla-duroc.md) | Costilla 20–21 | ✅ Sí | ~4 kg costilla | 🔲 |
-| 20 | [Lomo alto](recetas/lomo-alto.md) | 31 | No | ~2,5 kg | 🔲 |
+| 19 | 🌙 [Saam de costilla Duroc](recetas/saam-costilla-duroc.md) | Costilla 20–21 | ✅ Sí | ~4 kg costilla | 🔲 |
+| 20 | 🌙 [Lomo alto](recetas/lomo-alto.md) | 31 | No | ~2,5 kg | 🔲 |
 | P1 | Tarta de queso (postre de la comida) | 29–30 · **la hace la mujer del anfitrión** | — | 2–3 tartas | ✅ delegada |
 | P2 | Postre de la noche | ? | ? | ? | 🔲 por decidir |
 | R | [Carrilleras (reserva)](recetas/carrilleras.md) | 17–18 (con el rabo) | ✅ Sí | 1,5 kg de ternera (plato aparte) | ✅ |
@@ -39,7 +42,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 
 ## Decisiones abiertas
 - [x] Horarios: comida desde las 14:00 (rezagados hasta ~15:00), postre ~17:30–18:00, cena ~22:00, **postres terminados a las 23:30**, uvas a las 00:00 → ver `plan/dia-31.md`
-- [ ] Confirmar el reparto comida/cena (propuesta: el corte en la línea vacía, con patatas fritas, tortilla, saam y lomo alto para la cena)
+- [x] Reparto comida/cena decidido (cena: gnocchi, patatas, saam y lomo alto)
 - [ ] ¿El **cogollo** es un plato aparte o la hoja para el saam?
 - [ ] Postres: tarta de queso ✅ (la hace la mujer del anfitrión) · decidir el de la noche
 - [ ] Sushi: prueba del arroz con 350 g antes del 23 · capacidad de la olla exprés · corte y origen del wagyu.
