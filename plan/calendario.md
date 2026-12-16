@@ -17,8 +17,7 @@ Principio: **todo lo que congela bien se hace del 16 al 23**. Del 29 al 31 solo 
 
 ### Jue 17 · Día corto (trabajo + yoga, olla ocupada)
 - [ ] Solo 10 min: **desgrasar el caldo** de la tanda 1 → bolsas planas → ❄️ (anotar los litros)
-- [ ] ⚠️ **Carrilleras ya compradas:** si llevan más de 2 días en la nevera y no se guisan hasta el sábado, **congelarlas crudas** hoy
-- [ ] Noche: pasar a la nevera los huesos de la tanda 2
+- [ ] Noche: pasar a la nevera los huesos de la tanda 2 **y las carrilleras** (están congeladas; tardan 36–48 h)
 
 ### Vie 18 · Caldo 2 + patatas
 - [ ] **Caldo, tanda 2** (huesos descongelados en nevera desde el 17)

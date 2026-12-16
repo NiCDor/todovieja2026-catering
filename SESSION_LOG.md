@@ -63,6 +63,6 @@ Registro de sesiones de trabajo con Claude.
 - [ ] Saam: referencia de cantidad de costilla.
 - [ ] Recetas que faltan: gildas, ensaladilla, tortilla, crema de calabaza, lomo alto.
 - [ ] Origen y corte del wagyu · postre de la noche.
-- [ ] ¿Cuándo se compraron las carrilleras? Si no aguantan hasta el sáb 19, congelarlas crudas.
+- [ ] Carrilleras (congeladas en crudo): a la nevera la noche del jue 17 para guisarlas el sáb 19.
 - [ ] Referencias reales de cantidad del anfitrión (los bocados son muy pequeños).
 - [ ] Prueba de shari con 350 g antes del 23.

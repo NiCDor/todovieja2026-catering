@@ -4,7 +4,7 @@
 |---|---|
 | Estado | ✅ Decidido: **ternera, 1,5 kg** (ya comprada) |
 | Papel | **Plato aparte de reserva**, no es de los principales. Se deja hecho por si alguien se queda con hambre |
-| Cuándo | **Sáb 19**, a la vez que el rabo (comparten sofrito y vino) · a bolsas el **dom 20**. ⚠️ Ya están compradas: si no aguantan hasta el 19 en la nevera, **congelarlas crudas** |
+| Cuándo | **Sáb 19**, a la vez que el rabo (comparten sofrito y vino) · a bolsas el **dom 20**. Ya están **congeladas en crudo**: pasarlas a la nevera la noche del **jue 17** (1,5 kg tarda 36–48 h en descongelarse). Una vez guisadas se pueden volver a congelar sin problema |
 | ¿Congela? | Sí, con su salsa, en bolsas planas (~2 L) |
 | Cantidad | 1,5 kg en crudo ≈ 4–5 piezas → **~10–12 raciones de picoteo** si se cortan |
 | Delegable | — |
