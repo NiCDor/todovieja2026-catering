@@ -42,6 +42,6 @@ En la lista original hay una línea vacía entre el canelón y las patatas frita
 - [ ] Recoger, lavar el menaje, reiniciar la cocina
 - [ ] Costilla del saam: regenerar y glasear
 - [ ] Lomo alto: atemperar 1–2 h → sellar y terminar al horno → reposar
-- [ ] Patatas fritas: fritura final a 180–190 °C, **directamente congeladas**, en tandas
+- [ ] Patatas fritas: fritura final a **200 °C, 3 min 30 s**, directamente congeladas, en tandas
 
 ## Ayudantes (1–2) → ver `../delegados/`

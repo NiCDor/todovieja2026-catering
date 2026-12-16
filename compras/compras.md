@@ -33,10 +33,10 @@ Carnicería habitual: **Cárnico (c/ Eloy Gonzalo, Madrid)**.
 | Salmonete | **~20–22 medianos** (150–200 g) → 40 lomos con piel | Pescadería | 15–19 | **22** |
 | Langostino mediterráneo crudo ultracongelado | ~35 uds | — | — | 🟢 comprado |
 | Lomo alto | ~2,5 kg | Carnicería | 15–23 | 30 |
-| Pieza para tartar (solomillo o tapa) | ~1,3 kg | Carnicería | 15–23 | 30 |
+| Pieza para tartar (solomillo, lomo bajo o entrecot) | ~1,4 kg en bruto | Carnicería | 15–23 | 30 |
 | Wagyu (nigiri), pieza entera | ~600 g limpios | Carnicería premium | antes del 23 | 30 |
 | Canelón: pollo 1,2 kg + morcillo 1 kg + cabecera de lomo 1,4 kg | — | Carnicería | 15–19 | 20–21 |
-| Pollo (coronation) | ~3 kg en crudo (muslos deshuesados o pechuga) | — | — | 29 |
+| Pollo (coronation), muslos y contramuslos | ~2,5 kg en crudo | Cárnico | — | 29 |
 
 ## C · Fresca (mar 29)
 - [ ] Calabaza y zanahoria → **NO**: se compran el 19 (ver D)
@@ -47,7 +47,9 @@ Carnicería habitual: **Cárnico (c/ Eloy Gonzalo, Madrid)**.
 - [ ] Quesos en pieza (rallar en casa): cheddar maduro 750 g, mozzarella baja humedad 310 g, Parmesano ~400 g (mac + gnocchi + canelón), Emmental ~200 g (canelón)
 - [ ] Leche entera ~2,5 L (mac + bechamel), nata ~1,5 L, panko
 - [ ] Limones (ralladura del langostino), sal Maldon, hierbas, cebolla, ajo, chalota (tartar)
-- [ ] Encurtidos del tartar (alcaparras, pepinillos), mostaza Dijon, Worcestershire
+- [ ] Tartar: pepinillos, alcaparras, piparras (las de las gildas), Dijon, Worcestershire, Tabasco, ~40 regañás o tostas finas
+- [ ] Coronation: curry, pimentón picante, yogur griego, mermelada de albaricoque, almendra laminada, cebollino, ~40 tartaletas
+- [ ] Vinagre blanco (patatas, ~90 ml)
 
 ## D · Para las sesiones del 16–21
 - **Sáb 19 · asado de verduras** (gnocchi ×3,3 + crema 4 L):

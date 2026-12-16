@@ -30,7 +30,7 @@ Registro de sesiones de trabajo con Claude. Para retomar en un chat nuevo: *"lee
 - Croquetas frescas, compradas el 29–30. Patatas fritas: triple cocción el 18 → congeladas → fritura final el 31 directamente congeladas.
 
 - Langostino: ya comprado (mediterráneo, crudo, ultracongelado, ~35). Se sirve crudo con ralladura de limón, AOVE y Maldon.
-- Patatas fritas: receta de Diego Doal pendiente de recibir (la ficha ya tiene el método).
+- Fichas cerradas con las recetas de Diego Doal: patatas fritas (2 días, vinagre, 200 °C), steak tartar (×5) y coronation chicken (×4, en tartaleta).
 
 - Tarta de queso: la hace la mujer del anfitrión. Coordinar el hueco de horno y de nevera del 29–30.
 - Steak tartar y coronation salen del vídeo de aperitivos de Diego Doal; hay que volver a pedir esas dos recetas a Gemini.

@@ -17,8 +17,8 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | 3 | [Mac n cheese](recetas/mac-n-cheese.md) | 30 | No | ~1,2 kg pasta seca (receta ×2,5) | ✅ |
 | 4 | [Langostino crudo](recetas/langostino.md) | Ya comprado · nevera el 30 · montar el 31 | Ya congelado | ~35 uds (1 por persona) | ✅ 🟢 |
 | 5 | [Ensaladilla](recetas/ensaladilla.md) | 30 | No | ~3 kg | 🔲 |
-| 6 | [Coronation (chicken)](recetas/coronation.md) | Pollo 29–30, aliño 30 | No | ~2 kg pollo cocido | 🔲 |
-| 7 | [Steak tartar](recetas/steak-tartar.md) | **31**, última hora | No | ~1,2 kg carne limpia | 🔲 |
+| 6 | [Coronation chicken](recetas/coronation.md) | Pollo y base 29, mezcla 30 | No | ~40 tartaletas (×4) | ✅ |
+| 7 | [Steak tartar](recetas/steak-tartar.md) | **31**, última hora | No | ~1,25 kg de carne (×5) → ~40 montaditos | ✅ |
 | 8 | [Nacho con rabo](recetas/nacho-con-rabo.md) | Rabo 17–18 | ✅ Rabo sí | ~90 nachos (~4 kg de rabo en crudo) | ✅ |
 | 9 | [Croqueta](recetas/croqueta.md) | **Se compra fresca** (Cárnico) el 29–30 · se fríe el 31 | No | 1 por persona: ~36 uds (3 bandejas) | ✅ comprada |
 | 10 | [Crema calabaza y zanahoria](recetas/crema-calabaza-zanahoria.md) | 19–20 (con el asado de los gnocchi) | ✅ Sin nata | ~4 L | 🔲 |
@@ -27,7 +27,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | 13 | [Cogollo](recetas/cogollo.md) | Lavado 30, aliño 31 | No | ~12 cogollos | 🔲 |
 | 14 | [Gnocchi](recetas/gnocchi.md) | 19–20 | ✅ Sí (2 fases) | ~175 uds (5/pax) | 🧪→✅ |
 | 15 | [Canelón](recetas/canelon.md) | Relleno 21; montaje 29 | ✅ Relleno sí | ~40 uds (Ruscalleda al 60 %) | ✅ |
-| 16 | [Patatas fritas](recetas/patatas-fritas.md) | Triple cocción el 18 → ❄️ · fritura el 31 (cena) | ✅ Sí | ~3 kg | ✅ |
+| 16 | [Patatas fritas](recetas/patatas-fritas.md) | Método Diego Doal: día 1 el 18 → ❄️ · fritura el 31 (cena) | ✅ Sí | ~3 kg | ✅ |
 | 18 | [Tortilla](recetas/tortilla.md) | 31 mañana | No | 3–4 tortillas grandes | 🔲 |
 | 19 | [Saam de costilla Duroc](recetas/saam-costilla-duroc.md) | Costilla 20–21 | ✅ Sí | ~4 kg costilla | 🔲 |
 | 20 | [Lomo alto](recetas/lomo-alto.md) | 31 | No | ~2,5 kg | 🔲 |
@@ -42,7 +42,6 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 - [ ] Confirmar el reparto comida/cena (propuesta: el corte en la línea vacía, con patatas fritas, tortilla, saam y lomo alto para la cena)
 - [ ] ¿El **cogollo** es un plato aparte o la hoja para el saam?
 - [ ] Postres: tarta de queso ✅ (la hace la mujer del anfitrión) · decidir el de la noche
-- [ ] Steak tartar y coronation: las recetas son del vídeo de aperitivos de Diego Doal, pero no salieron en el resumen de Gemini → volver a pedírselas
 - [ ] Sushi: prueba del arroz con 350 g antes del 23 · capacidad de la olla exprés · corte y origen del wagyu.
 - [ ] Ideas sin decidir en [`ideas/`](ideas/) (huevos rellenos, spanakopita…).
 - [ ] Alergias o intolerancias entre los invitados.

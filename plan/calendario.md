@@ -21,7 +21,7 @@ Principio: **todo lo que congela bien se hace del 16 al 23**. Del 29 al 31 solo 
 - [ ] Enfriar en nevera toda la noche (la grasa cuaja arriba y se retira fácil)
 
 ### Vie 18 · Deshuesar + caldo 2 + patatas
-- [ ] **Patatas fritas**, cocciones 1 y 2 (agua + aceite a 130–140 °C) → ❄️ en dos fases (ver ficha)
+- [ ] **Patatas fritas**, día 1: 10 min en agua con vinagre + fritura de 50 s a 200 °C → ❄️ (ver ficha)
 - [ ] **Caldo, tanda 2** (huesos descongelados en nevera desde el 17)
 - [ ] Deshuesar y desmigar el rabo, reducir el jugo → bolsas planas → ❄️
 - [ ] Carrilleras → bolsas → ❄️
@@ -62,13 +62,14 @@ Principio: **todo lo que congela bien se hace del 16 al 23**. Del 29 al 31 solo 
 - [ ] Pasar a la nevera: caldo, crema, costilla (y la salsa del mac si la hiciste)
 - [ ] Compra fresca (bloque C): verdura, cogollos, lácteos, quesos, huevos o yemas pasteurizadas, pollo
 - [ ] **Canelones**: bechamel + enrollar → bandejas tapadas en nevera (se gratinan el 31)
-- [ ] Pollo de la coronation: cocer → enfriar rápido → nevera
+- [ ] Coronation: asar el pollo + hacer la base de curry reducida → enfriar → nevera
 
 ### Mié 30 · Fríos
 - [ ] Recoger el lomo alto y la carne del tartar (pieza entera)
 - [ ] Pasar a la nevera el salmonete y los langostinos (24 h)
 - [ ] **Ensaladilla** (todo frío) → nevera
-- [ ] **Coronation**: aliñar → nevera
+- [ ] **Coronation**: mezclar la salsa con el pollo → nevera
+- [ ] Tartar: picar los encurtidos y preparar el aliño seco
 - [ ] **Gildas**: montar → táper en nevera
 - [ ] **Mac n cheese**: montar en bandejas → nevera (se gratina el 31)
 - [ ] Lavar y secar los cogollos

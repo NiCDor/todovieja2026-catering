@@ -1,21 +1,35 @@
-# Coronation chicken
+# Coronation chicken (montadito)
 
 | Planificación | |
 |---|---|
-| Estado | 🔲 Receta pendiente |
-| Cuándo | Pollo 29, aliño 30 |
+| Estado | ✅ Receta elegida |
+| Servicio | Comida, primeros fríos (14:00–15:00) |
+| Cuándo | Pollo asado el **29** · base de curry el **29** · mezcla el **30** (mejor de un día para otro) · montaje el 31 |
 | ¿Congela? | No |
-| Cantidad 35 pax | ~2 kg de pollo cocido |
-| Delegable | Emplatar: sí |
+| Cantidad 35 pax | **Receta ×4** → ~1,6 kg de pollo asado desmenuzado (~2,5 kg de muslos y contramuslos en crudo) → ~40 montaditos |
+| Delegable | **Montaje sí** |
 
-## Notas técnicas y de planificación
-Pollo cocido (escalfado o asado) enfriado rápido. El aliño con mayo, igual que la ensaladilla. ¿Formato de servicio? (¿en cogollo, en tosta, en vasito?)
+**Fuente:** [receta original](fuentes/coronation-diegodoal.md) ([vídeo, receta nº 4](https://youtu.be/QCg-7yvhjSc))
 
-## Ingredientes
-_(pendiente)_
+## Ingredientes ×4
+| | Original | **×4** |
+|---|---|---|
+| Pollo asado desmenuzado | (sin cantidad) | ~1,6 kg |
+| Cebolla picada muy fina | 1 | 3–4 |
+| Tomate concentrado | 1 cda | 4 cdas |
+| Curry en polvo | 2 cdtas | 8 cdtas |
+| Pimentón picante | 1 cdta | 4 cdtas |
+| Vino blanco | un chorro | ~200 ml |
+| Caldo de pollo | 150–200 ml | 600–800 ml (**del caldo de huesos**) |
+| Mayonesa (comercial o con huevo pasteurizado) | 4 cdas | ~16 cdas (~250 g) |
+| Yogur griego | 3 cdas | ~12 cdas (~200 g) |
+| Mermelada de albaricoque | 1–2 cdas | 4–8 cdas |
+| Dijon | 1 cdta | 4 cdtas |
+| Base | tosta, brioche o tartaleta | **~40 tartaletas** (lo más cómodo de pie) |
+| Topping | almendra laminada tostada, cilantro o cebollino | almendra + cebollino |
 
 ## Elaboración
-_(pendiente)_
-
-## Día 31
-_(pendiente)_
+1. **29 de diciembre:** asar los muslos y contramuslos → enfriar rápido → desmenuzar → nevera.
+2. **29 de diciembre:** pochar la cebolla → concentrado + curry + pimentón 1 min → vino blanco → caldo → **reducir hasta que quede una pasta densa** → **enfriar del todo** (si se mezcla caliente con la mayonesa, se corta).
+3. **30 de diciembre:** mayonesa + yogur + mermelada + Dijon + la pasta de curry fría → pollo → probar de sal (y unas gotas de limón si hace falta) → nevera tapado.
+4. **31 de diciembre:** rellenar las tartaletas **justo antes** de sacarlas (si no, se reblandecen) → almendra y cebollino → en tandas desde la nevera (regla de 2 h).
