@@ -105,3 +105,17 @@ Registro de sesiones de trabajo con Claude.
 - [ ] Confirmar la temperatura del horno del lomo alto (120 °C).
 - [ ] Postre de la noche.
 - [ ] Crema: decidir el número de tandas (~7 L) y si cabe en nevera junto al caldo el 29–30.
+
+## 2026-12-16 (noche, 2) · Imprimibles + menú en la web
+**Hecho**
+- **Hojas imprimibles A4** en `plan/imprimibles/`: `Todovieja-hojas-diarias.pdf` (14 hojas: portada con vista de pájaro, una por día de cocina y **tres para el 31**: mañana, comida, tarde y cena con columnas Yo / Ayudantes). Casillas para marcar con boli. El 30 y el 31 con cabecera roja.
+- **Vista de pájaro para compartir** (`plan/imprimibles/resumen.html`, publicada como página): cada día es un nivel de 8 bits con su carga (1–5), resumen y tareas; línea de tiempo del 31.
+- Fuente única: `plan/imprimibles/tareas.json`. Si cambia el plan: editar el JSON y `python3 plan/imprimibles/build.py` (regenera `hojas.html` y `resumen.html`; el PDF se imprime desde `hojas.html` en A4 sin márgenes).
+- **Menú en la web** (repo `claraynico`, rama `menu-v1.28`, PR #1): pestañas Aperitivo / Comida / Cena con niveles de videojuego e iconos pixel; en ordenador se abre al pasar el ratón por "Menú". Comprobado en móvil. Postre de la noche: "???" hasta decidirlo.
+
+**Decisiones**
+- Horas de las hojas: orientativas, colocadas dentro de las franjas de `plan/calendario.md`. Añadido el sáb 19 a las 11:00: desgrasar y congelar el caldo de la tanda 2 (en el calendario no tenía día).
+
+**Pendiente**
+- [ ] Mergear el PR #1 de `claraynico` para publicar el menú.
+- [ ] Cuando se decida el postre de la noche, cambiarlo en `CONFIG.menu` de la web y en el README.

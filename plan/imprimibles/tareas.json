@@ -1,0 +1,257 @@
+{
+  "nota": "Horas orientativas, sacadas de plan/calendario.md y plan/dia-31.md (16 dic). Si cambia el plan, se cambia aquí y se regeneran las hojas con build.py.",
+  "tags": {
+    "cocina": "Cocinar",
+    "congela": "Congelador",
+    "nevera": "Nevera",
+    "compra": "Compra",
+    "monta": "Montar",
+    "otro": "Otro"
+  },
+  "dias": [
+    {
+      "id": "17", "dia": "Jue 17", "franja": "Teletrabajo · yoga de 17 a 20", "carga": 2, "fase": "congelador",
+      "resumen": "Caldo 1 al congelador y prueba del caldo de pollo asado",
+      "bloques": [
+        {"nombre": "Anoche", "tareas": [
+          ["—", "Huesos de la tanda 2 del caldo a la nevera", "nevera"]
+        ]},
+        {"nombre": "Mañana", "tareas": [
+          ["09:00", "Caldo tanda 1: desgrasar → bolsas planas → congelar. Anotar los litros y si gelifica", "congela"]
+        ]},
+        {"nombre": "Mediodía", "tareas": [
+          ["13:00", "Paseo de Laika: comprar un pollo asado", "compra"],
+          ["14:00", "Caldo de pollo asado (Fat Duck): 40–60 min a presión mientras trabajas", "cocina"],
+          ["15:30", "Colar, enfriar → nevera", "nevera"],
+          ["16:45", "Carrilleras del congelador a la nevera (tardan 36–48 h)", "nevera"]
+        ]},
+        {"nombre": "Hoy o mañana", "tareas": [
+          ["—", "Cata de los dos caldos: ¿cuál va el 31? Anotarlo en la ficha del caldo", "otro"]
+        ]}
+      ]
+    },
+    {
+      "id": "18", "dia": "Vie 18", "franja": "Mañana en casa · tarde de 17 a 20", "carga": 3, "fase": "congelador",
+      "resumen": "Caldo 2, gran ruta de compras y encargos, patatas fritas",
+      "bloques": [
+        {"nombre": "Mañana", "tareas": [
+          ["09:00", "Caldo tanda 2 (o la versión que gane la cata)", "cocina"],
+          ["11:30", "Colar, enfriar → nevera", "nevera"],
+          ["12:00", "Llamar al Mercado de Ayala: encargar el salmonete en lomos para el mar 22", "compra"]
+        ]},
+        {"nombre": "Ruta del paseo de las 13:00", "tareas": [
+          ["13:00", "Cárnico: 1 kg de rabo + todos los encargos (lomo alto, wagyu, pieza del tartar, croquetas, carnes del canelón, pollo del coronation)", "compra"],
+          ["", "Hermanos Ortiz: aceitunas rellenas de anchoa y piparras dulces", "compra"],
+          ["", "Bienvenuti in Italia (Blasco de Garay 26): pan pergamino", "compra"],
+          ["", "Típicos Market: totopos", "compra"],
+          ["", "Black Pepper Co: furikake y sésamo umeboshi", "compra"]
+        ]},
+        {"nombre": "Tarde", "tareas": [
+          ["17:00", "Patatas fritas, día 1: agua con vinagre + fritura relámpago", "cocina"],
+          ["19:30", "Patatas → congelador", "congela"]
+        ]}
+      ]
+    },
+    {
+      "id": "19", "dia": "Sáb 19", "franja": "Día entero", "carga": 4, "fase": "congelador",
+      "resumen": "Rabo, carrilleras, gnocchi y aceite de albahaca",
+      "bloques": [
+        {"nombre": "Mañana", "tareas": [
+          ["09:00", "Compra: Frutería San Miguel (verdura y patata de los gnocchi) + Lidl o Mercadona (bonito, aceite de freír, AOVE)", "compra"],
+          ["10:30", "Rabo y carrilleras: mismo sofrito y vino tinto. Rabo 3–4 h, carrilleras 2 h 30–3 h", "cocina"],
+          ["10:30", "En paralelo, al horno: calabaza, zanahoria y patatas de los gnocchi", "cocina"],
+          ["11:00", "Caldo tanda 2: desgrasar → bolsas planas → congelar", "congela"]
+        ]},
+        {"nombre": "Mediodía", "tareas": [
+          ["13:00", "Paseo de Laika · si hay hueco, crackers de nori en la tienda china de Mostenses", "compra"],
+          ["14:00", "Rabo y carrilleras: enfriar → nevera", "nevera"]
+        ]},
+        {"nombre": "Tarde", "tareas": [
+          ["16:00", "Gnocchi (receta ×1, ~50 uds) → bandeja → congelar fase 1 → bolsa", "congela"],
+          ["18:30", "Aceite de albahaca (15 min) → porciones → congelar", "congela"],
+          ["19:00", "Prueba: un trozo de tortilla sobre cracker de maíz", "otro"],
+          ["—", "Comprar el soplete (o pedirlo por internet)", "compra"]
+        ]}
+      ]
+    },
+    {
+      "id": "20", "dia": "Dom 20", "franja": "Probablemente en Guadalajara", "carga": 0, "fase": "fuera",
+      "resumen": "Descanso. Si no os vais: adelantar el lunes",
+      "bloques": []
+    },
+    {
+      "id": "21", "dia": "Lun 21", "franja": "Teletrabajo · tarde de 17:30 a 20", "carga": 2, "fase": "congelador",
+      "resumen": "Prueba del arroz de sushi; rabo y carrilleras al congelador",
+      "bloques": [
+        {"nombre": "Durante la jornada", "tareas": [
+          ["10:00", "Prueba del shari con 250 g de arroz + prueba de tamaño de nigiri con 13 g", "cocina"]
+        ]},
+        {"nombre": "Tarde", "tareas": [
+          ["17:30", "Rabo: desgrasar, deshuesar, desmigar, reducir la salsa → bolsa → congelar", "congela"],
+          ["19:00", "Carrilleras → bolsas → congelar", "congela"]
+        ]}
+      ]
+    },
+    {
+      "id": "22", "dia": "Mar 22", "franja": "Oficina por la mañana · tarde libre", "carga": 2, "fase": "congelador",
+      "resumen": "Mercado de Ayala: costilla y salmonete; costilla al roner",
+      "bloques": [
+        {"nombre": "Antes de salir", "tareas": [
+          ["—", "Comprobar el horario de tarde del Mercado de Ayala", "otro"]
+        ]},
+        {"nombre": "Tarde", "tareas": [
+          ["17:00", "Metro al Mercado de Ayala: costilla Duroc (~1,5 kg) + salmonete en lomos con piel", "compra"],
+          ["19:00", "Salmonete: secar, envasar en plano → congelar HOY (necesita 5 días o más)", "congela"],
+          ["19:30", "Costilla al roner: 65 °C, 18 h → sale el mié a las ~13:30", "cocina"]
+        ]}
+      ]
+    },
+    {
+      "id": "23", "dia": "Mié 23", "franja": "Teletrabajo · ópera a las 19:00", "carga": 3, "fase": "congelador",
+      "resumen": "Canelón, costilla al congelador y cebolla encurtida",
+      "bloques": [
+        {"nombre": "Mañana", "tareas": [
+          ["09:00", "Canelón: rustido (3 fases de horno, pasivo durante la jornada)", "cocina"]
+        ]},
+        {"nombre": "Mediodía", "tareas": [
+          ["13:00", "Paseo: carnes del canelón en Cárnico, si no se compraron el 18", "compra"],
+          ["13:30", "Costilla fuera del roner → agua con hielo en la bolsa → congelar sin abrir", "congela"]
+        ]},
+        {"nombre": "Tarde (antes de las 19:00)", "tareas": [
+          ["16:00", "Relleno del canelón → mangas planas → congelar", "congela"],
+          ["17:30", "Cebolla roja encurtida para el saam (10 min)", "cocina"],
+          ["18:15", "Inventario del congelador · nevera casi vacía antes de irte", "otro"],
+          ["—", "Antes de salir el 24: el congelador cierra bien y está a −18 °C", "otro"]
+        ]}
+      ]
+    },
+    {
+      "id": "24", "dia": "24 – 27", "franja": "Guadalajara / Salamanca", "carga": 0, "fase": "fuera",
+      "resumen": "Navidad fuera. Nada de cocina",
+      "bloques": []
+    },
+    {
+      "id": "27", "dia": "Dom 27", "franja": "Tarde, desde las 17:00", "carga": 1, "fase": "fresco",
+      "resumen": "Descongelar rabo y relleno; afilar cuchillos",
+      "bloques": [
+        {"nombre": "Tarde", "tareas": [
+          ["17:00", "Pasar a la nevera: rabo y relleno del canelón", "nevera"],
+          ["17:30", "Afilar los cuchillos (el cebollero y alguno pequeño)", "otro"],
+          ["18:30", "Repasar la compra del 28 y del 29", "otro"]
+        ]}
+      ]
+    },
+    {
+      "id": "28", "dia": "Lun 28", "franja": "Día entero", "carga": 3, "fase": "fresco",
+      "resumen": "Crema de calabaza, nikiri y llamadas de encargos",
+      "bloques": [
+        {"nombre": "Mañana", "tareas": [
+          ["09:00", "Compra: Frutería San Miguel (calabaza, zanahoria, puerro, ajo) + Lidl o Mercadona (boquerones, lácteos, quesos, caldo para la crema, secos)", "compra"],
+          ["10:30", "Crema de calabaza en tandas, olla exprés → enfriar rápido → nevera", "cocina"],
+          ["12:00", "Llamar a Cárnico: encargos del 30, pollo del 29 y tartar cortado a cuchillo para el 31 a primera hora (¿a qué hora abren?)", "compra"],
+          ["12:30", "Encargar en Panic el pan de semillas rebanado, para recoger el 30", "compra"]
+        ]},
+        {"nombre": "Tarde", "tareas": [
+          ["17:00", "Nikiri y sushi-zu (aguantan semanas)", "cocina"],
+          ["18:00", "Más tandas de crema si hace falta", "cocina"],
+          ["20:00", "Pasar a la nevera: caldo + costilla del saam (sin abrir la bolsa)", "nevera"]
+        ]}
+      ]
+    },
+    {
+      "id": "29", "dia": "Mar 29", "franja": "Día entero", "carga": 4, "fase": "fresco",
+      "resumen": "Compra fresca, coronation, gildas, vinagretas y saam",
+      "bloques": [
+        {"nombre": "Mañana", "tareas": [
+          ["09:00", "Compra fresca: Frutería San Miguel (patata Kennebec, patata y zanahoria de la ensaladilla, huevos, cogollos, tomates Raf, salmón ahumado, limones, hierbas) + Cárnico (pollo del coronation) + Covirán (crackers de maíz)", "compra"],
+          ["10:30", "Coronation: asar el pollo + base de curry reducida → nevera", "cocina"],
+          ["11:00", "Resto de la crema, si quedó alguna tanda", "cocina"],
+          ["12:00", "Gildas (100) → táper en capas con papel → nevera", "monta"]
+        ]},
+        {"nombre": "Tarde", "tareas": [
+          ["17:00", "Sal de anchoa → táper seco, fuera de la nevera", "cocina"],
+          ["17:30", "Las dos vinagretas del cogollo → nevera", "cocina"],
+          ["18:00", "Saam: bolsas al roner (~60 °C) → sacar el jugo → clarificar y reducir → nevera · deshuesar la costilla · mayonesa de chipotle", "cocina"],
+          ["20:00", "Pasar a la nevera: salmonete y aceite de albahaca", "nevera"]
+        ]}
+      ]
+    },
+    {
+      "id": "30", "dia": "Mié 30", "franja": "La víspera · día entero", "carga": 5, "fase": "fresco",
+      "resumen": "La víspera: tortilla, ensaladilla, canelones, mac and cheese y la estación del 31",
+      "bloques": [
+        {"nombre": "Mañana", "tareas": [
+          ["09:00", "Langostinos a la nevera (24 h; se sirven crudos, no antes)", "nevera"],
+          ["09:00", "Huevos pasteurizados en el roner: 57 °C, 75 min, con cáscara → agua con hielo → nevera", "cocina"],
+          ["09:15", "Patata de la tortilla: pelador, AOVE a 180 °C, casi sin dorar → táper con su aceite → nevera", "cocina"],
+          ["10:30", "Ensaladilla con mayonesa de huevo pasteurizado → nevera", "cocina"],
+          ["11:15", "Freír las cortezas de trigo → bolsas", "cocina"],
+          ["12:00", "Salsa de los gnocchi, terminada → nevera", "cocina"],
+          ["12:30", "Coronation: mezclar la salsa con el pollo → nevera", "monta"]
+        ]},
+        {"nombre": "Tarde", "tareas": [
+          ["17:00", "Recoger en Cárnico: lomo alto, croquetas, wagyu fileteado · pan de Panic", "compra"],
+          ["17:45", "Canelones: placas + bechamel → cada uno en su cucharita, en la bandeja del horno → film → nevera", "monta"],
+          ["18:45", "Mac and cheese: montar en la bandeja → nevera", "monta"],
+          ["19:15", "Cortar el salmón ahumado → nevera, tapado", "monta"],
+          ["19:30", "Tartar: picar los encurtidos y preparar el aliño seco", "cocina"],
+          ["19:45", "Cogollos: lavar, secar, cortar en cuartos → nevera con papel húmedo", "monta"],
+          ["20:15", "Estación del 31: copitas, cucharitas, palillos, bandejas, tabla del lomo, termo del caldo. Una nota en cada bandeja", "otro"]
+        ]},
+        {"nombre": "Noche", "tareas": [
+          ["—", "Tarta de queso de Clara (el 31 por la mañana el horno está ocupado)", "cocina"],
+          ["—", "Repasar la hoja del 31 con los ayudantes", "otro"]
+        ]}
+      ]
+    }
+  ],
+  "dia31": {
+    "manana": [
+      ["09:00", "Repaso: sacar a la vista la lista de bandejas del 30", ""],
+      ["09:15", "Paseo de Laika → Cárnico: carne del tartar cortada a cuchillo → nevera, en lo más frío", ""],
+      ["10:00", "Langostinos: pelar → nevera sobre hielo", ""],
+      ["10:45", "Wagyu: cortar las láminas al tamaño de cada nigiri → nevera", ""],
+      ["11:15", "Rabo: regenerar en el fuego → en caliente hasta el servicio", ""],
+      ["11:45", "Caldo: calentar hasta que hierva + toque de jerez → fuego mínimo", ""],
+      ["12:45", "Tortillas: patata al horno tapada (~150 °C) → al huevo pasteurizado → reposo 5–10 min → cuajar (un padrenuestro por lado) → reposo → 12 cuadrados", ""],
+      ["13:30", "Salar el lomo alto → nevera", ""],
+      ["13:40", "", "Sacar las gildas (20 min antes)"],
+      ["13:50", "Mac and cheese fuera de la nevera", "Cortar los tomates en cuartos, al momento"]
+    ],
+    "comida": [
+      ["14:00", "Caldo a las copitas", "Gildas · copitas de caldo"],
+      ["14:15", "Freír croquetas (170–180 °C)", "Tortilla sobre cracker de maíz · croquetas a las bandejas"],
+      ["14:20", "Mac and cheese al horno (25–30 min)", ""],
+      ["14:35", "Arroz de sushi: lavar, remojo, olla → aliñar → reposo", "Ensaladilla sobre corteza + sal de anchoa · coronation sobre pan de semillas"],
+      ["14:55", "Mac and cheese fuera → reposo 5 min", ""],
+      ["15:00", "", "Mac and cheese de los niños, en platos"],
+      ["15:15", "", "Tomate con aceite de albahaca y sal, un palillo por cuarto"],
+      ["15:30", "Steak tartar: aliñar la carne ya cortada", "Langostino crudo con limón, AOVE y Maldon · crackers de nori al momento"],
+      ["15:50", "Nigiris, de golpe: bolear, montar, soplete, nikiri", ""],
+      ["16:15", "", "Cogollo de miso y naranja (aliñar al momento)"],
+      ["16:20", "Canelones al horno en sus cucharas (vigilar desde los 15 min)", "Steak tartar en pan pergamino · nachos con rabo"],
+      ["16:45", "Canelones fuera, 3–4 min de reposo", "Canelones a la mesa"],
+      ["17:30", "", "Tarta de queso de Clara"]
+    ],
+    "tarde": [
+      ["18:00", "", "Recoger y lavar el menaje · lavar y secar las ~40 cucharitas (son las de los gnocchi)"],
+      ["20:00", "Saam: regenerar la costilla y glasear con la reducción", "Calentar la crema hasta que hierva · calentar la salsa de los gnocchi"],
+      ["21:00", "Lomo alto al horno a 120 °C con sonda (meter la tabla o los platos al final para calentarlos)", ""],
+      ["21:30", "Aceite de freír a 200 °C para las patatas", ""]
+    ],
+    "cena": [
+      ["22:00", "", "Cogollo con vinagreta de manzana y mostaza"],
+      ["22:10", "", "Crema en copitas"],
+      ["22:20", "Gnocchi: cocer congelados en tandas → a la salsa", "A las cucharitas"],
+      ["22:40", "Lomo alto: sellar 30 s por lado → reposo 5 min → cortar fino · patatas fritas (3 min 30 s, congeladas) → fuentes", "Plato caliente y servir al momento"],
+      ["23:00", "Saam", "Montar en hoja de cogollo con mayonesa de chipotle y cebolla encurtida"],
+      ["23:15", "", "Postre de la noche · todo terminado a las 23:30"]
+    ],
+    "reglas": [
+      "Regla de 2 h: bandejas pequeñas y reponer desde la nevera. Lo que lleve 2 h fuera, se tira.",
+      "Langostino crudo: sobre hielo y como mucho 1 h fuera.",
+      "Pinzas o cucharas distintas para crudo y para cocinado.",
+      "Horno: mac and cheese 14:20–14:55 · canelón 16:20 · lomo alto desde las 21:00."
+    ]
+  }
+}
