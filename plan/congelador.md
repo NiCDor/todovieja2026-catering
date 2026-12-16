@@ -18,7 +18,7 @@
 | Huesos crudos de la tanda 2 (temporal) | bolsas | ~4 L | 16 | 17 (nevera) → se liberan el 18 |
 | Rabo deshuesado + jugo | 2–3 bolsas planas | 3 L | 18 | 28 noche |
 | Carrilleras de ternera (reserva) | 2 bolsas | 2 L | 18 | 30 (solo si se prevé que hagan falta) |
-| Croquetas compradas (~90), solo si se congelan | bolsas | 5 L | antes del 23 | **No**: se fríen congeladas |
+| Croquetas compradas (~36), solo si se congelan | bolsa | 2 L | antes del 23 | **No**: se fríen congeladas |
 | Crema calabaza (4 L) | 3–4 bolsas planas | 4,5 L | 20 | 29 (nevera) |
 | Gnocchi (~175) | 2 bolsas zip | 2 L | 20 | **No**: se cuecen congelados |
 | Relleno canelón | mangas planas | 2,5 L | 21 | 28 noche |
