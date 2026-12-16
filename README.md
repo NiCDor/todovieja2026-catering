@@ -2,6 +2,8 @@
 
 Comida/cena de Nochevieja para 30–40 personas (base de cálculo: **35**).
 
+> 🧍 **Todo el día de pie:** comida y cena. Cada plato, en formato de un bocado o de una mano (vasito, cucharita, tosta, brocheta, cazuelita).
+
 📅 Calendario → [`plan/calendario.md`](plan/calendario.md) · ❄️ Congelador → [`plan/congelador.md`](plan/congelador.md) · 🛒 Compras → [`compras/compras.md`](compras/compras.md) · 🕛 Día 31 → [`plan/dia-31.md`](plan/dia-31.md) · 🧯 Seguridad → [`seguridad.md`](seguridad.md)
 
 ## Menú y estado
@@ -11,7 +13,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | # | Plato | Cuándo se hace | ¿Congela? | Cantidad orientativa (35 pax) | Estado |
 |---|---|---|---|---|---|
 | 1 | [Gildas](recetas/gildas.md) | 30 | No | ~55 uds | 🔲 |
-| 2 | [Caldo](recetas/caldo.md) | 16 y ~18 (2 tandas) | ✅ Sí | ~5–6 L (taza de 120–150 ml) | 🧪 tanda 1 en marcha |
+| 2 | [Caldo](recetas/caldo.md) | 16 y ~18 (2 tandas) | ✅ Sí | ~3,5 L (vasitos de chupito de ~50 ml, 2 por persona) | 🧪 tanda 1 en marcha |
 | 3 | [Mac n cheese](recetas/mac-n-cheese.md) | 30 | No | ~1,2 kg pasta seca (receta ×2,5) | ✅ |
 | 4 | [Langostino](recetas/langostino.md) | Compra antes del 23, cocer/descongelar 30–31 | Comprar congelado | ~3 kg (3 uds/pax) | 🔲 |
 | 5 | [Ensaladilla](recetas/ensaladilla.md) | 30 | No | ~3 kg | 🔲 |
@@ -42,4 +44,5 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 - [ ] Sushi: prueba del arroz con 350 g antes del 23 · capacidad de la olla exprés · corte y origen del wagyu.
 - [ ] Ideas sin decidir en [`ideas/`](ideas/) (huevos rellenos, spanakopita…).
 - [ ] Alergias o intolerancias entre los invitados.
+- [ ] **Formato de pie, plato a plato:** decidir el recipiente o soporte de cada uno (p. ej. gnocchi en cucharita o vasito, canelón cortado en dos, lomo alto sobre pan, tartar en tosta, crema en vasito, mac n cheese en cazuelita o en bocado gratinado y cortado). Y cuántos vasitos, cucharitas y platitos hacen falta.
 - [ ] Inventario de cocina: número de fuegos, hornos, freidora, ollas grandes.

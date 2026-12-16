@@ -3,17 +3,19 @@
 | Planificación | |
 |---|---|
 | Estado | 🧪 En prueba: tanda 1 el 16 dic, tanda 2 el ~18 dic |
-| Uso | **Solo para tomar en taza como aperitivo** (no va a croquetas ni salsas) |
+| Uso | **Aperitivo en vasito de chupito (~40–50 ml)**, de pie. No va a croquetas ni salsas |
 | Cuándo | Tanda 1: 16 · tanda 2: ~18 (huesos congelados el 16, se pasan a nevera la noche antes) |
 | ¿Congela? | Sí, en bolsas planas |
-| Cantidad 35 pax | ~5 L (tazas de 120–150 ml). Dos tandas → ~6 L, y no importa que sobre |
-| Delegable | Servir en tazas: sí |
+| Cantidad 35 pax | ~3,5 L (2 vasitos por persona + reposición). Dos tandas (~2,5 L cada una en la olla de 6,8 L) → ~5 L, y el sobrante va a las carrilleras |
+| Delegable | Servir en vasitos: sí (con jarra de pico o termo, caliente) |
 
 **Fuentes:** método base de [Carnes y Fuegos](fuentes/caldo-carnes-y-fuegos.md) (cocción muy larga, con vinagre). Alternativa rápida en olla a presión: [Chris Young](fuentes/caldo-chris-young.md).
 
 ## Ingredientes (por tanda, ~3 kg de huesos → ~3 L)
 - Huesos: carcasa y cuarto trasero de pollo, rabo de cerdo, espinazo y patas de pollo. Sin hueso de caña (no había) y no hace falta: espinazo, rabo y patas dan sabor y gelatina de sobra
 - Zanahoria, puerro y apio en trozos grandes
+- Jengibre: **20–30 g** en láminas, crudo y desde el principio (con 50 g domina; si se pone más, retirarlo pasada 1 h)
+- Sin patata (almidón: enturbia)
 - **1 cebolla pequeña**, partida por la mitad y con piel (para dar color; más cebolla da fondo dulzón y azufrado)
 - **½ cabeza de ajo**, cortada en horizontal y con piel
 - 2–3 cdas de vinagre de sidra (del vídeo)
@@ -37,5 +39,7 @@
 
 ## Notas de la tanda 1 (16 dic)
 - Horno a 200 °C con ventilador. Al final empezaron a salir puntitas negras → **bajar a 170 °C los últimos minutos** y quitar lo negro antes de pasar a la olla. Próxima tanda: 190 °C, o vigilar a partir del minuto 30.
-- Cocción: de ~19:30 a medianoche (~4,5 h), por el horario. Laurel y pimienta en las últimas horas.
+- Huesos 40 min + 10 min más a 200 °C para más color (el rabo y los codillos seguían claros). Se quiere un caldo **potente**.
+- Olla exprés de 22 × 18 cm (~6,8 L): carga hasta ⅔ como máximo → ~3 L de agua → ~2,5 L de caldo.
+- **Opción a presión:** hervir y espumar con la olla abierta → cerrar → ~1 h a presión → **despresurización natural** (sin abrir la válvula: si no, se enturbia) → abrir en cuanto baje la válvula (si se enfría del todo hace vacío y la tapa se pega) → colar → baño de hielo.
 - _(Anotar aquí cuántos litros salen, cuántas horas de cocción y si gelifica en nevera.)_
