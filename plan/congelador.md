@@ -19,6 +19,7 @@
 | Rabo deshuesado + jugo | 2–3 bolsas planas | 3 L | 18 | 28 noche |
 | Carrilleras de ternera (reserva) | 2 bolsas | 2 L | 18 | 30 (solo si se prevé que hagan falta) |
 | Crema calabaza (4 L) | 3–4 bolsas planas | 4,5 L | 20 | 29 (nevera) |
+| Patatas fritas (triple cocción) | 2–3 bolsas | 4 L | 18 | **No**: se fríen congeladas |
 | Gnocchi (~175) | 2 bolsas zip | 2 L | 20 | **No**: se cuecen congelados |
 | Relleno canelón | mangas planas | 2,5 L | 21 | 28 noche |
 | Costilla saam | bolsas planas | 3,5 L | 21 | 29 (nevera) |

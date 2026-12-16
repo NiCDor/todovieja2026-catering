@@ -20,7 +20,8 @@ Principio: **todo lo que congela bien se hace del 16 al 23**. Del 29 al 31 solo 
 - [ ] **Rabo** y **carrilleras** a la vez (mismo sofrito y vino, dos ollas o una grande)
 - [ ] Enfriar en nevera toda la noche (la grasa cuaja arriba y se retira fácil)
 
-### Vie 18 · Deshuesar + masa de croqueta + caldo 2
+### Vie 18 · Deshuesar + caldo 2 + patatas
+- [ ] **Patatas fritas**, cocciones 1 y 2 (agua + aceite a 130–140 °C) → ❄️ en dos fases (ver ficha)
 - [ ] **Caldo, tanda 2** (huesos descongelados en nevera desde el 17)
 - [ ] Deshuesar y desmigar el rabo, reducir el jugo → bolsas planas → ❄️
 - [ ] Carrilleras → bolsas → ❄️
@@ -72,7 +73,6 @@ Principio: **todo lo que congela bien se hace del 16 al 23**. Del 29 al 31 solo 
 - [ ] **Gildas**: montar → táper en nevera
 - [ ] **Mac n cheese**: montar en bandejas → nevera (se gratina el 31)
 - [ ] Lavar y secar los cogollos
-- [ ] Pelar las patatas para fritas y dejarlas en agua fría en la nevera (o precocerlas: primera fritura a 140 °C)
 - [ ] Sushi: **salsa nikiri** y sushi-zu (aliño del arroz) · afilar el cuchillo · limpiar el wagyu en bloque
 - [ ] Repasar `dia-31.md` con los ayudantes
 

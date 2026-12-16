@@ -27,7 +27,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | 13 | [Cogollo](recetas/cogollo.md) | Lavado 30, aliño 31 | No | ~12 cogollos | 🔲 |
 | 14 | [Gnocchi](recetas/gnocchi.md) | 19–20 | ✅ Sí (2 fases) | ~175 uds (5/pax) | 🧪→✅ |
 | 15 | [Canelón](recetas/canelon.md) | Relleno 21; montaje 29 | ✅ Relleno sí | ~40 uds (Ruscalleda al 60 %) | ✅ |
-| 16 | [Patatas fritas](recetas/patatas-fritas.md) | 31 | — | ~3 kg | 🔲 |
+| 16 | [Patatas fritas](recetas/patatas-fritas.md) | Triple cocción el 18 → ❄️ · fritura el 31 (cena) | ✅ Sí | ~3 kg | ✅ |
 | 18 | [Tortilla](recetas/tortilla.md) | 31 mañana | No | 3–4 tortillas grandes | 🔲 |
 | 19 | [Saam de costilla Duroc](recetas/saam-costilla-duroc.md) | Costilla 20–21 | ✅ Sí | ~4 kg costilla | 🔲 |
 | 20 | [Lomo alto](recetas/lomo-alto.md) | 31 | No | ~2,5 kg | 🔲 |

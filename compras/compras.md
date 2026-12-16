@@ -17,7 +17,7 @@ Cantidades provisionales: se irán cerrando según se completen las fichas. Marc
 - [ ] Gas para el soplete
 - [ ] Totopos grandes y gruesos: 2 bolsas · jalapeños en rodajas (Mercadona)
 - [ ] Gildas: piparras, aceitunas manzanilla, anchoas (o boquerón en vinagre si se prefiere), palillos
-- [ ] Aceite de oliva (mucho), aceite para freír (girasol alto oleico: ~5 L)
+- [ ] Aceite de oliva (mucho), aceite para freír (girasol alto oleico: ~5 L; tener en cuenta las dos frituras de las patatas)
 - [ ] Vino blanco y tinto para cocinar
 - [ ] Especias de coronation (curry suave, chutney de mango)
 

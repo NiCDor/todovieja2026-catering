@@ -27,6 +27,8 @@ Registro de sesiones de trabajo con Claude. Para retomar en un chat nuevo: *"lee
 
 - Croquetas: **se compran** en Cárnico (c/ Eloy Gonzalo), la carnicería habitual. Se libera la sesión de croquetas del 18–19.
 
+- Croquetas frescas, compradas el 29–30. Patatas fritas: triple cocción el 18 → congeladas → fritura final el 31 directamente congeladas.
+
 **Pendiente (próximos pasos)**
 - [ ] Terminar la tanda 1: ~1 h a presión (o 4–5 h a fuego lento) → despresurización natural → colar → baño de hielo → nevera → desgrasar mañana → bolsas → ❄️. Anotar los litros que salgan.
 - [ ] **Jue 17: rabo + carrilleras** (las dos fichas están listas).
