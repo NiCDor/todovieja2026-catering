@@ -9,7 +9,7 @@
 | Delegable | Cortar y emplatar: sí |
 
 ## Ingredientes (por tortilla)
-- Patata: **600–700 g** → 3 pequeñas, 2 medianas o 1 grande. Kennebec (la favorita: es la que menos dora y queda más clara); si no hay, Monalisa u otra de freír; Agria también vale
+- Patata: **600–700 g** → 3 pequeñas, 2 medianas o 1 grande. **Kennebec** (la favorita: es la que menos dora y queda más clara); si no hay, **Spunta**
 - **3 huevos** (los de siempre, medianos-grandes)
 - AOVE para freír y sal
 

@@ -83,7 +83,8 @@ Registro de sesiones de trabajo con Claude.
 - Nigiris de barra fina: **13 g de shari → 500 g de arroz en seco**. El salmonete viene ya en lomos; el wagyu, fileteado de Cárnico.
 - Tarta de queso de Clara: **segura**. Postre de la noche: abierto (peor caso, panettone).
 - Parmesano: no se compra, hay mucho en casa. Comté del Lidl o Mercadona.
-- Patatas fritas (Diego Doal): **Agria**.
+- Patatas: **Agria** para las fritas (Diego Doal) · **Kennebec** para la tortilla (plan B: **Spunta**).
+- **Plato nuevo: tomate de invierno** (tipo Raf, pequeño, en cuartos; 1 cuarto por persona → ~9 tomates). Falta decidir servicio y aliño.
 
 **Pendiente (próximos pasos)**
 - [ ] Esta noche: huesos de la tanda 2 a la nevera.
