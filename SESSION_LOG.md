@@ -23,6 +23,8 @@ Registro de sesiones de trabajo con Claude. Para retomar en un chat nuevo: *"lee
 - "Crema" de la lista era la crema de calabaza repetida → eliminada.
 - Rabo = misma receta que las carrilleras, con vino tinto. Nacho = totopo + rabo + jalapeño.
 
+- Horarios del 31 fijados (ver `plan/dia-31.md`). El menú se reparte entre comida y cena. Postres: tarta de queso + otro para la noche.
+
 **Pendiente (próximos pasos)**
 - [ ] Terminar la tanda 1: ~1 h a presión (o 4–5 h a fuego lento) → despresurización natural → colar → baño de hielo → nevera → desgrasar mañana → bolsas → ❄️. Anotar los litros que salgan.
 - [ ] **Jue 17: rabo + carrilleras** (las dos fichas están listas).

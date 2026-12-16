@@ -31,14 +31,17 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | 18 | [Tortilla](recetas/tortilla.md) | 31 mañana | No | 3–4 tortillas grandes | 🔲 |
 | 19 | [Saam de costilla Duroc](recetas/saam-costilla-duroc.md) | Costilla 20–21 | ✅ Sí | ~4 kg costilla | 🔲 |
 | 20 | [Lomo alto](recetas/lomo-alto.md) | 31 | No | ~2,5 kg | 🔲 |
+| P1 | Tarta de queso (postre de la comida) | 29–30 | — | 2–3 tartas | 🔲 receta pendiente |
+| P2 | Postre de la noche | ? | ? | ? | 🔲 por decidir |
 | R | [Carrilleras (reserva)](recetas/carrilleras.md) | 17–18 (con el rabo) | ✅ Sí | 1,5 kg de ternera (plato aparte) | ✅ |
 
 > Las cantidades son un primer cálculo para picoteo largo con ~20 platos. Hay que validarlas plato a plato.
 
 ## Decisiones abiertas
-- [ ] ¿Comida, cena o las dos? ¿A qué hora empieza el servicio el 31? Con eso se cierra el minuto a minuto.
+- [x] Horarios: comida desde las 14:00 (rezagados hasta ~15:00), postre ~17:30–18:00, cena ~22:00, **postres terminados a las 23:30**, uvas a las 00:00 → ver `plan/dia-31.md`
+- [ ] Confirmar el reparto comida/cena (propuesta: el corte en la línea vacía, con patatas fritas, tortilla, saam y lomo alto para la cena)
 - [ ] ¿El **cogollo** es un plato aparte o la hoja para el saam?
-- [ ] ¿Hay postres? ¿Los traen los invitados?
+- [ ] Postres: receta de la tarta de queso y decidir el de la noche
 - [ ] Sushi: prueba del arroz con 350 g antes del 23 · capacidad de la olla exprés · corte y origen del wagyu.
 - [ ] Ideas sin decidir en [`ideas/`](ideas/) (huevos rellenos, spanakopita…).
 - [ ] Alergias o intolerancias entre los invitados.

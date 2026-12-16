@@ -1,23 +1,47 @@
-# Día 31 · minuto a minuto (BORRADOR)
+# Día 31 · estructura y minuto a minuto (BORRADOR)
 
-> ⚠️ Pendiente: hora de inicio, número de fuegos y hornos, y orden de salida de los platos. Con eso se cierra este minuto a minuto.
+## Horarios fijos
+| Hora | Qué |
+|---|---|
+| **14:00** | Empieza a llegar gente → **sale el primer plato** |
+| ~15:00 | Llegan los rezagados: los primeros platos tienen que **seguir disponibles** para ellos |
+| ~17:30–18:00 | **Postre de la comida** (tarta de queso). A partir de las 18:00 la gente presiona para "merendar" |
+| **~22:00** | Cena |
+| **23:30** | **Límite duro: postres terminados** |
+| 00:00 | Uvas |
 
-## Mañana (anfitrión solo)
-- [ ] Tortillas
-- [ ] **Arroz de sushi, ~1 h 15 antes de cada pase de nigiris** (2 tandas de 350 g en olla exprés): lavar + escurrir 15 min → remojo 15–20 min → olla 5 min + 10 min de despresurización → aliñar → reposo de 15–30 min tapado con paño húmedo (ver `../recetas/sushi-base.md`)
-- [ ] Sacar el lomo alto de la nevera 1–2 h antes de asarlo
+## Reparto comida / cena (PROPUESTA, por confirmar)
+En la lista original hay una línea vacía entre el canelón y las patatas fritas. Propuesta: usarla como corte.
+
+**Comida (14:00–18:00), 15 platos:** gildas, caldo, mac n cheese, langostino, ensaladilla, coronation, steak tartar, nacho con rabo, croqueta, crema de calabaza y zanahoria, nigiri de salmonete, nigiri de wagyu, cogollo, gnocchi, canelón → tarta de queso.
+
+**Cena (22:00–23:30), 4 platos + postre:** patatas fritas, tortilla, saam de costilla Duroc, lomo alto → postre de la noche.
+- Ventaja: el lomo alto no compite por el horno con el canelón y el mac n cheese de mediodía.
+- Las carrilleras (reserva) se pueden sacar en la cena si hace falta.
+
+## Orden de salida en la comida (principio)
+1. **14:00–15:00 · platos que aguantan y esperan a los rezagados:** fríos y en tandas desde la nevera (gildas, langostino, ensaladilla, coronation, cogollo) + caldo caliente en copitas.
+   - ⚠️ **Regla de 2 h:** no se saca todo a las 14:00 para que dure hasta las 16:00. Se sacan **bandejas pequeñas y se repone desde la nevera**; lo que lleve 2 h fuera, se tira.
+2. **~15:00 en adelante · platos al momento, cuando ya está todo el mundo:** croquetas, nachos, crema, nigiris (2 pases), tartar, gnocchi (tandas), mac n cheese y canelón del horno.
+3. **~17:30 · tarta de queso.**
+
+## Mañana del 31 (anfitrión solo)
+- [ ] Tortillas (para la cena → enfriar y a la nevera; se sacan a temperatura ambiente un rato antes)
 - [ ] Calentar el caldo y la crema (que hiervan) y mantenerlos en fuego mínimo
-- [ ] Regenerar el rabo para los nachos y la costilla del saam
+- [ ] Regenerar el rabo para los nachos
+- [ ] Hornos: canelones y mac n cheese
+- [ ] **Arroz de sushi, ~1 h 15 antes de cada pase de nigiris** (2 tandas de 350 g en olla exprés): lavar + escurrir 15 min → remojo 15–20 min → olla 5 min + 10 min de despresurización → aliñar → reposo de 15–30 min tapado con paño húmedo (ver `../recetas/sushi-base.md`)
+- [ ] Steak tartar: picar a cuchillo y aliñar **en la última hora** antes de servirlo
 
-## Antes del servicio
-- [ ] Hornos: canelones y mac n cheese a gratinar
-- [ ] Lomo alto: sellar y terminar al horno → reposar
-- [ ] Steak tartar: picar a cuchillo y aliñar **en la última hora**
-- [ ] Nigiris: bolear el shari (80 bolitas) → cortar el salmonete y el wagyu → montar, aburi y nikiri → salen en 2–3 tandas (⏱️ ~45 min de trabajo tuyo en total)
+## Durante la comida
+- Frituras al momento: croquetas (congeladas, 170–180 °C)
+- Gnocchi al momento: tandas pequeñas, 10 min cada una
+- Nigiris: bolear el shari → cortar → montar, aburi y nikiri → 2 pases (⏱️ ~45 min tuyos en total)
 
-## Durante el servicio
-- Frituras al momento: croquetas (congeladas, 170–180 °C) y patatas
-- Gnocchi al momento: tandas pequeñas, 10 min cada una (ver ficha)
-- Fríos en tandas desde la nevera (regla de 2 h)
+## Tarde (18:00–21:00)
+- [ ] Recoger, lavar el menaje, reiniciar la cocina
+- [ ] Costilla del saam: regenerar y glasear
+- [ ] Lomo alto: atemperar 1–2 h → sellar y terminar al horno → reposar
+- [ ] Patatas fritas: segunda fritura al momento
 
 ## Ayudantes (1–2) → ver `../delegados/`
