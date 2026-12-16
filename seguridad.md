@@ -22,7 +22,7 @@
 - El aburi (soplete) mejora el sabor, pero **no sustituye** la congelación.
 
 ## Carne cruda (steak tartar)
-- Pieza entera de carnicería de confianza (el interior de una pieza entera es prácticamente estéril). Picar **a cuchillo el mismo 31**, lo más cerca posible del servicio, en tabla fría y con la carne a 0–4 °C.
+- Pieza entera de carnicería de confianza (el interior de una pieza entera es prácticamente estéril). Picar **a cuchillo el mismo 31** (la corta Cárnico el 31 por la mañana, o el anfitrión), lo más cerca posible del servicio, en tabla fría y con la carne a 0–4 °C. **No se acepta carne cortada el 30.**
 - **Nunca carne ya picada** de bandeja.
 - Yema cruda: para 35 personas, usar **yema pasteurizada** (ovoproducto) o huevos muy frescos de categoría A comprados el 29–30 y conservados en nevera. Recomendado: pasteurizada.
 

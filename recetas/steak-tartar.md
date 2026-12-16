@@ -4,7 +4,8 @@
 |---|---|
 | Estado | ✅ Receta elegida |
 | Servicio | Comida, a partir de las 15:00 (al momento) |
-| Cuándo | Encurtidos picados **el 30** · carne cortada y aliñada **el 31, en la última hora** antes de servir |
+| Cuándo | Encargar en Cárnico **cortada a cuchillo** · **recoger el 31 a primera hora** (mejor que vaya un ayudante o Clara) · encurtidos **el 30** · aliñar **el 31, en la última hora** |
+| Encargo (16 dic) | Llamar a Cárnico: *"carne para tartar cortada a cuchillo, ~1,05 kg limpia, para recoger el 31 a las 9:00"*. **No cortada el 30**: picada, la carne cruda tiene mucha superficie expuesta y no debe pasar una noche así para servirla cruda a 35 personas. Plan B si nadie puede ir el 31: recoger el 30 la **pieza entera** y cortarla tú el 31 (~20–30 min) |
 | ¿Congela? | No |
 | Cantidad 35 pax | **~1,25 kg de carne limpia (receta ×5)** → ~35–40 montaditos de ~30 g |
 | Delegable | Montar sobre la tosta: sí, una vez aliñado |
@@ -28,7 +29,7 @@
 
 ## Elaboración
 1. **30 de diciembre:** picar los encurtidos → táper en nevera. Mezclar el aliño seco (Dijon + Worcestershire + Tabasco) en un frasco.
-2. **31 de diciembre, 1 h antes:** la pieza **15–20 min en el congelador** para que se corte mejor → cortar a cuchillo en filetes, tiras y dados pequeños y regulares → bol metálico frío **sobre hielo**.
+2. **31 de diciembre, 1 h antes:** la carne ya cortada por Cárnico (o, en el plan B, la pieza 15–20 min en el congelador y cortada a cuchillo) → bol metálico frío **sobre hielo**. **Yemas: de los huevos pasteurizados en el roner el 30** (4 yemas).
 3. **Justo antes de servir:** carne + encurtidos + sal + pimienta + AOVE → yemas mezcladas con el aliño → mezclar con energía unos segundos hasta que brille → probar y rectificar.
 4. Montar sobre las bases y servir al momento. Acabado: escamas de sal y pimienta.
 5. **Aliñar por tandas** (por ejemplo, 2 tandas): el ácido de los encurtidos y de la Worcestershire "cocina" la carne y le cambia el color.

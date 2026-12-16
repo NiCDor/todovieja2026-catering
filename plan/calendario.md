@@ -90,7 +90,7 @@
 - [ ] Mañana · **compra**: Frutería San Miguel (crema: calabaza, zanahoria, puerro, ajo) + **Lidl o Mercadona** (boquerones, lácteos, quesos, caldo comprado para la crema, lo que falte de secos)
 - [ ] **Crema de calabaza**, tandas en olla exprés → enfriar rápido → nevera (sigue el 29 si no da tiempo)
 - [ ] **Nikiri y sushi-zu** (aguantan semanas)
-- [ ] Llamar a Cárnico: confirmar los encargos del 30 (lomo alto, wagyu fileteado, tartar, croquetas) y el pollo del 29
+- [ ] Llamar a Cárnico: confirmar los encargos del 30 (lomo alto, wagyu fileteado, croquetas), el pollo del 29 y **el tartar cortado a cuchillo para el 31 a las 9:00**. Decidir quién lo recoge
 - [ ] Noche: pasar a la nevera **el caldo** y la **costilla del saam** (sin abrir la bolsa)
 
 ### Mar 29 · Mañana y tarde
@@ -113,7 +113,7 @@
 - [ ] **Coronation**: mezclar la salsa con el pollo → nevera
 
 **Tarde**
-- [ ] Recoger en **Cárnico**: lomo alto, carne del tartar, croquetas y wagyu fileteado
+- [ ] Recoger en **Cárnico**: lomo alto, croquetas y wagyu fileteado (el tartar se recoge el 31)
 - [ ] **Canelones**: placas + bechamel → **cada canelón en su cucharita**, en la bandeja del horno → film → nevera
 - [ ] **Mac n cheese**: montar en la bandeja → nevera
 - [ ] **Cortar el salmón ahumado** en trozos → nevera, tapado
