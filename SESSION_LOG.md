@@ -98,7 +98,6 @@ Registro de sesiones de trabajo con Claude.
 
 **Pendiente (próximos pasos)**
 - [ ] Probar tortilla sobre cracker de maíz.
-- [ ] Calle de la tienda de productos italianos (pan pergamino del tartar).
 - [ ] Cracker de nori: confirmar que va en la comida (provisional). Los crackers se compran en la tienda china junto al Mercado de los Mostenses.
 - [ ] Esta noche: huesos de la tanda 2 a la nevera.
 - [ ] Jue 17: desgrasar la tanda 1 · prueba del caldo de pollo asado · carrilleras a la nevera.

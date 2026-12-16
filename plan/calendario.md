@@ -39,7 +39,7 @@
 
 ### Vie 18 · Mañana en casa + tarde
 - [ ] Mañana: **caldo, tanda 2** (o la versión ganadora de la cata)
-- [ ] Paseo de las 13:00 · **ruta de siempre**: **Cárnico** (Eloy Gonzalo) → comprar **1 kg de rabo** y **hacer todos los encargos** (lomo alto, wagyu, pieza del tartar, croquetas, carnes del canelón, pollo del coronation) → **Hermanos Ortiz** (encurtidos, c/ Fernando el Católico): aceitunas rellenas de anchoa y piparras dulces → vuelta por Galileo: **Típicos Market** → totopos (+ lo que se te ocurra) → **Black Pepper Co** (Meléndez Valdés) → furikake y sésamo umeboshi → casa
+- [ ] Paseo de las 13:00 · **ruta de siempre**: **Cárnico** (Eloy Gonzalo) → comprar **1 kg de rabo** y **hacer todos los encargos** (lomo alto, wagyu, pieza del tartar, croquetas, carnes del canelón, pollo del coronation) → **Hermanos Ortiz** (encurtidos, c/ Fernando el Católico): aceitunas rellenas de anchoa y piparras dulces → **Bienvenuti in Italia** (Blasco de Garay, 26): pan pergamino del tartar → vuelta por Galileo: **Típicos Market** → totopos (+ lo que se te ocurra) → **Black Pepper Co** (Meléndez Valdés) → furikake y sésamo umeboshi → casa
 - [ ] Tarde: **patatas fritas, día 1** (agua con vinagre + fritura relámpago) → ❄️
 - [ ] Llamar a la pescadería del Mercado de Ayala para **encargar el salmonete en lomos** para el mar 22
 

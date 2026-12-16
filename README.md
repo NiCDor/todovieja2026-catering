@@ -54,7 +54,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 - [ ] Ideas sin decidir en [`ideas/`](ideas/) (huevos rellenos, spanakopita…).
 - [ ] Alergias o intolerancias entre los invitados.
 - [x] **Formato de pie, plato a plato (16 dic):** sin cubiertos, todo con la mano.
-  - Sobre una base que se come: **ensaladilla** → corteza de trigo frita · **coronation** → pan de semillas de Panic · **tortilla** → cracker de maíz (Covirán) · **salmón** → cracker de nori · **nacho** → totopo · **tartar** → pan pergamino (tienda de productos italianos; calle por confirmar)
+  - Sobre una base que se come: **ensaladilla** → corteza de trigo frita · **coronation** → pan de semillas de Panic · **tortilla** → cracker de maíz (Covirán) · **salmón** → cracker de nori · **nacho** → totopo · **tartar** → pan pergamino (Bienvenuti in Italia, Blasco de Garay 26)
   - En cucharita (las mismas ~40): **canelón** (comida) → se lavan → **gnocchi** (cena)
   - Con palillo: **tomate** (aliñado, mancha los dedos)
   - En fuentes, cada uno coge con la mano: **patatas fritas**

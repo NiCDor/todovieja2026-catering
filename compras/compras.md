@@ -12,12 +12,13 @@
 | **Tienda china junto al Mercado de los Mostenses** | Crackers de alga nori |
 | **Frutería San Miguel** (Conde Duque) | **Todo lo fresco**: verdura, patatas, huevos, cogollos, limones, hierbas |
 | **Lidl / Mercadona** | Botes y secos: bonito (Lidl, el que mejor queda; Mercadona también vale), boquerones en vinagre (Mercadona), **aceite de freír** (queda poco) y AOVE, quesos (el comté de aquí: el de la quesería de Conde Duque es demasiado caro para un plato con tantos ingredientes) |
+| **Bienvenuti in Italia · Mercato Italiano** (c/ Blasco de Garay, 26) | Pan pergamino (tartar). Aguanta: comprar ya en la ruta del vie 18 |
 | **Panic** (panadería) | Pan de semillas rebanado (coronation). **Encargar con antelación**: se agota |
 | **Covirán** (a 100 m de casa) | Crackers de maíz (base de la tortilla) |
 | **Mercado de Ayala** (en metro, ~2 h ida y vuelta) | Costilla Duroc (solo está aquí) · salmonete en lomos (si se compra aquí) |
 | Pescadería alternativa | Mercado de Vallehermoso o de Barceló |
 
-🚶 **Ruta de siempre:** Cárnico → Hermanos Ortiz → vuelta por Galileo (Típicos Market + Black Pepper Co) → casa.
+🚶 **Ruta de siempre:** Cárnico → Hermanos Ortiz → (Bienvenuti in Italia, Blasco de Garay) → vuelta por Galileo (Típicos Market + Black Pepper Co) → casa.
 
 ---
 
@@ -35,6 +36,9 @@
 **Hermanos Ortiz**
 - [ ] Aceitunas rellenas de anchoa: **~6 botes** de ~350 g (200 para 100 gildas + 1 bote para la ensaladilla). Revisar cuántas trae cada bote
 - [ ] **Piparras dulces: ~100** (y unas pocas más para el tartar)
+
+**Bienvenuti in Italia** (Blasco de Garay, 26, cerca de Hermanos Ortiz)
+- [ ] **Pan pergamino** (~40 trozos) para el tartar
 
 **Típicos Market**
 - [ ] Totopos grandes y gruesos: 2 bolsas
@@ -94,7 +98,6 @@ Por teléfono: encargar el **salmonete en lomos con piel (~35 lomos, ~18 salmone
 - [ ] Quesos del mac n cheese (cheddar maduro, mozzarella baja humedad) y Emmental del canelón
 - [ ] Yogur griego, mermelada de albaricoque, almendra laminada (coronation)
 - [ ] Tartar: pepinillos, alcaparras, Dijon, Worcestershire, Tabasco
-- [ ] **Pan pergamino** (~40 trozos) para el tartar → tienda de productos italianos (calle por confirmar)
 - [ ] Aceite de sésamo tostado, mostaza a la antigua, miel, vinagre de manzana (vinagretas del cogollo)
 
 **Cárnico**
