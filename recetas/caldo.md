@@ -3,10 +3,10 @@
 | Planificación | |
 |---|---|
 | Estado | 🧪 En prueba: tanda 1 el 16 dic, tanda 2 el ~18 dic |
-| Uso | **Aperitivo en vasito de chupito (~40–50 ml)**, de pie. No va a croquetas ni salsas |
+| Uso | **Aperitivo en copitas algo mayores que un chupito**, de pie. No va a croquetas ni salsas |
 | Cuándo | Tanda 1: 16 · tanda 2: ~18 (huesos congelados el 16, se pasan a nevera la noche antes) |
 | ¿Congela? | Sí, en bolsas planas |
-| Cantidad 35 pax | ~3,5 L (2 vasitos por persona + reposición). Dos tandas (~2,5 L cada una en la olla de 6,8 L) → ~5 L, y el sobrante va a las carrilleras |
+| Cantidad 35 pax | **~7 L (~20 cl por persona en total)**. Con la olla de 6,8 L salen ~2,5 L por tanda → **hacen falta 3 tandas** (o una olla más grande en la tanda 2) |
 | Delegable | Servir en vasitos: sí (con jarra de pico o termo, caliente) |
 
 **Fuentes:** método base de [Carnes y Fuegos](fuentes/caldo-carnes-y-fuegos.md) (cocción muy larga, con vinagre). Alternativa rápida en olla a presión: [Chris Young](fuentes/caldo-chris-young.md).

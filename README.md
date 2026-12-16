@@ -13,7 +13,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | # | Plato | Cuándo se hace | ¿Congela? | Cantidad orientativa (35 pax) | Estado |
 |---|---|---|---|---|---|
 | 1 | [Gildas](recetas/gildas.md) | 30 | No | ~55 uds | 🔲 |
-| 2 | [Caldo](recetas/caldo.md) | 16 y ~18 (2 tandas) | ✅ Sí | ~3,5 L (vasitos de chupito de ~50 ml, 2 por persona) | 🧪 tanda 1 en marcha |
+| 2 | [Caldo](recetas/caldo.md) | 16 y ~18 (2 tandas) | ✅ Sí | **~7 L** (copitas algo mayores que un chupito; ~20 cl por persona en total) | 🧪 tanda 1 en marcha |
 | 3 | [Mac n cheese](recetas/mac-n-cheese.md) | 30 | No | ~1,2 kg pasta seca (receta ×2,5) | ✅ |
 | 4 | [Langostino](recetas/langostino.md) | Compra antes del 23, cocer/descongelar 30–31 | Comprar congelado | ~3 kg (3 uds/pax) | 🔲 |
 | 5 | [Ensaladilla](recetas/ensaladilla.md) | 30 | No | ~3 kg | 🔲 |

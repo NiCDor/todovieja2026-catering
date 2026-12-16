@@ -14,7 +14,7 @@
 
 | Producto | Formato | Volumen aprox. | Entra | Sale a descongelar |
 |---|---|---|---|---|
-| Caldo (~6 L, 2 tandas) | 5–6 bolsas planas | 6,5 L | 17 y 19 | 29 (nevera) |
+| Caldo (~7 L, 3 tandas) | 7 bolsas planas | 7,5 L | 17, 19 y ~21 | 29 (nevera) |
 | Huesos crudos de la tanda 2 (temporal) | bolsas | ~4 L | 16 | 17 (nevera) → se liberan el 18 |
 | Rabo deshuesado + jugo | 2–3 bolsas planas | 3 L | 18 | 28 noche |
 | Carrilleras de ternera (reserva) | 2 bolsas | 2 L | 18 | 30 (solo si se prevé que hagan falta) |
