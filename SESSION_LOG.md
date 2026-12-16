@@ -39,9 +39,12 @@ Registro de sesiones de trabajo con Claude. Para retomar en un chat nuevo: *"lee
 
 - Cogollo en los dos servicios: comida con vinagreta de miso, naranja y sésamo; cena (abreapetito) con vinagreta de manzana, mostaza a la antigua, miel y agua.
 
+- **Regla de cantidades:** 35 personas, **1 bocado por persona y plato, sin repetir**. Tabla del README reescalada; las fichas detalladas llevan una nota con el factor nuevo.
+
 **Pendiente (próximos pasos)**
 - [ ] Terminar la tanda 1: ~1 h a presión (o 4–5 h a fuego lento) → despresurización natural → colar → baño de hielo → nevera → desgrasar mañana → bolsas → ❄️. Anotar los litros que salgan.
 - [ ] **Jue 17: rabo + carrilleras** (las dos fichas están listas).
+- [ ] Ajustar a la regla de 35 bocados las tablas de compras y de congelador
 - [ ] Pasar a la nevera los huesos de la tanda 2 la noche antes de hacerla.
 - [ ] Respuestas a las preguntas abiertas (README → Decisiones abiertas).
 - [ ] Prueba de shari con 350 g antes del 23.

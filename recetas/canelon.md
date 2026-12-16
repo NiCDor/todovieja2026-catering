@@ -10,6 +10,8 @@
 
 **Fuente:** [receta original completa](fuentes/canelon-ruscalleda.md) ([vídeo](https://youtu.be/7ksoHXcrKdQ)).
 
+> ⚖️ **Reescalado a 35 canelones (16 dic):** la tabla está calculada al 60 % (40 uds). Para 35, usar **~52 % del original → pollo ~1,05 kg, morcillo ~0,9 kg, cabecera de lomo ~1,2 kg** y el resto en proporción. La bechamel se queda igual (sobra un poco para cubrir bien).
+
 ## Ingredientes al 60 % (~40 canelones de ~70 g de relleno)
 ### Rustido
 | Ingrediente | Original | **60 %** |

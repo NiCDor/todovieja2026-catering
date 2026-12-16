@@ -10,6 +10,8 @@
 
 **Fuente:** [receta original](fuentes/mac-n-cheese-diegodoal.md) ([vídeo](https://youtube.com/shorts/YeVmWxcWhyk)).
 
+> ⚖️ **Reescalado a 35 bocados (16 dic):** la tabla está calculada para ×2,5. Para 35 bocados (cazuelitas o cuadrados gratinados de ~60 g), usar **×1,5 → ~700 g de pasta, ~750 g de queso en total, ~1,1 L de leche (+15 %)**.
+
 ## Ingredientes ×2,5
 | Ingrediente | Original | **×2,5** |
 |---|---|---|

@@ -11,6 +11,8 @@
 | Día 31 | **Cena** · salsa terminada antes, y cocción + mantecado en tandas de ~10 min |
 | Delegable | Emplatar sí, cocer no |
 
+> ⚖️ **Reescalado a 35 bocados (16 dic):** 1 bocado = cucharita o vasito con **~3 gnocchi** → ~105 uds → **receta ×2** (puré ~670 g, harina ~200 g, 2 yemas; salsa ×2). La tabla de abajo está a ×3,3: usarla en proporción.
+
 ## Ingredientes (×3,3 para 35 pax)
 | Bloque | Ingrediente | Receta base (2 rac.) | ×3,3 |
 |---|---|---|---|

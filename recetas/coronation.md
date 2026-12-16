@@ -11,6 +11,8 @@
 
 **Fuente:** [receta original](fuentes/coronation-diegodoal.md) ([vídeo, receta nº 4](https://youtu.be/QCg-7yvhjSc))
 
+> ⚖️ **Reescalado a 35 bocados (16 dic):** la tabla está calculada para ×4. Para 35 tartaletas, usar **×3,5 → ~1,4 kg de pollo asado (~2,2 kg en crudo)** y el resto en proporción.
+
 ## Ingredientes ×4
 | | Original | **×4** |
 |---|---|---|

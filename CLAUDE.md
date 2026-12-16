@@ -12,7 +12,7 @@ Proyecto: comida/cena de Nochevieja 2026 ("Todovieja 2026") para 30–40 amigos 
 
 ## Convenciones
 - Una ficha por plato en `recetas/`, con la cabecera de planificación (cuándo, ¿congela?, cantidad para 35, quién emplata) arriba y la receta debajo.
-- Cantidades base: **35 comensales**, formato picoteo largo (muchos platos, raciones pequeñas).
+- Cantidades base: **35 comensales, 1 bocado por persona y plato, sin repetir**. Si cambia el número, se reescala todo en proporción.
 - Estado de cada plato en la tabla del `README.md`: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho y congelado · 🍽️ listo.
 - Si algo cambia en una receta, revisar también `plan/calendario.md`, `compras/` y `plan/congelador.md`.
 - Escribir en español, directo, para leer en el móvil.

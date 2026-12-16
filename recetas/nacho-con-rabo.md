@@ -8,6 +8,8 @@
 | Cantidad 35 pax | ~90 nachos (2–3 por persona) → ~4 kg de rabo en crudo (~1,5 kg de carne) |
 | Delegable | **Montaje sí** (totopo + rabo caliente + jalapeño) |
 
+> ⚖️ **Reescalado a 35 nachos (16 dic):** ~20 g de carne por nacho → ~0,7 kg de carne → **~2 kg de rabo en crudo**.
+
 ## Rabo
 **Misma receta que las [carrilleras](carrilleras.md), con vino tinto**: sellar, sofrito, tomate concentrado, PX, vino tinto, caldo hasta cubrir y cocción larga. Diferencias:
 - Pedir el rabo cortado en rodajas por las juntas. Enharinarlo ligeramente antes de sellar (ayuda a ligar la salsa).

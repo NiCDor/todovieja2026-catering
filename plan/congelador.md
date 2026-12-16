@@ -32,3 +32,5 @@
 ## Plan B si no cabe
 - Caldo: congelarlo **reducido a la mitad** y rehidratarlo el 31 (ahorra ~2,5 L).
 - Pedir prestado un cajón de congelador a un vecino o amigo para lo que no tiene que salir hasta el 30.
+
+> ⚖️ **16 dic:** con la regla de 1 bocado por persona bajan el rabo (~2 kg en crudo), los gnocchi (×2), el canelón (~52 %), la crema (~3 L) y la costilla. Hay más margen del calculado arriba.

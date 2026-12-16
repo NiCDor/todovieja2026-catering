@@ -1,3 +1,5 @@
+> ⚖️ **16 dic · regla nueva: 35 personas, 1 bocado por persona y plato.** Las cantidades del README mandan. Las tablas de abajo se irán ajustando, y algunas aún llevan los cálculos antiguos (más altos).
+
 # Compras
 
 Cantidades provisionales: se irán cerrando según se completen las fichas. Marca 🟢 cuando esté comprado.

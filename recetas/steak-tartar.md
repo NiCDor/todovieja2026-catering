@@ -11,6 +11,8 @@
 
 **Fuente:** [receta original](fuentes/steak-tartar-diegodoal.md) ([vídeo, receta nº 5](https://youtu.be/QCg-7yvhjSc))
 
+> ⚖️ **Reescalado a 35 bocados (16 dic):** la tabla está calculada para ×5. Para 35 montaditos de ~30 g, usar **×4,2 → ~1,05 kg de carne limpia (~1,2 kg en bruto), 4 yemas** y el resto en proporción.
+
 ## Ingredientes ×5
 | | Original | **×5** |
 |---|---|---|

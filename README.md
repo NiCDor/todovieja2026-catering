@@ -13,32 +13,32 @@ Comida/cena de Nochevieja para 30–40 personas (base de cálculo: **35**).
 
 Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho y congelado · 🍽️ listo
 
-| # | Plato | Cuándo se hace | ¿Congela? | Cantidad orientativa (35 pax) | Estado |
+| # | Plato | Cuándo se hace | ¿Congela? | Cantidad (35 bocados, sin repetir) | Estado |
 |---|---|---|---|---|---|
-| 1 | [Gildas](recetas/gildas.md) | 30 | No | ~55 uds | 🔲 |
-| 2 | [Caldo](recetas/caldo.md) | 16 y ~18 (2 tandas) | ✅ Sí | **~7 L** (copitas algo mayores que un chupito; ~20 cl por persona en total) | 🧪 tanda 1 en marcha |
-| 3 | [Mac n cheese](recetas/mac-n-cheese.md) | 30 | No | ~1,2 kg pasta seca (receta ×2,5) | ✅ |
-| 4 | [Langostino crudo](recetas/langostino.md) | Ya comprado · nevera el 30 · montar el 31 | Ya congelado | ~35 uds (1 por persona) | ✅ 🟢 |
-| 5 | [Ensaladilla](recetas/ensaladilla.md) | 30 | No | ~3 kg | 🔲 |
-| 6 | [Coronation chicken](recetas/coronation.md) | Pollo y base 29, mezcla 30 | No | ~40 tartaletas (×4) | ✅ |
-| 7 | [Steak tartar](recetas/steak-tartar.md) | **31**, última hora | No | ~1,25 kg de carne (×5) → ~40 montaditos | ✅ |
-| 8 | [Nacho con rabo](recetas/nacho-con-rabo.md) | Rabo 17–18 | ✅ Rabo sí | ~90 nachos (~4 kg de rabo en crudo) | ✅ |
-| 9 | [Croqueta](recetas/croqueta.md) | **Se compra fresca** (Cárnico) el 29–30 · se fríe el 31 | No | 1 por persona: ~36 uds (3 bandejas) | ✅ comprada |
-| 10 | 🌙 [Crema calabaza y zanahoria](recetas/crema-calabaza-zanahoria.md) | 19–20 (con el asado de los gnocchi) | ✅ Sin nata | ~4 L | 🔲 |
-| 11 | [Nigiri de salmonete](recetas/nigiri-salmonete.md) · [base sushi](recetas/sushi-base.md) | Congelar **el 22**, montaje 31 | Pescado sí (obligatorio) | 40 uds (~20 salmonetes) | ✅ técnica |
-| 12 | [Nigiri de Wagyu](recetas/nigiri-wagyu.md) | Recoger 30, montaje 31 | No | 40 uds (~600 g) | ✅ técnica |
-| 13 | [Cogollo](recetas/cogollo.md) · comida (miso y naranja) **+ 🌙 cena** (manzana y mostaza) | Lavado y vinagretas el 30, aliño al momento | No | ~9 + ~6–7 cogollos en cuartos (3 bandejas de 6) | ✅ |
-| 14 | 🌙 [Gnocchi](recetas/gnocchi.md) | 19–20 | ✅ Sí (2 fases) | ~175 uds (5/pax) | 🧪→✅ |
-| 15 | [Canelón](recetas/canelon.md) | Relleno 21; montaje 29 | ✅ Relleno sí | ~40 uds (Ruscalleda al 60 %) | ✅ |
-| 16 | 🌙 [Patatas fritas](recetas/patatas-fritas.md) | Método Diego Doal: día 1 el 18 → ❄️ · fritura el 31 (cena) | ✅ Sí | ~3 kg | ✅ |
-| 18 | [Tortilla](recetas/tortilla.md) | 31 mañana | No | 3–4 tortillas grandes | 🔲 |
-| 19 | 🌙 [Saam de costilla Duroc](recetas/saam-costilla-duroc.md) | Costilla 20–21 | ✅ Sí | ~4 kg costilla | 🔲 |
-| 20 | 🌙 [Lomo alto](recetas/lomo-alto.md) | 31 | No | ~2,5 kg | 🔲 |
-| P1 | Tarta de queso (postre de la comida) | 29–30 · **la hace la mujer del anfitrión** | — | 2–3 tartas | ✅ delegada |
-| P2 | Postre de la noche | ? | ? | ? | 🔲 por decidir |
+| 1 | [Gildas](recetas/gildas.md) | 30 | No | 35 uds | 🔲 |
+| 2 | [Caldo](recetas/caldo.md) | 16, ~18 y ~21 (3 tandas) | ✅ Sí | **~7 L** (copitas; ~20 cl por persona en total) | 🧪 tanda 1 en marcha |
+| 3 | [Mac n cheese](recetas/mac-n-cheese.md) | 30 | No | 35 bocados → ~700 g de pasta seca (receta ×1,5) | ✅ |
+| 4 | [Langostino crudo](recetas/langostino.md) | Ya comprado · nevera el 30 · montar el 31 | Ya congelado | 35 uds | ✅ 🟢 |
+| 5 | [Ensaladilla](recetas/ensaladilla.md) | 30 | No | 35 bocados → ~1,75 kg | 🔲 |
+| 6 | [Coronation chicken](recetas/coronation.md) | Pollo y base 29, mezcla 30 | No | 35 tartaletas (receta ×3,5) | ✅ |
+| 7 | [Steak tartar](recetas/steak-tartar.md) | **31**, última hora | No | 35 montaditos → ~1,05 kg de carne limpia (×4,2) | ✅ |
+| 8 | [Nacho con rabo](recetas/nacho-con-rabo.md) | Rabo 17–18 | ✅ Rabo sí | 35 nachos → ~2 kg de rabo en crudo | ✅ |
+| 9 | [Croqueta](recetas/croqueta.md) | **Se compra fresca** (Cárnico) el 29–30 · se fríe el 31 | No | 35 (3 bandejas) | ✅ comprada |
+| 10 | 🌙 [Crema calabaza y zanahoria](recetas/crema-calabaza-zanahoria.md) | 19–20 (con el asado de los gnocchi) | ✅ Sin nata | 35 vasitos → ~3 L | 🔲 |
+| 11 | [Nigiri de salmonete](recetas/nigiri-salmonete.md) · [base sushi](recetas/sushi-base.md) | Congelar **el 22**, montaje 31 | Pescado sí (obligatorio) | 35 uds (~18 salmonetes) | ✅ técnica |
+| 12 | [Nigiri de Wagyu](recetas/nigiri-wagyu.md) | Cortado el 30–31, montaje 31 | No | 35 uds (~450 g) | ✅ técnica |
+| 13 | [Cogollo](recetas/cogollo.md) · comida (miso y naranja) **+ 🌙 cena** (manzana y mostaza) | Lavado y vinagretas el 30, aliño al momento | No | 35 cuartos en cada servicio → ~9 + ~9 cogollos (+ hojas del saam) | ✅ |
+| 14 | 🌙 [Gnocchi](recetas/gnocchi.md) | 19–20 | ✅ Sí (2 fases) | 35 bocados de ~3 gnocchi → ~105 uds (receta ×2) | 🧪→✅ |
+| 15 | [Canelón](recetas/canelon.md) | Relleno 21; montaje 29 | ✅ Relleno sí | 35 uds (Ruscalleda al ~52 %) | ✅ |
+| 16 | 🌙 [Patatas fritas](recetas/patatas-fritas.md) | Método Diego Doal: día 1 el 18 → ❄️ · fritura el 31 (cena) | ✅ Sí | 35 cucuruchos pequeños → ~2 kg de patata | ✅ |
+| 18 | [Tortilla](recetas/tortilla.md) | 31 mañana | No | 35 pinchos → 2 tortillas grandes | 🔲 |
+| 19 | 🌙 [Saam de costilla Duroc](recetas/saam-costilla-duroc.md) | Costilla 20–21 | ✅ Sí | 35 hojas → ~2,5 kg de costilla | 🔲 |
+| 20 | 🌙 [Lomo alto](recetas/lomo-alto.md) | 31 | No | 35 bocados → ~1,6 kg | 🔲 |
+| P1 | Tarta de queso (postre de la comida) | 29–30 · **la hace la mujer del anfitrión** | — | 35 porciones (2 tartas) | ✅ delegada |
+| P2 | Postre de la noche | ? | ? | 35 bocados | 🔲 por decidir |
 | R | [Carrilleras (reserva)](recetas/carrilleras.md) | 17–18 (con el rabo) | ✅ Sí | 1,5 kg de ternera (plato aparte) | ✅ |
 
-> Las cantidades son un primer cálculo para picoteo largo con ~20 platos. Hay que validarlas plato a plato.
+> **Regla de cantidades (16 dic):** **35 personas, 1 bocado por persona y plato, sin repetir** (1 croqueta, 1 nigiri de cada, 1 cuarto de cogollo…). Si cambia el número de invitados, se reescala todo en proporción.
 
 ## Decisiones abiertas
 - [x] Horarios: comida desde las 14:00 (rezagados hasta ~15:00), postre ~17:30–18:00, cena ~22:00, **postres terminados a las 23:30**, uvas a las 00:00 → ver `plan/dia-31.md`
