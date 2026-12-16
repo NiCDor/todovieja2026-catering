@@ -21,8 +21,10 @@ Proporción de partida (~250 ml, para 6 cogollos):
 | Vinagre de arroz (o el de ume del pedido) | 1–2 cdas |
 | Aceite neutro (girasol) | 5 cdas |
 | Aceite de sésamo **tostado** | 1–2 cdtas |
-| Opcional: ralladura de naranja, sésamo tostado por encima | — |
+| **Topping:** queso **Comté** en lascas finas (pelador) | ~150–200 g |
+| **Topping:** **sésamo umeboshi** (ya lo tienes) | por encima |
 
+- **Sésamo umeboshi:** si es crudo, tostarlo 1–2 min en sartén sin aceite justo antes (despierta el aroma). Es salado y ácido: ojo con la sal total, porque el miso ya sala. Probar el bocado completo.
 - **Sésamo tostado con cuidado:** es mucho más potente que el aceite de oliva. Usado como aceite principal tapa la naranja y el miso. Mejor una base de aceite neutro y el sésamo tostado como aroma.
 - Batir primero el miso con el zumo hasta que no queden grumos, luego el vinagre y por último los aceites.
 
@@ -38,6 +40,7 @@ Proporción de partida (~180 ml, para 4 cogollos):
 | Sal y pimienta | al gusto |
 
 - Batir el vinagre con la mostaza, la miel, el agua y la sal, y emulsionar con el aceite. Tiene que quedar **suave, que no pique**.
+- **Queso por encima: por decidir.** El parmesano funciona, pero **repite con los gnocchi** en el mismo servicio. Alternativas que casan con manzana y mostaza: **Idiazábal** (ahumado), **manchego curado** en lascas o un **azul suave** desmigado (gorgonzola dolce).
 
 ## Conservación
 Las dos vinagretas se hacen el 30 y se guardan en frascos en la nevera (aguantan sin problema). Agitar antes de usar; si la de miso se espesa, aflojarla con un poco de zumo.
