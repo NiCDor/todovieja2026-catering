@@ -124,7 +124,7 @@
 - [ ] Lavar y secar los **cogollos** y cortarlos en cuartos → nevera con papel húmedo
 - [ ] **Preparar la estación del 31**: copitas, cucharitas, palillos, bandejas, tabla del lomo, termo del caldo. Dejar cada bandeja con una nota de qué va en ella
 - [ ] **Tarta de queso de Toti: esta noche** (el 31 por la mañana el horno está ocupado)
-- [ ] **Bizcocho de chocolate de Clara**: acordar con Clara el hueco de horno (¿el 30 por la tarde?)
+- [ ] **Bizcocho de chocolate de Clara** (lo hace ella hoy; turnarse el horno con la tarta de queso)
 - [ ] Repasar `dia-31.md` con los ayudantes
 
 ### Jue 31 · Servicio

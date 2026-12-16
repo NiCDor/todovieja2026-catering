@@ -200,7 +200,7 @@
         ]},
         {"nombre": "Noche", "tareas": [
           ["—", "Tarta de queso de Toti (el 31 por la mañana el horno está ocupado)", "cocina"],
-          ["—", "Bizcocho de chocolate de Clara: hueco de horno acordado con Clara", "cocina"],
+          ["—", "Bizcocho de chocolate de Clara (lo hace ella hoy; turnarse el horno con la tarta)", "cocina"],
           ["—", "Repasar la hoja del 31 con los ayudantes", "otro"]
         ]}
       ]
