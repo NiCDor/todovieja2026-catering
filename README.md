@@ -11,8 +11,8 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | # | Plato | Cuándo se hace | ¿Congela? | Cantidad orientativa (35 pax) | Estado |
 |---|---|---|---|---|---|
 | 1 | [Gildas](recetas/gildas.md) | 30 | No | ~55 uds | 🔲 |
-| 2 | [Caldo](recetas/caldo.md) | 16–17 | ✅ Sí | ~5 L (taza de 120–150 ml) | 🔲 vídeo pendiente |
-| 3 | [Mac n cheese](recetas/mac-n-cheese.md) | 30 (salsa puede ir antes) | Salsa sí | ~1,2 kg pasta seca | 🔲 |
+| 2 | [Caldo](recetas/caldo.md) | 16 y ~18 (2 tandas) | ✅ Sí | ~5–6 L (taza de 120–150 ml) | 🧪 tanda 1 en marcha |
+| 3 | [Mac n cheese](recetas/mac-n-cheese.md) | 30 | No | ~1,2 kg pasta seca (receta ×2,5) | ✅ |
 | 4 | [Langostino](recetas/langostino.md) | Compra antes del 23, cocer/descongelar 30–31 | Comprar congelado | ~3 kg (3 uds/pax) | 🔲 |
 | 5 | [Ensaladilla](recetas/ensaladilla.md) | 30 | No | ~3 kg | 🔲 |
 | 6 | [Coronation (chicken)](recetas/coronation.md) | Pollo 29–30, aliño 30 | No | ~2 kg pollo cocido | 🔲 |
@@ -24,13 +24,13 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | 12 | [Nigiri de Wagyu](recetas/nigiri-wagyu.md) | 31 | No | 40 uds | 🔲 vídeo pendiente |
 | 13 | [Cogollo](recetas/cogollo.md) | Lavado 30, aliño 31 | No | ~12 cogollos | 🔲 |
 | 14 | [Gnocchi](recetas/gnocchi.md) | 19–20 | ✅ Sí (2 fases) | ~175 uds (5/pax) | 🧪→✅ |
-| 15 | [Canelón](recetas/canelon.md) | Relleno 20–21; montaje 29 | ✅ Relleno sí | ~40 uds | 🔲 |
+| 15 | [Canelón](recetas/canelon.md) | Relleno 21; montaje 29 | ✅ Relleno sí | ~40 uds (Ruscalleda al 60 %) | ✅ |
 | 16 | [Patatas fritas](recetas/patatas-fritas.md) | 31 | — | ~3 kg | 🔲 |
 | 17 | [Crema](recetas/crema.md) | ? | ? | ? | ❓ aclarar qué es |
 | 18 | [Tortilla](recetas/tortilla.md) | 31 mañana | No | 3–4 tortillas grandes | 🔲 |
 | 19 | [Saam de costilla Duroc](recetas/saam-costilla-duroc.md) | Costilla 20–21 | ✅ Sí | ~4 kg costilla | 🔲 |
 | 20 | [Lomo alto](recetas/lomo-alto.md) | 31 | No | ~2,5 kg | 🔲 |
-| R | [Carrilleras (reserva)](recetas/carrilleras.md) | 17–18 (con el rabo) | ✅ Sí | 6–8 piezas | 🔲 |
+| R | [Carrilleras (reserva)](recetas/carrilleras.md) | 17–18 (con el rabo) | ✅ Sí | 12–16 de cerdo (propuesta) | 🔲 ¿cerdo o ternera? |
 
 > Las cantidades son un primer cálculo para picoteo largo con ~20 platos. Hay que validarlas plato a plato.
 
@@ -39,6 +39,8 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 - [ ] ¿Comida, cena o las dos? ¿A qué hora empieza el servicio el 31? Con eso se cierra el minuto a minuto.
 - [ ] ¿El **cogollo** es un plato aparte o la hoja para el saam?
 - [ ] ¿Hay postres? ¿Los traen los invitados?
-- [ ] Recetas de los vídeos de nigiri y caldo: resumir los puntos clave aquí.
+- [ ] Receta del vídeo de nigiris: resumir los puntos clave (caldo ✅).
+- [ ] Carrilleras: ¿cerdo (recomendado) o ternera?
+- [ ] Ideas sin decidir en [`ideas/`](ideas/) (huevos rellenos, spanakopita…).
 - [ ] Alergias o intolerancias entre los invitados.
 - [ ] Inventario de cocina: número de fuegos, hornos, freidora, ollas grandes.

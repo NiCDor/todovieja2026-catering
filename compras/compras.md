@@ -10,7 +10,8 @@ Cantidades provisionales: se irán cerrando según se completen las fichas. Marc
 - [ ] Harina de repostería (gnocchi, ~0,5 kg) + harina normal (bechamel)
 - [ ] Pan rallado / panko (croquetas)
 - [ ] Tomate concentrado (gnocchi; 1 lata o tubo de ~140 g)
-- [ ] Pasta para mac n cheese (~1,2 kg), placas de canelón (~40 + margen)
+- [ ] Pasta corta para mac n cheese (1,2 kg), placas de canelón (~45)
+- [ ] Vinagre de sidra (caldo), brandy, Jerez dulce y Jerez seco (canelón), Pedro Ximénez (carrilleras), manteca de cerdo
 - [ ] Arroz de sushi, vinagre de arroz, alga nori (si el nigiri la lleva), salsa de soja, wasabi
 - [ ] Totopos/nachos
 - [ ] Gildas: piparras, aceitunas manzanilla, anchoas (o boquerón en vinagre si se prefiere), palillos
@@ -22,13 +23,14 @@ Cantidades provisionales: se irán cerrando según se completen las fichas. Marc
 | Qué | Cantidad | Dónde | Encargo | Recogida |
 |---|---|---|---|---|
 | Rabo de toro/vaca | ~4 kg | Carnicería | 15 | 16–17 |
-| Carrilleras | 6–8 piezas | Carnicería | 15 | 16–17 |
+| Carrilleras (cerdo, propuesta) | 12–16 piezas (~2,5 kg) | Carnicería | 15 | 16–17 |
 | Costilla Duroc | ~4 kg | Carnicería | 15 | 20–21 |
 | Salmonete (lomos) | ~1 kg limpio (40 lomos) | Pescadería | 15–19 | **22** |
 | Langostino congelado | ~3 kg | Pescadería/súper | — | 22–23 |
 | Lomo alto | ~2,5 kg | Carnicería | 15–23 | 30 |
 | Pieza para tartar (solomillo o tapa) | ~1,3 kg | Carnicería | 15–23 | 30 |
 | Wagyu (nigiri) | ~500 g | Carnicería premium | 15–23 | 30 |
+| Canelón: pollo 1,2 kg + morcillo 1 kg + cabecera de lomo 1,4 kg | — | Carnicería | 15–19 | 20–21 |
 | Pollo (coronation) | ~3 kg en crudo (muslos deshuesados o pechuga) | — | — | 29 |
 
 ## C · Fresca (mar 29)
@@ -37,7 +39,8 @@ Cantidades provisionales: se irán cerrando según se completen las fichas. Marc
 - [ ] Huevos (tortilla ~25) + **yemas pasteurizadas** (tartar, mayonesas)
 - [ ] Cogollos (~12) + hojas para el saam
 - [ ] Nata, mantequilla, leche (bechamel del canelón)
-- [ ] Quesos: cheddar/gruyère para el mac, Parmigiano (gnocchi + gratinados)
+- [ ] Quesos en pieza (rallar en casa): cheddar maduro 750 g, mozzarella baja humedad 310 g, Parmesano ~400 g (mac + gnocchi + canelón), Emmental ~200 g (canelón)
+- [ ] Leche entera ~2,5 L (mac + bechamel), nata ~1,5 L, panko
 - [ ] Hierbas, limones, cebolla, ajo, chalota (tartar)
 - [ ] Encurtidos del tartar (alcaparras, pepinillos), mostaza Dijon, Worcestershire
 

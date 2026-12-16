@@ -14,7 +14,8 @@
 
 | Producto | Formato | Volumen aprox. | Entra | Sale a descongelar |
 |---|---|---|---|---|
-| Caldo (5 L) | 4–5 bolsas planas | 5,5 L | 16–17 | 29 (nevera) |
+| Caldo (~6 L, 2 tandas) | 5–6 bolsas planas | 6,5 L | 17 y 19 | 29 (nevera) |
+| Huesos crudos de la tanda 2 (temporal) | bolsas | ~4 L | 16 | 17 (nevera) → se liberan el 18 |
 | Rabo deshuesado + jugo | 2–3 bolsas planas | 3 L | 18 | 28 noche |
 | Carrilleras (reserva) | 2 bolsas | 2,5 L | 18 | 30 (solo si se prevé que hagan falta) |
 | Croquetas crudas (~90) | bolsas tras fase 1 | 5 L | 19 | **No**: se fríen congeladas |
@@ -24,8 +25,7 @@
 | Costilla saam | bolsas planas | 3,5 L | 21 | 29 (nevera) |
 | Salmonete (lomos) | envasado plano | 1,5 L | 22–23 | 30 (nevera, 24 h) |
 | Langostinos | caja | 5 L | 22–23 | 30 (nevera) |
-| Salsa mac n cheese (opcional) | bolsas planas | 2 L | 21 | 29 |
-| **Total** | | **~37 L netos ≈ 50 L con huecos** | | |
+| **Total** | | **~36 L netos ≈ 50 L con huecos** | | |
 
 ✅ Cabe con disciplina de bolsa plana. ❌ No cabría con tápers ni con platos montados.
 

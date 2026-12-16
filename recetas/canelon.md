@@ -1,21 +1,61 @@
-# Canelón
+# Canelón (receta de Carme Ruscalleda)
 
 | Planificación | |
 |---|---|
-| Estado | 🔲 Receta pendiente |
-| Cuándo | Relleno 21, montaje 29 |
-| ¿Congela? | El relleno sí |
-| Cantidad 35 pax | ~40 uds |
+| Estado | ✅ Receta elegida · pendiente de hacer |
+| Cuándo | Rustido + relleno: **lun 21** (o antes si se libera horno) · bechamel y montaje: **mar 29** · horno: **31** |
+| ¿Congela? | El relleno sí (en mangas planas). La bechamel no: se hace el 29 |
+| Cantidad 35 pax | **~40 canelones → ~60 % de la receta original** |
 | Delegable | Emplatar: sí |
 
-## Notas técnicas y de planificación
-Relleno congelado en mangas planas, descongelar el 28 por la noche. Bechamel y enrollado el 29 → nevera tapados. El 31 al horno hasta que el centro pase de 75 °C, y gratinar.
+**Fuente:** [receta original completa](fuentes/canelon-ruscalleda.md) ([vídeo](https://youtu.be/7ksoHXcrKdQ)).
 
-## Ingredientes
-_(pendiente)_
+## Ingredientes al 60 % (~40 canelones de ~70 g de relleno)
+### Rustido
+| Ingrediente | Original | **60 %** |
+|---|---|---|
+| Pollo limpio | 2 kg | **1,2 kg** (o solo muslos: más jugosos) |
+| Morcillo de ternera | 1,7 kg | **1 kg** |
+| Cabecera de lomo de cerdo | 2,3 kg | **1,4 kg** |
+| Cebolla morada | 4,5 | 3 |
+| Zanahoria | 3 | 2 |
+| Puerro | 3 | 2 |
+| Apio | ½ rama | ⅓ |
+| Ajo | 1,5 cabezas | 1 cabeza |
+| Tomate maduro | 6 | 4 |
+| Laurel, canela, nuez moscada, pimienta, sal | — | al gusto |
+| AOVE + dados de manteca de cerdo | — | igual |
+| Brandy + Jerez dulce | un chorrito de cada | igual |
+| Miga de pan en leche + nata | un poco | ~80 g de miga + ~100 ml de nata |
 
-## Elaboración
-_(pendiente)_
+### Bechamel (el 29; la receta original sirve tal cual para ~40)
+Leche entera 750 ml · nata 750 ml · harina 32 g · mantequilla 50 g · sal 15 g · pimienta blanca · un toque de Jerez seco.
+> Es una bechamel **muy fluida** (poca harina): cubre y gratina, no hace de pegamento. Se cuela.
 
-## Día 31
-_(pendiente)_
+### Montaje
+~40 placas (+10 % de margen por roturas) · Emmental y Parmesano rallados.
+
+## Elaboración y planificación
+### Lun 21 · Rustido y relleno → ❄️
+1. Bandeja grande con AOVE en la base: pollo **con la piel hacia abajo**, carnes troceadas en trozos iguales y verduras; **los tomates en las esquinas**. Laurel, sal abundante, canela, nuez moscada, pimienta, más AOVE y manteca.
+2. **Horno en 3 fases:** 190 °C 45 min → brandy + Jerez dulce, dar la vuelta, 170 °C 30 min → dar la vuelta, 150 °C 30 min.
+   - ⚠️ Al 60 % caben en **una** bandeja grande. Si va muy llena, suda en vez de asarse: usa dos.
+3. Deshuesar el pollo. Picar todas las carnes **con las verduras del rustido** y la miga empapada.
+4. Amasar con el jugo colado del asado y la nata → probar de sal.
+5. **Enfriar rápido** (bandeja extendida en nevera) → **mangas planas de ~1 kg** → ❄️ (~2,5 L de congelador).
+
+### Dom 28 noche
+Pasar las mangas a la nevera.
+
+### Mar 29 · Montaje
+1. Placas: cocer, cortar en agua con hielo y sal, y extender sobre un trapo tapado.
+2. Bechamel.
+3. Rellenar con la manga (rápido y regular) → bandejas con una capa fina de bechamel en la base → cubrir con bechamel → film en contacto → nevera.
+   - El queso **no** se pone hasta el 31.
+
+### Jue 31 · Horno
+Queso por encima → horno a 180 °C hasta que **el centro pase de 75 °C** (~25–30 min, tapado con aluminio los primeros 15) → grill para gratinar.
+
+## Dudas
+- ¿Bandejas individuales (1 canelón por plato) o bandeja grande para que se sirvan?
+- Si sobra relleno: croquetas de canelón (mismo relleno + bechamel espesa).

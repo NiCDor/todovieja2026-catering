@@ -1,21 +1,39 @@
-# Mac n cheese
+# Mac n cheese (medio kilo de queso)
 
 | Planificación | |
 |---|---|
-| Estado | 🔲 Receta pendiente |
-| Cuándo | Montaje 30, gratinado 31 |
-| ¿Congela? | La salsa sí |
-| Cantidad 35 pax | ~1,2 kg de pasta seca |
+| Estado | ✅ Receta elegida · pendiente de hacer |
+| Cuándo | **Mié 30**: salsa + pasta + montaje en bandejas → nevera · **31**: gratinar |
+| ¿Congela? | **No se congela** (la salsa de queso puede volverse arenosa al descongelar). Ocupa 40 min el 30 y libera 2 L de congelador |
+| Cantidad 35 pax | **Receta ×2,5** → ~1,2 kg de pasta |
 | Delegable | Emplatar: sí |
 
-## Notas técnicas y de planificación
-Pasta **al dente con 2 min menos**: absorbe salsa en la nevera. Montar el 30 con salsa de sobra (la pasta chupa). El 31, horno tapado y destapar al final para gratinar. Centro > 75 °C.
+**Fuente:** [receta original](fuentes/mac-n-cheese-diegodoal.md) ([vídeo](https://youtube.com/shorts/YeVmWxcWhyk)).
 
-## Ingredientes
-_(pendiente)_
+## Ingredientes ×2,5
+| Ingrediente | Original | **×2,5** |
+|---|---|---|
+| Pasta corta (codos, cavatappi) | 400–500 g | **1,2 kg** |
+| Cheddar maduro / Gouda / Gruyère | 300 g | **750 g** |
+| Mozzarella baja humedad / Monterey Jack | 125 g | **310 g** |
+| Parmesano / Grana Padano | 75 g | **190 g** (+ extra para gratinar) |
+| Mantequilla | 50 g | 125 g |
+| Harina | 40–50 g | 110 g |
+| Leche entera caliente (o leche + nata) | 600–700 ml | **1,8 L** (ver nota) |
+| Dijon | 1 cdta | 2–3 cdtas |
+| Nuez moscada, pimienta, sal, pimentón ahumado (opcional) | — | al gusto |
+| Panko + mantequilla (costra) | opcional | ~100 g |
+
+> **Nota de antelación:** al montarse la víspera, la pasta sigue absorbiendo salsa en la nevera. Por eso: leche **+15 %** (≈1,8 L en lugar de 1,6 L), la salsa algo más suelta de lo normal y la pasta **2 min** menos de lo que indica el fabricante.
 
 ## Elaboración
-_(pendiente)_
+1. **Rallar todo el queso en casa** (el de bolsa lleva antiaglomerante y deja la salsa arenosa). Con 1,25 kg, mejor robot o rallador de disco.
+2. Pasta muy al dente → escurrir → **extender en bandeja con un hilo de aceite para que se enfríe rápido** (va a nevera, no se queda tibia).
+3. Roux 1–2 min → leche caliente poco a poco con varillas → 5 min a fuego medio-bajo.
+4. **Fuera del fuego**: Dijon, especias y el queso en 3–4 tandas. Si hierve con el queso, se corta.
+5. Mezclar con la pasta → bandejas de horno → **enfriar destapado en nevera y luego tapar** con film en contacto.
+6. **31:** sacar 30 min antes → panko con mantequilla y Parmesano → horno a 190–200 °C ~25–30 min (tapado los primeros 15) hasta que burbujee y el centro supere los 75 °C → gratinar.
 
-## Día 31
-_(pendiente)_
+## Para elegir
+- Cazuela **grande** de 2,5–3 L de salsa: mira que tengas una antes del 30.
+- ¿Dos bandejas grandes o cazuelitas individuales?

@@ -2,34 +2,38 @@
 
 | Planificación | |
 |---|---|
-| Estado | 🧪 En prueba (16 dic) |
-| Cuándo | 16–17 |
-| ¿Congela? | Sí (bolsas planas) |
-| Cantidad 35 pax | ~5 L (tazas de 120–150 ml) |
+| Estado | 🧪 En prueba: tanda 1 el 16 dic, tanda 2 el ~18 dic |
+| Uso | **Solo para tomar en taza como aperitivo** (no va a croquetas ni salsas) |
+| Cuándo | Tanda 1: 16 · tanda 2: ~18 (huesos congelados el 16, se pasan a nevera la noche antes) |
+| ¿Congela? | Sí, en bolsas planas |
+| Cantidad 35 pax | ~5 L (tazas de 120–150 ml). Dos tandas → ~6 L, y no importa que sobre |
 | Delegable | Servir en tazas: sí |
 
-## Notas técnicas y de planificación
-Receta según el vídeo de referencia (https://youtu.be/3k20zFlbFfE): **pendiente de resumir**.
-Enfriar rápido (baño de hielo), desgrasar en frío y congelar en bolsas planas. Si falta espacio, reducir a la mitad y rehidratar el 31. El 31 debe hervir antes de servirse.
+**Fuentes:** método base de [Carnes y Fuegos](fuentes/caldo-carnes-y-fuegos.md) (cocción muy larga, con vinagre). Alternativa rápida en olla a presión: [Chris Young](fuentes/caldo-chris-young.md).
 
-## Ingredientes (tanda del 16 dic)
-- Huesos: carcasa y cuarto trasero de pollo, patas de pollo, rabo de cerdo, espinazo
-- Verdura: zanahoria, puerro, apio + cebolla y ajo
-- Jengibre (si el perfil del vídeo es asiático)
-- Referencia: ~1 kg de huesos por litro de caldo terminado
-
-## Vídeo de referencia
-https://youtu.be/1eZtDhfj01k (no se ha podido abrir desde aquí; anotar sus puntos clave)
+## Ingredientes (por tanda, ~3 kg de huesos → ~3 L)
+- Huesos: carcasa y cuarto trasero de pollo, rabo de cerdo, espinazo y patas de pollo. Sin hueso de caña (no había) y no hace falta: espinazo, rabo y patas dan sabor y gelatina de sobra
+- Zanahoria, puerro y apio en trozos grandes
+- **1 cebolla pequeña**, partida por la mitad y con piel (para dar color; más cebolla da fondo dulzón y azufrado)
+- **½ cabeza de ajo**, cortada en horizontal y con piel
+- 2–3 cdas de vinagre de sidra (del vídeo)
+- Laurel y pimienta en grano
+- **Sin calabaza** (endulza y enturbia)
+- Sal: solo al final
 
 ## Elaboración
-1. **Horno 220 °C** (200 °C con ventilador). Huesos y carnes, sin sal y sin aceite: ~45–50 min, dando la vuelta a mitad.
-2. **Patas de pollo crudas, directas a la olla** (aportan gelatina; asadas se pegan y amargan).
-3. **Verduras y cebolla** (en mitades, con piel, con el corte hacia abajo) con un hilo de aceite: entran en los **últimos 25 min**. El ajo (cabeza partida por la mitad), en los últimos 15. El puerro y el apio en trozos grandes, para que no se quemen.
-4. **Jengibre crudo** en láminas, directo a la olla (asado amarga).
-5. Desglasar la bandeja con agua caliente o vino, rascar y echarlo todo a la olla.
-6. Cubrir con agua **fría**, subir despacio, espumar y dejar a **hervor mínimo (nunca a borbotones)** 4–6 h, sin tapar del todo.
-7. Colar, **enfriar rápido** (baño de hielo, < 2 h hasta < 10 °C), dejar toda la noche en nevera, desgrasar y pasar a bolsas planas → ❄️.
-8. **Sal: solo al final o al servir.** Parte del caldo va a croquetas y salsas, y al reducir se concentra.
+1. **Horno a 200 °C con ventilador, a media altura.** Huesos sin sal ni aceite, **45–50 min**. Darles la vuelta a mitad. Buscas un marrón oscuro, nada de negro; si algo se quema, se quita.
+2. **Patas de pollo: crudas y directas a la olla.** El rabo de cerdo sí va al horno.
+3. **Verduras y cebolla**: entran a falta de **25 min**, con un hilo de aceite y sin sal. **Ajo**: a falta de 15 min. Que tapen parte de los huesos no importa.
+4. Todo a la olla. Desglasar la bandeja con agua caliente, rascar el fondo y echarlo también.
+5. Agua **fría** hasta cubrir 3–4 cm + vinagre → reposar 30 min → subir despacio, espumar los primeros 15–20 min.
+6. **Hervor mínimo, que apenas tiemble.** El vídeo pide 12–24 h (más horas → más gelatina). Ten en cuenta:
+   - Si las verduras ya van desde el principio (porque se asaron), sácalas a las **3–4 h** para que no amarguen.
+   - **No dejes un fuego de gas encendido de noche sin vigilancia.** Para pasar de ~10 h, usa inducción o vitro al mínimo, o una olla lenta.
+   - Si hierve a borbotones, la grasa emulsiona: el caldo se enturbia y luego no desgrasa bien.
+7. Colar → **enfriar rápido** (baño de hielo, < 2 h hasta < 10 °C) → nevera toda la noche → retirar la capa de grasa → bolsas planas → ❄️.
+8. Sal al recalentar el 31 (que hierva antes de servir).
 
-## Día 31
-_(pendiente)_
+## Notas de la tanda 1 (16 dic)
+- Bastante tostado al darles la vuelta, pero sin zonas negras: correcto.
+- _(Anotar aquí cuántos litros salen, cuántas horas de cocción y si gelifica en nevera.)_

@@ -13,14 +13,15 @@ Principio: **todo lo que congela bien se hace del 16 al 23**. Del 29 al 31 solo 
 
 ### Mié 16 · Compra seca + caldo
 - [ ] Compra no perecedera (ver `../compras/compras.md`, bloque A)
-- [ ] **Caldo**: hacer el lote completo → enfriar rápido → bolsas planas → ❄️
-- [ ] Apartar ~1 L de caldo para la bechamel de las croquetas (día 18)
+- [x] **Caldo, tanda 1**: horno, olla, cocción larga (ver ficha)
+- [x] Huesos de la tanda 2 → ❄️ (pasar a nevera la noche del 17)
 
 ### Jue 17 · Guisos largos (una sesión de horno u olla)
 - [ ] **Rabo** y **carrilleras** a la vez (mismo sofrito y vino, dos ollas o una grande)
 - [ ] Enfriar en nevera toda la noche (la grasa cuaja arriba y se retira fácil)
 
-### Vie 18 · Deshuesar + masa de croqueta
+### Vie 18 · Deshuesar + masa de croqueta + caldo 2
+- [ ] **Caldo, tanda 2** (huesos descongelados en nevera desde el 17)
 - [ ] Deshuesar y desmigar el rabo, reducir el jugo → bolsas planas → ❄️
 - [ ] Carrilleras → bolsas → ❄️
 - [ ] **Masa de croqueta** (con caldo y/o recortes de rabo si encaja) → film a piel → nevera toda la noche
@@ -37,7 +38,6 @@ Principio: **todo lo que congela bien se hace del 16 al 23**. Del 29 al 31 solo 
 ### Lun 21 · Costilla + relleno canelón
 - [ ] **Costilla Duroc** para el saam (cocción larga) → deshuesar → bolsas → ❄️
 - [ ] **Relleno de canelón** → mangas planas → ❄️
-- [ ] (Opcional) salsa del mac n cheese → ❄️
 
 ### Mar 22 · Pescado y marisco
 - [ ] **Salmonete**: comprar, sacar lomos, secar, envasar → ❄️ **el mismo día** (necesita ≥ 5 días; estará listo el 27)
