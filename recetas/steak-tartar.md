@@ -25,7 +25,7 @@
 | Tabasco | unas gotas | al gusto |
 | AOVE | un chorrito | al gusto |
 | Sal, pimienta negra | al gusto | al gusto |
-| Base | tosta fina, brioche o regañá | **~40 bases** (regañás o tostas finas: aguantan mejor de pie que el brioche) |
+| Base | **pan pergamino** (decidido el 16 dic) | ~40 trozos · tienda de productos italianos (calle por confirmar) |
 
 ## Elaboración
 1. **30 de diciembre:** picar los encurtidos → táper en nevera. Mezclar el aliño seco (Dijon + Worcestershire + Tabasco) en un frasco.

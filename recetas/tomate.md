@@ -15,6 +15,7 @@ Plato muy fácil y muy importante: un **tomate muy bueno**, tipo **Raf de invier
 ## Elaboración (día 31)
 1. Cortar cada tomate pequeño en 4, justo antes de servir.
 2. Aliñar con el **aceite de albahaca** y unas escamas de sal (Maldon).
+3. **Un palillo en cada cuarto** (el aceite mancha los dedos).
 
 ## Aceite de albahaca (adelantado y congelado)
 **Aceite base:** un **AOVE arbequina** normal (Lidl o Mercadona), sin más historia. Un aceite caro e intenso compite con la albahaca y amarga al triturarlo; la hojiblanca es más amarga y picante.

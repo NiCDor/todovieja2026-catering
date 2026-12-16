@@ -35,3 +35,6 @@
 
 ## Qué patata (16 dic)
 **Agria** para este método: es la que usa la receta, tiene mucho almidón y queda por dentro como un puré después de cocerla, congelarla y freírla. La Kennebec (la favorita del anfitrión para la patata frita normal y la tortilla) también vale, pero dora menos: en 3 min 30 s puede quedar más pálida. Comprar en la Frutería San Miguel el vie 18.
+
+## Servicio (16 dic)
+**En fuentes**, sin cucuruchos: cada uno coge con la mano de la fuente.

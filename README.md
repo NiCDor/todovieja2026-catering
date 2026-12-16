@@ -32,7 +32,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | 13 | [Cogollo](recetas/cogollo.md) · comida (miso y naranja) **+ 🌙 cena** (manzana y mostaza) | Lavado y vinagretas el 30, aliño al momento | No | 35 cuartos en cada servicio → ~9 + ~9 cogollos (+ hojas del saam) | ✅ |
 | 14 | 🌙 [Gnocchi](recetas/gnocchi.md) | 19–20 | ✅ Sí (2 fases) | **1 gnocchi por persona** (en cucharita) → ~50 uds con margen = **receta base ×1** | 🧪→✅ |
 | 15 | [Canelón](recetas/canelon.md) | Relleno 21; montaje 29 | ✅ Relleno sí | 35 uds (Ruscalleda al ~52 %) | ✅ |
-| 16 | 🌙 [Patatas fritas](recetas/patatas-fritas.md) | Método Diego Doal: día 1 el 18 → ❄️ · fritura el 31 (cena) | ✅ Sí | 35 cucuruchos pequeños → ~2 kg de patata | ✅ |
+| 16 | 🌙 [Patatas fritas](recetas/patatas-fritas.md) | Método Diego Doal: día 1 el 18 → ❄️ · fritura el 31 (cena) | ✅ Sí | En fuentes, se cogen con la mano → ~2 kg de patata | ✅ |
 | 18 | [Tortilla](recetas/tortilla.md) | Huevos pasteurizados y patata el 30 · cuajar el 31 | No | **3 tortillas × 12 cuadrados** | ✅ |
 | 19 | 🌙 [Saam de costilla Duroc](recetas/saam-costilla-duroc.md) | Baja temperatura (**65 °C, 18 h**) el 20–21 → ❄️ | ✅ Sí, al vacío | 35 hojas → ~1,5 kg de costilla (Mercado de Ayala) | ✅ |
 | 21 | [Tomate de invierno](recetas/tomate.md) (comida) | Aceite de albahaca el 19 → ❄️ · tomate 29–30 · cortar el 31 | Aceite sí | 1 cuarto por persona → ~9 tomates pequeños tipo Raf | ✅ |
@@ -54,8 +54,10 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 - [ ] Ideas sin decidir en [`ideas/`](ideas/) (huevos rellenos, spanakopita…).
 - [ ] Alergias o intolerancias entre los invitados.
 - [x] **Formato de pie, plato a plato (16 dic):** sin cubiertos, todo con la mano.
-  - Sobre una base que se come: **ensaladilla** → corteza de trigo frita · **coronation** → pan de semillas de Panic · **tortilla** → cracker de maíz (Covirán) · **salmón** → cracker de nori · **nacho** → totopo · **tartar** → regañá (por confirmar)
+  - Sobre una base que se come: **ensaladilla** → corteza de trigo frita · **coronation** → pan de semillas de Panic · **tortilla** → cracker de maíz (Covirán) · **salmón** → cracker de nori · **nacho** → totopo · **tartar** → pan pergamino (tienda de productos italianos; calle por confirmar)
   - En cucharita (las mismas ~40): **canelón** (comida) → se lavan → **gnocchi** (cena)
+  - Con palillo: **tomate** (aliñado, mancha los dedos)
+  - En fuentes, cada uno coge con la mano: **patatas fritas**
   - Con la mano: **langostino** (por la cola, en bandeja con el aceite), **nigiris**, **lomo alto**, **saam** (en hoja de cogollo), **cogollo**, **croqueta**, **gildas** (palillo corto)
   - Copitas o vasitos: **caldo** y **crema** (los prepara Clara)
   - Platos: **mac n cheese** de los niños

@@ -72,11 +72,11 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 | ~14:35 | **Arroz de sushi**: lavar, remojo, olla (2 tandas seguidas o 1 de 500 g) → aliñar → reposo | _Ensaladilla sobre corteza + sal de anchoa · coronation sobre pan de semillas_ |
 | 14:55 | **Mac n cheese fuera** → reposo | |
 | **15:00** | | _Mac n cheese de los niños, en platos_ |
-| 15:15 | | _Tomate con aceite de albahaca y sal_ |
+| 15:15 | | _Tomate con aceite de albahaca y sal, un palillo por cuarto_ |
 | 15:30 | **Steak tartar**: aliñar la carne ya cortada (última hora) | _Langostino crudo con limón, AOVE y Maldon · crackers de nori al momento_ |
 | 15:50 | **Nigiris, de golpe**: bolear, montar, soplete, nikiri | |
 | 16:15 | | _Cogollo de miso y naranja (aliñar al momento)_ |
-| 16:20 | **Canelones al horno** en sus cucharas (vigilar desde los 15 min) | _Steak tartar en regañá · nachos con rabo_ |
+| 16:20 | **Canelones al horno** en sus cucharas (vigilar desde los 15 min) | _Steak tartar en pan pergamino · nachos con rabo_ |
 | ~16:45 | **Canelones fuera**, 3–4 min de reposo | _Canelones a la mesa_ |
 | 17:30 | | _Tarta de queso de Clara_ |
 
@@ -93,7 +93,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 | 1 | | _Cogollo con vinagreta de manzana y mostaza_ |
 | 2 | | _Crema en copitas_ |
 | 3 | **Gnocchi**: cocer congelados en tandas → a la salsa | _A las cucharitas_ |
-| 4 | **Lomo alto**: sellar 30 s por lado → reposo 5 min → cortar fino · **patatas fritas** (3 min 30 s, congeladas) | _Plato caliente y servir al momento_ |
+| 4 | **Lomo alto**: sellar 30 s por lado → reposo 5 min → cortar fino · **patatas fritas** (3 min 30 s, congeladas) → a fuentes | _Plato caliente y servir al momento_ |
 | 5 | **Saam** | _Montar en hoja de cogollo con mayonesa de chipotle y cebolla encurtida_ |
 | 6 | | _Postre antes de las 23:30_ |
 

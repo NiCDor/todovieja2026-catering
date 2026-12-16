@@ -94,11 +94,11 @@ Registro de sesiones de trabajo con Claude.
 
 - **Plan de ejecución del 27 al 31 rehecho para que el 31 sea mínimo**: el 28–30 se adelanta todo lo que aguanta en nevera (salsa de los gnocchi, langostinos pelados, salmón cortado, gildas, vinagretas, saam, canelones en cuchara). El 31 queda en una tabla hora a hora con reparto anfitrión/ayudantes en `plan/dia-31.md`.
 
-- **Sin cubiertos: soportes cerrados** (ver README): coronation en pan de semillas de **Panic** (encargar), tortilla sobre **cracker de maíz de Covirán** (probar), langostino por la cola, el resto con la mano, en cucharita o en copita.
+- **Sin cubiertos: soportes cerrados** (ver README): coronation en pan de semillas de **Panic** (encargar), tortilla sobre **cracker de maíz de Covirán** (probar), langostino por la cola, tomate con palillo, tartar en pan pergamino, patatas fritas en fuentes, el resto con la mano, en cucharita o en copita.
 
 **Pendiente (próximos pasos)**
 - [ ] Probar tortilla sobre cracker de maíz.
-- [ ] Soporte del tartar (¿regañá?), del tomate y de las patatas fritas; servilletas.
+- [ ] Calle de la tienda de productos italianos (pan pergamino del tartar).
 - [ ] Cracker de nori: confirmar que va en la comida (provisional). Los crackers se compran en la tienda china junto al Mercado de los Mostenses.
 - [ ] Esta noche: huesos de la tanda 2 a la nevera.
 - [ ] Jue 17: desgrasar la tanda 1 · prueba del caldo de pollo asado · carrilleras a la nevera.

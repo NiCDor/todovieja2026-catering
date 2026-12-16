@@ -93,7 +93,8 @@ Por teléfono: encargar el **salmonete en lomos con piel (~35 lomos, ~18 salmone
 - [ ] Lácteos: leche entera ~2,5 L, nata, mantequilla (mac n cheese y bechamel)
 - [ ] Quesos del mac n cheese (cheddar maduro, mozzarella baja humedad) y Emmental del canelón
 - [ ] Yogur griego, mermelada de albaricoque, almendra laminada (coronation)
-- [ ] Tartar: pepinillos, alcaparras, Dijon, Worcestershire, Tabasco, ~40 regañás
+- [ ] Tartar: pepinillos, alcaparras, Dijon, Worcestershire, Tabasco
+- [ ] **Pan pergamino** (~40 trozos) para el tartar → tienda de productos italianos (calle por confirmar)
 - [ ] Aceite de sésamo tostado, mostaza a la antigua, miel, vinagre de manzana (vinagretas del cogollo)
 
 **Cárnico**
@@ -117,7 +118,8 @@ Por teléfono: encargar el **salmonete en lomos con piel (~35 lomos, ~18 salmone
 ## Material y secos (cuando se pueda)
 - [ ] **Soplete** (nigiris + saam): cabezal que se enrosca a cartucho de gas (tipo Iwatani o Bernzomatic), ~30–40 € + cartuchos
 - [ ] Bolsas zip de congelación (~40 de 1 L y ~20 de 3 L), cinta de carrocero, rotulador permanente
-- [ ] Palillos cortos (100 gildas + tortilla), mangas pasteleras, papel de horno, film y aluminio
+- [ ] Palillos cortos (100 gildas + ~40 tomate)
+- [ ] **Servilletas: muchas** (todo se come con la mano), mangas pasteleras, papel de horno, film y aluminio
 - [ ] Termómetro de nevera
 - [ ] Harina de repostería (gnocchi) + harina normal (bechamel), tomate concentrado
 - [ ] Pasta corta (mac n cheese), placas de canelón
