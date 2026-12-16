@@ -28,8 +28,8 @@
 2. **Patas de pollo: crudas y directas a la olla.** El rabo de cerdo sí va al horno.
 3. **Verduras y cebolla**: entran a falta de **25 min**, con un hilo de aceite y sin sal. **Ajo**: a falta de 15 min. Que tapen parte de los huesos no importa.
 4. Todo a la olla, también la cebolla con su piel. Desglasar la bandeja caliente con **~150 ml de vino blanco**: rascar con cuchara de madera todo lo marrón (lo negro se deja pegado, amarga), hervir 1 min y a la olla.
-5. Agua **fría** hasta cubrir 3–4 cm + vinagre → reposar 30 min → subir despacio, espumar los primeros 15–20 min.
-6. Fuego medio y **espumar antes de que rompa a hervir** (la espuma es proteína coagulada: enturbia, da un regusto terroso y puede atascar la válvula de la exprés). Después, **hervor mínimo, que apenas tiemble.** El vídeo pide 12–24 h, pero para tomar en taza y con patas y rabo (que dan gelatina rápido) **bastan 4–8 h**. Ten en cuenta:
+5. Orden: huesos, patas, verduras y jengibre en la olla → encima agua **fría** hasta cubrir 3–4 cm + vinagre → reposar 30 min → subir despacio, espumar los primeros 15–20 min.
+6. Fuego medio y **espumar antes de que rompa a hervir**, con una cuchara normal o un cucharón (la espumadera deja pasar la espuma) y un bol de agua al lado (la espuma es proteína coagulada: enturbia, da un regusto terroso y puede atascar la válvula de la exprés). Después, **hervor mínimo, que apenas tiemble.** El vídeo pide 12–24 h, pero para tomar en taza y con patas y rabo (que dan gelatina rápido) **bastan 4–8 h**. Ten en cuenta:
    - Si las verduras ya van desde el principio (porque se asaron), sácalas a las **3–4 h** para que no amarguen.
    - **No dejes un fuego de gas encendido de noche sin vigilancia.** Para pasar de ~10 h, usa inducción o vitro al mínimo, o una olla lenta.
    - Si hierve a borbotones, la grasa emulsiona: el caldo se enturbia y luego no desgrasa bien.

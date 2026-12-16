@@ -1,6 +1,8 @@
 # Session log
 
-Registro de sesiones de trabajo con Claude. Para retomar en un chat nuevo: *"lee el repo NiCDor/todovieja2026-catering, empieza por SESSION_LOG.md y CLAUDE.md"*.
+Registro de sesiones de trabajo con Claude.
+
+**Para retomar en un chat nuevo**, pegar: *"Lee el repo NiCDor/todovieja2026-catering: empieza por CLAUDE.md y SESSION_LOG.md, y después README.md y plan/calendario.md. Seguimos con lo pendiente."*
 
 ---
 
@@ -46,6 +48,9 @@ Registro de sesiones de trabajo con Claude. Para retomar en un chat nuevo: *"lee
 - Caldo tanda 1: a presión 1 h, con laurel y pimienta desde antes de cerrar, sin sal. Jerez (manzanilla u oloroso) el 31 al calentarlo.
 - Saam: hay roner y envasadora. Se congela la costilla con su jugo y la reducción se hace el 30.
 
+- Espumar con una cuchara normal o un cucharón (no con espumadera) y un bol de agua al lado para enjuagarla.
+- Cierre de la sesión del 16 a las ~20:45, con el caldo a presión. Todo lo hablado está en el repo.
+
 **Pendiente (próximos pasos)**
 - [ ] Terminar la tanda 1: ~1 h a presión (o 4–5 h a fuego lento) → despresurización natural → colar → baño de hielo → nevera → desgrasar mañana → bolsas → ❄️. Anotar los litros que salgan.
 - [ ] **Jue 17: rabo + carrilleras** (las dos fichas están listas).
@@ -55,6 +60,8 @@ Registro de sesiones de trabajo con Claude. Para retomar en un chat nuevo: *"lee
 - [x] Saam: libro de Roca → **65 °C, 18 h**.
 - [ ] Saam: referencia de cantidad de costilla.
 - [ ] Recetas que faltan: gildas, ensaladilla, tortilla, crema de calabaza, lomo alto.
-- [ ] Queso del cogollo de la cena · origen y corte del wagyu · postre de la noche.
+- [ ] Queso del cogollo de la cena (parmesano repite con los gnocchi; alternativas: Idiazábal, manchego curado o gorgonzola dolce) · origen y corte del wagyu · postre de la noche.
+- [ ] Confirmar gnocchi: ~105 (3 por bocado, receta ×2).
+- [ ] Confirmar si el kilo de rabo de toro ya está comprado (para el 17).
 - [ ] Referencias reales de cantidad del anfitrión (los bocados son muy pequeños).
 - [ ] Prueba de shari con 350 g antes del 23.
