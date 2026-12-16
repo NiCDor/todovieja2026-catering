@@ -10,33 +10,55 @@ Común a los dos nigiris: [salmonete](nigiri-salmonete.md) y [wagyu](nigiri-wagy
 | Shari (arroz aliñado) | 15–18 g | ~1,5 kg → **~700 g de arroz en seco** |
 | Neta (pescado o carne) | 12–15 g, 7–8 cm de largo | ~600 g de salmonete limpio + ~600 g de wagyu limpio |
 
-## Shari · arroz de sushi
-| Ingrediente | Proporción | Para 700 g de arroz |
-|---|---|---|
-| Arroz japonés de grano corto (Koshihikari) | 1 | **700 g** |
-| Agua fría | ×1,15 del peso | **805 ml** |
-| Vinagre de arroz | 15–18 % del arroz | 105–125 ml |
-| Azúcar | — | 35–50 g (menos si lo quieres más seco, estilo Edomae) |
-| Sal fina | — | 11–14 g |
-| Kombu (opcional) | — | 1 trozo para infusionar el vinagre |
+## Shari · arroz de sushi · MÉTODO PROPIO (olla exprés)
+Basado en tus pruebas: [cuaderno de prácticas (PDF)](fuentes/sushi-cuaderno-practicas-arroz.pdf). El vídeo de avozmechef (arrocera, 1:1,15 y 1 h de remojo) queda como referencia.
 
-1. **Lavar 4 veces** con agua fría y movimientos circulares rápidos. Tirar enseguida la primera agua. Basta con que salga ligeramente turbia.
-2. **Remojo de 1 h** en la cubeta con los 805 ml (ya medidos).
-3. Cocer con esa misma agua (arrocera en modo grano corto) → reposo de 10 min tapado.
-4. Sushi-zu: calentar vinagre, azúcar y sal sin que hierva, hasta que se disuelvan → templar. **Se puede dejar hecho el 30** (frasco a temperatura ambiente).
-5. Bandeja amplia **no metálica** humedecida → verter el sushi-zu sobre la espátula → **mezclar cortando**, sin aplastar, mientras se abanica.
-6. Mantener tapado con un paño húmedo a **temperatura corporal (35–37 °C)**, nunca en nevera.
+**Material ya comprado (pedido Nishikidori #48694):** arroz Nanatsuboshi 2 kg (el elegido: más firme y menos pegajoso) y Koshihikari 1 kg, vinagre de arroz y ume 900 ml, shiro shoyu, soja uzukuchi, mirin Kokonoe, puré de yuzu y nori.
+
+### Resultado de las pruebas (por 200 g de arroz)
+| | Prueba 1 | Prueba 2 | **Prueba 3 (objetivo)** |
+|---|---|---|---|
+| Lavado + escurrido | 10–15 min | 0 | **10–15 min, obligatorio** |
+| Remojo en la olla | 10–20 min | 0 | **15–20 min, obligatorio** |
+| Agua | 200 g | 200 g + sobrante | **200 g** (185–190 g si se quiere más firme) |
+| Vinagre de ume | ~35 ml | ~45 ml | **~35 g** |
+| Sal | ~3,5 g | exceso | **4,5–5 g** |
+| Mirin / azúcar | mucho mirin | 0,5 cda de mirin | **0 mirin + 4–5 g de azúcar** |
+| Veredicto | grano de 10, sabor soso | exterior pastoso, centro crudo, ácido | — |
+
+### Fórmula para el 31 · 700 g de arroz en seco (×3,5)
+| | Cantidad (pesada en báscula) |
+|---|---|
+| Arroz Nanatsuboshi | **700 g** |
+| Agua | **700 g** (650–665 g si se quiere más firme) |
+| Vinagre de arroz y ume | **~122 g** |
+| Sal fina | **16–17 g** |
+| Azúcar | **14–17 g** |
+| Mirin | **0** (va al nikiri, no al arroz) |
+
+### Proceso
+1. Lavar 3–4 veces con agua fría hasta que salga clara → **escurrir 10–15 min** en colador (cronometrado, así el agua que queda pegada al grano es siempre la misma).
+2. En la olla con el agua → **remojo de 15–20 min**.
+3. Fuego medio-alto (6–7 de 9 en inducción) → cuando suba la válvula, al mínimo (2–3) **5 min** → apagar → **10 min de despresurización natural** (nunca abrir la válvula a mano).
+4. Aliño: templar el vinagre con la sal y el azúcar 10–15 s, sin que hierva, hasta que se disuelvan.
+5. Volcar en caliente en un bol amplio y no metálico → aliño sobre la espátula → **mezclar cortando** → abanicar 1–2 min.
+6. **Reposar 15–30 min tapado con un paño húmedo** hasta 35–38 °C (hitohada). **No juzgar el aliño en caliente**: el ácido se suaviza al bajar la temperatura.
+7. Ventana de uso: hacerlo **30–60 min antes** de formar. Nunca a la nevera ni por debajo de 15 °C (el almidón endurece).
+
+### Escalado: pendiente de probar
+- ⚠️ No se ha probado con más de 200 g. **Hacer una prueba con 350 g** antes del 23 (tiempos de olla y de despresurización con más masa) y valorar el punto tras el reposo.
+- Propuesta para el 31: **2 tandas de 350 g**, una por cada pase de nigiris, así el arroz siempre está en su ventana de temperatura.
+- Si la olla es grande: con 700 g de una vez, comprobar que el arroz no pase de ~⅓ de la capacidad de la olla.
 
 > ⚠️ **Por seguridad, el arroz se hace el mismo 31**, nunca la víspera (ver `../seguridad.md`).
-> ❓ ¿Tienes **arrocera**? ¿De qué capacidad? 700 g en seco caben en una de 10 tazas. En olla: misma proporción, tapada, 12 min a fuego mínimo + 10 de reposo sin destapar.
 
 ## Nikiri · salsa para pincelar
 Receta base (~200 ml), suficiente para los 80 nigiris:
 | Ingrediente | Cantidad |
 |---|---|
-| Salsa de soja japonesa | 80 ml |
-| Soja blanca (shiro shoyu) | 40 ml (o 40 ml más de soja normal) |
-| Mirin | 60 ml |
+| Salsa de soja japonesa (la **uzukuchi** del pedido) | 80 ml |
+| Soja blanca (**shiro shoyu Tsubaki**, ya la tienes) | 40 ml |
+| Mirin (**Kokonoe**, hon-mirin al 14 %: hervirlo sí o sí) | 60 ml |
 | Dashi | 70 ml |
 | Katsuobushi | 5 g |
 | Vieiras secas (hotate) | 2 (opcionales) |
@@ -44,7 +66,10 @@ Receta base (~200 ml), suficiente para los 80 nigiris:
 1. Hervir el mirin 1–2 min.
 2. Añadir las sojas, el dashi y las vieiras → 3–5 min por debajo del hervor.
 3. Fuera del fuego, katsuobushi, tapado 5–10 min → colar sin apretar.
-4. Frasco de cristal → nevera. Aguanta 1–2 semanas y mejora a las 24 h → **hacer el 30** (o el 22 antes de irte, si sobra tiempo).
+4. Frasco de cristal → nevera.
+
+> Variante del cuaderno para el **salmonete**: ponzu blanco rápido = 2 cdas de shiro shoyu + 1 cdta de agua (o unas gotas de vinagre de ume) + ¼–½ cdta de puré de yuzu. La soja blanca no tiñe el pescado.
+> Aguanta 1–2 semanas y mejora a las 24 h → **hacer el 30** (o el 22 antes de irte, si sobra tiempo).
 
 ## Estación de trabajo (día 31)
 - Cuchillo largo **muy afilado** (yanagiba o de chef fino). Afilarlo el 30.

@@ -44,6 +44,9 @@ Principio: **todo lo que congela bien se hace del 16 al 23**. Del 29 al 31 solo 
 - [ ] **Langostinos** congelados → ❄️
 - [ ] Salsas estables: ssamjang u otras del saam, encurtidos rápidos (aguantan 2 semanas en nevera)
 
+### Antes del 23 · Prueba de arroz
+- [ ] **Prueba 3 del shari con 350 g** en olla exprés (fórmula objetivo, ver `../recetas/sushi-base.md`)
+
 ### Mié 23 · Colchón
 - [ ] Día de margen para lo que se haya retrasado
 - [ ] Inventario del congelador (foto y tabla actualizada en `congelador.md`)

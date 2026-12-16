@@ -4,7 +4,7 @@
 
 ## Mañana (anfitrión solo)
 - [ ] Tortillas
-- [ ] **Arroz de sushi, con ~2 h de antelación al primer nigiri:** lavar ×4 → 1 h de remojo → cocer → 10 min de reposo → aliñar abanicando → tapado con paño húmedo a ~36 °C (ver `../recetas/sushi-base.md`)
+- [ ] **Arroz de sushi, ~1 h 15 antes de cada pase de nigiris** (2 tandas de 350 g en olla exprés): lavar + escurrir 15 min → remojo 15–20 min → olla 5 min + 10 min de despresurización → aliñar → reposo de 15–30 min tapado con paño húmedo (ver `../recetas/sushi-base.md`)
 - [ ] Sacar el lomo alto de la nevera 1–2 h antes de asarlo
 - [ ] Calentar el caldo y la crema (que hiervan) y mantenerlos en fuego mínimo
 - [ ] Regenerar el rabo para los nachos y la costilla del saam

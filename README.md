@@ -39,7 +39,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 - [ ] ¿Comida, cena o las dos? ¿A qué hora empieza el servicio el 31? Con eso se cierra el minuto a minuto.
 - [ ] ¿El **cogollo** es un plato aparte o la hoja para el saam?
 - [ ] ¿Hay postres? ¿Los traen los invitados?
-- [ ] Sushi: ¿tienes arrocera (y de qué capacidad)? ¿Qué corte y origen de wagyu?
+- [ ] Sushi: prueba del arroz con 350 g antes del 23 · capacidad de la olla exprés · corte y origen del wagyu.
 - [ ] Ideas sin decidir en [`ideas/`](ideas/) (huevos rellenos, spanakopita…).
 - [ ] Alergias o intolerancias entre los invitados.
 - [ ] Inventario de cocina: número de fuegos, hornos, freidora, ollas grandes.

@@ -12,7 +12,8 @@ Cantidades provisionales: se irán cerrando según se completen las fichas. Marc
 - [ ] Tomate concentrado (gnocchi; 1 lata o tubo de ~140 g)
 - [ ] Pasta corta para mac n cheese (1,2 kg), placas de canelón (~45)
 - [ ] Vinagre de sidra (caldo), brandy, Jerez dulce y Jerez seco (canelón), Pedro Ximénez (carrilleras), manteca de cerdo
-- [ ] **Tienda asiática:** arroz japonés de grano corto (~1 kg), vinagre de arroz, soja japonesa, soja blanca (shiro shoyu), mirin, dashi (o kombu + katsuobushi), katsuobushi, wasabi, vieiras secas (opcional)
+- [x] 🟢 **Pedido Nishikidori #48694:** arroz Nanatsuboshi 2 kg + Koshihikari 1 kg, vinagre de arroz y ume, shiro shoyu, uzukuchi, mirin, yuzu, nori
+- [ ] Falta para el sushi: dashi (o kombu + katsuobushi), katsuobushi, wasabi bueno, vieiras secas (opcional)
 - [ ] Gas para el soplete
 - [ ] Totopos/nachos
 - [ ] Gildas: piparras, aceitunas manzanilla, anchoas (o boquerón en vinagre si se prefiere), palillos
