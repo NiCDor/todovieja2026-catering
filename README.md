@@ -28,7 +28,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | 14 | [Gnocchi](recetas/gnocchi.md) | 19–20 | ✅ Sí (2 fases) | ~175 uds (5/pax) | 🧪→✅ |
 | 15 | [Canelón](recetas/canelon.md) | Relleno 21; montaje 29 | ✅ Relleno sí | ~40 uds (Ruscalleda al 60 %) | ✅ |
 | 16 | [Patatas fritas](recetas/patatas-fritas.md) | 31 | — | ~3 kg | 🔲 |
-| 17 | [Crema](recetas/crema.md) | ? | ? | ? | ❓ aclarar qué es |
+| 17 | [Crema](recetas/crema.md) | — | — | — | ❓ Es una crema de calabaza: ¿la misma que la nº 10 (duplicada) o una segunda? |
 | 18 | [Tortilla](recetas/tortilla.md) | 31 mañana | No | 3–4 tortillas grandes | 🔲 |
 | 19 | [Saam de costilla Duroc](recetas/saam-costilla-duroc.md) | Costilla 20–21 | ✅ Sí | ~4 kg costilla | 🔲 |
 | 20 | [Lomo alto](recetas/lomo-alto.md) | 31 | No | ~2,5 kg | 🔲 |
@@ -37,7 +37,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 > Las cantidades son un primer cálculo para picoteo largo con ~20 platos. Hay que validarlas plato a plato.
 
 ## Decisiones abiertas
-- [ ] ¿Qué es **"Crema"** (nº 17)? ¿Postre o salsa?
+- [ ] "Crema" (nº 17) es una crema de calabaza: ¿duplicado de la nº 10 o una segunda crema distinta?
 - [ ] ¿Comida, cena o las dos? ¿A qué hora empieza el servicio el 31? Con eso se cierra el minuto a minuto.
 - [ ] ¿El **cogollo** es un plato aparte o la hoja para el saam?
 - [ ] ¿Hay postres? ¿Los traen los invitados?
