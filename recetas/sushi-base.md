@@ -4,7 +4,9 @@ Común a los dos nigiris: [salmonete](nigiri-salmonete.md) y [wagyu](nigiri-wagy
 
 **Fuentes:** serie *Aprendiendo Sushi* de avozmechef. [1 · Arroz](fuentes/sushi-1-arroz-avozmechef.md) · [2 · Nikiri](fuentes/sushi-2-nikiri-avozmechef.md) · [3 · Cortes y nigiri](fuentes/sushi-3-cortes-nigiri-avozmechef.md) · [4 · Flujo de servicio](fuentes/sushi-4-flujo-servicio-avozmechef.md)
 
-> ⚖️ **Reescalado a 35 + 35 = 70 nigiris (16 dic):** shari ~1,2 kg → **~600 g de arroz en seco → 2 tandas de 300 g** (aliño en proporción: ~105 g de vinagre de ume, ~14 g de sal, ~13 g de azúcar). Salmonete: **~18 salmonetes**. Wagyu: **~450 g**. Las tablas de abajo están calculadas para 80: usarlas en proporción.
+> 🍣 **Tamaño definitivo (16 dic, noche):** nigiris **muy pequeños, de barra fina** → **13 g de shari por pieza**. 70 piezas → ~900 g de arroz cocido → **500 g de arroz en seco: 2 tandas de 250 g** (una por pase).
+
+> ⚖️ _(Cálculo anterior, sustituido por el de arriba)_ **Reescalado a 35 + 35 = 70 nigiris (16 dic):** shari ~1,2 kg → **~600 g de arroz en seco → 2 tandas de 300 g** (aliño en proporción: ~105 g de vinagre de ume, ~14 g de sal, ~13 g de azúcar). Salmonete: **~18 salmonetes**. Wagyu: **~450 g**. Las tablas de abajo están calculadas para 80: usarlas en proporción.
 
 ## Cantidades para 80 nigiris (40 + 40)
 | | Por pieza | ×80 (+10 % de margen) |

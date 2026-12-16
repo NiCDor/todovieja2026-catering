@@ -2,20 +2,28 @@
 
 | Planificación | |
 |---|---|
-| Estado | 🔲 Receta pendiente |
-| Cuándo | Asado 19, crema 19–20 |
-| ¿Congela? | Sí, sin nata |
-| Cantidad 35 pax | ~4 L |
+| Estado | ✅ Receta del anfitrión |
+| Uso | Copita, como el caldo (~20 cl por persona) |
+| Cuándo | **28 o 29**, en varias tandas (decisión del 16) |
+| ¿Congela? | **No: nevera** (decisión del 16). Aguanta 3–4 días |
+| Cantidad 35 pax | ~7 L a 20 cl por persona → varias tandas de olla exprés |
 | Delegable | Servir: sí |
 
-## Notas técnicas y de planificación
-Asar las verduras en la misma tanda que las de los gnocchi. Congelar sin nata ni lácteos (se cortan al descongelar). La nata se añade el 31 al calentar.
+## Ingredientes (por tanda)
+- ½ calabaza mediana
+- 2–3 zanahorias (dan color)
+- Puerro y ajo
+- AOVE
+- Un poco de vino blanco (opcional)
+- Caldo de pollo **comprado** (tipo Aneto), no el caldo casero
+- Curry: lo lleva normalmente, pero esta vez **quizá sin él**, una crema sencilla, porque en la cena hay platos muy fuertes
 
-## Ingredientes
-_(pendiente)_
-
-## Elaboración
-_(pendiente)_
+## Elaboración (todo en la olla exprés)
+1. Verduras en trozos finos, rehogadas en AOVE **a fuego muy vivo** para que se doren (Maillard).
+2. Chorrito de vino blanco si se usa, y el caldo.
+3. **5 min a presión**, no más.
+4. Triturar.
+5. Enfriar rápido → nevera tapada.
 
 ## Día 31
-_(pendiente)_
+Calentar hasta que hierva y servir en copitas con termo o jarra de pico.

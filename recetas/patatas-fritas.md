@@ -14,7 +14,7 @@
 ## Ingredientes (3 kg)
 | | Original (2–2,5 kg) | **3 kg** |
 |---|---|---|
-| Patata Agria o de freír | 2–2,5 kg | 3 kg |
+| Patata **Agria** (recomendada para este método; Kennebec como alternativa) | 2–2,5 kg | 3 kg |
 | Agua | 3 L | 4,5 L (o 2 tandas de 3 L) |
 | Vinagre blanco | 60 ml | 90 ml (20 ml/L) |
 | Aceite de girasol o alto oleico | abundante | abundante |
@@ -31,3 +31,7 @@
 - Aceite a **200 °C** → patatas **directamente congeladas** (nunca descongeladas: sueltan agua, se ablandan y chupan aceite) → **3 min 30 s** hasta que estén doradas.
 - Tandas pequeñas y que el aceite **vuelva a 200 °C** entre tanda y tanda (termómetro).
 - Sal **inmediatamente**, en un bol con papel, y zarandear. Al momento.
+
+
+## Qué patata (16 dic)
+**Agria** para este método: es la que usa la receta, tiene mucho almidón y queda por dentro como un puré después de cocerla, congelarla y freírla. La Kennebec (la favorita del anfitrión para la patata frita normal y la tortilla) también vale, pero dora menos: en 3 min 30 s puede quedar más pálida. Comprar en la Frutería San Miguel el vie 18.

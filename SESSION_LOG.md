@@ -68,3 +68,27 @@ Registro de sesiones de trabajo con Claude.
 - [ ] Carrilleras (congeladas en crudo): a la nevera la noche del jue 17 para guisarlas el sáb 19.
 - [ ] Referencias reales de cantidad del anfitrión (los bocados son muy pequeños).
 - [ ] Prueba de shari con 350 g antes del 23.
+
+## 2026-12-16 (noche) · Recetas que faltaban + calendario real + compras
+**Hecho**
+- Fichas completas: **ensaladilla** (bonito de Lidl, mayonesa con su aceite, sobre corteza de trigo frita y con sal de anchoa), **crema de calabaza** (olla exprés, 5 min, quizá sin curry), **tortilla** (plato estrella), **lomo alto** (sellado inverso) y **gildas** (100, de boquerón).
+- Caldo: añadida la **prueba comparada con el caldo de pollo asado** de Chris Young / Fat Duck (jue 17).
+- **Calendario rehecho** con las franjas reales (mañanas 9–13, tardes 17–20, sin noches; dom 20 y del 24 al 27 fuera).
+- **Compras por tienda y día**, con la ruta de siempre: Cárnico → Hermanos Ortiz → Típicos Market.
+
+**Decisiones**
+- Crema de calabaza: **no se congela**; nevera, se hace el 28–29. Va en copita como el caldo.
+- Tortilla: **huevos pasteurizados en el roner el 30 (57 °C, 75 min)**, patata frita el 30 y guardada con su aceite en nevera, templada al horno (tapada, ~150 °C) el 31 y cuajada. **12 cuadrados por tortilla (3 × 4), 3 tortillas.** Los mismos huevos pasteurizados sirven para la mayonesa de la ensaladilla.
+- Lomo alto: 2–3 piezas de ~0,5 kg, sal fina 6 h, horno a 120 °C (por confirmar) hasta 40 °C dentro, sellado de 30 s por lado, reposo de 5 min, corte fino, plato caliente y se come con la mano.
+- Nigiris de barra fina: **13 g de shari → 500 g de arroz en seco**. El salmonete viene ya en lomos; el wagyu, fileteado de Cárnico.
+- Tarta de queso de Clara: **segura**. Postre de la noche: abierto (peor caso, panettone).
+- Parmesano: no se compra, hay mucho en casa. Comté del Lidl o Mercadona.
+- Patatas fritas (Diego Doal): **Agria**.
+
+**Pendiente (próximos pasos)**
+- [ ] Esta noche: huesos de la tanda 2 a la nevera.
+- [ ] Jue 17: desgrasar la tanda 1 · prueba del caldo de pollo asado · carrilleras a la nevera.
+- [ ] Vie 18: caldo tanda 2 · ruta de compras y encargos en Cárnico · patatas fritas · encargar el salmonete en Ayala.
+- [ ] Confirmar la temperatura del horno del lomo alto (120 °C).
+- [ ] Postre de la noche.
+- [ ] Crema: decidir el número de tandas (~7 L) y si cabe en nevera junto al caldo el 29–30.

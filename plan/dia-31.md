@@ -27,11 +27,12 @@
 3. **~17:30 · tarta de queso.**
 
 ## Mañana del 31 (anfitrión solo)
-- [ ] Tortillas (para la comida: recién hechas o templadas)
+- [ ] Tortillas: templar la patata del 30 en el horno (tapada, ~150 °C) → al huevo pasteurizado → reposo → cuajar → 12 cuadrados por tortilla
+- [ ] ~13:30 · salar el lomo alto → nevera
 - [ ] Calentar el caldo (que hierva) y mantenerlo en fuego mínimo
 - [ ] Regenerar el rabo para los nachos
 - [ ] Hornos: canelones y mac n cheese
-- [ ] **Arroz de sushi, ~1 h 15 antes de cada pase de nigiris** (2 tandas de 350 g en olla exprés): lavar + escurrir 15 min → remojo 15–20 min → olla 5 min + 10 min de despresurización → aliñar → reposo de 15–30 min tapado con paño húmedo (ver `../recetas/sushi-base.md`)
+- [ ] **Arroz de sushi, ~1 h 15 antes de cada pase de nigiris** (**2 tandas de 250 g** en olla exprés; 13 g de shari por nigiri): lavar + escurrir 15 min → remojo 15–20 min → olla 5 min + 10 min de despresurización → aliñar → reposo de 15–30 min tapado con paño húmedo (ver `../recetas/sushi-base.md`)
 - [ ] Steak tartar: picar a cuchillo y aliñar **en la última hora** antes de servirlo
 
 ## Durante la comida
@@ -41,8 +42,8 @@
 ## Tarde (18:00–21:00)
 - [ ] Recoger, lavar el menaje, reiniciar la cocina
 - [ ] Costilla del saam: regenerar y glasear
-- [ ] Lomo alto: atemperar 1–2 h → sellar y terminar al horno → reposar
-- [ ] Crema de calabaza: calentar hasta que hierva y añadir la nata → servir en vasitos
+- [ ] Lomo alto: horno a 120 °C hasta 40 °C dentro → sellar 30 s por lado → reposo 5 min → cortar fino → plato caliente
+- [ ] Crema de calabaza: calentar hasta que hierva → servir en copitas
 - [ ] Gnocchi: salsa terminada → tandas de ~35–45, 10 min cada una
 - [ ] Patatas fritas: fritura final a **200 °C, 3 min 30 s**, directamente congeladas, en tandas
 

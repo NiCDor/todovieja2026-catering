@@ -2,20 +2,37 @@
 
 | Planificación | |
 |---|---|
-| Estado | 🔲 Receta pendiente |
-| Cuándo | 31 por la mañana · se sirve en la **comida** |
+| Estado | ✅ Receta del anfitrión (su plato estrella) · logística nueva por probar |
+| Cuándo | Huevos pasteurizados y patata frita **el 30** · cuajar **el 31** · se sirve en la **comida** |
 | ¿Congela? | No |
-| Cantidad 35 pax | 3–4 tortillas grandes |
+| Cantidad 35 pax | **3 tortillas pequeñas × 12 trozos = 36 bocados** |
 | Delegable | Cortar y emplatar: sí |
 
-## Notas técnicas y de planificación
-Pochar la patata el 30 si quieres ganar tiempo (patata confitada → nevera), y cuajar el 31 por la mañana.
+## Ingredientes (por tortilla)
+- Patata: **600–700 g** → 3 pequeñas, 2 medianas o 1 grande. Kennebec (la favorita: es la que menos dora y queda más clara); si no hay, Monalisa u otra de freír; Agria también vale
+- **3 huevos** (los de siempre, medianos-grandes)
+- AOVE para freír y sal
 
-## Ingredientes
-_(pendiente)_
+Para 3 tortillas: **~2 kg de patata y 9 huevos** (+ 2–3 de margen).
 
-## Elaboración
-_(pendiente)_
+## Elaboración (método de siempre)
+1. Patata pelada y cortada **muy fina con el pelador**.
+2. Huevo batido con **movimientos laterales**, sin meter aire ni hacer burbujas.
+3. Freír la patata en AOVE a **180 °C** (antes de que humee), hasta que **casi se dore, sin llegar a dorarse**.
+4. **Directa e inmediatamente al huevo batido**, recién salida del aceite.
+5. Reposo en el huevo **5 min, 10 como mucho**.
+6. Cuajar **muy poco**: solo el borde, más o menos **un padrenuestro por lado** (uno o dos).
+7. Reposo de 5 min y cortar.
 
-## Día 31
-_(pendiente)_
+## Logística nueva (16 dic) · todo adelantado el 30
+El problema de otros años: freír, cuajar y servir todo en el momento.
+- **30 · huevos pasteurizados:** en el roner, **con cáscara, a 57 °C durante 75 min** → agua con hielo → nevera. Huevos sin grietas y bien cubiertos de agua. **No pasar de 58 °C**: a 57 °C la clara se queda un poco lechosa pero líquida y se bate igual.
+- **30 · patata frita:** como siempre, pero en lugar de ir al huevo se guarda **con su propio aceite** (escurrida solo un poco), en táper hermético o bolsa sin aire → nevera. Esa capa de aceite evita que se reseque.
+- **31 · templar la patata en el horno** (más limpio que volver a freír, y es mucha patata): extendida en bandeja, **tapada con papel de aluminio, a ~150 °C**, hasta que esté caliente.
+- **31 · al huevo pasteurizado** → reposo de 5–10 min → cuajar → reposo → cortar.
+- Con el huevo pasteurizado, el calor de la patata es por textura, no por seguridad: el calor de la patata **no pasteuriza** un huevo crudo.
+
+## Día 31 · corte y servicio
+- **Trozos más pequeños que otros años** (la gente decía que eran grandes): **12 por tortilla, en cuadrícula de 3 × 4**, en lugar de 8 en cuñas.
+- Idea: con una **sartén cuadrada** salen 12 cuadrados iguales, sin bordes curvos.
+- Ya no se sirven en tenedor: cada cuadrado con palillo o sobre la mano.

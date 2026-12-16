@@ -4,7 +4,8 @@ Proyecto: comida/cena de Nochevieja 2026 ("Todovieja 2026") para 30–40 amigos 
 
 ## Contexto fijo
 - Cocina todo el anfitrión. El día 31 solo hay 1–2 ayudantes y sobre todo para **emplatar**: la cocina es pequeña.
-- Disponibilidad: libre del 15 al 23 dic. Fuera (Guadalajara) del 24 al 28 dic. De vuelta en Madrid el 28 por la tarde. Días de trabajo final: 29, 30 y 31.
+- Disponibilidad (actualizada el 16 dic): franjas reales en `plan/calendario.md`. Mañanas de 9 a 13 y tardes de 17 a 20; **no trabaja por la noche**. Fuera del **jue 24 al dom 27 por la mañana**; el dom 20, probablemente fuera. Vacaciones y días enteros: tarde del 27, y del 28 al 30.
+- Compra de barrio: ver la tabla de tiendas en `compras/compras.md` (Cárnico, Hermanos Ortiz, Típicos Market, Frutería San Miguel, Lidl/Mercadona y Mercado de Ayala).
 - Frío: un combi con **3 cajones de congelador** (casi vacíos y reservados para esto) y una nevera. El congelador es el cuello de botella → ver `plan/congelador.md`.
 - **Formato: toda la comida y la cena es DE PIE.** Cada plato tiene que poder comerse con una mano o en un bocado: vasitos, cucharitas, tostas, brochetas, cazuelitas. Nada de cuchillo y tenedor.
 - **Horarios del 31:** comida desde las 14:00 (hay rezagados hasta ~15:00), postre sobre las 17:30–18:00, cena ~22:00, **postres terminados a las 23:30** (uvas a las 00:00). Los platos se reparten entre la comida y la cena.

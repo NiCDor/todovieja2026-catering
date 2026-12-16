@@ -3,7 +3,7 @@
 | Planificación | |
 |---|---|
 | Estado | ✅ Técnica definida (avozmechef) · pendiente de prueba |
-| Cuándo | Comprar, sacar lomos y **congelar el 22** · nevera **el 30** (24 h) · cortar y formar **el 31** |
+| Cuándo | Comprar **ya en lomos** en la pescadería y **congelar el mar 22** (Mercado de Ayala, misma visita que la costilla) · nevera **el 30** (24 h) · el 31 solo atemperar, soplete y formar |
 | ¿Congela? | **Obligatorio** (anisakis): ≥ 5 días en congelador doméstico de 3 estrellas |
 | Cantidad 35 pax | 40 uds → **~20–22 salmonetes medianos** (150–200 g); 1 lomo = 1 nigiri |
 | Delegable | No |

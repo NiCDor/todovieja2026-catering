@@ -2,7 +2,7 @@
 
 | Planificación | |
 |---|---|
-| Estado | 🔲 Receta pendiente |
+| Estado | ✅ Receta del anfitrión (falta reescalar a 35) |
 | Cuándo | 30 |
 | ¿Congela? | No |
 | Cantidad 35 pax | ~3 kg |
@@ -11,11 +11,25 @@
 ## Notas técnicas y de planificación
 Patata enfriada rápido antes de mezclarla. Mayonesa con huevo pasteurizado. Nevera ≤ 4 °C y tandas pequeñas en la mesa (regla de 2 h).
 
-## Ingredientes
-_(pendiente)_
+## Ingredientes (tanda base del anfitrión)
+- Patatas: 3 medianas o 2 grandes
+- Zanahorias: 1–2, según tamaño
+- Aceitunas rellenas de anchoa (La Española): 1 bote, **bien picadas**
+- Bonito del norte de Lidl: 1 bote grande (~350 ml), escurrido. **Se guarda el aceite** para la mayonesa
+- Huevos duros: 3 medianos-grandes
+- Mayonesa: el aceite del bonito + girasol hasta completar, 1 huevo mediano-grande y un poco de vinagre
+
+### Sal de anchoa (topping nuevo)
+Anchoas derretidas en sartén a fuego medio + pan rallado, tostado hasta que quede suelto y crujiente. Muy potente: por encima, en el último momento.
+
+### Base: corteza de trigo
+Corteza de trigo (tipo Bocabit) comprada seca y en tamaño bocado. Se fríe en AOVE (unos 200 °C, como las patatas; a 180 °C también suflan y el AOVE no humea), se escurre bien y aguanta en bolsas de un día para otro.
 
 ## Elaboración
-_(pendiente)_
+1. Cocer patata y zanahoria; enfriar rápido.
+2. Mayonesa con el aceite del bonito + girasol, el huevo y el vinagre.
+3. Mezclar patata, zanahoria, huevo duro, aceitunas picadas y el bonito bien integrado con la mayonesa.
+4. **Reposo de un día para otro** en nevera (se hace el 30).
 
 ## Día 31
-_(pendiente)_
+Freír las cortezas el 30 (o el 31 temprano). Al servir: cucharada de ensaladilla sobre cada corteza + sal de anchoa por encima. Montar justo antes para que la corteza no se ablande.

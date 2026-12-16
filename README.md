@@ -15,27 +15,27 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 
 | # | Plato | Cuándo se hace | ¿Congela? | Cantidad (35 bocados, sin repetir) | Estado |
 |---|---|---|---|---|---|
-| 1 | [Gildas](recetas/gildas.md) | 30 | No | 35 uds | 🔲 |
+| 1 | [Gildas](recetas/gildas.md) | 30 | No | **~100 uds** (de boquerón; se repiten) | ✅ |
 | 2 | [Caldo](recetas/caldo.md) | 16, ~18 y ~21 (3 tandas) | ✅ Sí | **~7 L** (copitas; ~20 cl por persona en total) | 🧪 tanda 1 en marcha |
 | 3 | [Mac n cheese](recetas/mac-n-cheese.md) | 30 | No | 35 bocados → ~700 g de pasta seca (receta ×1,5) | ✅ |
 | 4 | [Langostino crudo](recetas/langostino.md) | Ya comprado · nevera el 30 · montar el 31 | Ya congelado | 35 uds | ✅ 🟢 |
-| 5 | [Ensaladilla](recetas/ensaladilla.md) | 30 | No | 35 bocados → ~1,75 kg | 🔲 |
+| 5 | [Ensaladilla](recetas/ensaladilla.md) | 30 | No | 35 bocados sobre corteza de trigo, con sal de anchoa | ✅ |
 | 6 | [Coronation chicken](recetas/coronation.md) | Pollo y base 29, mezcla 30 | No | 35 tartaletas (receta ×3,5) | ✅ |
 | 7 | [Steak tartar](recetas/steak-tartar.md) | **31**, última hora | No | 35 montaditos → ~1,05 kg de carne limpia (×4,2) | ✅ |
 | 8 | [Nacho con rabo](recetas/nacho-con-rabo.md) | Rabo **sáb 19** (con las carrilleras) | ✅ Rabo sí | 35 nachos → **1 kg de rabo de toro en crudo** (dato probado por el anfitrión) | ✅ |
 | 9 | [Croqueta](recetas/croqueta.md) | **Se compra fresca** (Cárnico) el 29–30 · se fríe el 31 | No | 35 (3 bandejas) | ✅ comprada |
-| 10 | 🌙 [Crema calabaza y zanahoria](recetas/crema-calabaza-zanahoria.md) | 19–20 (con el asado de los gnocchi) | ✅ Sin nata | 35 vasitos → ~3 L | 🔲 |
+| 10 | 🌙 [Crema calabaza y zanahoria](recetas/crema-calabaza-zanahoria.md) | **28–29**, en tandas | **No: nevera** | 35 copitas (~7 L a 20 cl) | ✅ |
 | 11 | [Nigiri de salmonete](recetas/nigiri-salmonete.md) · [base sushi](recetas/sushi-base.md) | Congelar **el 22**, montaje 31 | Pescado sí (obligatorio) | 35 uds (~18 salmonetes) | ✅ técnica |
-| 12 | [Nigiri de Wagyu](recetas/nigiri-wagyu.md) | Cortado el 30–31, montaje 31 | No | 35 uds (~450 g) | ✅ técnica |
+| 12 | [Nigiri de Wagyu](recetas/nigiri-wagyu.md) | Fileteado en Cárnico, recoger el 30 · montaje 31 | No | 35 uds (~450 g) · shari 13 g | ✅ técnica |
 | 13 | [Cogollo](recetas/cogollo.md) · comida (miso y naranja) **+ 🌙 cena** (manzana y mostaza) | Lavado y vinagretas el 30, aliño al momento | No | 35 cuartos en cada servicio → ~9 + ~9 cogollos (+ hojas del saam) | ✅ |
 | 14 | 🌙 [Gnocchi](recetas/gnocchi.md) | 19–20 | ✅ Sí (2 fases) | **1 gnocchi por persona** (en cucharita) → ~50 uds con margen = **receta base ×1** | 🧪→✅ |
 | 15 | [Canelón](recetas/canelon.md) | Relleno 21; montaje 29 | ✅ Relleno sí | 35 uds (Ruscalleda al ~52 %) | ✅ |
 | 16 | 🌙 [Patatas fritas](recetas/patatas-fritas.md) | Método Diego Doal: día 1 el 18 → ❄️ · fritura el 31 (cena) | ✅ Sí | 35 cucuruchos pequeños → ~2 kg de patata | ✅ |
-| 18 | [Tortilla](recetas/tortilla.md) | 31 mañana | No | 35 pinchos → 2 tortillas grandes | 🔲 |
+| 18 | [Tortilla](recetas/tortilla.md) | Huevos pasteurizados y patata el 30 · cuajar el 31 | No | **3 tortillas × 12 cuadrados** | ✅ |
 | 19 | 🌙 [Saam de costilla Duroc](recetas/saam-costilla-duroc.md) | Baja temperatura (**65 °C, 18 h**) el 20–21 → ❄️ | ✅ Sí, al vacío | 35 hojas → ~1,5 kg de costilla (Mercado de Ayala) | ✅ |
-| 20 | 🌙 [Lomo alto](recetas/lomo-alto.md) | 31 | No | 35 bocados → ~1,6 kg | 🔲 |
-| P1 | Tarta de queso (postre de la comida) | 29–30 · **la hace la mujer del anfitrión** | — | 35 porciones (2 tartas) | ✅ delegada |
-| P2 | Postre de la noche | ? | ? | 35 bocados | 🔲 por decidir |
+| 20 | 🌙 [Lomo alto](recetas/lomo-alto.md) | 31 (sellado inverso, horno a 120 °C) | No | 2–3 piezas de ~0,5 kg | ✅ |
+| P1 | Tarta de queso (postre de la comida) | **Segura: la hace Clara.** Suele hacerla en el último momento: mejor la noche del 30 que el 31 por la mañana (horno) | — | 35 porciones | ✅ delegada |
+| P2 | Postre de la noche | ? | ? | 35 bocados | 🔲 abierto (peor caso: panettone comprado; o una 2ª tarta de Clara) |
 | R | [Carrilleras (reserva)](recetas/carrilleras.md) | **sáb 19** (con el rabo) | ✅ Sí | 1,5 kg de ternera (plato aparte) | ✅ |
 
 > **Regla de cantidades (16 dic):** **35 personas, 1 bocado por persona y plato, sin repetir** (1 croqueta, 1 nigiri de cada, 1 cuarto de cogollo…). Si cambia el número de invitados, se reescala todo en proporción.
@@ -46,7 +46,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 - [x] Horarios: comida desde las 14:00 (rezagados hasta ~15:00), postre ~17:30–18:00, cena ~22:00, **postres terminados a las 23:30**, uvas a las 00:00 → ver `plan/dia-31.md`
 - [x] Reparto comida/cena decidido (cena: crema de calabaza, gnocchi, patatas, saam y lomo alto)
 - [ ] Postres: tarta de queso ✅ (la hace la mujer del anfitrión) · decidir el de la noche
-- [ ] Sushi: prueba del arroz con 350 g antes del 23 · capacidad de la olla exprés · corte y origen del wagyu.
+- [ ] Sushi: **13 g de shari por nigiri → 500 g de arroz en seco (2 tandas de 250 g)** · prueba el lun 21 · corte y origen del wagyu.
 - [ ] Ideas sin decidir en [`ideas/`](ideas/) (huevos rellenos, spanakopita…).
 - [ ] Alergias o intolerancias entre los invitados.
 - [ ] **Formato de pie, plato a plato:** decidir el recipiente o soporte de cada uno (p. ej. gnocchi en cucharita o vasito, canelón cortado en dos, lomo alto sobre pan, tartar en tosta, crema en vasito, mac n cheese en cazuelita o en bocado gratinado y cortado). Y cuántos vasitos, cucharitas y platitos hacen falta.

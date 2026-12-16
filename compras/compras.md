@@ -1,63 +1,106 @@
-> ⚖️ **16 dic · regla nueva: 35 personas, 1 bocado por persona y plato.** Las cantidades del README mandan. Las tablas de abajo se irán ajustando, y algunas aún llevan los cálculos antiguos (más altos).
-
 # Compras
 
-Cantidades provisionales: se irán cerrando según se completen las fichas. Marca 🟢 cuando esté comprado.
+**Comprar de barrio.** Marca 🟢 lo que ya esté comprado. Cantidades para 35 bocados (ver cada ficha).
 
-## A · Seca y no perecedera (mié 16)
-- [ ] Bolsas zip de congelación (muchas: ~40 de 1 L y ~20 de 3 L), cinta de carrocero, rotulador permanente
-- [ ] Mangas pasteleras desechables (relleno del canelón)
-- [ ] Papel de horno, film y papel de aluminio
-- [ ] Termómetro de nevera y termómetro de cocina (pincho)
-- [ ] Harina de repostería (gnocchi, ~0,5 kg) + harina normal (bechamel)
-- [ ] Pan rallado / panko (croquetas)
-- [ ] Tomate concentrado (gnocchi; 1 lata o tubo de ~140 g)
-- [ ] Pasta corta para mac n cheese (1,2 kg), placas de canelón (~45)
-- [ ] Vinagre de sidra (caldo), brandy, Jerez dulce y Jerez seco (canelón), Pedro Ximénez (carrilleras), manteca de cerdo
-- [x] 🟢 **Pedido Nishikidori #48694:** arroz Nanatsuboshi 2 kg + Koshihikari 1 kg, vinagre de arroz y ume, shiro shoyu, uzukuchi, mirin, yuzu, nori
-- [ ] Falta para el sushi: dashi (o kombu + katsuobushi), katsuobushi, wasabi bueno, vieiras secas (opcional)
-- [ ] **Soplete** (nigiris + saam): cabezal que se enrosca a un cartucho de gas (tipo Iwatani o Bernzomatic), mejor que los recargables pequeños. Leroy Merlin, ferretería grande o Amazon, ~30–40 €. + cartuchos de gas de camping
-- [ ] Saam: chipotle en adobo, 2 cebollas rojas, vinagre de manzana, bolsas de vacío
-- [ ] Totopos grandes y gruesos: 2 bolsas · jalapeños en rodajas (Mercadona)
-- [ ] Gildas: piparras, aceitunas manzanilla, anchoas (o boquerón en vinagre si se prefiere), palillos
-- [ ] Aceite de oliva (mucho), aceite para freír (girasol alto oleico: ~5 L; tener en cuenta las dos frituras de las patatas)
+## Tiendas
+| Tienda | Qué |
+|---|---|
+| **Cárnico** (c/ Eloy Gonzalo) | **Toda la carne** y las croquetas |
+| **Hermanos Ortiz** (encurtidos, c/ Fernando el Católico, junto al Mercado de Vallehermoso) | Aceitunas rellenas de anchoa y piparras dulces |
+| **Típicos Market** (c/ Galileo) | Totopos (+ lo que surja) |
+| **Frutería San Miguel** (Conde Duque) | **Todo lo fresco**: verdura, patatas, huevos, cogollos, limones, hierbas |
+| **Lidl / Mercadona** | Botes y secos: bonito (Lidl, el que mejor queda; Mercadona también vale), boquerones en vinagre (Mercadona), **aceite de freír** (queda poco) y AOVE, quesos (el comté de aquí: el de la quesería de Conde Duque es demasiado caro para un plato con tantos ingredientes) |
+| **Mercado de Ayala** (en metro, ~2 h ida y vuelta) | Costilla Duroc (solo está aquí) · salmonete en lomos (si se compra aquí) |
+| Pescadería alternativa | Mercado de Vallehermoso o de Barceló |
+
+🚶 **Ruta de siempre:** Cárnico → Hermanos Ortiz → vuelta por Galileo (Típicos Market) → casa.
+
+---
+
+## Vie 18 · Ruta de siempre (paseo de las 13:00)
+**Cárnico**
+- [ ] Rabo de toro **1 kg** (para guisar el sáb 19)
+- [ ] **Encargar:**
+  - Lomo alto sin hueso: **2–3 piezas de ~0,5 kg** → recoger el **30**
+  - Wagyu **fileteado fino** con cortafiambres (~450 g, láminas de 7–8 cm) → recoger el **30 por la tarde** (o el 31 por la mañana)
+  - Pieza para tartar (solomillo, lomo bajo o entrecot), ~1 kg limpio → recoger el **30**
+  - Croquetas: **3 bandejas de 12** → recoger el **30**
+  - Carnes del canelón (pollo, morcillo y cabecera de lomo, ver ficha) → el **vie 18** o el **mié 23**
+  - Pollo del coronation (muslos y contramuslos) → el **29**
+
+**Hermanos Ortiz**
+- [ ] Aceitunas rellenas de anchoa: **~6 botes** de ~350 g (200 para 100 gildas + 1 bote para la ensaladilla). Revisar cuántas trae cada bote
+- [ ] **Piparras dulces: ~100** (y unas pocas más para el tartar)
+
+**Típicos Market**
+- [ ] Totopos grandes y gruesos: 2 bolsas
+
+Por teléfono: encargar el **salmonete en lomos con piel (~35 lomos, ~18 salmonetes)** en la pescadería del Mercado de Ayala para el mar 22.
+
+## Sáb 19 · Mañana temprano
+**Frutería San Miguel** · gnocchi
+- [ ] Calabaza (~0,7 kg), zanahoria, patata harinosa (~0,9 kg)
+
+**Lidl / Mercadona**
+- [ ] **Aceite para freír** (girasol alto oleico, ~5 L: patatas fritas, croquetas)
+- [ ] AOVE (mucho: tortilla, cortezas, cocina en general)
+- [ ] Bonito del norte, bote grande (~350 ml), para la ensaladilla
+- [ ] Cortezas de trigo secas, tamaño bocado (si las hay allí; si no, donde las compres siempre)
+- [ ] Jalapeños en rodajas (nachos)
 - [ ] Vino blanco y tinto para cocinar
-- [ ] Especias de coronation (curry suave, chutney de mango)
+- [ ] Soplete si no se ha pedido (ver abajo)
 
-## B · Carne y pescado
-Carnicería habitual: **Cárnico (c/ Eloy Gonzalo, Madrid)**.
+## Mar 22 · Mercado de Ayala (tarde, en metro)
+- [ ] **Costilla Duroc ~1,5 kg** → roner esa misma noche
+- [ ] **Salmonete en lomos con piel** → congelar esa misma noche
 
-| Qué | Cantidad | Dónde | Encargo | Recogida |
-|---|---|---|---|---|
-| Croquetas (Cárnico) | ~36 uds, 1 por persona (3 bandejas de 12, por confirmar) | Cárnico | preguntar si hay que encargarlas | **29–30** (frescas) |
-| Rabo de toro | **1 kg** | Carnicería | 15 | 16–17 |
-| Carrilleras de ternera | 1,5 kg | — | — | 🟢 comprado |
-| Costilla **Duroc** | ~1,5 kg | **Mercado de Ayala** | — | ~19–20 |
-| Salmonete | **~20–22 medianos** (150–200 g) → 40 lomos con piel | Pescadería | 15–19 | **22** |
-| Langostino mediterráneo crudo ultracongelado | ~35 uds | — | — | 🟢 comprado |
-| Lomo alto | ~2,5 kg | Carnicería | 15–23 | 30 |
-| Pieza para tartar (solomillo, lomo bajo o entrecot) | ~1,4 kg en bruto | Carnicería | 15–23 | 30 |
-| Wagyu (nigiri), pieza entera | ~600 g limpios | Carnicería premium | antes del 23 | 30 |
-| Canelón: pollo 1,2 kg + morcillo 1 kg + cabecera de lomo 1,4 kg | — | Carnicería | 15–19 | 20–21 |
-| Pollo (coronation), muslos y contramuslos | ~2,5 kg en crudo | Cárnico | — | 29 |
+## Mié 23
+- [ ] Cebolla roja ×2 y vinagre de manzana (encurtido del saam)
 
-## C · Fresca (mar 29)
-- [ ] Calabaza y zanahoria → **NO**: se compran el 19 (ver D)
-- [ ] Patatas: ensaladilla (~2 kg), fritas (~3 kg), tortilla (~2,5 kg)
-- [ ] Huevos (tortilla ~25) + **yemas pasteurizadas** (tartar, mayonesas)
-- [ ] Cogollos: **~3 bandejas de 6** (~9 para la comida, ~6–7 para la cena y las hojas exteriores para el saam) · naranjas (zumo) · miso blanco · aceite de sésamo tostado · vinagre de manzana · mostaza a la antigua · miel · **Comté** (~200 g) · parmesano (cogollo de la cena: ya hay en casa)
-- [ ] Nata, mantequilla, leche (bechamel del canelón)
-- [ ] Quesos en pieza (rallar en casa): cheddar maduro 750 g, mozzarella baja humedad 310 g, Parmesano ~400 g (mac + gnocchi + canelón), Emmental ~200 g (canelón)
-- [ ] Leche entera ~2,5 L (mac + bechamel), nata ~1,5 L, panko
-- [ ] Limones (ralladura del langostino), sal Maldon, hierbas, cebolla, ajo, chalota (tartar)
-- [ ] Tartar: pepinillos, alcaparras, piparras (las de las gildas), Dijon, Worcestershire, Tabasco, ~40 regañás o tostas finas
-- [ ] Coronation: curry, pimentón picante, yogur griego, mermelada de albaricoque, almendra laminada, cebollino, ~40 tartaletas
-- [ ] Vinagre blanco (patatas, ~90 ml)
+## Lun 28 · Frutería San Miguel · crema
+- [ ] Calabaza (½ mediana por tanda), zanahorias (2–3 por tanda), puerro, ajo
+- [ ] Caldo de pollo comprado (tipo Aneto) para la crema
+- [ ] Hay que decidir el número de tandas: a 20 cl por persona salen ~7 L
 
-## D · Para las sesiones del 16–21
-- **Sáb 19 · asado de verduras** (gnocchi ×3,3 + crema 4 L):
-  - Calabaza: ~3,2 kg (0,7 kg para gnocchi junto con zanahoria; ~2,5 kg para la crema)
-  - Zanahoria: ~1,3 kg
-  - Patata harinosa para gnocchi: ~0,9 kg
-- **Dom 20 · gnocchi**: 4 huevos (yemas), ~120 g de Parmigiano, nuez moscada
-- **Salsa de los gnocchi** (×3; se hace el 31 o su base el 30): 2 cebollas, ajo, ~140 g de tomate concentrado, ~200 ml de vino blanco, ~600 ml de nata
+## Mar 29 · Compra fresca
+**Frutería San Miguel**
+- [ ] Patatas: **tortilla ~2 kg** (Kennebec si hay; si no, Monalisa o Agria) · **ensaladilla**: 3 medianas o 2 grandes por tanda (ver ficha para 35)
+- [ ] Zanahoria (ensaladilla)
+- [ ] **Huevos: ~12 para la tortilla + 3 duros y 1 para la mayonesa por tanda de ensaladilla + margen** (se pasteurizan el 30 en el roner)
+- [ ] Cogollos (~3 bandejas de 6), naranjas, limones, hierbas, cebolla, ajo, chalota
+
+**Lidl / Mercadona**
+- [ ] Boquerones en vinagre: ~50 filetes (4–5 tarrinas) para las gildas
+- [ ] Comté (~200 g) para el cogollo · **parmesano NO: hay mucho en casa y se quiere gastar**
+- [ ] Lácteos: leche entera ~2,5 L, nata, mantequilla (mac n cheese y bechamel)
+- [ ] Quesos del mac n cheese (cheddar maduro, mozzarella baja humedad) y Emmental del canelón
+- [ ] Yogur griego, mermelada de albaricoque, almendra laminada (coronation) · ~40 tartaletas
+- [ ] Tartar: pepinillos, alcaparras, Dijon, Worcestershire, Tabasco, ~40 regañás
+- [ ] Miso blanco, aceite de sésamo tostado, mostaza a la antigua, miel, vinagre de manzana (vinagretas del cogollo)
+
+**Cárnico**
+- [ ] Pollo del coronation (encargado)
+
+## Mié 30 · Recoger en Cárnico (tarde)
+- [ ] Lomo alto · pieza del tartar · croquetas · wagyu fileteado
+
+---
+
+## Ya comprado 🟢
+- [x] Carrilleras de ternera 1,5 kg
+- [x] Langostino mediterráneo crudo ultracongelado (~35)
+- [x] Pedido Nishikidori #48694: arroz Nanatsuboshi 2 kg + Koshihikari 1 kg, vinagre de arroz y ume, shiro shoyu, uzukuchi, mirin, yuzu, nori
+- [x] Parmesano (mucho, en casa)
+
+## Material y secos (cuando se pueda)
+- [ ] **Soplete** (nigiris + saam): cabezal que se enrosca a cartucho de gas (tipo Iwatani o Bernzomatic), ~30–40 € + cartuchos
+- [ ] Bolsas zip de congelación (~40 de 1 L y ~20 de 3 L), cinta de carrocero, rotulador permanente
+- [ ] Palillos cortos (100 gildas + tortilla), mangas pasteleras, papel de horno, film y aluminio
+- [ ] Termómetro de nevera
+- [ ] Harina de repostería (gnocchi) + harina normal (bechamel), tomate concentrado
+- [ ] Pasta corta (mac n cheese), placas de canelón
+- [ ] Vinagre de sidra (caldo), brandy, Jerez dulce y seco (canelón), Pedro Ximénez (carrilleras), manteca de cerdo
+- [ ] Sushi: dashi o kombu + katsuobushi, wasabi bueno
+- [ ] Saam: chipotle en adobo, bolsas de vacío
+- [ ] Coronation: curry suave, chutney de mango
+- [ ] Vinagre blanco (patatas fritas, ~90 ml)

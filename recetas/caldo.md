@@ -2,7 +2,7 @@
 
 | Planificación | |
 |---|---|
-| Estado | 🧪 En prueba: tanda 1 el 16 dic, tanda 2 el ~18 dic |
+| Estado | 🧪 En prueba: tanda 1 el 16 dic, tanda 2 el ~18 dic · **pendiente comparar con la versión de pollo asado (Chris Young / Fat Duck)** |
 | Uso | **Aperitivo en copitas algo mayores que un chupito**, de pie. No va a croquetas ni salsas |
 | Cuándo | Tanda 1: 16 · tanda 2: ~18 (huesos congelados el 16, se pasan a nevera la noche antes) |
 | ¿Congela? | Sí, en bolsas planas |
@@ -10,6 +10,11 @@
 | Delegable | Servir en vasitos: sí (con jarra de pico o termo, caliente) |
 
 **Fuentes:** método base de [Carnes y Fuegos](fuentes/caldo-carnes-y-fuegos.md) (cocción muy larga, con vinagre). Alternativa rápida en olla a presión: [Chris Young](fuentes/caldo-chris-young.md).
+
+## Prueba comparativa: pollo asado (Chris Young / Fat Duck)
+El anfitrión quiere **probar también esta versión y compararla** con la de huesos asados antes de decidir cuál va el 31. Receta en [la ficha de Chris Young](fuentes/caldo-chris-young.md): pollo asado entero (carne, piel y huesos) desmenuzado muy fino, cebolla, zanahoria y ajo dorados, 2 L de agua hirviendo, **40–60 min a presión** y despresurización natural.
+- [ ] Hacer la prueba (fecha por decidir)
+- [ ] Cata comparada con la tanda de huesos: sabor, cuerpo, gelatina y color. Anotar aquí cuál gana.
 
 ## Ingredientes (por tanda, ~3 kg de huesos → ~3 L)
 - Huesos: carcasa y cuarto trasero de pollo, rabo de cerdo, espinazo y patas de pollo. Sin hueso de caña (no había) y no hace falta: espinazo, rabo y patas dan sabor y gelatina de sobra
