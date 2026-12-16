@@ -1,5 +1,7 @@
 # Mac n cheese (medio kilo de queso)
 
+> 👧 **16 dic: el mac n cheese es SOLO para los niños (~10).** No va en bocados: **en bandeja grande, al horno hacia las 13:30, cortado y servido en platos** a las ~14:30. Es su plato (con tortilla y croqueta antes). Cantidad: ración de comida para ~10 niños → **~700 g de pasta seca** (~70 g por niño), como estaba calculado.
+
 | Planificación | |
 |---|---|
 | Estado | ✅ Receta elegida · pendiente de hacer |

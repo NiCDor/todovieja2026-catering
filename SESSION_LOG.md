@@ -84,11 +84,12 @@ Registro de sesiones de trabajo con Claude.
 - Tarta de queso de Clara: **segura**. Postre de la noche: abierto (peor caso, panettone).
 - Parmesano: no se compra, hay mucho en casa. Comté del Lidl o Mercadona.
 - Patatas: **Agria** para las fritas (Diego Doal) · **Kennebec** para la tortilla (plan B: **Spunta**).
-- **Plato nuevo: tomate de invierno** (tipo Raf, pequeño, en cuartos; 1 cuarto por persona → ~9 tomates). Va en la **comida**, aliñado con **aceite de albahaca** casero (AOVE normal y suave de San Miguel), que se hace el sáb 19 y se congela.
+- **Plato nuevo: tomate de invierno** (tipo Raf, pequeño, en cuartos; 1 cuarto por persona → ~9 tomates). Va en la **comida**, aliñado con **aceite de albahaca** casero (AOVE arbequina de Lidl o Mercadona), que se hace el sáb 19 y se congela.
 
 - **Plato nuevo: cracker de nori** con salmón ahumado (2 paquetes, San Miguel, el 29) y furikake (Black Pepper Co). 4 paquetes de 10. Miso: ya hay en casa.
 
-- **Orden de servicio** de la comida y la cena en `plan/dia-31.md`: de lo ligero a lo intenso, pescados antes que carnes, limpiadores entre bloques (tomate y cogollo), tortilla pronto, nigiris de golpe y lo más pesado al final.
+- **Orden de servicio** de la comida y la cena en `plan/dia-31.md`: de lo ligero a lo intenso, pescados antes que carnes, limpiadores entre bloques (tomate y cogollo), tortilla y croqueta muy pronto, nigiris de golpe y lo más pesado al final.
+- **Mac n cheese solo para los niños (~10):** en bandeja, al horno a las 13:30, cortado y en platos a las ~14:30, después de tortilla y croqueta.
 
 **Pendiente (próximos pasos)**
 - [ ] Cracker de nori: confirmar que va en la comida (provisional). Los crackers se compran en la tienda china junto al Mercado de los Mostenses.

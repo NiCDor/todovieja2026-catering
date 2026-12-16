@@ -19,7 +19,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 |---|---|---|---|---|---|
 | 1 | [Gildas](recetas/gildas.md) | 30 | No | **~100 uds** (de boquerón; se repiten) | ✅ |
 | 2 | [Caldo](recetas/caldo.md) | 16, ~18 y ~21 (3 tandas) | ✅ Sí | **~7 L** (copitas; ~20 cl por persona en total) | 🧪 tanda 1 en marcha |
-| 3 | [Mac n cheese](recetas/mac-n-cheese.md) | 30 | No | 35 bocados → ~700 g de pasta seca (receta ×1,5) | ✅ |
+| 3 | [Mac n cheese](recetas/mac-n-cheese.md) 👧 **solo niños** | 30 · horno 13:30 del 31 | No | Bandeja para ~10 niños, en platos → ~700 g de pasta seca | ✅ |
 | 4 | [Langostino crudo](recetas/langostino.md) | Ya comprado · nevera el 30 · montar el 31 | Ya congelado | 35 uds | ✅ 🟢 |
 | 5 | [Ensaladilla](recetas/ensaladilla.md) | 30 | No | 35 bocados sobre corteza de trigo, con sal de anchoa | ✅ |
 | 6 | [Coronation chicken](recetas/coronation.md) | Pollo y base 29, mezcla 30 | No | 35 tartaletas (receta ×3,5) | ✅ |

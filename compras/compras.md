@@ -47,14 +47,14 @@
 Por teléfono: encargar el **salmonete en lomos con piel (~35 lomos, ~18 salmonetes)** en la pescadería del Mercado de Ayala para el mar 22.
 
 ## Sáb 19 · Mañana temprano
-**Frutería San Miguel** · gnocchi + aceite de albahaca
+**Frutería San Miguel** · gnocchi + albahaca
 - [ ] Calabaza (~0,7 kg), zanahoria, patata harinosa (~0,9 kg)
-- [ ] **AOVE normal y suave** para el aceite de albahaca (no hace falta uno caro)
 - [ ] **Albahaca fresca** (~40 g de hojas) + un puñado de espinacas (opcional)
 
 **Lidl / Mercadona**
 - [ ] **Aceite para freír** (girasol alto oleico, ~5 L: patatas fritas, croquetas)
 - [ ] AOVE (mucho: tortilla, cortezas, cocina en general)
+- [ ] **AOVE arbequina** (suave) para el aceite de albahaca: la hojiblanca es más amarga y picante
 - [ ] Bonito del norte, bote grande (~350 ml), para la ensaladilla
 - [ ] Cortezas de trigo secas, tamaño bocado (si las hay allí; si no, donde las compres siempre)
 - [ ] Jalapeños en rodajas (nachos)

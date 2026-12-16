@@ -13,20 +13,22 @@
 ## Orden de servicio ✅ (propuesta del 16 dic, noche)
 **Criterios:** de lo ligero a lo intenso, **pescados antes que carnes**, algo fresco o ácido entre bloques para limpiar el paladar, y **lo más fuerte y pesado al final**. Lo que aguanta y es de picoteo, al principio (espera a los rezagados).
 
-### Comida (14:00–17:30) · 16 bocados + tarta
+### Comida (14:00–17:30) · 15 bocados para adultos + tarta · menú aparte para ~10 niños
 | Hora aprox. | Bloque | Platos | Por qué |
 |---|---|---|---|
 | **14:00** | 1 · Bienvenida y picoteo | **Caldo** en copita · **gildas** | Algo caliente y bebible para abrir, y el ácido de la gilda despierta el apetito. Las dos aguantan a los rezagados |
-| ~14:30 | 2 · Tortilla | **Tortilla** (3 × 12 cuadrados) | Pronto, como quieres: la sacas y te la quitas de encima |
+| ~14:15 | 2 · Tortilla y croqueta | **Tortilla** (3 × 12 cuadrados) · **croqueta** | Para todos, pero **muy al principio porque es lo que comen los niños**. Y la tortilla te la quitas de encima |
+| ~14:30 | 👧 Niños | **Mac n cheese** en bandeja, cortado y en platos | **Solo para los niños** (~10): llegan con mucha hambre. Al horno antes de que llegue la gente |
 | ~14:45 | 3 · Las dos ensaladillas | **Ensaladilla** · **coronation** | Frías, desde la nevera y en bandejas pequeñas (regla de 2 h) |
 | ~15:15 | 🍅 Limpia | **Tomate** con aceite de albahaca | Fresco y limpio antes del pescado |
 | ~15:30 | 4 · Pescados | **Langostino crudo** → **cracker de nori con salmón** | De lo más delicado (langostino con limón) a lo más ahumado |
 | ~15:50 | 5 · Nigiris, de golpe | **Salmonete + wagyu**, los dos a la vez | Un solo pase: el wagyu hace de puente del pescado a la carne |
 | ~16:15 | 🥬 Limpia | **Cogollo** con vinagreta de miso y naranja | Ácido y crujiente antes de las carnes |
-| ~16:30 | 6 · Carnes | **Steak tartar** → **croqueta** → **nacho con rabo** | Del crudo fresco al frito y al guiso picante |
-| ~17:00 | 7 · Final contundente | **Canelón** → **mac n cheese** | Lo más pesado, al final |
+| ~16:30 | 6 · Carnes | **Steak tartar** → **nacho con rabo** | Del crudo fresco al guiso picante |
+| ~17:00 | 7 · Final contundente | **Canelón** | Lo más pesado, al final |
 | ~17:30 | Postre | **Tarta de queso de Clara** | |
 
+- **Menú de niños (~10):** tortilla y croqueta muy pronto → **mac n cheese** como plato, en bandeja grande, cortado y servido en platos (no en bocados). Entra al horno **hacia las 13:30**, para que salga a las ~14:30.
 - **Nigiris de golpe:** las dos tandas de arroz (250 g + 250 g) se cuecen seguidas, o una de 500 g si la prueba del lun 21 sale bien con esa cantidad. Ver `../recetas/sushi-base.md`.
 - _El cracker de nori va en la comida provisionalmente: confirmar._
 
@@ -44,7 +46,7 @@
 
 ### Notas de logística
 - **Regla de 2 h:** no se saca todo a las 14:00 para que dure hasta las 16:00. Se sacan **bandejas pequeñas y se repone desde la nevera**; lo que lleve 2 h fuera, se tira. El langostino crudo va sobre hielo y como mucho 1 h fuera.
-- El horno queda libre por la noche para el lomo alto (canelón y mac n cheese salen en la comida).
+- Horno: **mac n cheese hacia las 13:30**, canelón hacia las 16:30, y libre por la noche para el lomo alto.
 
 ## Mañana del 31 (anfitrión solo)
 - [ ] Tortillas: templar la patata del 30 en el horno (tapada, ~150 °C) → al huevo pasteurizado → reposo → cuajar → 12 cuadrados por tortilla
