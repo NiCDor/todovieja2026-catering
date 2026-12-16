@@ -20,9 +20,12 @@ Registro de sesiones de trabajo con Claude. Para retomar en un chat nuevo: *"lee
 - Caldo solo como aperitivo, en copitas: ~20 cl por persona → **~7 L → 3 tandas** (olla de 6,8 L ≈ 2,5 L por tanda).
 - Las carrilleras se hacen con la receta de diegodoal + la salsa triturada de avozmechef.
 
+- "Crema" de la lista era la crema de calabaza repetida → eliminada.
+- Rabo = misma receta que las carrilleras, con vino tinto. Nacho = totopo + rabo + jalapeño.
+
 **Pendiente (próximos pasos)**
 - [ ] Terminar la tanda 1: ~1 h a presión (o 4–5 h a fuego lento) → despresurización natural → colar → baño de hielo → nevera → desgrasar mañana → bolsas → ❄️. Anotar los litros que salgan.
-- [ ] **Jue 17: rabo + carrilleras** → falta la receta del rabo.
+- [ ] **Jue 17: rabo + carrilleras** (las dos fichas están listas).
 - [ ] Pasar a la nevera los huesos de la tanda 2 la noche antes de hacerla.
 - [ ] Respuestas a las preguntas abiertas (README → Decisiones abiertas).
 - [ ] Prueba de shari con 350 g antes del 23.

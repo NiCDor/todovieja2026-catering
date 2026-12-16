@@ -19,7 +19,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | 5 | [Ensaladilla](recetas/ensaladilla.md) | 30 | No | ~3 kg | 🔲 |
 | 6 | [Coronation (chicken)](recetas/coronation.md) | Pollo 29–30, aliño 30 | No | ~2 kg pollo cocido | 🔲 |
 | 7 | [Steak tartar](recetas/steak-tartar.md) | **31**, última hora | No | ~1,2 kg carne limpia | 🔲 |
-| 8 | [Nacho con rabo](recetas/nacho-con-rabo.md) | Rabo 17–18 | ✅ Rabo sí | ~4 kg rabo en crudo | 🔲 |
+| 8 | [Nacho con rabo](recetas/nacho-con-rabo.md) | Rabo 17–18 | ✅ Rabo sí | ~90 nachos (~4 kg de rabo en crudo) | ✅ |
 | 9 | [Croqueta](recetas/croqueta.md) | 18–19 | ✅ Crudas empanadas | ~90 uds | 🔲 |
 | 10 | [Crema calabaza y zanahoria](recetas/crema-calabaza-zanahoria.md) | 19–20 (con el asado de los gnocchi) | ✅ Sin nata | ~4 L | 🔲 |
 | 11 | [Nigiri de salmonete](recetas/nigiri-salmonete.md) · [base sushi](recetas/sushi-base.md) | Congelar **el 22**, montaje 31 | Pescado sí (obligatorio) | 40 uds (~20 salmonetes) | ✅ técnica |
@@ -28,7 +28,6 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | 14 | [Gnocchi](recetas/gnocchi.md) | 19–20 | ✅ Sí (2 fases) | ~175 uds (5/pax) | 🧪→✅ |
 | 15 | [Canelón](recetas/canelon.md) | Relleno 21; montaje 29 | ✅ Relleno sí | ~40 uds (Ruscalleda al 60 %) | ✅ |
 | 16 | [Patatas fritas](recetas/patatas-fritas.md) | 31 | — | ~3 kg | 🔲 |
-| 17 | [Crema](recetas/crema.md) | — | — | — | ❓ Es una crema de calabaza: ¿la misma que la nº 10 (duplicada) o una segunda? |
 | 18 | [Tortilla](recetas/tortilla.md) | 31 mañana | No | 3–4 tortillas grandes | 🔲 |
 | 19 | [Saam de costilla Duroc](recetas/saam-costilla-duroc.md) | Costilla 20–21 | ✅ Sí | ~4 kg costilla | 🔲 |
 | 20 | [Lomo alto](recetas/lomo-alto.md) | 31 | No | ~2,5 kg | 🔲 |
@@ -37,7 +36,6 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 > Las cantidades son un primer cálculo para picoteo largo con ~20 platos. Hay que validarlas plato a plato.
 
 ## Decisiones abiertas
-- [ ] "Crema" (nº 17) es una crema de calabaza: ¿duplicado de la nº 10 o una segunda crema distinta?
 - [ ] ¿Comida, cena o las dos? ¿A qué hora empieza el servicio el 31? Con eso se cierra el minuto a minuto.
 - [ ] ¿El **cogollo** es un plato aparte o la hoja para el saam?
 - [ ] ¿Hay postres? ¿Los traen los invitados?
