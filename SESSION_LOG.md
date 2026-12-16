@@ -35,7 +35,7 @@ Registro de sesiones de trabajo con Claude. Para retomar en un chat nuevo: *"lee
 - Tarta de queso: la hace la mujer del anfitrión. Coordinar el hueco de horno y de nevera del 29–30.
 - Steak tartar y coronation salen del vídeo de aperitivos de Diego Doal; hay que volver a pedir esas dos recetas a Gemini.
 
-- **Reparto decidido:** cena = gnocchi, patatas fritas, saam y lomo alto (+ postre de la noche). Todo lo demás, incluida la tortilla, en la comida.
+- **Reparto decidido:** cena = crema de calabaza, gnocchi, patatas fritas, saam y lomo alto (+ postre de la noche). Todo lo demás, incluida la tortilla, en la comida.
 
 **Pendiente (próximos pasos)**
 - [ ] Terminar la tanda 1: ~1 h a presión (o 4–5 h a fuego lento) → despresurización natural → colar → baño de hielo → nevera → desgrasar mañana → bolsas → ❄️. Anotar los litros que salgan.

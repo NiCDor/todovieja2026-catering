@@ -8,7 +8,7 @@ Comida/cena de Nochevieja para 30–40 personas (base de cálculo: **35**).
 
 ## Menú y estado
 
-**Reparto:** todos los platos van en la **comida**, salvo 🌙 **cena** = gnocchi, patatas fritas, saam y lomo alto (+ postre de la noche). Ver `plan/dia-31.md`.
+**Reparto:** todos los platos van en la **comida**, salvo 🌙 **cena** = crema de calabaza, gnocchi, patatas fritas, saam y lomo alto (+ postre de la noche). Ver `plan/dia-31.md`.
 
 
 Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho y congelado · 🍽️ listo
@@ -24,7 +24,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | 7 | [Steak tartar](recetas/steak-tartar.md) | **31**, última hora | No | ~1,25 kg de carne (×5) → ~40 montaditos | ✅ |
 | 8 | [Nacho con rabo](recetas/nacho-con-rabo.md) | Rabo 17–18 | ✅ Rabo sí | ~90 nachos (~4 kg de rabo en crudo) | ✅ |
 | 9 | [Croqueta](recetas/croqueta.md) | **Se compra fresca** (Cárnico) el 29–30 · se fríe el 31 | No | 1 por persona: ~36 uds (3 bandejas) | ✅ comprada |
-| 10 | [Crema calabaza y zanahoria](recetas/crema-calabaza-zanahoria.md) | 19–20 (con el asado de los gnocchi) | ✅ Sin nata | ~4 L | 🔲 |
+| 10 | 🌙 [Crema calabaza y zanahoria](recetas/crema-calabaza-zanahoria.md) | 19–20 (con el asado de los gnocchi) | ✅ Sin nata | ~4 L | 🔲 |
 | 11 | [Nigiri de salmonete](recetas/nigiri-salmonete.md) · [base sushi](recetas/sushi-base.md) | Congelar **el 22**, montaje 31 | Pescado sí (obligatorio) | 40 uds (~20 salmonetes) | ✅ técnica |
 | 12 | [Nigiri de Wagyu](recetas/nigiri-wagyu.md) | Recoger 30, montaje 31 | No | 40 uds (~600 g) | ✅ técnica |
 | 13 | [Cogollo](recetas/cogollo.md) | Lavado 30, aliño 31 | No | ~12 cogollos | 🔲 |
@@ -42,7 +42,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 
 ## Decisiones abiertas
 - [x] Horarios: comida desde las 14:00 (rezagados hasta ~15:00), postre ~17:30–18:00, cena ~22:00, **postres terminados a las 23:30**, uvas a las 00:00 → ver `plan/dia-31.md`
-- [x] Reparto comida/cena decidido (cena: gnocchi, patatas, saam y lomo alto)
+- [x] Reparto comida/cena decidido (cena: crema de calabaza, gnocchi, patatas, saam y lomo alto)
 - [ ] ¿El **cogollo** es un plato aparte o la hoja para el saam?
 - [ ] Postres: tarta de queso ✅ (la hace la mujer del anfitrión) · decidir el de la noche
 - [ ] Sushi: prueba del arroz con 350 g antes del 23 · capacidad de la olla exprés · corte y origen del wagyu.
