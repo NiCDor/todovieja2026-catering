@@ -3,14 +3,15 @@
 | Planificación | |
 |---|---|
 | Estado | ✅ Decidido: **se compran hechas** en **Cárnico (c/ Eloy Gonzalo, Madrid)**, la carnicería habitual |
-| Cuándo | Comprar y freír al momento el 31 (ver abajo cuándo comprarlas) |
-| ¿Congela? | Depende de si vienen frescas o congeladas (por confirmar) |
+| Cuándo | **Comprar el 29–30** (frescas) → nevera → freír al momento el 31 |
+| ¿Congela? | No: **vienen frescas** y no ocupan congelador |
 | Cantidad 35 pax | **1 por persona → ~36–40 uds → 3 bandejas** si son de 12 (por confirmar cuántas trae cada bandeja) |
 | Delegable | No (freír lo hace el anfitrión) |
 
 ## Pendiente de confirmar en Cárnico
 - [ ] ¿Cuántas croquetas trae cada bandeja? (se cree que 12)
-- [ ] ¿Se venden frescas o congeladas? ¿Hay que encargarlas para Nochevieja?
+- [x] Son **frescas**
+- [ ] ¿Hay que encargarlas para Nochevieja?
 - [ ] ¿De qué sabores las tienen?
 
 ## Cuándo comprarlas

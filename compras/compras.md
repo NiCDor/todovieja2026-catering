@@ -26,7 +26,7 @@ Carnicería habitual: **Cárnico (c/ Eloy Gonzalo, Madrid)**.
 
 | Qué | Cantidad | Dónde | Encargo | Recogida |
 |---|---|---|---|---|
-| Croquetas (Cárnico) | ~36 uds, 1 por persona (3 bandejas de 12, por confirmar) | Cárnico | preguntar si hay que encargarlas | 29–30 (frescas) o antes del 23 (para congelar) |
+| Croquetas (Cárnico) | ~36 uds, 1 por persona (3 bandejas de 12, por confirmar) | Cárnico | preguntar si hay que encargarlas | **29–30** (frescas) |
 | Rabo de toro/vaca | ~4 kg | Carnicería | 15 | 16–17 |
 | Carrilleras de ternera | 1,5 kg | — | — | 🟢 comprado |
 | Costilla Duroc | ~4 kg | Carnicería | 15 | 20–21 |
