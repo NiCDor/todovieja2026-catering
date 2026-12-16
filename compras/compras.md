@@ -12,7 +12,8 @@ Cantidades provisionales: se irán cerrando según se completen las fichas. Marc
 - [ ] Tomate concentrado (gnocchi; 1 lata o tubo de ~140 g)
 - [ ] Pasta corta para mac n cheese (1,2 kg), placas de canelón (~45)
 - [ ] Vinagre de sidra (caldo), brandy, Jerez dulce y Jerez seco (canelón), Pedro Ximénez (carrilleras), manteca de cerdo
-- [ ] Arroz de sushi, vinagre de arroz, alga nori (si el nigiri la lleva), salsa de soja, wasabi
+- [ ] **Tienda asiática:** arroz japonés de grano corto (~1 kg), vinagre de arroz, soja japonesa, soja blanca (shiro shoyu), mirin, dashi (o kombu + katsuobushi), katsuobushi, wasabi, vieiras secas (opcional)
+- [ ] Gas para el soplete
 - [ ] Totopos/nachos
 - [ ] Gildas: piparras, aceitunas manzanilla, anchoas (o boquerón en vinagre si se prefiere), palillos
 - [ ] Aceite de oliva (mucho), aceite para freír (girasol alto oleico: ~5 L)
@@ -25,11 +26,11 @@ Cantidades provisionales: se irán cerrando según se completen las fichas. Marc
 | Rabo de toro/vaca | ~4 kg | Carnicería | 15 | 16–17 |
 | Carrilleras de ternera | 1,5 kg | — | — | 🟢 comprado |
 | Costilla Duroc | ~4 kg | Carnicería | 15 | 20–21 |
-| Salmonete (lomos) | ~1 kg limpio (40 lomos) | Pescadería | 15–19 | **22** |
+| Salmonete | **~20–22 medianos** (150–200 g) → 40 lomos con piel | Pescadería | 15–19 | **22** |
 | Langostino congelado | ~3 kg | Pescadería/súper | — | 22–23 |
 | Lomo alto | ~2,5 kg | Carnicería | 15–23 | 30 |
 | Pieza para tartar (solomillo o tapa) | ~1,3 kg | Carnicería | 15–23 | 30 |
-| Wagyu (nigiri) | ~500 g | Carnicería premium | 15–23 | 30 |
+| Wagyu (nigiri), pieza entera | ~600 g limpios | Carnicería premium | antes del 23 | 30 |
 | Canelón: pollo 1,2 kg + morcillo 1 kg + cabecera de lomo 1,4 kg | — | Carnicería | 15–19 | 20–21 |
 | Pollo (coronation) | ~3 kg en crudo (muslos deshuesados o pechuga) | — | — | 29 |
 

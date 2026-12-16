@@ -1,5 +1,7 @@
 # Gnocchi de calabaza, zanahoria y patata con salsa cremosa de tomate
 
+**Fuente:** [ficha original (PDF)](fuentes/gnocchi-ficha-original.pdf)
+
 | Planificación | |
 |---|---|
 | Estado | ✅ Receta probada con éxito (prueba del 8 dic) |

@@ -40,7 +40,7 @@ Principio: **todo lo que congela bien se hace del 16 al 23**. Del 29 al 31 solo 
 - [ ] **Relleno de canelón** → mangas planas → ❄️
 
 ### Mar 22 · Pescado y marisco
-- [ ] **Salmonete**: comprar, sacar lomos, secar, envasar → ❄️ **el mismo día** (necesita ≥ 5 días; estará listo el 27)
+- [ ] **Salmonete** (~20–22): comprar, sacar lomos con piel, quitar espinas, secar, envasar en plano → ❄️ **el mismo día** (necesita ≥ 5 días; estará listo el 27)
 - [ ] **Langostinos** congelados → ❄️
 - [ ] Salsas estables: ssamjang u otras del saam, encurtidos rápidos (aguantan 2 semanas en nevera)
 
@@ -71,6 +71,7 @@ Principio: **todo lo que congela bien se hace del 16 al 23**. Del 29 al 31 solo 
 - [ ] **Mac n cheese**: montar en bandejas → nevera (se gratina el 31)
 - [ ] Lavar y secar los cogollos
 - [ ] Pelar las patatas para fritas y dejarlas en agua fría en la nevera (o precocerlas: primera fritura a 140 °C)
+- [ ] Sushi: **salsa nikiri** y sushi-zu (aliño del arroz) · afilar el cuchillo · limpiar el wagyu en bloque
 - [ ] Repasar `dia-31.md` con los ayudantes
 
 ### Jue 31 · Servicio
