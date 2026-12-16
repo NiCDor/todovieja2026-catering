@@ -25,7 +25,7 @@
 - [ ] **Encargar:**
   - Lomo alto sin hueso: **2–3 piezas de ~0,5 kg** → recoger el **30**
   - Wagyu **fileteado fino** con cortafiambres (~450 g, láminas de 7–8 cm) → recoger el **30 por la tarde** (o el 31 por la mañana)
-  - **Tartar: cortada a cuchillo**, ~1,05 kg limpia → recoger el **31 a las 9:00** (que vaya un ayudante o Clara). Plan B: pieza entera el 30
+  - **Tartar: cortada a cuchillo**, ~1,05 kg limpia → recoger el **31 a primera hora**, en el paseo de Laika. Plan B: pieza entera el 30
   - Croquetas: **3 bandejas de 12** → recoger el **30**
   - Carnes del canelón (pollo, morcillo y cabecera de lomo, ver ficha) → el **vie 18** o el **mié 23**
   - Pollo del coronation (muslos y contramuslos) → el **29**

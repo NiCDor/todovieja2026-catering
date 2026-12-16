@@ -4,8 +4,8 @@
 |---|---|
 | Estado | ✅ Receta elegida |
 | Servicio | Comida, a partir de las 15:00 (al momento) |
-| Cuándo | Encargar en Cárnico **cortada a cuchillo** · **recoger el 31 a primera hora** (mejor que vaya un ayudante o Clara) · encurtidos **el 30** · aliñar **el 31, en la última hora** |
-| Encargo (16 dic) | Llamar a Cárnico: *"carne para tartar cortada a cuchillo, ~1,05 kg limpia, para recoger el 31 a las 9:00"*. **No cortada el 30**: picada, la carne cruda tiene mucha superficie expuesta y no debe pasar una noche así para servirla cruda a 35 personas. Plan B si nadie puede ir el 31: recoger el 30 la **pieza entera** y cortarla tú el 31 (~20–30 min) |
+| Cuándo | Encargar en Cárnico **cortada a cuchillo** · **recoger el 31 a primera hora**, en el paseo de Laika · encurtidos **el 30** · aliñar **el 31, en la última hora** |
+| Encargo (16 dic) | Llamar a Cárnico: *"carne para tartar cortada a cuchillo, ~1,05 kg limpia, para recoger el 31 a primera hora"* (preguntar a qué hora abren ese día). **No cortada el 30**: picada, la carne cruda tiene mucha superficie expuesta y no debe pasar una noche así para servirla cruda a 35 personas. Plan B si nadie puede ir el 31: recoger el 30 la **pieza entera** y cortarla tú el 31 (~20–30 min) |
 | ¿Congela? | No |
 | Cantidad 35 pax | **~1,25 kg de carne limpia (receta ×5)** → ~35–40 montaditos de ~30 g |
 | Delegable | Montar sobre la tosta: sí, una vez aliñado |

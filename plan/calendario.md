@@ -90,7 +90,7 @@
 - [ ] Mañana · **compra**: Frutería San Miguel (crema: calabaza, zanahoria, puerro, ajo) + **Lidl o Mercadona** (boquerones, lácteos, quesos, caldo comprado para la crema, lo que falte de secos)
 - [ ] **Crema de calabaza**, tandas en olla exprés → enfriar rápido → nevera (sigue el 29 si no da tiempo)
 - [ ] **Nikiri y sushi-zu** (aguantan semanas)
-- [ ] Llamar a Cárnico: confirmar los encargos del 30 (lomo alto, wagyu fileteado, croquetas), el pollo del 29 y **el tartar cortado a cuchillo para el 31 a las 9:00**. Decidir quién lo recoge
+- [ ] Llamar a Cárnico: confirmar los encargos del 30 (lomo alto, wagyu fileteado, croquetas), el pollo del 29 y **el tartar cortado a cuchillo para el 31 a primera hora** (preguntar a qué hora abren el 31; se recoge en el paseo de Laika)
 - [ ] Noche: pasar a la nevera **el caldo** y la **costilla del saam** (sin abrir la bolsa)
 
 ### Mar 29 · Mañana y tarde
