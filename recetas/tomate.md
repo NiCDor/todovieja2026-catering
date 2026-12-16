@@ -17,7 +17,7 @@ Plato muy fácil y muy importante: un **tomate muy bueno**, tipo **Raf de invier
 2. Aliñar con el **aceite de albahaca** y unas escamas de sal (Maldon).
 
 ## Aceite de albahaca (adelantado y congelado)
-**Aceite base:** un AOVE muy bueno, **verde e intenso**, de la Frutería San Miguel.
+**Aceite base:** un **AOVE normal y suave** (de la Frutería San Miguel), sin más historia. Un aceite caro e intenso compite con la albahaca y amarga al triturarlo; mejor uno suave tipo arbequina.
 
 **Una tanda (~250 ml, sobra para 35 cuartos):**
 - 35 g de hojas de albahaca fresca (+ 25 g de espinaca, opcional: fija el color verde)

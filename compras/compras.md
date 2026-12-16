@@ -49,7 +49,7 @@ Por teléfono: encargar el **salmonete en lomos con piel (~35 lomos, ~18 salmone
 ## Sáb 19 · Mañana temprano
 **Frutería San Miguel** · gnocchi + aceite de albahaca
 - [ ] Calabaza (~0,7 kg), zanahoria, patata harinosa (~0,9 kg)
-- [ ] **AOVE muy bueno, verde e intenso** (aceite de albahaca del tomate)
+- [ ] **AOVE normal y suave** para el aceite de albahaca (no hace falta uno caro)
 - [ ] **Albahaca fresca** (~40 g de hojas) + un puñado de espinacas (opcional)
 
 **Lidl / Mercadona**

@@ -84,7 +84,7 @@ Registro de sesiones de trabajo con Claude.
 - Tarta de queso de Clara: **segura**. Postre de la noche: abierto (peor caso, panettone).
 - Parmesano: no se compra, hay mucho en casa. Comté del Lidl o Mercadona.
 - Patatas: **Agria** para las fritas (Diego Doal) · **Kennebec** para la tortilla (plan B: **Spunta**).
-- **Plato nuevo: tomate de invierno** (tipo Raf, pequeño, en cuartos; 1 cuarto por persona → ~9 tomates). Va en la **comida**, aliñado con **aceite de albahaca** casero (AOVE verde intenso de San Miguel), que se hace el sáb 19 y se congela.
+- **Plato nuevo: tomate de invierno** (tipo Raf, pequeño, en cuartos; 1 cuarto por persona → ~9 tomates). Va en la **comida**, aliñado con **aceite de albahaca** casero (AOVE normal y suave de San Miguel), que se hace el sáb 19 y se congela.
 
 - **Plato nuevo: cracker de nori** con salmón ahumado (2 paquetes, San Miguel, el 29) y furikake (Black Pepper Co). 4 paquetes de 10. Miso: ya hay en casa.
 
