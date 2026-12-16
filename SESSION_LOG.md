@@ -54,7 +54,9 @@ Registro de sesiones de trabajo con Claude.
 - Cierre de la sesión del 16 a las ~20:45, con el caldo a presión. Todo lo hablado está en el repo.
 
 **Pendiente (próximos pasos)**
-- [ ] Terminar la tanda 1: ~1 h a presión (o 4–5 h a fuego lento) → despresurización natural → colar → baño de hielo → nevera → desgrasar mañana → bolsas → ❄️. Anotar los litros que salgan.
+- [x] Tanda 1: 1 h a presión → despresurización natural → abierta con la tapa sin cerrar (paseo de 45 min).
+- [ ] Al volver del paseo (16 noche): colar → baño de hielo → nevera.
+- [ ] Jue 17: desgrasar → bolsas planas → ❄️. Anotar los litros que salgan.
 - [ ] Jue 17 (día corto): solo desgrasar y congelar el caldo. Rabo y carrilleras **pasan al sáb 19**; el rabo se compra el vie 18.
 - [ ] Ajustar a la regla de 35 bocados las tablas de compras y de congelador
 - [ ] Pasar a la nevera los huesos de la tanda 2 la noche antes de hacerla.

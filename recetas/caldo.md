@@ -39,6 +39,8 @@
 9. **Toque de jerez el 31:** oloroso (más redondo) o **manzanilla** (la que hay en casa: más seca y salina). Un chorrito por litro al calentar, añadido poco a poco y probando. Si se quiere quitar el punto alcohólico, 1 min de hervor suave después de echarlo. **No echarlo durante la cocción** (se pierde el aroma).
 
 ## Notas de la tanda 1 (16 dic)
+- Fin de la presión ~21:40. La olla se abrió en cuanto bajó la presión y se dejó **con la tapa puesta pero sin cerrar** (girada, sin encajar) durante un paseo de 45 min: sigue muy caliente (> 60 °C) y la tapa no se pega. Al volver: colar → baño de hielo → frío al tacto → nevera tapado. **Desgrasar el jue 17**, ya con la grasa cuajada.
+- Antes de salir, tener el hielo preparado.
 - Horno a 200 °C con ventilador. Al final empezaron a salir puntitas negras → **bajar a 170 °C los últimos minutos** y quitar lo negro antes de pasar a la olla. Próxima tanda: 190 °C, o vigilar a partir del minuto 30.
 - Huesos 40 min + 10 min más a 200 °C para más color (el rabo y los codillos seguían claros). Se quiere un caldo **potente**.
 - Olla exprés de 22 × 18 cm (~6,8 L): carga hasta ⅔ como máximo → ~3 L de agua → ~2,5 L de caldo.
