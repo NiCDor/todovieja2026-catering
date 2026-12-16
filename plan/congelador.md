@@ -22,7 +22,7 @@
 | Patatas fritas (triple cocción) | 2–3 bolsas | 4 L | 18 | **No**: se fríen congeladas |
 | Gnocchi (~175) | 2 bolsas zip | 2 L | 20 | **No**: se cuecen congelados |
 | Relleno canelón | mangas planas | 2,5 L | 21 | 28 noche |
-| Costilla saam | bolsas planas | 3,5 L | 21 | 29 (nevera) |
+| Costilla del saam (al vacío, 1,5 kg) | bolsas de vacío planas | ~1,5 L | 21 | 29 (nevera) |
 | Salmonete (lomos) | envasado plano | 1,5 L | 22–23 | 30 (nevera, 24 h) |
 | Langostinos crudos (~35, ya en el congelador) | caja | ~1,5 L | ya está | 30 (nevera, 24 h) |
 | **Total** | | **~36 L netos ≈ 50 L con huecos** | | |

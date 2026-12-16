@@ -41,6 +41,8 @@ Registro de sesiones de trabajo con Claude. Para retomar en un chat nuevo: *"lee
 
 - **Regla de cantidades:** 35 personas, **1 bocado por persona y plato, sin repetir**. Tabla del README reescalada. **Los bocados son muy pequeños:** 1 kg de rabo de toro da para 35+ nachos (dato real). Ante la duda, a la baja; las fichas detalladas llevan una nota con el factor nuevo.
 
+- Saam: costilla Duroc del Mercado de Ayala, a baja temperatura (65 °C, 12–18 h, libro de Roca), con el jugo reducido, mayo de chipotle y rábano (encurtido rápido recomendado). Base: hoja de cogollo.
+
 **Pendiente (próximos pasos)**
 - [ ] Terminar la tanda 1: ~1 h a presión (o 4–5 h a fuego lento) → despresurización natural → colar → baño de hielo → nevera → desgrasar mañana → bolsas → ❄️. Anotar los litros que salgan.
 - [ ] **Jue 17: rabo + carrilleras** (las dos fichas están listas).

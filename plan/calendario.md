@@ -36,7 +36,7 @@ Principio: **todo lo que congela bien se hace del 16 al 23**. Del 29 al 31 solo 
 - [ ] Crema → bolsas planas → ❄️
 
 ### Lun 21 · Costilla + relleno canelón
-- [ ] **Costilla Duroc** para el saam (cocción larga) → deshuesar → bolsas → ❄️
+- [ ] **Costilla Duroc** (Mercado de Ayala, comprada el 19–20): al vacío a 65 °C, 12–18 h (empezar la noche del 20) → enfriar en agua con hielo en la bolsa → ❄️ en la misma bolsa
 - [ ] **Relleno de canelón** → mangas planas → ❄️
 
 ### Mar 22 · Pescado y marisco
@@ -59,7 +59,7 @@ Principio: **todo lo que congela bien se hace del 16 al 23**. Del 29 al 31 solo 
 ## Semana 2 · Fase fresco
 
 ### Mar 29 · Compra fresca + montajes
-- [ ] Pasar a la nevera: caldo, crema, costilla (y la salsa del mac si la hiciste)
+- [ ] Pasar a la nevera: caldo, crema, costilla del saam (sin abrir la bolsa) (y la salsa del mac si la hiciste)
 - [ ] Compra fresca (bloque C): verdura, cogollos, lácteos, quesos, huevos o yemas pasteurizadas, pollo
 - [ ] **Canelones**: bechamel + enrollar → bandejas tapadas en nevera (se gratinan el 31)
 - [ ] Coronation: asar el pollo + hacer la base de curry reducida → enfriar → nevera
@@ -72,6 +72,7 @@ Principio: **todo lo que congela bien se hace del 16 al 23**. Del 29 al 31 solo 
 - [ ] Tartar: picar los encurtidos y preparar el aliño seco
 - [ ] **Gildas**: montar → táper en nevera
 - [ ] **Mac n cheese**: montar en bandejas → nevera (se gratina el 31)
+- [ ] Saam: mayonesa de chipotle + encurtido rápido de rábano
 - [ ] Lavar y secar los cogollos (~10) · **vinagreta de miso y naranja** (comida) y **vinagreta de manzana y mostaza** (cena)
 - [ ] Sushi: **salsa nikiri** y sushi-zu (aliño del arroz) · afilar el cuchillo · limpiar el wagyu en bloque
 - [ ] Repasar `dia-31.md` con los ayudantes

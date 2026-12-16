@@ -16,7 +16,8 @@ Cantidades provisionales: se irán cerrando según se completen las fichas. Marc
 - [ ] Vinagre de sidra (caldo), brandy, Jerez dulce y Jerez seco (canelón), Pedro Ximénez (carrilleras), manteca de cerdo
 - [x] 🟢 **Pedido Nishikidori #48694:** arroz Nanatsuboshi 2 kg + Koshihikari 1 kg, vinagre de arroz y ume, shiro shoyu, uzukuchi, mirin, yuzu, nori
 - [ ] Falta para el sushi: dashi (o kombu + katsuobushi), katsuobushi, wasabi bueno, vieiras secas (opcional)
-- [ ] Gas para el soplete
+- [ ] Gas para el soplete (nigiris + saam)
+- [ ] Saam: chipotle en adobo, rábanos rojos, vinagre de arroz, bolsas de vacío
 - [ ] Totopos grandes y gruesos: 2 bolsas · jalapeños en rodajas (Mercadona)
 - [ ] Gildas: piparras, aceitunas manzanilla, anchoas (o boquerón en vinagre si se prefiere), palillos
 - [ ] Aceite de oliva (mucho), aceite para freír (girasol alto oleico: ~5 L; tener en cuenta las dos frituras de las patatas)
@@ -31,7 +32,7 @@ Carnicería habitual: **Cárnico (c/ Eloy Gonzalo, Madrid)**.
 | Croquetas (Cárnico) | ~36 uds, 1 por persona (3 bandejas de 12, por confirmar) | Cárnico | preguntar si hay que encargarlas | **29–30** (frescas) |
 | Rabo de toro | **1 kg** | Carnicería | 15 | 16–17 |
 | Carrilleras de ternera | 1,5 kg | — | — | 🟢 comprado |
-| Costilla Duroc | ~4 kg | Carnicería | 15 | 20–21 |
+| Costilla **Duroc** | ~1,5 kg | **Mercado de Ayala** | — | ~19–20 |
 | Salmonete | **~20–22 medianos** (150–200 g) → 40 lomos con piel | Pescadería | 15–19 | **22** |
 | Langostino mediterráneo crudo ultracongelado | ~35 uds | — | — | 🟢 comprado |
 | Lomo alto | ~2,5 kg | Carnicería | 15–23 | 30 |
