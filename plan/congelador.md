@@ -24,12 +24,11 @@
 | Relleno canelón | mangas planas | 2,5 L | 21 | 28 noche |
 | Costilla saam | bolsas planas | 3,5 L | 21 | 29 (nevera) |
 | Salmonete (lomos) | envasado plano | 1,5 L | 22–23 | 30 (nevera, 24 h) |
-| Langostinos | caja | 5 L | 22–23 | 30 (nevera) |
+| Langostinos crudos (~35, ya en el congelador) | caja | ~1,5 L | ya está | 30 (nevera, 24 h) |
 | **Total** | | **~36 L netos ≈ 50 L con huecos** | | |
 
 ✅ Cabe con disciplina de bolsa plana. ❌ No cabría con tápers ni con platos montados.
 
 ## Plan B si no cabe
-- Langostino: comprarlo el 29 en lugar de antes (más caro, pero libera 5 L).
 - Caldo: congelarlo **reducido a la mitad** y rehidratarlo el 31 (ahorra ~2,5 L).
 - Pedir prestado un cajón de congelador a un vecino o amigo para lo que no tiene que salir hasta el 30.

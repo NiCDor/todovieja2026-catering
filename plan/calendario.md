@@ -41,7 +41,6 @@ Principio: **todo lo que congela bien se hace del 16 al 23**. Del 29 al 31 solo 
 
 ### Mar 22 · Pescado y marisco
 - [ ] **Salmonete** (~20–22): comprar, sacar lomos con piel, quitar espinas, secar, envasar en plano → ❄️ **el mismo día** (necesita ≥ 5 días; estará listo el 27)
-- [ ] **Langostinos** congelados → ❄️
 - [ ] Salsas estables: ssamjang u otras del saam, encurtidos rápidos (aguantan 2 semanas en nevera)
 
 ### Antes del 23 · Prueba de arroz

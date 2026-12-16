@@ -20,7 +20,7 @@ En la lista original hay una línea vacía entre el canelón y las patatas frita
 - Las carrilleras (reserva) se pueden sacar en la cena si hace falta.
 
 ## Orden de salida en la comida (principio)
-1. **14:00–15:00 · platos que aguantan y esperan a los rezagados:** fríos y en tandas desde la nevera (gildas, langostino, ensaladilla, coronation, cogollo) + caldo caliente en copitas.
+1. **14:00–15:00 · platos que aguantan y esperan a los rezagados** (el langostino crudo, pelado en tandas, sobre hielo y como mucho 1 h fuera): fríos y en tandas desde la nevera (gildas, langostino, ensaladilla, coronation, cogollo) + caldo caliente en copitas.
    - ⚠️ **Regla de 2 h:** no se saca todo a las 14:00 para que dure hasta las 16:00. Se sacan **bandejas pequeñas y se repone desde la nevera**; lo que lleve 2 h fuera, se tira.
 2. **~15:00 en adelante · platos al momento, cuando ya está todo el mundo:** croquetas, nachos, crema, nigiris (2 pases), tartar, gnocchi (tandas), mac n cheese y canelón del horno.
 3. **~17:30 · tarta de queso.**

@@ -31,7 +31,7 @@ Carnicería habitual: **Cárnico (c/ Eloy Gonzalo, Madrid)**.
 | Carrilleras de ternera | 1,5 kg | — | — | 🟢 comprado |
 | Costilla Duroc | ~4 kg | Carnicería | 15 | 20–21 |
 | Salmonete | **~20–22 medianos** (150–200 g) → 40 lomos con piel | Pescadería | 15–19 | **22** |
-| Langostino congelado | ~3 kg | Pescadería/súper | — | 22–23 |
+| Langostino mediterráneo crudo ultracongelado | ~35 uds | — | — | 🟢 comprado |
 | Lomo alto | ~2,5 kg | Carnicería | 15–23 | 30 |
 | Pieza para tartar (solomillo o tapa) | ~1,3 kg | Carnicería | 15–23 | 30 |
 | Wagyu (nigiri), pieza entera | ~600 g limpios | Carnicería premium | antes del 23 | 30 |
@@ -46,7 +46,7 @@ Carnicería habitual: **Cárnico (c/ Eloy Gonzalo, Madrid)**.
 - [ ] Nata, mantequilla, leche (bechamel del canelón)
 - [ ] Quesos en pieza (rallar en casa): cheddar maduro 750 g, mozzarella baja humedad 310 g, Parmesano ~400 g (mac + gnocchi + canelón), Emmental ~200 g (canelón)
 - [ ] Leche entera ~2,5 L (mac + bechamel), nata ~1,5 L, panko
-- [ ] Hierbas, limones, cebolla, ajo, chalota (tartar)
+- [ ] Limones (ralladura del langostino), sal Maldon, hierbas, cebolla, ajo, chalota (tartar)
 - [ ] Encurtidos del tartar (alcaparras, pepinillos), mostaza Dijon, Worcestershire
 
 ## D · Para las sesiones del 16–21

@@ -15,7 +15,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | 1 | [Gildas](recetas/gildas.md) | 30 | No | ~55 uds | 🔲 |
 | 2 | [Caldo](recetas/caldo.md) | 16 y ~18 (2 tandas) | ✅ Sí | **~7 L** (copitas algo mayores que un chupito; ~20 cl por persona en total) | 🧪 tanda 1 en marcha |
 | 3 | [Mac n cheese](recetas/mac-n-cheese.md) | 30 | No | ~1,2 kg pasta seca (receta ×2,5) | ✅ |
-| 4 | [Langostino](recetas/langostino.md) | Compra antes del 23, cocer/descongelar 30–31 | Comprar congelado | ~3 kg (3 uds/pax) | 🔲 |
+| 4 | [Langostino crudo](recetas/langostino.md) | Ya comprado · nevera el 30 · montar el 31 | Ya congelado | ~35 uds (1 por persona) | ✅ 🟢 |
 | 5 | [Ensaladilla](recetas/ensaladilla.md) | 30 | No | ~3 kg | 🔲 |
 | 6 | [Coronation (chicken)](recetas/coronation.md) | Pollo 29–30, aliño 30 | No | ~2 kg pollo cocido | 🔲 |
 | 7 | [Steak tartar](recetas/steak-tartar.md) | **31**, última hora | No | ~1,2 kg carne limpia | 🔲 |

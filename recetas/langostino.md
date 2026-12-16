@@ -1,21 +1,25 @@
-# Langostino
+# Langostino crudo con limón
 
 | Planificación | |
 |---|---|
-| Estado | 🔲 Receta pendiente |
-| Cuándo | Compra 22–23, descongelar 30 |
-| ¿Congela? | Se compra congelado |
-| Cantidad 35 pax | ~3 kg (3 uds/pax) |
-| Delegable | Emplatar: sí |
+| Estado | ✅ Receta definida · 🟢 langostino ya comprado |
+| Producto | Langostino mediterráneo **crudo, ultracongelado**, ya en el congelador (~35 uds; los que salgan) |
+| Servicio | Comida, de los primeros fríos. No todo el mundo lo comerá: con ~1 por persona basta |
+| Cuándo | Pasar a la nevera **el 30** · pelar y montar **el 31** justo antes de servir |
+| ¿Congela? | Ya está congelado |
+| Delegable | Emplatar sí, pelar no (o solo alguien de confianza) |
 
-## Notas técnicas y de planificación
-¿Cocido o a la plancha? Si se cuece: agua con 60–70 g de sal por litro, hervor, 1–2 min según tamaño y corte inmediato en agua con hielo y sal.
-
-## Ingredientes
-_(pendiente)_
+## Aliño
+- **Ralladura muy fina de limón**, solo la corteza (la lima no: lo verde sobre la gamba no queda bien). Sin zumo: el ácido "cuece" la carne y la vuelve opaca.
+- Un hilo de aceite de oliva virgen extra.
+- Sal Maldon, al momento.
 
 ## Elaboración
-_(pendiente)_
+1. **Día 30:** pasar a la nevera (≤ 4 °C) en un recipiente con rejilla, ~24 h. Nunca a temperatura ambiente ni bajo el grifo.
+2. **Día 31:** pelar dejando la cola (o la cabeza, según cómo lo quieras presentar) y quitar el intestino con un palillo. Hacerlo **en tandas** y lo más cerca posible del servicio, con todo frío (bol sobre hielo).
+3. Formato de pie: sobre **cucharita** o en un platito pequeño → aceite → ralladura de limón → Maldon.
+4. Opcional: estrujar las cabezas y pintar el langostino con una gota de su jugo.
 
-## Día 31
-_(pendiente)_
+## Seguridad (crudo)
+- Es apto para crudo **porque viene ultracongelado** y se ha mantenido así. Una vez descongelado, **no se vuelve a congelar**.
+- Servir **sobre hielo** y retirar lo que no se coma en **1 h** (más estricto que la regla de 2 h, por ser marisco crudo).

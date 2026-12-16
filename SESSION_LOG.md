@@ -29,6 +29,9 @@ Registro de sesiones de trabajo con Claude. Para retomar en un chat nuevo: *"lee
 
 - Croquetas frescas, compradas el 29–30. Patatas fritas: triple cocción el 18 → congeladas → fritura final el 31 directamente congeladas.
 
+- Langostino: ya comprado (mediterráneo, crudo, ultracongelado, ~35). Se sirve crudo con ralladura de limón, AOVE y Maldon.
+- Patatas fritas: receta de Diego Doal pendiente de recibir (la ficha ya tiene el método).
+
 **Pendiente (próximos pasos)**
 - [ ] Terminar la tanda 1: ~1 h a presión (o 4–5 h a fuego lento) → despresurización natural → colar → baño de hielo → nevera → desgrasar mañana → bolsas → ❄️. Anotar los litros que salgan.
 - [ ] **Jue 17: rabo + carrilleras** (las dos fichas están listas).
