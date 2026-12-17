@@ -13,7 +13,7 @@
 | **Frutería San Miguel** (Conde Duque) | **Todo lo fresco**: verdura, patatas, huevos, cogollos, limones, hierbas |
 | **Lidl / Mercadona** | Botes y secos: bonito (Lidl, el que mejor queda; Mercadona también vale), boquerones en vinagre (Mercadona), **aceite de freír** (queda poco) y AOVE, quesos (el comté de aquí: el de la quesería de Conde Duque es demasiado caro para un plato con tantos ingredientes) |
 | **Bienvenuti in Italia · Mercato Italiano** (c/ Blasco de Garay, 26) | Pan pergamino (tartar). Aguanta: comprar ya en la ruta del vie 18 |
-| **Panic** (panadería) | Pan de semillas rebanado (coronation). **Encargar con antelación**: se agota |
+| **Panic** (panadería) | Pan de semillas rebanado (coronation) y **pan de molde de la recena** (solo **miércoles y viernes**). **Encargar con antelación**: se agota |
 | **Covirán** (a 100 m de casa) | Crackers de maíz (base de la tortilla) |
 | **Mercado de Ayala** (en metro, ~2 h ida y vuelta) | Costilla Duroc (solo está aquí) · salmonete en lomos (si se compra aquí) |
 | Pescadería alternativa | Mercado de Vallehermoso o de Barceló |
@@ -94,7 +94,8 @@ Por teléfono: encargar el **salmonete en lomos con piel (~35 lomos, ~18 salmone
 **Lidl / Mercadona**
 - [ ] Boquerones en vinagre: ~50 filetes (4–5 tarrinas) para las gildas
 - [ ] Comté (~200 g) para el cogollo · **parmesano NO: hay mucho en casa y se quiere gastar**
-- [ ] Lácteos: leche entera ~2,5 L, nata, mantequilla (mac n cheese y bechamel)
+- [ ] Lácteos: leche entera ~2,5 L, nata, mantequilla (mac n cheese y bechamel) + **mucha mantequilla más para la recena**
+- [ ] **Recena**: emmental en lonchas y pavo en lonchas (cantidad por decidir)
 - [ ] Quesos del mac n cheese (cheddar maduro, mozzarella baja humedad) y Emmental del canelón
 - [ ] Yogur griego, mermelada de albaricoque, almendra laminada (coronation)
 - [ ] Tartar: pepinillos, alcaparras, Dijon, Worcestershire, Tabasco
@@ -104,7 +105,7 @@ Por teléfono: encargar el **salmonete en lomos con piel (~35 lomos, ~18 salmone
 - [ ] Pollo del coronation (encargado)
 
 ## Mié 30 · Recoger (tarde)
-- [ ] **Panic**: pan de semillas rebanado (encargado)
+- [ ] **Panic**: pan de semillas rebanado (encargado) + **pan de molde de la recena** (el 30 es miércoles: hay)
 
 **Cárnico**
 - [ ] Lomo alto · croquetas · wagyu fileteado (el tartar, **no**: se recoge el 31)

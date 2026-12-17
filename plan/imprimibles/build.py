@@ -56,10 +56,10 @@ def hojas31(num, total):
     pags = [
         ("Mañana · de 9:00 a 13:50", "Respira: todo lo demás ya está hecho", tabla31("Mañana", x["manana"]), pie()),
         ("Comida · de 14:00 a 17:30", "De lo ligero a lo intenso", tabla31("Comida", x["comida"]), ""),
-        ("Tarde y cena · de 18:00 a 23:30", "Postres terminados a las 23:30",
-         tabla31("Tarde", x["tarde"]) + tabla31("Cena", x["cena"]) + f'<div class="reglas"><h2>Reglas de cocina</h2><ul>{reglas}</ul></div>', ""),
+        ("Tarde, cena y recena · de 18:00 a 3:00", "Postres terminados a las 23:30",
+         tabla31("Tarde", x["tarde"]) + tabla31("Cena", x["cena"]) + tabla31("Recena · 1 de enero", x["recena"]) + f'<div class="reglas"><h2>Reglas de cocina</h2><ul>{reglas}</ul></div>', ""),
     ]
-    return "".join(f'<section class="a4 d31">{cabecera("Jue 31 · Día D", fr, sub, num + i, total, True)}{hora}{cuerpo}{pie_}</section>'
+    return "".join(f'<section class="a4 d31{" apretada" if i == 2 else ""}">{cabecera("Jue 31 · Día D", fr, sub, num + i, total, True)}{hora}{cuerpo}{pie_}</section>'
                    for i, (fr, sub, cuerpo, pie_) in enumerate(pags))
 
 def portada(total):
@@ -123,6 +123,7 @@ footer{margin-top:auto;padding-top:4mm}
 .t31 td.c2{padding-left:9mm}.t31 td.c2 .bx{position:absolute;left:1.5mm;top:2.4mm;width:5.4mm;height:5.4mm;border:.6mm solid var(--ink)}
 .t31 td.c2:nth-child(3){background:#fff6d6}
 .t31 td.vac:nth-child(3){background:#fffbec}
+.apretada .t31 td{padding:1.5mm 1.5mm;font-size:11pt}.apretada .t31 td.c2{padding-left:9mm}.apretada .t31 td.c2 .bx{top:1.6mm;width:4.8mm;height:4.8mm}.apretada h2{margin:2.2mm 0 .8mm}.apretada .reglas ul{font-size:9.5pt;line-height:1.3}
 .reglas{margin-top:3mm;border:.6mm solid var(--red);padding:1mm 4mm 2mm}
 .reglas ul{margin:0;padding-left:5mm;font-size:10.5pt;line-height:1.35}
 /* portada */
@@ -174,7 +175,7 @@ def resumen():
                  f'<div class="carga">{"<i class=on></i>" * 5}</div></header><p class="rs">Solo cuajar, hornear, freír y montar: {n31} tareas entre el anfitrión y 1–2 ayudantes</p></article>')
     linea = [("09:00", "Últimos cortes y la tortilla", 0), ("14:00", "Llegan: caldo, gildas, tortilla", 1), ("15:00", "Comen los niños", 1),
              ("15:50", "Nigiris, de golpe", 1), ("16:45", "Jefe final: canelón", 1), ("17:30", "Bizcocho de chocolate", 2),
-             ("22:00", "Cena", 1), ("23:15", "Tarta de queso de Toti", 2), ("00:00", "Uvas", 3)]
+             ("22:00", "Cena", 1), ("23:15", "Tarta de queso de Toti", 2), ("00:00", "Uvas", 3), ("02:00", "Recena: sándwich", 1)]
     hitos = "".join(f'<li class="k{k}"><b>{h}</b><span>{e(t)}</span></li>' for h, t, k in linea)
     return f'''<title>Plan de cocina Todovieja</title>
 <meta name="claude:search" content="Vista de pájaro del plan de cocina de una comida y cena de Nochevieja para 35 personas, al estilo de un videojuego de 8 bits. Muestra cada día de preparación del 17 al 31 de diciembre como un nivel, con su carga de trabajo, un resumen y la lista de tareas desplegable, y la línea de tiempo del día 31.">
@@ -219,7 +220,7 @@ details li{{padding:5px 0;border-top:2px dotted #c9c8bd}}
 details li b{{display:inline-block;min-width:3.2em;color:var(--red)}}
 .d31{{background:var(--ink);color:#fff}}
 .d31 h2{{color:var(--yellow)}}
-.linea{{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));position:relative}}
+.linea{{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(10,minmax(0,1fr));position:relative}}
 .linea::before{{content:"";position:absolute;left:0;right:0;top:9px;height:4px;background:repeating-linear-gradient(90deg,#fff 0 8px,transparent 8px 14px)}}
 .linea li{{position:relative;padding-top:30px;padding-right:8px}}
 .linea li::before{{content:"";position:absolute;top:0;left:0;width:22px;height:22px;background:var(--orange);box-shadow:0 0 0 3px #fff}}

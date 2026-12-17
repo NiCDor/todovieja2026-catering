@@ -97,4 +97,12 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 | 5 | **Saam** | _Montar en hoja de cogollo con mayonesa de chipotle y cebolla encurtida_ |
 | 6 | | _Tarta de queso de Toti, antes de las 23:30_ |
 
+### Recena (1 de enero, 2:00–3:00)
+| Hora | Yo | Ayudantes |
+|---|---|---|
+| 1:30 | Sacar la mantequilla de la nevera (que se ablande) | |
+| 2:00 | Sándwiches de pavo y emmental en pan de molde de Panic, con mucha mantequilla, a la sartén | Montar los sándwiches · cortar y servir calientes |
+
+Ficha: [recena](../recetas/recena.md).
+
 ## Ayudantes (1–2) → ver `../delegados/`

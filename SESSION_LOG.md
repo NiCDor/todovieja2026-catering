@@ -122,3 +122,13 @@ Registro de sesiones de trabajo con Claude.
 - **Postres (16 dic, 23:05):** comida → **bizcocho de chocolate de Clara**, lo hace ella **el 30** · cena → **tarta de queso de Toti** (así se llama, no "de Clara"), noche del 30. Cambiado en la web (v1.29), README, `dia-31.md`, calendario, hojas y vista de pájaro.
 - **Chuches** para toda la partida: en la web como "Power-up" bajo el menú (v1.30), en compras (material y secos) y en la hoja del 31 (13:50, a los boles).
 - **Menú de cócteles del tardeo** en la web (v1.31): pestaña "Cócteles" entre Comida y Cena, con "Próximamente..." y cuatro bloques "?" para generar expectación. Pendiente: decidir los cócteles y cambiarlo en `CONFIG.menu` (quitar `pronto:true`).
+
+## 2026-12-17 (madrugada) · Recena
+- **Recena** el 1 de enero, **2:00–3:00**: sándwich de pavo y emmental en **pan de molde de Panic** con **mucha mantequilla**. Ficha nueva `recetas/recena.md`. Fila "N" en el README.
+- Panic solo tiene pan de molde **miércoles y viernes** → se recoge el **mié 30** junto al pan de semillas (encargo del 28 ampliado).
+- Compra: emmental en lonchas, pavo en lonchas y mantequilla extra con los lácteos de Lidl/Mercadona (lun 28).
+- `dia-31.md` y hojas imprimibles: bloque "Recena · 1 de enero" en la última hoja del 31; línea de tiempo de la vista de pájaro con las 2:00.
+- Caldo tanda 1 (17 dic, 1:40): ya frío → **a la nevera** esta noche; a las 9:00 desgrasar (la grasa sólida se quita entera) y después congelar en bolsas planas, como estaba en el plan.
+
+**Pendiente**
+- [ ] Cantidad de la recena (cuánta gente sigue a las 2:00) → cuántas rebanadas, lonchas y mantequilla.

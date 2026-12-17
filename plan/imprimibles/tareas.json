@@ -146,10 +146,10 @@
       "resumen": "Crema de calabaza, nikiri y llamadas de encargos",
       "bloques": [
         {"nombre": "Mañana", "tareas": [
-          ["09:00", "Compra: Frutería San Miguel (calabaza, zanahoria, puerro, ajo) + Lidl o Mercadona (boquerones, lácteos, quesos, caldo para la crema, secos)", "compra"],
+          ["09:00", "Compra: Frutería San Miguel (calabaza, zanahoria, puerro, ajo) + Lidl o Mercadona (boquerones, lácteos, quesos, caldo para la crema, secos + recena: emmental, pavo y mucha mantequilla)", "compra"],
           ["10:30", "Crema de calabaza en tandas, olla exprés → enfriar rápido → nevera", "cocina"],
           ["12:00", "Llamar a Cárnico: encargos del 30, pollo del 29 y tartar cortado a cuchillo para el 31 a primera hora (¿a qué hora abren?)", "compra"],
-          ["12:30", "Encargar en Panic el pan de semillas rebanado, para recoger el 30", "compra"]
+          ["12:30", "Encargar en Panic el pan de semillas rebanado y el pan de molde de la recena (solo miércoles y viernes), para recoger el 30", "compra"]
         ]},
         {"nombre": "Tarde", "tareas": [
           ["17:00", "Nikiri y sushi-zu (aguantan semanas)", "cocina"],
@@ -190,7 +190,7 @@
           ["12:30", "Coronation: mezclar la salsa con el pollo → nevera", "monta"]
         ]},
         {"nombre": "Tarde", "tareas": [
-          ["17:00", "Recoger en Cárnico: lomo alto, croquetas, wagyu fileteado · pan de Panic", "compra"],
+          ["17:00", "Recoger en Cárnico: lomo alto, croquetas, wagyu fileteado · pan de Panic (semillas + molde de la recena)", "compra"],
           ["17:45", "Canelones: placas + bechamel → cada uno en su cucharita, en la bandeja del horno → film → nevera", "monta"],
           ["18:45", "Mac and cheese: montar en la bandeja → nevera", "monta"],
           ["19:15", "Cortar el salmón ahumado → nevera, tapado", "monta"],
@@ -247,6 +247,10 @@
       ["22:40", "Lomo alto: sellar 30 s por lado → reposo 5 min → cortar fino · patatas fritas (3 min 30 s, congeladas) → fuentes", "Plato caliente y servir al momento"],
       ["23:00", "Saam", "Montar en hoja de cogollo con mayonesa de chipotle y cebolla encurtida"],
       ["23:15", "", "Tarta de queso de Toti · todo terminado a las 23:30"]
+    ],
+    "recena": [
+      ["1:30", "Sacar la mantequilla de la nevera", ""],
+      ["2:00", "Sándwiches de pavo y emmental, con mucha mantequilla, a la sartén", "Montar los sándwiches · cortar y servir calientes"]
     ],
     "reglas": [
       "Regla de 2 h: bandejas pequeñas y reponer desde la nevera. Lo que lleve 2 h fuera, se tira.",

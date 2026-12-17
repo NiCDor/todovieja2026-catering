@@ -41,6 +41,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | P1 | **Bizcocho de chocolate de Clara** (postre de la comida) | Lo hace Clara **el 30** (horno compartido con la tarta de queso de Toti) | — | 35 porciones | ✅ delegado |
 | P2 | 🌙 **Tarta de queso de Toti** (postre de la cena) | Noche del 30 (el 31 por la mañana el horno está ocupado) | — | 35 porciones | ✅ |
 | P3 | **Chuches** (todo el día) | Comprar con los secos | — | Boles a mano | 🔲 comprar |
+| N | 🌙 [Recena: sándwich de pavo y emmental](recetas/recena.md) | Pan de Panic el **30** · cocinar el 1, **2:00–3:00** | No | Por decidir | ✅ (falta la cantidad) |
 | R | [Carrilleras (reserva)](recetas/carrilleras.md) | **sáb 19** (con el rabo) | ✅ Sí | 1,5 kg de ternera (plato aparte) | ✅ |
 
 > **Regla de cantidades (16 dic):** **35 personas, 1 bocado por persona y plato, sin repetir** (1 croqueta, 1 nigiri de cada, 1 cuarto de cogollo…). Si cambia el número de invitados, se reescala todo en proporción.

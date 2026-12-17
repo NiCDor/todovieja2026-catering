@@ -91,7 +91,7 @@
 - [ ] Mañana · **compra**: Frutería San Miguel (crema: calabaza, zanahoria, puerro, ajo) + **Lidl o Mercadona** (boquerones, lácteos, quesos, caldo comprado para la crema, lo que falte de secos)
 - [ ] **Crema de calabaza**, tandas en olla exprés → enfriar rápido → nevera (sigue el 29 si no da tiempo)
 - [ ] **Nikiri y sushi-zu** (aguantan semanas)
-- [ ] **Encargar en Panic el pan de semillas rebanado** para recoger el 30
+- [ ] **Encargar en Panic el pan de semillas rebanado y el pan de molde de la recena** para recoger el 30 (el de molde solo lo hay miércoles y viernes)
 - [ ] Llamar a Cárnico: confirmar los encargos del 30 (lomo alto, wagyu fileteado, croquetas), el pollo del 29 y **el tartar cortado a cuchillo para el 31 a primera hora** (preguntar a qué hora abren el 31; se recoge en el paseo de Laika)
 - [ ] Noche: pasar a la nevera **el caldo** y la **costilla del saam** (sin abrir la bolsa)
 
@@ -116,7 +116,7 @@
 - [ ] **Coronation**: mezclar la salsa con el pollo → nevera
 
 **Tarde**
-- [ ] Recoger en **Cárnico**: lomo alto, croquetas y wagyu fileteado (el tartar se recoge el 31) · **pan de Panic**
+- [ ] Recoger en **Cárnico**: lomo alto, croquetas y wagyu fileteado (el tartar se recoge el 31) · **pan de Panic** (semillas + molde de la recena)
 - [ ] **Canelones**: placas + bechamel → **cada canelón en su cucharita**, en la bandeja del horno → film → nevera
 - [ ] **Mac n cheese**: montar en la bandeja → nevera
 - [ ] **Cortar el salmón ahumado** en trozos → nevera, tapado
