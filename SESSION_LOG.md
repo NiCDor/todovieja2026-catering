@@ -178,3 +178,4 @@ Registro de sesiones de trabajo con Claude.
 - [ ] Rehacer `tareas.json` / hojas imprimibles con el replan del 17.
 - [ ] Decidir soplete.
 - **21:20 · Fallo detectado:** al repasar la tortilla de memoria se olvidó la **pasteurización de los huevos** (roner 57 °C, 75 min, el 30), que sí estaba en `recetas/tortilla.md`. Causa: la memoria guarda resúmenes y el repo las fichas completas. **Regla:** para repasar una receta, leer siempre la ficha del repo.
+- **21:35 ·** Tortilla: consejos de corte en la ficha; huevos el 29. Ensaladilla: se queda la sal de anchoa, tartar de atún descartado. Caldo tanda 2: horno a **190 °C con ventilador** (en la tanda 1, a 200 °C salieron puntitas negras).

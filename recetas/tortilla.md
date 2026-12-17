@@ -36,3 +36,10 @@ El problema de otros años: freír, cuajar y servir todo en el momento.
 - **Trozos más pequeños que otros años** (la gente decía que eran grandes): **12 por tortilla, en cuadrícula de 3 × 4**, en lugar de 8 en cuñas.
 - Idea: con una **sartén cuadrada** salen 12 cuadrados iguales, sin bordes curvos.
 - Ya no se sirven en tenedor: **cada cuadrado sobre un cracker de maíz** (Covirán, a 100 m de casa). Es nuevo: crujiente y cómodo; el punto de maíz cambia algo el sabor puro de la tortilla. **Probarlo antes.**
+
+## Corte (17 dic)
+- **Cebollero muy afilado**, no sierra (la sierra rasga la patata jugosa).
+- **5 min de reposo** antes de cortar.
+- Cortar **de una vez, hacia abajo**, sin ir y venir. Limpiar el filo con un trapo húmedo y caliente entre corte y corte.
+- Cuadrados en tortilla redonda: los del borde salen irregulares, con más corteza. Le parece bien.
+- Huevos: comprarlos en San Miguel el **29** (se pasteurizan el 30 a las 9:00), con margen por si se rompe alguno.

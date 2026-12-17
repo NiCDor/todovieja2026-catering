@@ -33,3 +33,6 @@ Corteza de trigo (tipo Bocabit) comprada seca y en tamaño bocado. Se fríe en A
 
 ## Día 31
 Freír las cortezas el 30 (o el 31 temprano). Al servir: cucharada de ensaladilla sobre cada corteza + sal de anchoa por encima. Montar justo antes para que la corteza no se ablande.
+
+## Decisión 17 dic
+- Topping: **sal de anchoa**. El tartar de atún encima **se descarta** (pescado crudo de última hora, repite con el bonito; queda para otra ocasión).
