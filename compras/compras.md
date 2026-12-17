@@ -7,7 +7,7 @@
 |---|---|
 | **Cárnico** (c/ Eloy Gonzalo) | **Toda la carne** y las croquetas |
 | **Hermanos Ortiz** (encurtidos, c/ Fernando el Católico, junto al Mercado de Vallehermoso) | Aceitunas rellenas de anchoa y piparras dulces |
-| **Típicos Market** (c/ Galileo) | Totopos (+ lo que surja) |
+| **Típicos Market** (c/ Galileo) | Totopos, aceite de sésamo tostado (+ lo que surja) |
 | **Black Pepper Co** (c/ Meléndez Valdés, junto a Típicos Market) | Furikake, sésamo umeboshi |
 | **Tienda china junto al Mercado de los Mostenses** | Crackers de alga nori |
 | **Frutería San Miguel** (Conde Duque) | **Todo lo fresco**: verdura, patatas, huevos, cogollos, limones, hierbas |
@@ -42,6 +42,7 @@
 
 **Típicos Market**
 - [ ] Totopos grandes y gruesos: 2 bolsas
+- [ ] **Aceite de sésamo tostado** (vinagreta del cogollo, 1–2 cdtas)
 
 **Black Pepper Co**
 - [ ] **Furikake** (crackers de nori)
@@ -99,7 +100,7 @@ Por teléfono: encargar el **salmonete en lomos con piel (~35 lomos, ~18 salmone
 - [ ] Quesos del mac n cheese (cheddar maduro, mozzarella baja humedad) y Emmental del canelón
 - [ ] Yogur griego, mermelada de albaricoque, almendra laminada (coronation)
 - [ ] Tartar: pepinillos, alcaparras, Dijon, Worcestershire, Tabasco
-- [ ] Aceite de sésamo tostado, mostaza a la antigua, miel, vinagre de manzana (vinagretas del cogollo)
+- [ ] Mostaza a la antigua, miel, vinagre de manzana (vinagretas del cogollo)
 
 **Cárnico**
 - [ ] Pollo del coronation (encargado)
