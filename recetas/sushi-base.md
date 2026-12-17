@@ -43,7 +43,7 @@ Basado en tus pruebas: [cuaderno de prácticas (PDF)](fuentes/sushi-cuaderno-pra
 ### Proceso
 1. Lavar 3–4 veces con agua fría hasta que salga clara → **escurrir 10–15 min** en colador (cronometrado, así el agua que queda pegada al grano es siempre la misma).
 2. En la olla con el agua → **remojo de 15–20 min**.
-3. Vitro de casa: olla cerrada en frío, **fuego a 7** (de 9) → cuando asome entera la **primera raya naranja** de la válvula (presión baja), **bajar a 4** (a 1–2 la raya baja) y contar **5 min** → apagar → **10 min de despresurización natural** (nunca abrir la válvula a mano).
+3. Vitro de casa: olla cerrada en frío, **fuego a 7** (de 9) → cuando asome entera la **primera raya naranja** de la válvula (presión baja), **bajar a 4** (a 1–2 la raya baja) y contar **5 min** → apagar → **10 min de despresurización natural** (nunca abrir la válvula a mano). En inducción, la olla se puede quedar en la placa apagada: deja de calentar al momento (en vitro de resistencia, pasarla a una rejilla).
 4. Aliño: templar el vinagre con la sal y el azúcar 10–15 s, sin que hierva, hasta que se disuelvan.
 5. Volcar en caliente en un bol amplio y no metálico → aliño sobre la espátula → **mezclar cortando** → abanicar 1–2 min.
 6. **Reposar 15–30 min tapado con un paño húmedo** hasta 35–38 °C (hitohada). **No juzgar el aliño en caliente**: el ácido se suaviza al bajar la temperatura.
