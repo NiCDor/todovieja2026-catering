@@ -27,7 +27,7 @@ Basado en tus pruebas: [cuaderno de prácticas (PDF)](fuentes/sushi-cuaderno-pra
 | Agua | 200 g | 200 g + sobrante | **200 g** (185–190 g si se quiere más firme) |
 | Vinagre de ume | ~35 ml | ~45 ml | **~35 g** |
 | Sal | ~3,5 g | exceso | **4,5–5 g** |
-| Mirin / azúcar | mucho mirin | 0,5 cda de mirin | **0 mirin + 4–5 g de azúcar** → bajado el 17 dic: **~3 g** (2 g por 150 g; ~4 g por 250 g) |
+| Mirin / azúcar | mucho mirin | 0,5 cda de mirin | **0 mirin + 4–5 g de azúcar** (17 dic: con el arroz reposado gusta mucho así; **se mantiene**. Pendiente: que lo cate Clara) |
 | Veredicto | grano de 10, sabor soso | exterior pastoso, centro crudo, ácido | — |
 
 ### Fórmula para el 31 · 700 g de arroz en seco (×3,5)
@@ -37,7 +37,7 @@ Basado en tus pruebas: [cuaderno de prácticas (PDF)](fuentes/sushi-cuaderno-pra
 | Agua | **700 g** (650–665 g si se quiere más firme) |
 | Vinagre de arroz y ume | **~122 g** |
 | Sal fina | **16–17 g** |
-| Azúcar | **~11 g** (bajado el 17 dic: estaba dulce; ~4 g por tanda de 250 g) |
+| Azúcar | **14–17 g** (~6 g por tanda de 250 g) |
 | Mirin | **0** (va al nikiri, no al arroz) |
 
 ### Proceso
@@ -48,7 +48,7 @@ Basado en tus pruebas: [cuaderno de prácticas (PDF)](fuentes/sushi-cuaderno-pra
 4. Aliño: templar el vinagre con la sal y el azúcar 10–15 s, sin que hierva, hasta que se disuelvan.
 5. Volcar en caliente en un bol amplio y no metálico → aliño sobre la espátula → **mezclar cortando** → abanicar 1–2 min.
 6. **Reposar 15–30 min tapado con un paño húmedo** hasta 35–38 °C (hitohada). **No juzgar el aliño en caliente**: el ácido se suaviza al bajar la temperatura.
-7. Ventana de uso: hacerlo **30–60 min antes** de formar. Nunca a la nevera ni por debajo de 15 °C (el almidón endurece).
+7. Ventana de uso: hacerlo **1–2 h antes** de formar (17 dic: reposado 1 h 30 sale perfecto de sabor y textura, aguanta la presión sin hacerse pasta y se monta mucho más rápido). Tapado con paño húmedo bien pegado, en la encimera; aguanta 3–4 h. Si está frío al formar, tezu tibio. Nunca a la nevera ni por debajo de 15 °C (el almidón endurece).
 
 ### Escalado: pendiente de probar
 - ⚠️ No se ha probado con más de 200 g. **Hacer una prueba con 350 g** antes del 23 (tiempos de olla y de despresurización con más masa) y valorar el punto tras el reposo.

@@ -60,6 +60,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 - [ ] **Caldo**: calentar hasta que hierva + toque de jerez → fuego mínimo
 - [ ] 12:45 · **Tortillas**: templar la patata en el horno (tapada, ~150 °C) → al huevo pasteurizado → reposo de 5–10 min → cuajar (1 padrenuestro por lado) → reposo → cortar en 12 cuadrados
 - [ ] 13:30 · **Salar el lomo alto** → nevera
+- [ ] 13:00 · **Arroz de sushi** (2 tandas de 250 g seguidas): lavar, remojo, olla → abrir en caliente → aliñar → paño húmedo en la encimera. Se usa a las 15:50, con ~2 h de reposo
 - [ ] 13:50 · Sacar el mac n cheese de la nevera
 - [ ] _Cortar los tomates en cuartos (al momento de servir) · sacar las gildas 20 min antes_
 
@@ -69,7 +70,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 | 14:00 | Caldo a copitas | _Gildas · copitas de caldo_ |
 | 14:15 | **Freír croquetas** (170–180 °C) | _Tortilla sobre cracker de maíz · croquetas a las bandejas_ |
 | 14:20 | **Mac n cheese al horno** (25–30 min) | |
-| ~14:35 | **Arroz de sushi**: lavar, remojo, olla (2 tandas de 250 g seguidas) → aliñar → reposo | _Ensaladilla sobre corteza + sal de anchoa · coronation sobre pan de semillas_ |
+| ~14:35 | | _Ensaladilla sobre corteza + sal de anchoa · coronation sobre pan de semillas_ |
 | 14:55 | **Mac n cheese fuera** → reposo | |
 | **15:00** | | _Mac n cheese de los niños, en platos_ |
 | 15:15 | | _Tomate con aceite de albahaca y sal, un palillo por cuarto_ |

@@ -57,7 +57,7 @@
 - Nada. Si al final no os vais: adelantar el trabajo del lunes.
 
 ### Lun 21 · Teletrabajo + tarde
-- [ ] Durante la jornada: **prueba del shari** con 250 g (lo que se cocerá en cada tanda del 31) y prueba de tamaño de nigiri con 13 g · **práctica de formado** (bolear y montar muchas piezas)
+- [ ] Durante la jornada: **prueba del shari** con 250 g (lo que se cocerá en cada tanda del 31) y prueba de tamaño de nigiri con 13 g · **práctica de formado** (bolear y montar muchas piezas) · **que Clara cate el arroz** (el dulzor del aliño)
 - [ ] Tarde: **rabo** → desgrasar, deshuesar, desmigar, reducir la salsa → bolsa → ❄️ · **carrilleras** → bolsas → ❄️
 
 ### Mar 22 · Oficina por la mañana + tarde · 🚇 Mercado de Ayala
