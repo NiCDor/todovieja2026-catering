@@ -20,4 +20,5 @@ Proyecto: comida/cena de Nochevieja 2026 ("Todovieja 2026") para 30–40 amigos 
 
 ## Regla de guardado (17 dic) ⚠️
 - **Todo lo que el anfitrión diga sobre Todovieja se sube al repo en el momento** (commit + push), no solo a la memoria. Cuando diga "apúntalo" o "guárdalo", va al repo. Añadir siempre una entrada en `SESSION_LOG.md`.
+- **Para repasar o confirmar una receta, leer siempre la ficha del repo** (la memoria solo tiene resúmenes).
 - Gastos: tras cada compra, pedirle la foto del tique y apuntarlo en `plan/gastos.md`.
