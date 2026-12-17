@@ -154,6 +154,7 @@ Por teléfono: encargar el **salmonete en lomos con piel (~35 lomos, ~18 salmone
 - [ ] Vino blanco (caldo y crema)
 - [ ] Boquerones en vinagre **solo si la fecha llega al 31**
 - [ ] Mirar si tienen **Tabasco verde de jalapeño** (si no, Típicos Market)
+- [ ] **Altramuces**
 - [ ] **Bolsas zip de congelación**: ~40 de 1 L y ~20 de 3 L (caldos, guisos, crema, gnocchi, patatas)
 - ❌ Grana Padano no: se usa el parmesano de casa
 

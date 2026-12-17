@@ -184,3 +184,4 @@ Registro de sesiones de trabajo con Claude.
 - **21:47 ·** Pirólisis movida al **dom 20** (necesita ventana abierta y solo puede cuando Clara no está). Ojo: el dom 20 quizá Guadalajara.
 - **21:48 ·** **Dom 20 confirmado en casa** (Clara ensaya): pirólisis ese día, con la ventana abierta.
 - **21:59 ·** Mercadona vie 18: añadidas **bolsas zip**. Pirólisis del dom 20: **nivel 1** para estrenarse; ventana abierta + puerta de la cocina cerrada.
+- **22:01 ·** Mercadona vie 18: añadidos **altramuces**.
