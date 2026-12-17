@@ -57,7 +57,7 @@
 - Nada. Si al final no os vais: adelantar el trabajo del lunes.
 
 ### Lun 21 · Teletrabajo + tarde
-- [ ] Durante la jornada: **prueba del shari** con 250 g (lo que se cocerá en cada tanda del 31) y prueba de tamaño de nigiri con 13 g
+- [ ] Durante la jornada: **prueba del shari** con 250 g (lo que se cocerá en cada tanda del 31) y prueba de tamaño de nigiri con 13 g · **práctica de formado** (bolear y montar muchas piezas)
 - [ ] Tarde: **rabo** → desgrasar, deshuesar, desmigar, reducir la salsa → bolsa → ❄️ · **carrilleras** → bolsas → ❄️
 
 ### Mar 22 · Oficina por la mañana + tarde · 🚇 Mercado de Ayala
@@ -91,6 +91,7 @@
 - [ ] Mañana · **compra**: Frutería San Miguel (crema: calabaza, zanahoria, puerro, ajo) + **Lidl o Mercadona** (boquerones, lácteos, quesos, caldo comprado para la crema, lo que falte de secos)
 - [ ] **Crema de calabaza**, tandas en olla exprés → enfriar rápido → nevera (sigue el 29 si no da tiempo)
 - [ ] **Nikiri y sushi-zu** (aguantan semanas)
+- [ ] **Práctica de nigiri** en la comida (150 g de arroz, formado de 13 g, con pescado barato o atún congelado apto para crudo)
 - [ ] **Encargar en Panic el pan de semillas rebanado y el pan de molde de la recena** para recoger el 30 (el de molde solo lo hay miércoles y viernes)
 - [ ] Llamar a Cárnico: confirmar los encargos del 30 (lomo alto, wagyu fileteado, croquetas), el pollo del 29 y **el tartar cortado a cuchillo para el 31 a primera hora** (preguntar a qué hora abren el 31; se recoge en el paseo de Laika)
 - [ ] Noche: pasar a la nevera **el caldo** y la **costilla del saam** (sin abrir la bolsa)

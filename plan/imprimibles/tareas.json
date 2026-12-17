@@ -84,7 +84,7 @@
       "resumen": "Prueba del arroz de sushi; rabo y carrilleras al congelador",
       "bloques": [
         {"nombre": "Durante la jornada", "tareas": [
-          ["10:00", "Prueba del shari con 250 g de arroz + prueba de tamaño de nigiri con 13 g", "cocina"]
+          ["10:00", "Prueba del shari con 250 g de arroz + nigiris de 13 g: práctica de formado", "cocina"]
         ]},
         {"nombre": "Tarde", "tareas": [
           ["17:30", "Rabo: desgrasar, deshuesar, desmigar, reducir la salsa → bolsa → congelar", "congela"],
@@ -146,6 +146,7 @@
       "resumen": "Crema de calabaza, nikiri y llamadas de encargos",
       "bloques": [
         {"nombre": "Mañana", "tareas": [
+          ["13:30", "Práctica de nigiri en la comida: 150 g de arroz, formado de 13 g", "cocina"],
           ["09:00", "Compra: Frutería San Miguel (calabaza, zanahoria, puerro, ajo) + Lidl o Mercadona (boquerones, lácteos, quesos, caldo para la crema, secos + recena: emmental, pavo y mucha mantequilla)", "compra"],
           ["10:30", "Crema de calabaza en tandas, olla exprés → enfriar rápido → nevera", "cocina"],
           ["12:00", "Llamar a Cárnico: encargos del 30, pollo del 29 y tartar cortado a cuchillo para el 31 a primera hora (¿a qué hora abren?)", "compra"],

@@ -27,7 +27,7 @@ Basado en tus pruebas: [cuaderno de prácticas (PDF)](fuentes/sushi-cuaderno-pra
 | Agua | 200 g | 200 g + sobrante | **200 g** (185–190 g si se quiere más firme) |
 | Vinagre de ume | ~35 ml | ~45 ml | **~35 g** |
 | Sal | ~3,5 g | exceso | **4,5–5 g** |
-| Mirin / azúcar | mucho mirin | 0,5 cda de mirin | **0 mirin + 4–5 g de azúcar** |
+| Mirin / azúcar | mucho mirin | 0,5 cda de mirin | **0 mirin + 4–5 g de azúcar** → bajado el 17 dic: **~3 g** (2 g por 150 g; ~4 g por 250 g) |
 | Veredicto | grano de 10, sabor soso | exterior pastoso, centro crudo, ácido | — |
 
 ### Fórmula para el 31 · 700 g de arroz en seco (×3,5)
@@ -37,7 +37,7 @@ Basado en tus pruebas: [cuaderno de prácticas (PDF)](fuentes/sushi-cuaderno-pra
 | Agua | **700 g** (650–665 g si se quiere más firme) |
 | Vinagre de arroz y ume | **~122 g** |
 | Sal fina | **16–17 g** |
-| Azúcar | **14–17 g** |
+| Azúcar | **~11 g** (bajado el 17 dic: estaba dulce; ~4 g por tanda de 250 g) |
 | Mirin | **0** (va al nikiri, no al arroz) |
 
 ### Proceso
