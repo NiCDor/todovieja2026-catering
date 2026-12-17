@@ -131,4 +131,4 @@ Registro de sesiones de trabajo con Claude.
 - Caldo tanda 1 (17 dic, 1:40): ya frío → **a la nevera** esta noche; a las 9:00 desgrasar (la grasa sólida se quita entera) y después congelar en bolsas planas, como estaba en el plan.
 
 **Pendiente**
-- [ ] Cantidad de la recena (cuánta gente sigue a las 2:00) → cuántas rebanadas, lonchas y mantequilla.
+- [x] Cantidad de la recena: ~20 personas → 1 molde, 5 sándwiches cortados en 4 (emmental ~200 g, pavo ~150 g, mantequilla 250 g).

@@ -2,24 +2,24 @@
 
 | Planificación | |
 |---|---|
-| Estado | ✅ Decidido (17 dic) · 🔲 falta la cantidad |
+| Estado | ✅ Decidido (17 dic) |
 | Cuándo | **Comprar el pan el mié 30** en Panic (el pan de molde solo lo hay **miércoles y viernes**) · cocinar **el 1 de enero, de 2:00 a 3:00** |
 | ¿Congela? | No hace falta |
-| Cantidad | **Por decidir**: depende de cuánta gente siga a las 2:00 |
+| Cantidad | **~20 personas** → **5 sándwiches cortados en 4 = 20 trozos** (1 por persona) |
 | Servicio | **Recena**, de madrugada |
 | Delegable | Montar los sándwiches: sí |
 
 ## Ingredientes
-- **Pan de molde de Panic** (miércoles o viernes → recoger el **30** con el pan de semillas)
-- **Queso emmental** en lonchas
-- **Pavo** en lonchas
-- **Mucha mantequilla**
+- **Pan de molde de Panic: 1 molde** (hacen falta 10 rebanadas) · miércoles o viernes → recoger el **30** con el pan de semillas
+- **Queso emmental en lonchas: ~10 lonchas (~200 g)**, 2 por sándwich
+- **Pavo en lonchas: ~10–15 lonchas (~150 g)**, 2–3 por sándwich
+- **Mantequilla: ~100 g** (mucha: las dos caras de fuera bien untadas) → comprar una pastilla de 250 g
 
 ## Elaboración (1 de enero, 2:00–3:00)
 1. Montar: pan, pavo, emmental, pan.
 2. Untar bien de mantequilla las dos caras de fuera.
 3. A la sartén o la plancha, a fuego medio, hasta que esté dorado y el queso fundido. Vuelta y vuelta.
-4. Cortar en triángulos o cuadrados (todo es **de pie** y con la mano) y servir caliente.
+4. Cortar cada sándwich **en 4** (todo es **de pie** y con la mano) y servir caliente.
 
 ## Notas
 - Lo único fuera del horario de cocina: es la única tarea de madrugada.

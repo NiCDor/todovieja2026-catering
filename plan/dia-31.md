@@ -101,7 +101,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 | Hora | Yo | Ayudantes |
 |---|---|---|
 | 1:30 | Sacar la mantequilla de la nevera (que se ablande) | |
-| 2:00 | Sándwiches de pavo y emmental en pan de molde de Panic, con mucha mantequilla, a la sartén | Montar los sándwiches · cortar y servir calientes |
+| 2:00 | 5 sándwiches de pavo y emmental en pan de molde de Panic, con mucha mantequilla, a la sartén | Montar los sándwiches · cortar cada uno en 4 (20 trozos) y servir calientes |
 
 Ficha: [recena](../recetas/recena.md).
 
