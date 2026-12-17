@@ -24,3 +24,7 @@ Arroz, nikiri y estación → [`sushi-base.md`](sushi-base.md).
 ## Dudas
 - ¿Qué corte y qué origen? (wagyu japonés A5 frente a cruce nacional: precio y grasa muy distintos.) Encargar antes del 23.
 - La grasa de un A5 empalaga: con láminas algo más pequeñas (~10 g) también saldrían 40 con menos carne.
+
+## Soplete (17 dic)
+- **Sí, aburi**: 2–3 s, solo para que brille y se funda la grasa. Sin aceite. Después, **sal en escamas**. Opción: pincelada fina de soja antes del soplete.
+- Montar los nigiris **directamente en las bandejas de metal** del servicio, dar el soplete ahí y sacarlos tal cual, sin tocarlos. Debajo, tabla o salvamanteles para proteger la encimera.

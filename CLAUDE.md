@@ -17,3 +17,7 @@ Proyecto: comida/cena de Nochevieja 2026 ("Todovieja 2026") para 30–40 amigos 
 - Estado de cada plato en la tabla del `README.md`: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho y congelado · 🍽️ listo.
 - Si algo cambia en una receta, revisar también `plan/calendario.md`, `compras/` y `plan/congelador.md`.
 - Escribir en español, directo, para leer en el móvil.
+
+## Regla de guardado (17 dic) ⚠️
+- **Todo lo que el anfitrión diga sobre Todovieja se sube al repo en el momento** (commit + push), no solo a la memoria. Cuando diga "apúntalo" o "guárdalo", va al repo. Añadir siempre una entrada en `SESSION_LOG.md`.
+- Gastos: tras cada compra, pedirle la foto del tique y apuntarlo en `plan/gastos.md`.

@@ -34,3 +34,7 @@
 - Pedir prestado un cajón de congelador a un vecino o amigo para lo que no tiene que salir hasta el 30.
 
 > ⚖️ **16 dic:** con la regla de 1 bocado por persona bajan el rabo (~2 kg en crudo), los gnocchi (×2), el canelón (~52 %), la crema (~3 L) y la costilla. Hay más margen del calculado arriba.
+
+## 🔄 17 dic · Qué se congela por adelantado (decidido)
+Caldos (**4 tandas**) · rabo de toro · carrilleras · **crema de calabaza** (ahora sí se congela, se hace el sáb 19) · **gnocchi** (muchos: también para la familia; congelar sueltos en bandeja con algo de harina o sémola, cocer directos sin descongelar) + su salsa de tomate · relleno de canelones · patatas fritas · aceite de albahaca.
+- Pan de Panic: **no** pasa por el congelador (se recoge el 30).

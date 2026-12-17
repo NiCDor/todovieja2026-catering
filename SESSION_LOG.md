@@ -160,3 +160,20 @@ Registro de sesiones de trabajo con Claude.
 - **16:32: la WMF por fin se abrió sola** (~2 h 45 min bloqueada, desde las ~13:45). Ahora: limpiar bien bajo el mango y revisar la goma.
 - Quedan **1,3 kg de arroz Nanatsuboshi**: el 31 son 500 g + prácticas del 21 (250 g) y del 28 (150 g) → sobran ~400 g para más prácticas o repetir una tanda.
 - [ ] **Olla WMF Perfect**: se bloqueó con vacío tras despresurizar sola (prueba de shari de hoy perdida; plan B en olla normal). Revisar bajo el mango (bolita, junta del indicador), mirar la goma y valorar cambiarla; probar la olla antes del 31. Ficha del arroz cambiada: abrir en caliente en cuanto baja el indicador.
+
+## 2026-12-17 (noche) · Caldo fijado, congelados y compras del 18–19
+**Hecho / decidido**
+- **Receta de tanda del caldo fijada** (ficha `recetas/caldo.md`, bloque ✅ arriba). **4 tandas en total**: tanda 2 hoy (desde ~21:30), 3ª lun 21, 4ª mié 23 mañana.
+- **Congelar todo lo posible**: caldos, rabo, carrilleras, crema de calabaza, gnocchi (muchos) + salsa, relleno de canelón, patatas fritas, aceite de albahaca.
+- **Sáb 19**: rabo + carrilleras + crema → ❄️ y patatas fritas. Carrilleras a la nevera esta noche. Rabo: carnicería del barrio el vie 18.
+- **Aceite de freír = AOVE hojiblanca** de Mercadona. Lista completa del Mercadona del vie 18 en `compras.md`.
+- Chipotle en Black Pepper Co. Tostas de maíz en Covirán.
+- **Panic**: molde (2) el mié 30; el 31 pan de semillas rebanado + 2 bastones. Llamar el vie 18 a las 10 (recordatorio puesto).
+- Soplete viejo de butano: necesita gas de mecheros; pensar si comprar otro o pedir el del cuñado. Wagyu con aburi.
+- Servicio en **5–6 bandejas de metal** que circulan entre los invitados.
+- **Registro de gastos** nuevo: `plan/gastos.md` (huesos ×2).
+- **Regla nueva en `CLAUDE.md`**: todo lo que se diga de Todovieja se sube al repo al momento.
+
+**Pendiente**
+- [ ] Rehacer `tareas.json` / hojas imprimibles con el replan del 17.
+- [ ] Decidir soplete.

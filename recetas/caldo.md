@@ -2,11 +2,11 @@
 
 | Planificación | |
 |---|---|
-| Estado | 🧪 En prueba: tanda 1 el 16 dic, tanda 2 el ~18 dic · **pendiente comparar con la versión de pollo asado (Chris Young / Fat Duck)** |
+| Estado | ✅ Receta de tanda fijada (17 dic) · tanda 1 el 16 · **tanda 2 el jue 17 por la noche** · tanda 3 lun 21 · tanda 4 mié 23 por la mañana · pendiente comparar con la versión de pollo asado (Chris Young / Fat Duck) |
 | Uso | **Aperitivo en copitas algo mayores que un chupito**, de pie. No va a croquetas ni salsas |
 | Cuándo | Tanda 1: 16 · tanda 2: ~18 (huesos congelados el 16, se pasan a nevera la noche antes) |
 | ¿Congela? | Sí, en bolsas planas |
-| Cantidad 35 pax | **~7 L (~20 cl por persona en total)**. Con la olla de 6,8 L salen ~2,5 L por tanda → **hacen falta 3 tandas** (o una olla más grande en la tanda 2) |
+| Cantidad 35 pax | **~7 L (~20 cl por persona en total)**. Con la olla de 6,8 L salen ~2,5 L por tanda → ****4 tandas en total** (decidido el 17 dic) |
 | Delegable | Servir en vasitos: sí (con jarra de pico o termo, caliente) |
 
 **Fuentes:** método base de [Carnes y Fuegos](fuentes/caldo-carnes-y-fuegos.md) (cocción muy larga, con vinagre). Alternativa rápida en olla a presión: [Chris Young](fuentes/caldo-chris-young.md).
@@ -15,6 +15,19 @@
 El anfitrión quiere **probar también esta versión y compararla** con la de huesos asados antes de decidir cuál va el 31. Receta en [la ficha de Chris Young](fuentes/caldo-chris-young.md): pollo asado entero (carne, piel y huesos) desmenuzado muy fino, cebolla, zanahoria y ajo dorados, 2 L de agua hirviendo, **40–60 min a presión** y despresurización natural.
 - [ ] Hacer la prueba (fecha por decidir)
 - [ ] Cata comparada con la tanda de huesos: sabor, cuerpo, gelatina y color. Anotar aquí cuál gana.
+
+## ✅ Receta de tanda (la que se repite · fijada el 17 dic)
+**Huesos por tanda:** 1 cuarto trasero de pollo · 2 huesos de espinazo · 1 rabo de cerdo · 2 carcasas de pollo · 5 patas de pollo
+**Verduras por tanda:** 2 puerros · 4 zanahorias pequeñas · 1 trozo de calabaza · 1 cebolla roja pequeña · ½ cabeza de ajo cortada por la mitad · ~30 g de jengibre
+
+1. **Horno 40–45 min** con los huesos. **Darles la vuelta** a mitad. **Verduras a mitad** del horneado, **ajo al final**. ⚠️ Hay que estar pendiente: no se puede dejar solo.
+2. **Patas de pollo y jengibre NO van al horno**: directos al agua de la olla.
+3. **Desglasar** la bandeja con una copita de **~20 cl de vino blanco**.
+4. Olla exprés: agua hasta cubrir, **llenando hasta ¾ de la olla**.
+5. **1 h 20 min de olla exprés.** Total, con horno y colado: ~2 h 30 (si empiezas a las 21:30, acabas ~24:00).
+6. ⚠️ **Solo hay una olla exprés**: los días de caldo no se puede hacer rabo, carrilleras ni crema.
+
+_(Abajo, la versión larga y las notas de pruebas anteriores.)_
 
 ## Ingredientes (por tanda, ~3 kg de huesos → ~3 L)
 - Huesos: carcasa y cuarto trasero de pollo, rabo de cerdo, espinazo y patas de pollo. Sin hueso de caña (no había) y no hace falta: espinazo, rabo y patas dan sabor y gelatina de sobra

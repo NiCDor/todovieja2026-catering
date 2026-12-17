@@ -134,3 +134,39 @@ Por teléfono: encargar el **salmonete en lomos con piel (~35 lomos, ~18 salmone
 - [ ] Coronation: curry suave, chutney de mango
 - [ ] **Chuches** para toda la partida (salen en la web como "Power-up"), y algún bol para ponerlas
 - [ ] Vinagre blanco (patatas fritas, ~90 ml)
+
+---
+
+## 🔄 Actualización del 17 dic (noche) · manda sobre lo de arriba
+**Aceite:** el **aceite de freír será AOVE** (hojiblanca) del Mercadona, no girasol. Girasol solo para la mayonesa. Coger garrafas grandes.
+
+**Vie 18 · Mercadona** (te voy preguntando por voz mientras compras)
+- [ ] **Huesos del caldo para 2 tandas** (por tanda: 1 cuarto trasero, 2 espinazos, 1 rabo de cerdo, 2 carcasas, 5 patas de pollo)
+- [ ] **AOVE hojiblanca** (cocina + freír)
+- [ ] Carne del relleno de los canelones
+- [ ] Jalapeños
+- [ ] Cerveza sin gluten (para Clara)
+- [ ] Bonito del norte (aquí, para no ir al Lidl)
+- [ ] Comté (sin abrir aguanta hasta el 31)
+- [ ] Aceitunas rellenas de anchoa (ensaladilla)
+- [ ] Aceite de girasol (mayonesa)
+- [ ] Caldo de pollo de brick (crema de calabaza)
+- [ ] Vino blanco (caldo y crema)
+- [ ] Boquerones en vinagre **solo si la fecha llega al 31**
+- [ ] Mirar si tienen **Tabasco verde de jalapeño** (si no, Típicos Market)
+- ❌ Grana Padano no: se usa el parmesano de casa
+
+**Vie 18 · otras**
+- [ ] **Rabo de toro** en la carnicería del barrio (no hace falta Cárnico)
+- [ ] 10:00 · **Llamar a Panic** para reservar el pan del 31 (hay recordatorio en el móvil)
+
+**Black Pepper Co:** añadir **chipotle** (junto al furikake y el sésamo umeboshi)
+**Covirán** (otro día, a 100 m): tostas de maíz
+
+**Sáb 19 · Frutería San Miguel** (temprano, en el paseo de Laika): verdura para rabo, carrilleras y crema de calabaza + **patata Agria** para las fritas
+
+**Panic** (cambiado)
+- Mié 30: **2 moldes de pan integral** (recena) — reserva ya cambiada del 23 al 30
+- Jue 31: **pan de semillas entero rebanado** (coronation) + **2 bastones/pistolas** tipo baguette (carne de la cena) — reservar por teléfono el vie 18
+
+**Soplete:** tiene uno de butano recargable (regalo, de 2007, sin usar). Necesita **bote de gas butano de mecheros** (estanco/ferretería). Opciones: probarlo, comprar uno nuevo (~20–30 €) o pedir el del cuñado en Guadalajara. Si se practica nigiri con soplete antes del 31, hace falta antes.

@@ -107,3 +107,8 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 Ficha: [recena](../recetas/recena.md).
 
 ## Ayudantes (1–2) → ver `../delegados/`
+
+## Servicio con bandejas (17 dic)
+- **5–6 bandejas de metal tipo catering (~50 × 30 cm)**: ahí salen casi todos los aperitivos y se montan (y se dan de soplete) los nigiris.
+- Las bandejas **se dan a los invitados**, se las pasan de pie y comen con la mano; vuelve vacía → el pinche la lava → siguiente plato.
+- 1–2 pinches como mucho, sobre todo para emplatar.
