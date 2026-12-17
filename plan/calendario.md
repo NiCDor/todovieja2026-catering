@@ -123,7 +123,7 @@
 - [ ] **Tartar**: picar los encurtidos y preparar el aliño seco
 - [ ] Lavar y secar los **cogollos** y cortarlos en cuartos → nevera con papel húmedo
 - [ ] **Preparar la estación del 31**: copitas, cucharitas, palillos, bandejas, tabla del lomo, termo del caldo. Dejar cada bandeja con una nota de qué va en ella
-- [ ] **Chequeo de herramientas y utensilios del 31**: repasar receta por receta lo que hace falta (olla exprés, roner, termómetro, soplete, báscula, pelador, cebollero afilado, mangas, espátula del arroz, bol del tezu, cucharones, abanico, papel, film, guantes…) y dejarlo a mano y localizado
+- [ ] **Chequeo de herramientas y utensilios del 31**: repasar receta por receta lo que hace falta (olla exprés, roner, termómetro, soplete, báscula, pelador, cebollero afilado, mangas, espátula del arroz, bol del tezu, cucharones, **abanico (pedírselo a Clara)**, papel, film, guantes…) y dejarlo a mano y localizado
 - [ ] **Tarta de queso de Toti: esta noche** (el 31 por la mañana el horno está ocupado)
 - [ ] **Bizcocho de chocolate de Clara** (lo hace ella hoy; turnarse el horno con la tarta de queso)
 - [ ] Repasar `dia-31.md` con los ayudantes

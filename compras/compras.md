@@ -99,7 +99,7 @@ Por teléfono: encargar el **salmonete en lomos con piel (~35 lomos, ~18 salmone
 - [ ] **Recena** (5 sándwiches): emmental en lonchas ~200 g (10 lonchas) y pavo en lonchas ~150 g (10–15 lonchas)
 - [ ] Quesos del mac n cheese (cheddar maduro, mozzarella baja humedad) y Emmental del canelón
 - [ ] Yogur griego, mermelada de albaricoque, almendra laminada (coronation)
-- [ ] Tartar: pepinillos, alcaparras, Dijon, Worcestershire, Tabasco
+- [ ] Tartar: pepinillos, alcaparras, Dijon, Worcestershire, Tabasco (+ **Tabasco verde de jalapeño**)
 - [ ] Mostaza a la antigua, miel, vinagre de manzana (vinagretas del cogollo)
 
 **Cárnico**

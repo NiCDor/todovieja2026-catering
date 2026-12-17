@@ -149,4 +149,9 @@ Registro de sesiones de trabajo con Claude.
 - [ ] Caldo de pollo asado (Fat Duck): comprar el pollo fuera del paseo de las 13:00.
 - [ ] Carrilleras a la nevera antes de yoga.
 - [ ] Mover en el plan las compras del paseo de las 13:00.
+- **14:56: la WMF sigue sin abrir** (bloqueada desde ~13:45, ya probado selector cerrado/abierto varias veces y recalentar). Otras veces ha acabado abriendo sola a las 6–7 h.
+- **Plan B hoy, olla rápida clásica** (estribo con tornillo y pitorro giratorio): 150 g de arroz, agua total 145 g (lavado y escurrido 1 min, pesado con 25 g de agua retenida: báscula a 320 con olla tarada). Fuego 7 hasta que gira el pitorro → a 5 (a 4 deja de girar) → 6 min (algo menos por prisa) → reposo → vapor fuera con un tenedor → abrir. **El fondo se tuesta**: no rascar la capa de abajo. Grano entero y suelto, sale compacto como una galleta y se deshace con el aliño.
+- Aliño: al quitar el fondo tostado quedó menos arroz para el mismo aliño → algo líquido y dulce. **Ajustar el aliño al arroz que quede**; si se quiere menos dulce, 1 g menos de azúcar. Abanicar 2–3 min mientras se voltea.
+- **Abanico de verdad para el 31** (pedírselo a Clara); hoy se abanicó con una bandeja.
+- Tartar de atún rabil (aleta amarilla) de prueba: soja blanca, un poco de mirin, cebolla roja muy picada y unas gotas de Tabasco. Muy bueno. **Comprar Tabasco verde de jalapeño.**
 - [ ] **Olla WMF Perfect**: se bloqueó con vacío tras despresurizar sola (prueba de shari de hoy perdida; plan B en olla normal). Revisar bajo el mango (bolita, junta del indicador), mirar la goma y valorar cambiarla; probar la olla antes del 31. Ficha del arroz cambiada: abrir en caliente en cuanto baja el indicador.
