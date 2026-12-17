@@ -196,7 +196,8 @@
           ["19:15", "Cortar el salmón ahumado → nevera, tapado", "monta"],
           ["19:30", "Tartar: picar los encurtidos y preparar el aliño seco", "cocina"],
           ["19:45", "Cogollos: lavar, secar, cortar en cuartos → nevera con papel húmedo", "monta"],
-          ["20:15", "Estación del 31: copitas, cucharitas, palillos, bandejas, tabla del lomo, termo del caldo. Una nota en cada bandeja", "otro"]
+          ["20:15", "Estación del 31: copitas, cucharitas, palillos, bandejas, tabla del lomo, termo del caldo. Una nota en cada bandeja", "otro"],
+          ["20:30", "Chequeo de herramientas y utensilios del 31, receta por receta: todo a mano y localizado", "otro"]
         ]},
         {"nombre": "Noche", "tareas": [
           ["—", "Tarta de queso de Toti (el 31 por la mañana el horno está ocupado)", "cocina"],
