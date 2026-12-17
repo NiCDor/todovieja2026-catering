@@ -149,3 +149,4 @@ Registro de sesiones de trabajo con Claude.
 - [ ] Caldo de pollo asado (Fat Duck): comprar el pollo fuera del paseo de las 13:00.
 - [ ] Carrilleras a la nevera antes de yoga.
 - [ ] Mover en el plan las compras del paseo de las 13:00.
+- [ ] **Olla WMF Perfect**: se bloqueó con vacío tras despresurizar sola (prueba de shari de hoy perdida; plan B en olla normal). Revisar bajo el mango (bolita, junta del indicador), mirar la goma y valorar cambiarla; probar la olla antes del 31. Ficha del arroz cambiada: abrir en caliente en cuanto baja el indicador.
