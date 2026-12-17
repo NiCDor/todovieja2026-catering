@@ -29,7 +29,7 @@
 | ~17:30 | Postre | **Bizcocho de chocolate de Clara** | |
 
 - **Menú de niños (~10):** tortilla y croqueta muy pronto → **mac n cheese** como plato, en bandeja grande, cortado y servido en platos (no en bocados). **13:50** fuera de la nevera → **14:20** al horno → **14:55** fuera (5 min de reposo) → **15:00** comiendo.
-- **Nigiris de golpe:** las dos tandas de arroz (250 g + 250 g) se cuecen seguidas, o una de 500 g si la prueba del lun 21 sale bien con esa cantidad. Ver `../recetas/sushi-base.md`.
+- **Nigiris de golpe:** las dos tandas de arroz (250 g + 250 g) se cuecen seguidas (decidido el 17 dic: siempre 2 tandas, nunca 500 g de golpe). Abrir la olla en caliente en cuanto baje el indicador. Ver `../recetas/sushi-base.md`.
 - _El cracker de nori va en la comida provisionalmente: confirmar._
 
 ### Cena (22:00–23:30) · 6 bocados + postre
@@ -69,7 +69,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 | 14:00 | Caldo a copitas | _Gildas · copitas de caldo_ |
 | 14:15 | **Freír croquetas** (170–180 °C) | _Tortilla sobre cracker de maíz · croquetas a las bandejas_ |
 | 14:20 | **Mac n cheese al horno** (25–30 min) | |
-| ~14:35 | **Arroz de sushi**: lavar, remojo, olla (2 tandas seguidas o 1 de 500 g) → aliñar → reposo | _Ensaladilla sobre corteza + sal de anchoa · coronation sobre pan de semillas_ |
+| ~14:35 | **Arroz de sushi**: lavar, remojo, olla (2 tandas de 250 g seguidas) → aliñar → reposo | _Ensaladilla sobre corteza + sal de anchoa · coronation sobre pan de semillas_ |
 | 14:55 | **Mac n cheese fuera** → reposo | |
 | **15:00** | | _Mac n cheese de los niños, en platos_ |
 | 15:15 | | _Tomate con aceite de albahaca y sal, un palillo por cuarto_ |
