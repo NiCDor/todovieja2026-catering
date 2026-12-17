@@ -132,3 +132,20 @@ Registro de sesiones de trabajo con Claude.
 
 **Pendiente**
 - [x] Cantidad de la recena: ~20 personas → 1 molde, 5 sándwiches cortados en 4 (emmental ~200 g, pavo ~150 g, mantequilla 250 g).
+
+## 2026-12-17 (mañana) · Caldo 1 al congelador + prueba de shari
+**Hecho**
+- **Caldo tanda 1 desgrasado**: **gelifica muy bien** (se mueve como un flan en frío). Grasa sólida retirada; se puede guardar en un tarro en la nevera para el sofrito del rabo y las carrilleras del sáb 19.
+- **Envasado**: bolsas zip de **1 L** (no hay bolsas planas). Truco: bolsa dentro de un bote de boca ancha con el borde doblado hacia fuera, gelatina a cucharadas, llenar hasta 3–4 dedos por debajo de la cremallera, cremallera limpia, sin aire, aplastar en plano → congelador en plano; cuando esté dura, de pie. Etiqueta: "Caldo 1" + fecha. Calcular **~10–12 bolsas** para ~7 L.
+- Primera bolsa hecha y al congelador. **El resto del caldo, en el tupper en la nevera**: se termina de embolsar después.
+- **Prueba de shari adelantada** (era el lun 21): **150 g de arroz en crudo** para la comida de hoy (~25 nigiris de 13 g) con atún apto para crudo. Arroz lavado en agua fría (4–5 aguas, removiendo suave hasta que sale casi clara) y escurriendo extendido en el colador ~30 min.
+
+**Cambios de planificación**
+- **Laika: los días laborables a las 13:00 viene un paseador** (jue 17, vie 18, lun 21, mar 22, mié 23, lun 28, mar 29, mié 30). Las compras que iban en el paseo de las 13:00 necesitan otro hueco: el pollo asado de hoy, la ruta de Cárnico del vie 18 (mañana o 17:00) y las carnes del canelón del mié 23. *Pendiente: rehacer el calendario y `tareas.json`.*
+
+**Pendiente**
+- [ ] Terminar de embolsar el caldo 1 → anotar litros y número de bolsas.
+- [ ] Prueba de shari: cocer (proporción de agua de la prueba 3), sushi-zu, pesar nigiris de 13 g y anotar resultado.
+- [ ] Caldo de pollo asado (Fat Duck): comprar el pollo fuera del paseo de las 13:00.
+- [ ] Carrilleras a la nevera antes de yoga.
+- [ ] Mover en el plan las compras del paseo de las 13:00.
