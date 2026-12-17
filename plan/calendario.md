@@ -12,7 +12,7 @@
 | Jue 17 | Teletrabajo todo el día · **yoga de 17:00 a 20:00** |
 | Vie 18 | Mañana en casa (probable) · tarde de 17:00 a 20:00 |
 | Sáb 19 | **Mañana y tarde enteras** (alguna salida puntual) |
-| Dom 20 | ❌ Seguramente en Guadalajara (ida y vuelta, sin confirmar) |
+| Dom 20 | ✅ **En casa** (confirmado el 17: Clara tiene ensayo y no está) |
 | Lun 21 | Teletrabajo · tarde libre desde las 17:00–18:00 hasta las 20:00 |
 | Mar 22 | **Mañana en la oficina** · tarde libre desde las 17:00–18:00 hasta las 20:00 |
 | Mié 23 | Teletrabajo · tarde corta: **ópera desde las ~19:00** |
@@ -138,7 +138,7 @@
 - **Jue 17:** caldo **tanda 2** (empieza ~21:30, acaba ~24:00) · **carrilleras del congelador a la nevera** esta noche.
 - **Vie 18 (teletrabajo, en casa):** Mercadona (huesos de 2 tandas, AOVE, carne del canelón y lista de `compras.md`) · rabo de toro en la carnicería del barrio · 10:00 llamar a Panic.
 - **Sáb 19:** San Miguel temprano → **rabo de toro y carrilleras** en la olla exprés, uno detrás de otro → ❄️ · **crema de calabaza** → ❄️ · **patatas fritas de triple cocción** (fin de semana) → ❄️. Ese día la olla va a tope: caldo solo si sobra tiempo.
-- **Dom 20:** **pirólisis del horno** (cuando esté solo en casa: ventana abierta). 2–3 h + enfriado, horno bloqueado; antes sacar bandejas, rejillas y raíles y quitar la grasa suelta; después trapo húmedo para la ceniza. Laika lejos de la cocina. ⚠️ Si al final vais a Guadalajara, buscar otro hueco en que esté solo.
+- **Dom 20:** **pirólisis del horno** (cuando esté solo en casa: ventana abierta). 2–3 h + enfriado, horno bloqueado; antes sacar bandejas, rejillas y raíles y quitar la grasa suelta; después trapo húmedo para la ceniza. Laika lejos de la cocina. Confirmado: el domingo está en casa y Clara en su ensayo. El resto del día queda libre para adelantar (p. ej. una tanda de caldo después de la pirólisis).
 - **Lun 21:** caldo **tanda 3** (teletrabajo).
 - **Mié 23 (mañana):** caldo **tanda 4**, terminada antes de la ópera.
 - Si el finde sobra hueco, se puede adelantar una tanda de caldo (los huesos ya estarán comprados).

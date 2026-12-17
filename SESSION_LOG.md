@@ -182,3 +182,4 @@ Registro de sesiones de trabajo con Claude.
 - **21:40 · Caldo tanda 2:** huesos aún congelados → al horno así, separados en la bandeja, **+10–15 min**. Patas congeladas directas a la olla. Horno: aire caliente (ventilador) 190 °C con precalentamiento rápido; meter los huesos cuando acabe el precalentamiento. Pirólisis otro día.
 - **21:46 · Caldo tanda 2:** huesos al horno a las **21:42** → 22:05 vuelta + verduras → 22:20 ajo → fuera ~22:30 (22:40 si falta tostado). **Pirólisis del horno: vie 18 por la mañana** (añadida al calendario). Recordatorio en el móvil: comprar café vie 18 a las 16:00 (no es de Todovieja).
 - **21:47 ·** Pirólisis movida al **dom 20** (necesita ventana abierta y solo puede cuando Clara no está). Ojo: el dom 20 quizá Guadalajara.
+- **21:48 ·** **Dom 20 confirmado en casa** (Clara ensaya): pirólisis ese día, con la ventana abierta.
