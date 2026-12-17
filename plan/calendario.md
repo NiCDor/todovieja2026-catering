@@ -136,7 +136,7 @@
 
 ## 🔄 Replan del 17 dic (noche) · manda sobre lo de arriba
 - **Jue 17:** caldo **tanda 2** (empieza ~21:30, acaba ~24:00) · **carrilleras del congelador a la nevera** esta noche.
-- **Vie 18:** Mercadona (huesos de 2 tandas, AOVE, carne del canelón y lista de `compras.md`) · rabo de toro en la carnicería del barrio · 10:00 llamar a Panic.
+- **Vie 18 (teletrabajo, en casa):** **mañana: pirólisis del horno** (2–3 h, horno bloqueado; sacar bandejas y rejillas, ventana abierta, Laika lejos de la cocina) · Mercadona (huesos de 2 tandas, AOVE, carne del canelón y lista de `compras.md`) · rabo de toro en la carnicería del barrio · 10:00 llamar a Panic.
 - **Sáb 19:** San Miguel temprano → **rabo de toro y carrilleras** en la olla exprés, uno detrás de otro → ❄️ · **crema de calabaza** → ❄️ · **patatas fritas de triple cocción** (fin de semana) → ❄️. Ese día la olla va a tope: caldo solo si sobra tiempo.
 - **Lun 21:** caldo **tanda 3** (teletrabajo).
 - **Mié 23 (mañana):** caldo **tanda 4**, terminada antes de la ópera.
