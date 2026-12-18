@@ -228,3 +228,4 @@ Registro de sesiones de trabajo con Claude.
 - **20:22 · Compra San Miguel sáb 19:** 1 calabaza mediana-grande (~2 kg: ~250 g gnocchi + 2 tandas de crema), ~7 zanahorias, ~450 g de patata harinosa, puerro y ajo, albahaca.
 - **20:22 · Gnocchi:** tiene patata **Kennebec** en casa → se usa esa (~450 g), no se compra patata el sáb 19.
 - **20:23 · Sáb 19:** empieza a las 9:00 con el paseo de Laika. Horario propuesto añadido al calendario (rabo en exprés y carrilleras en cazuela a la vez).
+- **20:24 · Sáb 19, horario real:** 9:00 paseo + San Miguel, cocina hasta las 13:00; tarde 17:00–20:00. Mercadona encajado a las 17:00 (pendiente si mejor por la mañana). Carrilleras en cazuela y rabo en exprés a la vez.
