@@ -38,3 +38,9 @@
 
 ## Servicio (16 dic)
 **En fuentes**, sin cucuruchos: cada uno coge con la mano de la fuente.
+
+## Cantidad y tandas (18 dic)
+- El anfitrión no quiere matarse a freír el 31 ni hacer tandas grandes. Patata **Agria**, confirmado.
+- **Propuesta: bajar a ~2 kg** de patata en crudo (1 bocado por persona, a la baja): ~1 kg de fritas, unos 6–8 bastones por persona. Congelador: ~2,5 L.
+- **Congelar en bolsas de una tanda (~250 g)**: el 31 se abre una bolsa por tanda, sin pesar nada. Unas 4–5 tandas de 3 min 30 s → ~20–25 min de freír.
+- [ ] Confirmar la cantidad: 2 kg o los 3 kg de la receta.
