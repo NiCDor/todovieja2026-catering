@@ -51,16 +51,15 @@
 - [x] ~~Llamar a la pescadería para **encargar el salmonete en lomos** para el mar 22~~ ✅ **Encargado (18 dic)**: recogida el mar 22 a las **18:30**, después de trabajar
 
 ### Sáb 19 · Día largo
-> 🕘 **Horario del sáb 19 (18 dic, 20:24):** franjas **9:00–13:00** y **17:00–20:00** (~3 h de cocina en cada una).
-> - **9:00–10:00** · paseo de Laika + **San Miguel**
-> - **10:00** · desgrasar y embolsar el Chris Young (vaciar la olla) · precalentar horno
-> - **10:20** · al horno calabaza, zanahoria y patata de los gnocchi (~45–60 min) · sofrito y sellado de rabo y carrilleras
-> - **10:45** · **carrilleras en cazuela** (2 h 30–3 h) · **~11:00 rabo en la exprés** (~50–60 min, listo ~12:15)
-> - **12:00** · cata de los dos caldos · verduras asadas fuera a templar
-> - **13:00** · paseo de Laika. Si las carrilleras no están tiernas, apagar y tapadas; se terminan a las 17:00
-> - **17:00** · **Mercadona** (AOVE arbequina, bonito, aceite de freír…) — o por la mañana tras San Miguel, por decidir
-> - **~17:45** · gnocchi (masa y formado, ~1 h) → bandejas al congelador
-> - **~19:00** · aceite de albahaca (15 min) → porciones → ❄️
+> 🕘 **Horario del sáb 19 (18 dic, 20:25) · UNA SOLA OLLA, todo en secuencia** (hay varias ollas pero una sola tapa de exprés). Franjas **9:00–13:00** y **17:00–20:00**.
+> - **9:00–10:15** · paseo de Laika + **San Miguel** + **Mercadona** (la crema necesita el caldo de pollo de brick, salvo que haya en casa). Al salir, mirar las **carrilleras**: si siguen congeladas, **al agua fría en su bolsa de vacío**, cambiando el agua cada 30 min (1,5 kg, ~2–3 h) → nevera
+> - **10:15** · desgrasar y embolsar el Chris Young (vaciar la olla) · horno: asar calabaza, zanahoria y patata de los gnocchi (en paralelo, no usa la olla)
+> - **10:35** · **crema, tanda 1** (rehogado fuerte + 5 min a presión) → Thermomix ~20 min mientras va la tanda 2
+> - **11:05** · **crema, tanda 2** → Thermomix → enfriar → bolsas planas → ❄️
+> - **11:35** · **rabo**: sellado, sofrito, desglasado → exprés ~50–60 min → listo ~13:00 · cata de los dos caldos mientras está a presión
+> - **13:00** · paseo de Laika (el rabo despresuriza solo)
+> - **17:00** · **carrilleras**: sellado y sofrito → exprés (~40–45 min) · **mientras están a presión: gnocchi** (masa y formado, ~1 h) → bandejas al congelador
+> - **~18:45** · aceite de albahaca (15 min) → porciones → ❄️
 > - **Antes de dormir** · gnocchi a bolsa · rabo y carrilleras frías a la nevera
 - [ ] ⚠️ **Lo primero: desgrasar el caldo de Chris Young** (está en la olla exprés, en la nevera) → bolsas planas → ❄️ → contar bolsas. **Hay que vaciar la olla antes de guisar el rabo**
 - [ ] Cata: Chris Young vs. tanda de huesos (sabor, cuerpo, gelatina, color) → anotar en la ficha del caldo
