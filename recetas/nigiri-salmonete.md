@@ -5,7 +5,7 @@
 | Estado | ✅ Técnica definida (avozmechef) · pendiente de prueba |
 | Cuándo | Comprar **ya en lomos** en la pescadería y **congelar el mar 22** (Mercado de Ayala, misma visita que la costilla) · nevera **el 30** (24 h) · el 31 solo atemperar, soplete y formar |
 | ¿Congela? | **Obligatorio** (anisakis): ≥ 5 días en congelador doméstico de 3 estrellas |
-| Cantidad 35 pax | 40 uds → **~20–22 salmonetes medianos** (150–200 g); 1 lomo = 1 nigiri |
+| Cantidad 35 pax | 40 uds → **4 piezas por salmonete** (2 por lomo) → **11 salmonetes grandes de ~200–250 g** (unos 22–25 cm; ~2,5 kg), 1 de margen (decidido el 18 dic) |
 | Delegable | No |
 
 Arroz, nikiri y estación → [`sushi-base.md`](sushi-base.md).
@@ -19,7 +19,7 @@ Arroz, nikiri y estación → [`sushi-base.md`](sushi-base.md).
 Pasar a la nevera **sobre rejilla y papel absorbente** para que se descongelen despacio (24 h).
 
 ## Día 31
-1. Secar de nuevo. Recortar los lomos para que tengan **12–15 g y 7–8 cm** (si el lomo es pequeño, se usa entero).
+1. Secar de nuevo. Cortar cada lomo en **2 piezas de 12–15 g y 7–8 cm**: corte en diagonal y la pieza de la cola algo más larga, porque es más fina. Lo que sobre, recortes (no se sirve).
 2. **Kakushibocho:** pequeñas incisiones superficiales en la piel para que no encoja con el soplete y retenga el nikiri.
 3. **Aburi:** soplete solo sobre la piel, unos segundos, justo antes de formar o ya sobre el nigiri. El salmonete con la piel tostada es la gracia del plato.
 4. Formar el nigiri (shari de 15–18 g + un punto de wasabi) → una pincelada de nikiri → servir.

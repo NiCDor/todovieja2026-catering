@@ -185,3 +185,8 @@ Registro de sesiones de trabajo con Claude.
 - **21:48 ·** **Dom 20 confirmado en casa** (Clara ensaya): pirólisis ese día, con la ventana abierta.
 - **21:59 ·** Mercadona vie 18: añadidas **bolsas zip**. Pirólisis del dom 20: **nivel 1** para estrenarse; ventana abierta + puerta de la cocina cerrada.
 - **22:01 ·** Mercadona vie 18: añadidos **altramuces**.
+
+## 2026-12-18 (mañana) · Patatas, rabo y encargos
+- Plan de esta mañana: **patatas fritas (día 1)** y **rabo de toro** (adelantado del sáb 19), y hacer los encargos de wagyu y salmonete.
+- **Salmonete: 4 nigiris por pieza** (2 por lomo) → **11 salmonetes de ~200–250 g** (~2,5 kg, 1 de margen). Ficha y compras cambiadas.
+- Salmonete: no comprarlo antes del 22 (8 días congelado el 30; antes no aporta nada). Wagyu: no se congela; se recoge fileteado el 30.
