@@ -26,11 +26,12 @@
 3. Escurrir con cuidado → bandeja con papel → que se sequen y enfríen.
 4. **Fritura relámpago a 200 °C, 50 s**, en tandas pequeñas, moviéndolas. Salen pálidas, y así tiene que ser.
    > **Ajuste del anfitrión (18 dic):** 50 s se quedan cortos (salen blandurrias, sobre todo si el aceite no vuelve a 200 °C). Las fríe **hasta que nota un poco de resistencia al moverlas con la espátula**, a punto de dorar pero **sin color**.
+   > **Fuego (18 dic):** en su vitro, el aceite de freír va **al 9** (a tope) para mantener los 200 °C entre tandas.
 5. Escurrir → enfriar del todo → **bandejas extendidas al congelador** (fase 1) → cuando estén duras, a **bolsas zip sin aire** (~4 L).
 
 ## Día 31 · cena
 - Aceite a **200 °C** → patatas **directamente congeladas** (nunca descongeladas: sueltan agua, se ablandan y chupan aceite) → **3 min 30 s** hasta que estén doradas.
-- Tandas pequeñas y que el aceite **vuelva a 200 °C** entre tanda y tanda (termómetro).
+- Tandas pequeñas y que el aceite **vuelva a 200 °C** entre tanda y tanda (termómetro). En su vitro, **fuego al 9**.
 - Sal **inmediatamente**, en un bol con papel, y zarandear. Al momento.
 
 
