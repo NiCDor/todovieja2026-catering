@@ -183,3 +183,5 @@
 - [ ] **Pasta rugosa** de trigo duro, ~700 g (Rummo o similar)
 - [ ] **Quesos en Mercadona, en pieza** (no rallados de bolsa): ~450 g de cheddar maduro / gouda / gruyère + ~190 g de mozzarella baja humedad · parmesano: **el de casa**
 - [ ] **Mantequilla**: un paquete de 250 g (mac n cheese ~75 g + lo que surja)
+- [ ] **Nata** (brik UHT, aguanta): **~750 ml en total** → mac n cheese ~350 ml (la bechamel ×1,5 lleva ~1,1 L: ~750 ml de leche entera + ~350 ml de nata) + salsa de los gnocchi ~400 ml (el 30)
+- [ ] **Leche entera**: 1 L (bechamel del mac n cheese)

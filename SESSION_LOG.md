@@ -241,3 +241,4 @@ Registro de sesiones de trabajo con Claude.
 - **20:35 · Cárnico:** las croquetas se encargan allí y **todo se recoge el mismo día, el 31 por la mañana** (croquetas, lomo alto, wagyu, tartar). Calendario, día 31 y compras cambiados.
 - **20:37 · Mac n cheese:** pasta rugosa buena (Rummo o similar); quesos en Mercadona, en pieza; parmesano el de casa. Ficha y compras cambiadas.
 - **20:38 · Mercadona (sáb 19):** + quesos del mac n cheese (~450 g cheddar/gouda/gruyère, ~190 g mozzarella baja humedad, en pieza) + **mantequilla** (250 g).
+- **20:38 · Mercadona (sáb 19):** + **nata** (~750 ml: mac n cheese ~350 ml + salsa de gnocchi ~400 ml) + leche entera 1 L.
