@@ -120,7 +120,7 @@
 - [ ] **Nikiri y sushi-zu** (aguantan semanas)
 - [ ] **Práctica de nigiri** en la comida (150 g de arroz, formado de 13 g, con pescado barato o atún congelado apto para crudo)
 - [ ] **Encargar en Panic el pan de semillas rebanado y el pan de molde de la recena** para recoger el 30 (el de molde solo lo hay miércoles y viernes)
-- [ ] Llamar a Cárnico: confirmar los encargos del 30 (croquetas), el **lomo alto y el wagyu fileteado para el 31 por la mañana**, el pollo del 29 y **el tartar cortado a cuchillo para el 31 a primera hora** (preguntar a qué hora abren el 31; se recoge en el paseo de Laika)
+- [ ] Llamar a Cárnico: confirmar los encargos (**todo se recoge el 31 por la mañana**: croquetas, **lomo alto y wagyu fileteado**, el pollo del 29 y **el tartar cortado a cuchillo para el 31 a primera hora** (preguntar a qué hora abren el 31; se recoge en el paseo de Laika)
 - [ ] Noche: pasar a la nevera **el caldo** y la **costilla del saam** (sin abrir la bolsa)
 
 ### Mar 29 · Mañana y tarde
@@ -144,7 +144,7 @@
 - [ ] **Coronation**: mezclar la salsa con el pollo → nevera
 
 **Tarde**
-- [ ] Recoger en **Cárnico**: croquetas (lomo alto, wagyu y tartar se recogen el 31) · **pan de Panic** (semillas + molde de la recena)
+- [ ] ~~Croquetas en Cárnico~~ (se recogen el 31 con el resto, decidido el 18 dic) · **pan de Panic** (semillas + molde de la recena)
 - [ ] **Canelones**: placas + bechamel → **cada canelón en su cucharita**, en la bandeja del horno → film → nevera
 - [ ] **Mac n cheese**: montar en la bandeja → nevera
 - [ ] **Cortar el salmón ahumado** en trozos → nevera, tapado

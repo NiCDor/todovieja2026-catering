@@ -238,3 +238,4 @@ Registro de sesiones de trabajo con Claude.
 - **20:30 · Mercadona sáb 19:** comprar **tomate concentrado** seguro (salsa de gnocchi y guisos).
 - **20:32 · Guadalajara (24–27):** se lleva los gnocchi sobrantes y hará allí el **plato de cracker de nori con salmón y furikake** (se lo han pedido) → comprar crackers de nori y furikake extra antes del jue 24 (lun 21 o mar 22 por la tarde). Calendario y compras cambiados.
 - **20:32 ·** Crackers de nori y furikake: comprarlos **antes del 23** → propuesto lun 21 por la tarde.
+- **20:35 · Cárnico:** las croquetas se encargan allí y **todo se recoge el mismo día, el 31 por la mañana** (croquetas, lomo alto, wagyu, tartar). Calendario, día 31 y compras cambiados.

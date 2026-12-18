@@ -29,7 +29,7 @@
   - Lomo alto sin hueso: **2–3 piezas de ~0,5 kg** → recoger el **31 por la mañana** con el wagyu y el tartar
   - Wagyu **japonés de importación**, **½ kg limpio** (sin grasa exterior), fileteado a contrafibra, 2–3 mm, láminas de ~10 g (encargo vie 18) → recoger el **31 por la mañana** con el tartar (paseo de Laika)
   - **Tartar: picaña de ternera (no de vaca), ~1 kg limpia, cortada a cuchillo** → recoger el **31 a primera hora**, en el paseo de Laika. Plan B: pieza entera el 30
-  - Croquetas: **3 bandejas de 12** → recoger el **30**
+  - Croquetas: **3 bandejas de 12** → recoger el **31 por la mañana**, con el resto de encargos
   - Carnes del canelón (pollo, morcillo y cabecera de lomo, ver ficha) → el **vie 18** o el **mié 23**
   - Pollo del coronation (muslos y contramuslos) → el **29**
 
@@ -109,7 +109,7 @@
 - [ ] **Panic**: pan de semillas rebanado (encargado) + **1 pan de molde para la recena** (el 30 es miércoles: hay)
 
 **Cárnico**
-- [ ] Croquetas (lomo alto, wagyu y tartar, **no**: se recogen el 31)
+- [ ] ~~Croquetas~~ → se recogen el 31 con lomo alto, wagyu y tartar
 
 ---
 

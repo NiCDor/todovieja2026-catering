@@ -53,7 +53,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 
 ### Mañana (9:00–13:45)
 - [ ] 9:00 · Repaso: sacar a la vista la lista de bandejas del 30
-- [ ] **Paseo de Laika de primera hora → Cárnico**: recoger la carne del tartar (picaña de ternera) cortada a cuchillo, **el wagyu fileteado y el lomo alto** → directa a la nevera, en lo más frío
+- [ ] **Paseo de Laika de primera hora → Cárnico**: recoger la carne del tartar (picaña de ternera) cortada a cuchillo, **el wagyu fileteado, el lomo alto y las croquetas (3 bandejas de 12)** → directa a la nevera, en lo más frío
 - [ ] **Langostinos**: pelar → nevera sobre hielo (se sirven crudos: lo más tarde posible)
 - [ ] **Wagyu**: cortar las láminas al tamaño de cada nigiri → nevera
 - [ ] **Rabo**: regenerar en el fuego → en caliente hasta el servicio
