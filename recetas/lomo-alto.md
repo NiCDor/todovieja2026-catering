@@ -3,7 +3,7 @@
 | Planificación | |
 |---|---|
 | Estado | ✅ Receta del anfitrión (sellado inverso) |
-| Cuándo | Recoger en Cárnico **el 30** · salar **el 31** a mediodía · horno en la **cena** |
+| Cuándo | Recoger en Cárnico **el 31 por la mañana** (paseo de Laika, con el wagyu y el tartar; decidido el 18 dic) · salar **el 31** · horno en la **cena** |
 | ¿Congela? | No |
 | Cantidad 35 pax | **2–3 piezas de ~0,5 kg**, sin hueso (~1–1,5 kg) |
 | Delegable | Cortar: no; emplatar: sí |
@@ -21,6 +21,8 @@
 6. Cortar **muy fino** con el cebollero bien afilado.
 
 ## Día 31
+- **Sin atemperar** (18 dic): de la nevera directo al horno. Con el sellado inverso no hace falta; solo tarda un poco más en llegar a 40 °C (manda la sonda). 3–4 h fuera de la nevera no es seguro (`seguridad.md`).
+- Salar en cuanto llegue de Cárnico también vale: más horas con sal no le perjudican, y quita una tarea de las 13:30.
 - **~13:30, antes de que llegue la gente:** salar las piezas → nevera (a las ~21:00 llevan unas 7–8 h, bien).
 - Horno a 120 °C hacia las ~21:00 (cuando ya han salido el canelón y el mac n cheese).
 - **Plato caliente:** meter la tabla de madera o los platos de cerámica en el horno cuando ya no esté muy caliente.

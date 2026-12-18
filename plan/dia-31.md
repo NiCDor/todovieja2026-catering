@@ -53,7 +53,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 
 ### Mañana (9:00–13:45)
 - [ ] 9:00 · Repaso: sacar a la vista la lista de bandejas del 30
-- [ ] **Paseo de Laika de primera hora → Cárnico**: recoger la carne del tartar (picaña de ternera) cortada a cuchillo **y el wagyu fileteado** → directa a la nevera, en lo más frío
+- [ ] **Paseo de Laika de primera hora → Cárnico**: recoger la carne del tartar (picaña de ternera) cortada a cuchillo, **el wagyu fileteado y el lomo alto** → directa a la nevera, en lo más frío
 - [ ] **Langostinos**: pelar → nevera sobre hielo (se sirven crudos: lo más tarde posible)
 - [ ] **Wagyu**: cortar las láminas al tamaño de cada nigiri → nevera
 - [ ] **Rabo**: regenerar en el fuego → en caliente hasta el servicio
@@ -85,7 +85,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 - [ ] _Recoger y lavar el menaje_ · **lavar y secar las ~40 cucharitas** (son las de los gnocchi)
 - [ ] _Calentar la crema hasta que hierva_ · _calentar la salsa de los gnocchi_
 - [ ] **Saam**: regenerar la costilla y glasear con la reducción
-- [ ] 21:00 · **Lomo alto** al horno a 120 °C con sonda (meter dentro la tabla o los platos al final para que se calienten)
+- [ ] 21:00 · **Lomo alto** al horno a 120 °C con sonda, **directo de la nevera** (sin atemperar) (meter dentro la tabla o los platos al final para que se calienten)
 - [ ] Aceite de freír a 200 °C para las patatas
 
 ### Cena (22:00–23:30)

@@ -191,3 +191,4 @@ Registro de sesiones de trabajo con Claude.
 - **Salmonete: 4 nigiris por pieza** (2 por lomo) → **11 salmonetes de ~200–250 g** (~2,5 kg, 1 de margen). Ficha y compras cambiadas.
 - Salmonete: no comprarlo antes del 22 (8 días congelado el 30; antes no aporta nada). Wagyu: no se congela; se recoge fileteado el 30.
 - **09:28 ·** **Wagyu**: se recoge el **31 por la mañana** con el tartar, en el paseo de Laika. **Tartar = picaña de ternera (no de vaca), ~1 kg**, la de siempre. Ficha, compras, calendario, día 31 y README cambiados.
+- **09:29 ·** **Lomo alto**: también se recoge el **31 por la mañana** en Cárnico. Sin atemperar 3–4 h: de la nevera directo al horno (sellado inverso). Salarlo al llegar también vale.
