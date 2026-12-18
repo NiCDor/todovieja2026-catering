@@ -151,7 +151,7 @@
 - [ ] Aceitunas rellenas de anchoa (ensaladilla)
 - [ ] Aceite de girasol (mayonesa)
 - [ ] Caldo de pollo de brick: **3 L** (sáb 19: crema ×2 tandas ~1,8 L + rabo y carrilleras ~0,6 L cada uno; ya hay 1 L en casa) · vino tinto: ya hay en casa
-- [ ] Salsa de los gnocchi (sáb 19): **tomate concentrado** (~4 cdas) si no hay en casa · cebolla y ajo · **nata para cocinar** (~400 ml, se usa el 30; puede comprarse más adelante)
+- [ ] Salsa de los gnocchi (sáb 19): **tomate concentrado de Mercadona: comprar seguro** (salsa de gnocchi ~4 cdas + sofrito del rabo y las carrilleras) · cebolla y ajo · **nata para cocinar** (~400 ml, se usa el 30; puede comprarse más adelante)
 - [ ] Vino blanco (caldo y crema)
 - [ ] Boquerones en vinagre **solo si la fecha llega al 31**
 - [ ] Mirar si tienen **Tabasco verde de jalapeño** (si no, Típicos Market)

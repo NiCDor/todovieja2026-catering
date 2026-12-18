@@ -235,3 +235,4 @@ Registro de sesiones de trabajo con Claude.
 - **20:27 · Aceite de albahaca en paralelo:** no usa la olla exprés (solo agua hirviendo del hervidor o un cazo sin tapa, y la batidora/Thermomix). Se queda por la tarde, mientras las carrilleras están a presión (la Thermomix ya está libre de la crema). Filtrado con filtro de café: pasivo, se deja colando.
 - **20:29 · Salsa de tomate de los gnocchi:** se hace **mañana sáb 19** y se congela **sin la nata** (se añade el 30). Salsa ×2. En paralelo (sin olla exprés). Calendario, congelador, ficha y compras cambiados.
 - **20:29 · Canelón adelantado al sáb 19:** compra las carnes mañana → rustido al horno a las 17:00 (pasivo, 1 h 45) mientras van las carrilleras → relleno en mangas → ❄️. El mié 23 queda solo con la costilla y el inventario.
+- **20:30 · Mercadona sáb 19:** comprar **tomate concentrado** seguro (salsa de gnocchi y guisos).
