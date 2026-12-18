@@ -39,6 +39,7 @@
 - [ ] Antes de yoga: pasar a la nevera **las carrilleras** (están congeladas; tardan 36–48 h)
 
 ### Vie 18 · Mañana en casa + tarde
+- [ ] **Tarde (18 dic): crema de calabaza → ❄️** mientras cuecen las patatas
 - [ ] **Mañana (18 dic, cambio): patatas fritas día 1 y rabo de toro en la exprés**, si hay rabo, patata Agria y aceite en casa (si no, primero la compra)
 - [ ] **Encargos**: wagyu en Cárnico y **11 salmonetes grandes (~200–250 g) en lomos con piel** en Ayala, para el mar 22
 - [ ] Mañana: **caldo, tanda 2** (o la versión ganadora de la cata)
@@ -93,7 +94,7 @@
 
 ### Lun 28 · Mañana y tarde
 - [ ] Mañana · **compra**: Frutería San Miguel (crema: calabaza, zanahoria, puerro, ajo) + **Lidl o Mercadona** (boquerones, lácteos, quesos, caldo comprado para la crema, lo que falte de secos)
-- [ ] **Crema de calabaza**, tandas en olla exprés → enfriar rápido → nevera (sigue el 29 si no da tiempo)
+- [x] ~~Crema de calabaza~~ → adelantada al vie 18 y congelada
 - [ ] **Nikiri y sushi-zu** (aguantan semanas)
 - [ ] **Práctica de nigiri** en la comida (150 g de arroz, formado de 13 g, con pescado barato o atún congelado apto para crudo)
 - [ ] **Encargar en Panic el pan de semillas rebanado y el pan de molde de la recena** para recoger el 30 (el de molde solo lo hay miércoles y viernes)
@@ -141,7 +142,7 @@
 ## 🔄 Replan del 17 dic (noche) · manda sobre lo de arriba
 - **Jue 17:** caldo **tanda 2** (empieza ~21:30, acaba ~24:00) · **carrilleras del congelador a la nevera** esta noche.
 - **Vie 18 (teletrabajo, en casa):** Mercadona (huesos de 2 tandas, AOVE, carne del canelón y lista de `compras.md`) · rabo de toro en la carnicería del barrio · 10:00 llamar a Panic.
-- **Sáb 19:** San Miguel temprano → **rabo de toro y carrilleras** en la olla exprés, uno detrás de otro → ❄️ · **crema de calabaza** → ❄️ · **patatas fritas de triple cocción** (fin de semana) → ❄️. Ese día la olla va a tope: caldo solo si sobra tiempo.
+- **Sáb 19:** San Miguel temprano → **rabo de toro y carrilleras** en la olla exprés, uno detrás de otro → ❄️ · ~~crema de calabaza~~ (hecha el vie 18) · ~~patatas fritas~~ (hechas el vie 18) → ❄️. Ese día la olla va a tope: caldo solo si sobra tiempo.
 - **Dom 20:** **pirólisis del horno, nivel 1** (primera vez: probar el suave, ~1 h 15 + ~1 h de enfriado; si no queda limpio, otro día nivel 2 o 3). Ventana abierta y puerta de la cocina cerrada (la campana no está encima del horno) (cuando esté solo en casa: ventana abierta). 2–3 h + enfriado, horno bloqueado; antes sacar bandejas, rejillas y raíles y quitar la grasa suelta; después trapo húmedo para la ceniza. Laika lejos de la cocina. Confirmado: el domingo está en casa y Clara en su ensayo. El resto del día queda libre para adelantar (p. ej. una tanda de caldo después de la pirólisis).
 - **Lun 21:** caldo **tanda 3** (teletrabajo).
 - **Mié 23 (mañana):** caldo **tanda 4**, terminada antes de la ópera.

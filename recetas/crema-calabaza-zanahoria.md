@@ -4,8 +4,8 @@
 |---|---|
 | Estado | ✅ Receta del anfitrión |
 | Uso | Copita, como el caldo (~20 cl por persona) |
-| Cuándo | **28 o 29**, en varias tandas (decisión del 16) |
-| ¿Congela? | **No: nevera** (decisión del 16). Aguanta 3–4 días |
+| Cuándo | **Vie 18 dic** (cambio del 18; antes 28 o 29) → ❄️ |
+| ¿Congela? | **Sí** (decisión del 18): bolsas planas al congelador. El 30, a la nevera para descongelar |
 | Cantidad 35 pax | ~7 L a 20 cl por persona → varias tandas de olla exprés |
 | Delegable | Servir: sí |
 
@@ -23,7 +23,7 @@
 2. Chorrito de vino blanco si se usa, y el caldo.
 3. **5 min a presión**, no más.
 4. Triturar.
-5. Enfriar rápido → nevera tapada.
+5. Enfriar rápido → **bolsas planas → ❄️**.
 
 ## Día 31
-Calentar hasta que hierva y servir en copitas con termo o jarra de pico.
+Descongelada en nevera desde el 30. Si se ha separado un poco, batir o pasar la batidora al calentar. Calentar hasta que hierva y servir en copitas con termo o jarra de pico.

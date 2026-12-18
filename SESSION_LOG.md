@@ -200,3 +200,4 @@ Registro de sesiones de trabajo con Claude.
 ## 2026-12-18 (tarde) · Lomo ibérico
 - **14:36 · Lomo ibérico** regalado por la **madre del anfitrión** → al bloque 1 de la comida (bienvenida y picoteo, con caldo y gildas). **Que quede claro que es suyo:** se llama *"lomo ibérico de tu madre"* en el menú. Ficha nueva `recetas/lomo-iberico.md`; README y `plan/dia-31.md` cambiados. Coste 0 € (regalo). Publicado en la web (v1.46, pestaña Aperitivo, Nivel 1): *"Lomo ibérico de la madre de Nico"*.
 - **16:23 · Patatas fritas: 2 kg** en crudo confirmados → 3 L de agua + 60 ml de vinagre en una olla; ~8 bolsas de ~250 g al congelador. Ficha, congelador y compras cambiados. Empieza ahora el día 1.
+- **16:41 · Crema de calabaza: se hace hoy y se CONGELA** (antes: 28–29 en nevera). Bolsas planas; el 30 a la nevera; el 31 batir si se ha separado. Ficha, congelador y calendario cambiados. Patatas: cociendo; pensando en un poco de sal en el agua (~1 cdta/L), la ficha no la lleva.
