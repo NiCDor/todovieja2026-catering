@@ -27,7 +27,7 @@
 - [ ] Rabo de toro **1 kg** (para guisar el sáb 19)
 - [ ] **Encargar:**
   - Lomo alto sin hueso: **2–3 piezas de ~0,5 kg** → recoger el **31 por la mañana** con el wagyu y el tartar
-  - Wagyu **fileteado fino** (encargo: vie 18, decidir corte y origen al encargar) con cortafiambres (~450 g, láminas de 7–8 cm) → recoger el **31 por la mañana** con el tartar (paseo de Laika)
+  - Wagyu **japonés de importación**, **½ kg limpio** (sin grasa exterior), fileteado a contrafibra, 2–3 mm, láminas de ~10 g (encargo vie 18) → recoger el **31 por la mañana** con el tartar (paseo de Laika)
   - **Tartar: picaña de ternera (no de vaca), ~1 kg limpia, cortada a cuchillo** → recoger el **31 a primera hora**, en el paseo de Laika. Plan B: pieza entera el 30
   - Croquetas: **3 bandejas de 12** → recoger el **30**
   - Carnes del canelón (pollo, morcillo y cabecera de lomo, ver ficha) → el **vie 18** o el **mié 23**

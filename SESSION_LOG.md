@@ -210,3 +210,4 @@ Registro de sesiones de trabajo con Claude.
 - **18:16 · Caldo: NO se hace más.** Tanda 1 + tanda 2 (4,5 bolsas) + Chris Young. Canceladas las tandas 3 (lun 21) y 4 (mié 23). Ficha, calendario, congelador y README cambiados. Chris Young: huesos y carne a la basura. **Patatas:** al congelador en bandeja con papel de horno, frías del todo.
 - **18:18 · Compra Mercadona:** añadidos **filtros de café** (colar el aceite de freír usado y el de albahaca). Quitados los huesos del caldo de la lista (no se hace más caldo).
 - **18:20 · Wagyu:** es **japonés de importación** (seguro). Llamando a Cárnico para el encargo; pendiente pieza, grado, precio y hora del 31.
+- **18:22 · Wagyu:** pide **½ kg**, que lo recorten de la grasa exterior antes de pesar. Contrafibra, 2–3 mm, láminas de ~10 g. Ficha y compras cambiadas.

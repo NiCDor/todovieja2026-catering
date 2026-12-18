@@ -5,7 +5,7 @@
 | Estado | ✅ Técnica definida · pendiente de elegir el corte |
 | Cuándo | Fileteado en Cárnico y **recogido el 31 por la mañana**, en el paseo de Laika, junto con la carne del tartar (decidido el 18 dic) · formar **el 31** |
 | ¿Congela? | No hace falta (pieza entera de carne y sellada por fuera) |
-| Cantidad 35 pax | 35 uds → **~450 g** (12–15 g por lámina) |
+| Cantidad 35 pax | **Pedir ½ kg limpio** (18 dic): que recorten la grasa exterior antes de pesar y filetear → láminas de ~10–15 g → 35–50 nigiris |
 | Logística (16 dic) | **Llega ya fileteado fino de la carnicería**: el 31 solo hay que cortar las láminas al tamaño de cada nigiri |
 | Delegable | No |
 
@@ -25,6 +25,13 @@ Arroz, nikiri y estación → [`sushi-base.md`](sushi-base.md).
 - ✅ **Origen: wagyu japonés de importación** (18 dic, seguro). Pendiente: qué pieza, grado (¿A5?), precio y hora de apertura de Cárnico el 31.
 - Siendo japonés, mucha grasa: valorar láminas de ~10 g (ver abajo).
 - La grasa de un A5 empalaga: con láminas algo más pequeñas (~10 g) también saldrían 40 con menos carne.
+
+## Encargo en Cárnico (18 dic)
+- **½ kg de wagyu japonés de importación, limpio** (sin la capa de grasa exterior; que lo recorten ellos antes de pesar).
+- Fileteado **a contrafibra** (perpendicular a las fibras: así se deshace en la boca), **2–3 mm** (fino pero no transparente, que aguante sobre el arroz).
+- Láminas de **~10 g** (12–15 g como mucho; con tanta grasa, más pequeñas empalagan menos), separadas con papel, bandeja plana.
+- Cortado el **31 por la mañana**. Preguntar: pieza, grado (¿A5?), precio, hora de apertura el 31.
+- Soplete muy rápido y a unos centímetros: con láminas tan finas, si te paras, se cuece entera.
 
 ## Soplete (17 dic)
 - **Sí, aburi**: 2–3 s, solo para que brille y se funda la grasa. Sin aceite. Después, **sal en escamas**. Opción: pincelada fina de soja antes del soplete.
