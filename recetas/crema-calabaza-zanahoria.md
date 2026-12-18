@@ -4,7 +4,7 @@
 |---|---|
 | Estado | ✅ Receta del anfitrión |
 | Uso | Copita, como el caldo (~20 cl por persona) |
-| Cuándo | **Vie 18 dic** (cambio del 18; antes 28 o 29) → ❄️ |
+| Cuándo | ⚠️ **Fecha por decidir**: el vie 18 la calabaza salió pocha (blanda por dentro) y se tiró. Hay que comprar otra. Se congela |
 | ¿Congela? | **Sí** (decisión del 18): bolsas planas al congelador. El 30, a la nevera para descongelar |
 | Cantidad 35 pax | ~7 L a 20 cl por persona → varias tandas de olla exprés |
 | Delegable | Servir: sí |

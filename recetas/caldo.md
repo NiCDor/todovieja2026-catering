@@ -19,7 +19,7 @@
 - Pollo asado: hacer el caldo **como mucho 3–4 días después de comprar el pollo** y congelarlo. **Sin sal** (el pollo ya va salado), se ajusta el 31.
 
 El anfitrión quiere **probar también esta versión y compararla** con la de huesos asados antes de decidir cuál va el 31. Receta en [la ficha de Chris Young](fuentes/caldo-chris-young.md): pollo asado entero (carne, piel y huesos) desmenuzado muy fino, cebolla, zanahoria y ajo dorados, 2 L de agua hirviendo, **40–60 min a presión** y despresurización natural.
-- [ ] Hacer la prueba (fecha por decidir)
+- [ ] Hacer la prueba → **empezada el vie 18 dic, ~16:45** (en lugar de la crema de calabaza)
 - [ ] Cata comparada con la tanda de huesos: sabor, cuerpo, gelatina y color. Anotar aquí cuál gana.
 
 ## ✅ Receta de tanda (la que se repite · fijada el 17 dic)

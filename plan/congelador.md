@@ -18,7 +18,7 @@
 | Huesos crudos de la tanda 2 (temporal) | bolsas | ~4 L | 16 | 17 (nevera) → se liberan el 18 |
 | Rabo deshuesado + jugo (1 kg en crudo) | 1 bolsa plana | 1 L | 18 | 28 noche |
 | Carrilleras de ternera (reserva) | 2 bolsas | 2 L | 18 | 30 (solo si se prevé que hagan falta) |
-| Crema calabaza (4 L) | 3–4 bolsas planas | 4,5 L | 18 | 30 (a nevera) |
+| Crema calabaza (4 L) | 3–4 bolsas planas | 4,5 L | ¿? | 30 (a nevera) |
 | Patatas fritas (triple cocción) | ~8 bolsas de ~250 g (2 kg en crudo) | ~2,5 L | 18 | **No**: se fríen congeladas |
 | Gnocchi (~175) | 2 bolsas zip | 2 L | 20 | **No**: se cuecen congelados |
 | Relleno canelón | mangas planas | 2,5 L | 21 | 28 noche |
@@ -36,5 +36,5 @@
 > ⚖️ **16 dic:** con la regla de 1 bocado por persona bajan el rabo (~2 kg en crudo), los gnocchi (×2), el canelón (~52 %), la crema (~3 L) y la costilla. Hay más margen del calculado arriba.
 
 ## 🔄 17 dic · Qué se congela por adelantado (decidido)
-Caldos (**4 tandas**) · rabo de toro · carrilleras · **crema de calabaza** (se congela; hecha el vie 18) · **gnocchi** (muchos: también para la familia; congelar sueltos en bandeja con algo de harina o sémola, cocer directos sin descongelar) + su salsa de tomate · relleno de canelones · patatas fritas · aceite de albahaca.
+Caldos (**4 tandas**) · rabo de toro · carrilleras · **crema de calabaza** (se congela; pendiente de hacer, la calabaza del 18 salió pocha) · **gnocchi** (muchos: también para la familia; congelar sueltos en bandeja con algo de harina o sémola, cocer directos sin descongelar) + su salsa de tomate · relleno de canelones · patatas fritas · aceite de albahaca.
 - Pan de Panic: **no** pasa por el congelador (se recoge el 30).
