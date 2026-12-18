@@ -12,6 +12,7 @@
 **Fuentes:** método base de [Carnes y Fuegos](fuentes/caldo-carnes-y-fuegos.md) (cocción muy larga, con vinagre). Alternativa rápida en olla a presión: [Chris Young](fuentes/caldo-chris-young.md).
 
 ## 🆕 Plan del 18 dic: dos caldos a elegir
+- **Tanda 2 (18 dic): 4 bolsas y media de 1 L**, gelatinizada.
 - **No habrá tanda extra de huesos** (la compra de huesos va por 2 tandas en Mercadona).
 - Se hace además el **caldo de pollo asado de Chris Young** (el pollo asado ya está en casa) y el 31 **se da a elegir** entre uno y otro.
 - **Ni los niños ni quien llegue tarde toman caldo**: va en la bienvenida y a las 15:00 no se recalienta.
