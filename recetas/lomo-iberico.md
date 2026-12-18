@@ -1,6 +1,6 @@
-# Lomo ibérico de tu madre 🎁
+# Lomo ibérico de Esther y Javi 🎁
 
-> **Es un regalo de la madre del anfitrión.** Que se diga así en el menú y al sacarlo: *"lomo ibérico de la madre de…"*, no "comprado".
+> **En el menú se llama "lomo ibérico de Esther y Javi"** (así en la web desde la v1.47). Que se diga así al sacarlo, no "comprado".
 
 | Planificación | |
 |---|---|

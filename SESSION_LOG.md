@@ -254,3 +254,6 @@ Registro de sesiones de trabajo con Claude.
 - **21:06 · Sáb 19:** recoger lo primero un **pedido de Amazon** en el locker junto a la frutería San Miguel (plazo "recoger antes del 19"). Recordatorio puesto en el móvil a las 8:45.
 - **21:20 · Patatas fritas:** embolsando en zip de 1 L, ~236 g por bolsa (pesadas en báscula), menos llenas para sacar mejor el aire; se congelan en plano. Algunas aún un pelín blandas: meneo a la bolsa cuando estén duras para despegarlas.
 - **21:20 · Patatas fritas: 5 bolsas** de ~236 g (~1,2 kg tras pelar, recortar y la 1ª fritura) → ❄️. El 31 son 5 tandas de freidora. ✅ Hecho.
+
+## 2026-12-18 (noche, 2) · Lomo ibérico, nuevo nombre
+- **23:12 · Lomo ibérico:** pasa a llamarse **"lomo ibérico de Esther y Javi"** (antes "de la madre de Nico" / "de tu madre"). Cambiado en la web (v1.47, publicado directamente en `main` de `claraynico`), README, `plan/dia-31.md` y la ficha.

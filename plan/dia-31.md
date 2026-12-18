@@ -16,7 +16,7 @@
 ### Comida (14:00–17:30) · 16 bocados para adultos + bizcocho · menú aparte para ~10 niños
 | Hora aprox. | Bloque | Platos | Por qué |
 |---|---|---|---|
-| **14:00** | 1 · Bienvenida y picoteo | **Caldo** en copita · **gildas** · **lomo ibérico de tu madre** 🎁 | Algo caliente y bebible para abrir, y el ácido de la gilda despierta el apetito. Lomo regalo de la madre del anfitrión. Los tres aguantan a los rezagados |
+| **14:00** | 1 · Bienvenida y picoteo | **Caldo** en copita · **gildas** · **lomo ibérico de Esther y Javi** 🎁 | Algo caliente y bebible para abrir, y el ácido de la gilda despierta el apetito. Lomo regalo de Esther y Javi. Los tres aguantan a los rezagados |
 | ~14:15 | 2 · Tortilla y croqueta | **Tortilla** (3 × 12 cuadrados) · **croqueta** | **Para todos a la vez**, niños incluidos: abren boca a medida que llegan. Y la tortilla te la quitas de encima |
 | **15:00 en punto** | 👧 Niños | **Mac n cheese** en bandeja, cortado y en platos | **Solo para los niños** (~10), en paralelo a lo que toque a los adultos. A las 15:00, para que lleguen también los rezagados |
 | ~14:45 | 3 · Las dos ensaladillas | **Ensaladilla** · **coronation** | Frías, desde la nevera y en bandejas pequeñas (regla de 2 h) |
@@ -63,12 +63,12 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 - [ ] 13:00 · **Arroz de sushi** (2 tandas de 250 g seguidas): lavar, remojo, olla → abrir en caliente → aliñar → paño húmedo en la encimera. Se usa a las 15:50, con ~2 h de reposo
 - [ ] 13:50 · Sacar el mac n cheese de la nevera
 - [ ] _Cortar los tomates en cuartos (al momento de servir) · sacar las gildas 20 min antes_
-- [ ] _Cortar muy fino el **lomo ibérico de tu madre** → bandeja tapada; fuera de la nevera 20–30 min antes_
+- [ ] _Cortar muy fino el **lomo ibérico de Esther y Javi** → bandeja tapada; fuera de la nevera 20–30 min antes_
 
 ### Comida (14:00–17:30) · ver el orden de servicio arriba
 | Hora | Anfitrión | Ayudantes |
 |---|---|---|
-| 14:00 | Caldo a copitas | _Gildas · lomo ibérico de tu madre · copitas de caldo_ |
+| 14:00 | Caldo a copitas | _Gildas · lomo ibérico de Esther y Javi · copitas de caldo_ |
 | 14:15 | **Freír croquetas** (170–180 °C) | _Tortilla sobre cracker de maíz · croquetas a las bandejas_ |
 | 14:20 | **Mac n cheese al horno** (25–30 min) | |
 | ~14:35 | | _Ensaladilla sobre corteza + sal de anchoa · coronation sobre pan de semillas_ |
