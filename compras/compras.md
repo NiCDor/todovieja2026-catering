@@ -174,3 +174,7 @@
 - Jue 31: **pan de semillas entero rebanado** (coronation) + **2 bastones/pistolas** tipo baguette (carne de la cena) — reservar por teléfono el vie 18
 
 **Soplete:** tiene uno de butano recargable (regalo, de 2007, sin usar). Necesita **bote de gas butano de mecheros** (estanco/ferretería). Opciones: probarlo, comprar uno nuevo (~20–30 €) o pedir el del cuñado en Guadalajara. Si se practica nigiri con soplete antes del 31, hace falta antes.
+
+## 🎒 Extra para Guadalajara (añadido el 18 dic)
+- [ ] Crackers de nori (tienda china, Mostenses): un paquete más, aparte de los de Todovieja
+- [ ] Furikake (Black Pepper Co): cantidad extra para el plato de alga con salmón en Guadalajara
