@@ -7,11 +7,13 @@
 | Estado | ✅ Receta probada con éxito (prueba del 8 dic) |
 | Cuándo | **Todo el sáb 19** (decidido el 18 dic): asado de verduras por la mañana, masa y formado por la tarde (con ×1, menos de 1 h) |
 | ¿Congela? | Sí, en dos fases. Se cuecen **directamente congelados** |
-| Cantidad 35 pax | **1 por persona** → ~50 uds = **receta ×1** |
+| Cantidad 35 pax | **1 por persona** + algo de margen; se hacen **~70–75 uds = receta ×1,5** (lo que sobre, para la familia en Salamanca y Guadalajara; decidido el 18 dic) |
 | Día 31 | **Cena** · salsa terminada antes, y cocción + mantecado en tandas de ~10 min |
 | Delegable | Emplatar sí, cocer no |
 
 > 🥄 **Cucharas (16 dic):** se usan **las mismas ~40 cucharitas del canelón** (no hay 80). El canelón sale en la comida; por la tarde se lavan y secan, y en la cena van los gnocchi.
+
+> 🧮 **Tanda del sáb 19 (18 dic): receta ×1,5 → ~70–75 gnocchi.** Puré asado ~500 g (~200 g calabaza-zanahoria + ~300 g patata) → en crudo **~350 g de calabaza+zanahoria y ~450 g de patata harinosa**; harina ~145–150 g (+ extra para la encimera); **2 yemas** pequeñas (o 1 grande); parmesano de casa, sal y nuez moscada al gusto.
 
 > ⚖️ **Cantidad definitiva (16 dic): 1 gnocchi por persona**, servido en cucharita con su salsa → 35 + margen = ~50 uds → **la receta base tal cual (×1)**: 335 g de puré, 95–100 g de harina, 1 yema; salsa ×1 (o ×1,5 para ir holgado). La tabla de abajo (×3,3) queda solo como referencia.
 

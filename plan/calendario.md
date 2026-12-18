@@ -56,7 +56,7 @@
 - [ ] Comprar **AOVE arbequina** (aceite de albahaca) si no se compró el vie en Mercadona
 - [ ] Mañana temprano (✅ confirmado el 18 dic): **Frutería San Miguel** (verdura y patata de los gnocchi, **calabaza** nueva y **albahaca** para el aceite) + **Mercadona** (bonito, aceite de freír y AOVE arbequina)
 - [ ] Mañana: **rabo y carrilleras**, mismo sofrito y vino tinto. Rabo 3–4 h, carrilleras 2 h 30–3 h. En paralelo, en el horno: **asar la calabaza, la zanahoria y las patatas de los gnocchi**
-- [ ] Tarde: **gnocchi** (✅ confirmado el 18 dic: se hacen el sáb 19) (receta ×1, ~50 uds) → bandeja → ❄️ fase 1 → bolsa
+- [ ] Tarde: **gnocchi** (✅ confirmado el 18 dic: se hacen el sáb 19) (**receta ×1,5, ~70–75 uds**: ~1 por persona + algo de margen el 31, y el resto para Salamanca y Guadalajara) → bandeja → ❄️ fase 1 → bolsa
 - [ ] **Aceite de albahaca** para el tomate (15 min) → porciones → ❄️
 - [ ] Rabo y carrilleras: enfriar → nevera
 - [ ] Comprar el **soplete** (o pedirlo por internet antes)

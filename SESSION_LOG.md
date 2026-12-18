@@ -223,3 +223,4 @@ Registro de sesiones de trabajo con Claude.
 - **20:19 · Gnocchi: se hacen el sáb 19** (asado de verduras por la mañana, masa y formado por la tarde → bandeja → ❄️ → bolsa). Se resuelve la discrepancia entre el calendario (sáb 19) y el congelador/ficha (dom 20). Calendario, congelador y ficha cambiados.
 - [ ] Pendiente: ¿la salsa de tomate de los gnocchi se congela o se hace fresca el 30? (el calendario la tiene el 30)
 - **20:20 · Compras del sáb 19 por la mañana:** **Mercadona** + **Frutería San Miguel** (allí compra la **albahaca** del aceite, además de la verdura y la patata de los gnocchi y la calabaza nueva). Calendario cambiado.
+- **20:20 · Gnocchi: ~70–75 unidades = receta ×1,5.** ~1 por persona el 31 con algo de margen; el resto se lo lleva a Salamanca y Guadalajara. Compra en crudo: ~350 g de calabaza+zanahoria y ~450 g de patata harinosa. Ficha, calendario y congelador cambiados.
