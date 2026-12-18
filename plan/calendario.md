@@ -60,6 +60,7 @@
 > - **13:00** · paseo de Laika (el rabo despresuriza solo)
 > - **17:00** · **carrilleras**: sellado y sofrito → exprés (~40–45 min) · mientras están a presión: **aceite de albahaca** (15 min) → porciones → ❄️ y **cata de los dos caldos**
 > - **Salsa de tomate de los gnocchi** (decidido el 18 dic: se hace el sáb 19 y se congela) · en sartén o cazo, sin olla exprés → en paralelo · **salsa ×2** (~80 gnocchi): 1 cebolla, 2 dientes de ajo, ~4 cdas de tomate concentrado, desglasado (vino ~150 ml), agua para triturar · **congelar SIN la nata** (para que no se corte) → bolsa plana → ❄️ · el 30 a la nevera y se añaden ~300–400 ml de nata al calentarla
+> - **Canelón (adelantado del mié 23, decidido el 18 dic):** carnes compradas por la mañana (pollo ~1,05 kg, morcillo ~0,9 kg, cabecera de lomo ~1,2 kg) → nevera · **17:00 rustido al horno** (pasivo, 1 h 45: 190 °C 45 min → brandy + Jerez, vuelta, 170 °C 30 min → vuelta, 150 °C 30 min) mientras van las carrilleras · **~18:45** deshuesar, picar con las verduras y la miga → mangas planas → enfriar → ❄️ (el dom 20 el horno está con la pirólisis, así que tiene que ser el sáb)
 > - Si por la mañana no da tiempo a los gnocchi, pasan a la tarde con las carrilleras (no necesitan olla: van en paralelo a cualquier cosa)
 > - **Antes de dormir** · gnocchi a bolsa · rabo y carrilleras frías a la nevera
 - [ ] ⚠️ **Lo primero: desgrasar el caldo de Chris Young** (está en la olla exprés, en la nevera) → bolsas planas → ❄️ → contar bolsas. **Hay que vaciar la olla antes de guisar el rabo**
@@ -88,10 +89,10 @@
 - [ ] **~19:30 · costilla al roner**, 65 °C, 18 h → sale el mié a las ~13:30
 
 ### Mié 23 · Teletrabajo · ópera a las 19:00
-- [ ] Mañana: **canelón** → rustido (3 fases de horno, pasivo durante la jornada)
+- [x] ~~Mañana: **canelón** → rustido~~ → adelantado al **sáb 19**
 - [ ] Paseo de las 13:00: recoger en Cárnico las carnes del canelón si no se compraron el 18 (o comprarlas el vie y tenerlas en nevera)
 - [ ] **~13:30 · costilla fuera del roner** → agua con hielo en la bolsa → ❄️ sin abrir
-- [ ] Tarde, antes de las 19:00: relleno del canelón → mangas planas → ❄️ · **cebolla roja encurtida** para el saam (10 min, aguanta 2–3 semanas)
+- [x] ~~Relleno del canelón~~ (sáb 19) · **cebolla roja encurtida** para el saam (10 min, aguanta 2–3 semanas)
 - [ ] Inventario rápido del congelador y nevera casi vacía antes de irte
 
 ## 24–27 · Fuera

@@ -22,7 +22,7 @@
 | Patatas fritas (triple cocción) | ~8 bolsas de ~250 g (2 kg en crudo) | ~2,5 L | 18 | **No**: se fríen congeladas |
 | Gnocchi (~80: ~50 Todovieja + resto para la familia) | 1 bolsa zip | 1 L | 19 | **No**: se cuecen congelados |
 | Salsa de tomate de los gnocchi (sin nata) | 1 bolsa plana | ~0,5 L | 19 | 29 noche (nevera) |
-| Relleno canelón | mangas planas | 2,5 L | 21 | 28 noche |
+| Relleno canelón | mangas planas | 2,5 L | 19 | 28 noche |
 | Costilla del saam (al vacío, 1,5 kg) | bolsas de vacío planas | ~1,5 L | 21 | 29 (nevera) |
 | Salmonete (lomos) | envasado plano | 1,5 L | 22–23 | 30 (nevera, 24 h) |
 | Langostinos crudos (~35, ya en el congelador) | caja | ~1,5 L | ya está | 30 (nevera, 24 h) |

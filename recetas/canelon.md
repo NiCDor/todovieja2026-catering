@@ -3,7 +3,7 @@
 | Planificación | |
 |---|---|
 | Estado | ✅ Receta elegida · pendiente de hacer |
-| Cuándo | Rustido + relleno: **lun 21** (o antes si se libera horno) · bechamel y montaje: **mar 29** · horno: **31** |
+| Cuándo | Rustido + relleno: **sáb 19 por la tarde** (decidido el 18 dic; carnes compradas esa mañana) · bechamel y montaje: **mar 29** · horno: **31** |
 | ¿Congela? | El relleno sí (en mangas planas). La bechamel no: se hace el 29 |
 | Cantidad 35 pax | **~40 canelones → ~60 % de la receta original** |
 | Delegable | Emplatar: sí |
