@@ -97,7 +97,7 @@
 
 ### 🎒 Para llevar a Guadalajara (jue 24) · añadido el 18 dic
 - [ ] **Gnocchi** de la tanda del sáb 19 (los que sobran de los ~80) → nevera portátil con acumuladores, que no se descongelen por el camino
-- [ ] **Crackers de nori** (tienda china junto al Mercado de los Mostenses) y **furikake** (Black Pepper Co): comprar **extra** para hacer en Guadalajara el plato de cracker de alga con salmón y furikake (se lo han pedido). Comprarlos el **lun 21 o mar 22 por la tarde**, junto con los de Todovieja. El salmón ahumado, allí
+- [ ] **Crackers de nori** (tienda china junto al Mercado de los Mostenses) y **furikake** (Black Pepper Co): comprar **extra** para hacer en Guadalajara el plato de cracker de alga con salmón y furikake (se lo han pedido). **Límite: antes del mié 23.** Mejor el **lun 21 por la tarde** (el mar 22 la tarde va con Ayala y los salmonetes), junto con los de Todovieja. El salmón ahumado, allí
 
 ## 24–27 · Fuera
 - Nada. Antes de salir, comprobar que el congelador cierra bien y está a −18 °C.
