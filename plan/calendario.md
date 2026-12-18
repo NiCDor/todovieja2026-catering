@@ -51,6 +51,15 @@
 - [x] ~~Llamar a la pescadería para **encargar el salmonete en lomos** para el mar 22~~ ✅ **Encargado (18 dic)**: recogida el mar 22 a las **18:30**, después de trabajar
 
 ### Sáb 19 · Día largo
+> 🕘 **Horario propuesto (18 dic, empieza a las 9:00 con el paseo de Laika):**
+> - **9:00–10:30** · paseo de Laika + compras (San Miguel y Mercadona)
+> - **10:30** · desgrasar y embolsar el Chris Young (vaciar la olla) · horno a precalentar
+> - **10:45** · al horno calabaza, zanahoria y patata de los gnocchi (asado ~45–60 min) · sofrito y sellado de rabo y carrilleras
+> - **11:15** · rabo en la exprés (~50–60 min) y carrilleras a la vez en cazuela (2 h 30–3 h), mismo sofrito y vino → listo hacia las 14:00
+> - **12:00** · cata de los dos caldos · verduras asadas fuera a templar
+> - **13:00** · paseo de Laika
+> - **17:00** · gnocchi (masa y formado, ~1 h) → bandejas al congelador · aceite de albahaca (15 min)
+> - **20:00** · paseo · antes de dormir, gnocchi a bolsa y rabo y carrilleras frías a la nevera
 - [ ] ⚠️ **Lo primero: desgrasar el caldo de Chris Young** (está en la olla exprés, en la nevera) → bolsas planas → ❄️ → contar bolsas. **Hay que vaciar la olla antes de guisar el rabo**
 - [ ] Cata: Chris Young vs. tanda de huesos (sabor, cuerpo, gelatina, color) → anotar en la ficha del caldo
 - [ ] Comprar **AOVE arbequina** (aceite de albahaca) si no se compró el vie en Mercadona
