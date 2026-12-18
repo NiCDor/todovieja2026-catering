@@ -18,6 +18,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | # | Plato | Cuándo se hace | ¿Congela? | Cantidad (35 bocados, sin repetir) | Estado |
 |---|---|---|---|---|---|
 | 1 | [Gildas](recetas/gildas.md) | 30 | No | **~100 uds** (de boquerón; se repiten) | ✅ |
+| 23 | [Lomo ibérico **de tu madre** 🎁](recetas/lomo-iberico.md) (regalo) | Cortar el 31 por la mañana | No | 1–2 lonchas por persona (se repite) | ✅ en casa |
 | 2 | [Caldo](recetas/caldo.md) | 16, ~18 y ~21 (3 tandas) | ✅ Sí | **~7 L** (copitas; ~20 cl por persona en total) | 🧪 tanda 1 en marcha |
 | 3 | [Mac n cheese](recetas/mac-n-cheese.md) 👧 **solo niños** | 30 · horno 14:20 del 31 → niños comen a las 15:00 | No | Bandeja para ~10 niños, en platos → ~700 g de pasta seca | ✅ |
 | 4 | [Langostino crudo](recetas/langostino.md) | Ya comprado · nevera el 30 · montar el 31 | Ya congelado | 35 uds | ✅ 🟢 |
