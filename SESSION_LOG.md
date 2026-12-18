@@ -224,3 +224,4 @@ Registro de sesiones de trabajo con Claude.
 - [ ] Pendiente: ¿la salsa de tomate de los gnocchi se congela o se hace fresca el 30? (el calendario la tiene el 30)
 - **20:20 · Compras del sáb 19 por la mañana:** **Mercadona** + **Frutería San Miguel** (allí compra la **albahaca** del aceite, además de la verdura y la patata de los gnocchi y la calabaza nueva). Calendario cambiado.
 - **20:20 · Gnocchi: ~70–75 unidades = receta ×1,5.** ~1 por persona el 31 con algo de margen; el resto se lo lleva a Salamanca y Guadalajara. Compra en crudo: ~350 g de calabaza+zanahoria y ~450 g de patata harinosa. Ficha, calendario y congelador cambiados.
+- **20:21 · Gnocchi: 80 unidades** (receta ×1,6; harina ~155–160 g, 2 yemas). La compra en crudo no cambia: ~350 g de calabaza+zanahoria y ~450 g de patata harinosa. Compras del sáb 19 confirmadas.
