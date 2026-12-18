@@ -59,6 +59,7 @@
 > - **11:35** · **rabo**: sellado, sofrito, desglasado → exprés ~50–60 min → listo ~13:00 · **mientras está a presión: gnocchi** (no usan olla; verduras ya asadas y templadas) → bandejas al congelador
 > - **13:00** · paseo de Laika (el rabo despresuriza solo)
 > - **17:00** · **carrilleras**: sellado y sofrito → exprés (~40–45 min) · mientras están a presión: **aceite de albahaca** (15 min) → porciones → ❄️ y **cata de los dos caldos**
+> - **Salsa de tomate de los gnocchi** (decidido el 18 dic: se hace el sáb 19 y se congela) · en sartén o cazo, sin olla exprés → en paralelo · **salsa ×2** (~80 gnocchi): 1 cebolla, 2 dientes de ajo, ~4 cdas de tomate concentrado, desglasado (vino ~150 ml), agua para triturar · **congelar SIN la nata** (para que no se corte) → bolsa plana → ❄️ · el 30 a la nevera y se añaden ~300–400 ml de nata al calentarla
 > - Si por la mañana no da tiempo a los gnocchi, pasan a la tarde con las carrilleras (no necesitan olla: van en paralelo a cualquier cosa)
 > - **Antes de dormir** · gnocchi a bolsa · rabo y carrilleras frías a la nevera
 - [ ] ⚠️ **Lo primero: desgrasar el caldo de Chris Young** (está en la olla exprés, en la nevera) → bolsas planas → ❄️ → contar bolsas. **Hay que vaciar la olla antes de guisar el rabo**
@@ -134,7 +135,7 @@
 - [ ] 9:00 · **Huevos pasteurizados en el roner**: 57 °C, 75 min, con cáscara → agua con hielo → nevera (tortilla ~12 + mayonesa de la ensaladilla)
 - [ ] Mientras: **patata de la tortilla** (pelador, AOVE a 180 °C, casi sin dorar) → táper con su aceite → nevera
 - [ ] **Ensaladilla** con mayonesa de huevo pasteurizado → nevera · **freír las cortezas de trigo** → bolsas
-- [ ] **Salsa de los gnocchi**, terminada → nevera (el 31 solo se calienta)
+- [ ] **Salsa de los gnocchi** (congelada el sáb 19, sin nata): ya en la nevera desde la noche del 29 → añadir la nata y terminarla → nevera (el 31 solo se calienta)
 - [ ] **Coronation**: mezclar la salsa con el pollo → nevera
 
 **Tarde**
