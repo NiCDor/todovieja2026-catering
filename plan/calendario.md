@@ -56,10 +56,10 @@
 > - **10:15** · desgrasar y embolsar el Chris Young (vaciar la olla) · horno: asar calabaza, zanahoria y patata de los gnocchi (en paralelo, no usa la olla)
 > - **10:35** · **crema, tanda 1** (rehogado fuerte + 5 min a presión) → Thermomix ~20 min mientras va la tanda 2
 > - **11:05** · **crema, tanda 2** → Thermomix → enfriar → bolsas planas → ❄️
-> - **11:35** · **rabo**: sellado, sofrito, desglasado → exprés ~50–60 min → listo ~13:00 · cata de los dos caldos mientras está a presión
+> - **11:35** · **rabo**: sellado, sofrito, desglasado → exprés ~50–60 min → listo ~13:00 · **mientras está a presión: gnocchi** (no usan olla; verduras ya asadas y templadas) → bandejas al congelador
 > - **13:00** · paseo de Laika (el rabo despresuriza solo)
-> - **17:00** · **carrilleras**: sellado y sofrito → exprés (~40–45 min) · **mientras están a presión: gnocchi** (masa y formado, ~1 h) → bandejas al congelador
-> - **~18:45** · aceite de albahaca (15 min) → porciones → ❄️
+> - **17:00** · **carrilleras**: sellado y sofrito → exprés (~40–45 min) · mientras están a presión: **aceite de albahaca** (15 min) → porciones → ❄️ y **cata de los dos caldos**
+> - Si por la mañana no da tiempo a los gnocchi, pasan a la tarde con las carrilleras (no necesitan olla: van en paralelo a cualquier cosa)
 > - **Antes de dormir** · gnocchi a bolsa · rabo y carrilleras frías a la nevera
 - [ ] ⚠️ **Lo primero: desgrasar el caldo de Chris Young** (está en la olla exprés, en la nevera) → bolsas planas → ❄️ → contar bolsas. **Hay que vaciar la olla antes de guisar el rabo**
 - [ ] Cata: Chris Young vs. tanda de huesos (sabor, cuerpo, gelatina, color) → anotar en la ficha del caldo
