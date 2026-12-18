@@ -141,7 +141,7 @@
 **Aceite:** el **aceite de freír será AOVE** (hojiblanca) del Mercadona, no girasol. Girasol solo para la mayonesa. Coger garrafas grandes.
 
 **Vie 18 · Mercadona** (te voy preguntando por voz mientras compras)
-- [ ] **Huesos del caldo para 2 tandas** (por tanda: 1 cuarto trasero, 2 espinazos, 1 rabo de cerdo, 2 carcasas, 5 patas de pollo)
+- ❌ ~~Huesos del caldo~~: ya no hacen falta (18 dic: no se hace más caldo)
 - [ ] **AOVE hojiblanca** (cocina + freír)
 - [ ] Carne del relleno de los canelones
 - [ ] Jalapeños
@@ -155,6 +155,7 @@
 - [ ] Boquerones en vinagre **solo si la fecha llega al 31**
 - [ ] Mirar si tienen **Tabasco verde de jalapeño** (si no, Típicos Market)
 - [ ] **Altramuces**
+- [ ] **Filtros de café** (para colar el aceite de freír usado y el aceite de albahaca)
 - [ ] **Bolsas zip de congelación**: ~40 de 1 L y ~20 de 3 L (caldos, guisos, crema, gnocchi, patatas)
 - ❌ Grana Padano no: se usa el parmesano de casa
 

@@ -28,7 +28,7 @@ Plato muy fácil y muy importante: un **tomate muy bueno**, tipo **Raf de invier
 1. **Escaldar** las hojas **30 s** en agua hirviendo → directas al **agua con hielo** (así no se oscurecen).
 2. Escurrir y **secar muy bien** con papel de cocina (el agua enturbia el aceite y lo estropea antes).
 3. Triturar las hojas, añadir el aceite y batir a tope **~20–30 s** (que no se caliente).
-4. **Colar** con colador fino (o con un filtro de café, sin apretar, para que salga limpio).
+4. **Colar** con colador fino (o mejor **con un filtro de café**, sin apretar, para que salga limpio; filtros en la lista de Mercadona).
 5. **Congelar en porciones pequeñas** (cubitera o bolsitas) → ❄️. Congelado conserva el color y el aroma.
 6. **30 dic:** pasar a la nevera. El 31, sacarlo un rato antes, para que se vuelva líquido.
 

@@ -208,3 +208,4 @@ Registro de sesiones de trabajo con Claude.
 - **18:10 · Patatas:** en su vitro, el aceite de freír **al 9** para aguantar los 200 °C. Ficha cambiada (día 1 y día 31). El aceite con almidón no se tira: colarlo en frío y reutilizar.
 - **18:10 · Volcado de la sesión de voz al repo:** notas del día 1 de patatas (corte, agua, espuma, enfriado, bolsas de 1 L, aceite) en la ficha; tareas de espátulas de silicona y grasa de caldos en el calendario.
 - **18:16 · Caldo: NO se hace más.** Tanda 1 + tanda 2 (4,5 bolsas) + Chris Young. Canceladas las tandas 3 (lun 21) y 4 (mié 23). Ficha, calendario, congelador y README cambiados. Chris Young: huesos y carne a la basura. **Patatas:** al congelador en bandeja con papel de horno, frías del todo.
+- **18:18 · Compra Mercadona:** añadidos **filtros de café** (colar el aceite de freír usado y el de albahaca). Quitados los huesos del caldo de la lista (no se hace más caldo).
