@@ -10,6 +10,8 @@
 | Cantidad 35 pax | **Receta ×2,5** → ~1,2 kg de pasta |
 | Delegable | Emplatar: sí |
 
+> 🛒 **18 dic:** **pasta rugosa de trigo duro que aguante firme** (Rummo o similar; no la más barata: pasa un día en salsa y luego horno). **Quesos en Mercadona**, en pieza (no rallados de bolsa): ×1,5 → **~450 g de cheddar/gouda/gruyère** y **~190 g de mozzarella baja humedad**. **Parmesano: el de casa** (~115 g + extra para gratinar).
+
 **Fuente:** [receta original](fuentes/mac-n-cheese-diegodoal.md) ([vídeo](https://youtube.com/shorts/YeVmWxcWhyk)).
 
 > ⚖️ **Reescalado a 35 bocados (16 dic):** la tabla está calculada para ×2,5. Para 35 bocados (cazuelitas o cuadrados gratinados de ~60 g), usar **×1,5 → ~700 g de pasta, ~750 g de queso en total, ~1,1 L de leche (+15 %)**.

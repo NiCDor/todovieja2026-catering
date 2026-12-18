@@ -178,3 +178,7 @@
 ## 🎒 Extra para Guadalajara (añadido el 18 dic)
 - [ ] Crackers de nori (tienda china, Mostenses): un paquete más, aparte de los de Todovieja
 - [ ] Furikake (Black Pepper Co): cantidad extra para el plato de alga con salmón en Guadalajara
+
+## 🧀 Mac n cheese (compra del lun 28, Mercadona) · añadido el 18 dic
+- [ ] **Pasta rugosa** de trigo duro, ~700 g (Rummo o similar)
+- [ ] **Quesos en Mercadona, en pieza** (no rallados de bolsa): ~450 g de cheddar maduro / gouda / gruyère + ~190 g de mozzarella baja humedad · parmesano: **el de casa**
