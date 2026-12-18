@@ -41,6 +41,8 @@
 ### Vie 18 · Mañana en casa + tarde
 - [ ] ~~Tarde: crema de calabaza~~ (calabaza pocha, tirada) → en su lugar, **caldo de Chris Young** con el pollo asado → ❄️
 - [ ] **Comprar otra calabaza** y buscar día para la crema
+- [ ] **Espátulas de silicona** que huelen/saben a detergente: al horno a **180 °C, 30 min** (mirar que el mango aguante); si siguen oliendo, antes remojo con bicarbonato una noche
+- [ ] **Grasa de los caldos**: guardada en tarro en la nevera (para rehogar, patatas, arroz)
 - [ ] **Mañana (18 dic, cambio): patatas fritas día 1 y rabo de toro en la exprés**, si hay rabo, patata Agria y aceite en casa (si no, primero la compra)
 - [ ] **Encargos**: wagyu en Cárnico y **11 salmonetes grandes (~200–250 g) en lomos con piel** en Ayala, para el mar 22
 - [ ] Mañana: **caldo, tanda 2** (o la versión ganadora de la cata)

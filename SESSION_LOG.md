@@ -206,3 +206,4 @@ Registro de sesiones de trabajo con Claude.
 - **17:04 · Caldo, tanda 2:** desgrasado y embolsado → **4 bolsas y media** de 1 L (gelatiniza bien). Guardada la grasa de los caldos en la nevera (para rehogar el Chris Young y otros usos).
 - **18:04 · Patatas, fritura 1:** las fríe **hasta notar un poco de resistencia con la espátula**, sin color (50 s se quedan cortos). Ficha cambiada. **Chris Young:** a presión desde las 17:41, 1 h.
 - **18:10 · Patatas:** en su vitro, el aceite de freír **al 9** para aguantar los 200 °C. Ficha cambiada (día 1 y día 31). El aceite con almidón no se tira: colarlo en frío y reutilizar.
+- **18:10 · Volcado de la sesión de voz al repo:** notas del día 1 de patatas (corte, agua, espuma, enfriado, bolsas de 1 L, aceite) en la ficha; tareas de espátulas de silicona y grasa de caldos en el calendario.

@@ -46,3 +46,12 @@
 - **Propuesta: bajar a ~2 kg** de patata en crudo (1 bocado por persona, a la baja): ~1 kg de fritas, unos 6–8 bastones por persona. Congelador: ~2,5 L.
 - **Congelar en bolsas de una tanda (~250 g)**: el 31 se abre una bolsa por tanda, sin pesar nada. Unas 4–5 tandas de 3 min 30 s → ~20–25 min de freír.
 - [x] **Confirmado (18 dic, 16:23): 2 kg** de patata en crudo, en bolsas de una tanda (~250 g).
+
+## Notas de la sesión del 18 dic (día 1 hecho)
+- **Corte:** le gusta que salgan algo irregulares → **largo variable, grosor parecido** (si varía el grosor, las finas se deshacen y las gordas quedan crudas). En crudo parecen finas: al cocer engordan un poco y al freír encogen.
+- **Patatas grandes con partes negras:** se quitan con margen; puede salir algo menos de 2 kg (7 bolsas en vez de 8).
+- Se van echando al agua fría con vinagre según se cortan; fuego apagado hasta tenerlas todas. **Sin sal en la receta** (opcional ~1 cdta/L).
+- Agua: **un dedo por encima** de las patatas; con 2 kg la olla va justa → quitar algo de agua y la **espuma** (almidón) para que no rebose. Fuego al 9 hasta que hierva de verdad, luego **6–7**. No remover.
+- Escurrir en colador sin sacudir → bandejas con papel (no hace falta rejilla), **una sola capa**. Que se rompan algunas es bueno (bordes más crujientes). Enfriado: ~30–40 min.
+- Tras la 1ª fritura: enfriar ~30 min → bandeja al congelador 1–2 h hasta que estén duras → **bolsas zip de 1 L** (tiene ~15, no hace falta comprar más), una por tanda de ~250 g.
+- **Aceite usado:** no se tira aunque quede con almidón; colarlo en frío y reutilizarlo un par de veces para patatas. Tirarlo si oscurece, huele raro, hace mucha espuma o humo.
