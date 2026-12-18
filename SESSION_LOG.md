@@ -211,3 +211,10 @@ Registro de sesiones de trabajo con Claude.
 - **18:18 · Compra Mercadona:** añadidos **filtros de café** (colar el aceite de freír usado y el de albahaca). Quitados los huesos del caldo de la lista (no se hace más caldo).
 - **18:20 · Wagyu:** es **japonés de importación** (seguro). Llamando a Cárnico para el encargo; pendiente pieza, grado, precio y hora del 31.
 - **18:22 · Wagyu:** pide **½ kg**, que lo recorten de la grasa exterior antes de pesar. Contrafibra, 2–3 mm, láminas de ~10 g. Ficha y compras cambiadas.
+
+### Cierre de la sesión (18 dic, 19:44)
+- **Hecho hoy:** patatas fritas día 1 (2 kg Agria, en bandejas en el congelador desde las 19:30, a bolsas antes de dormir) · caldo tanda 2 (4,5 bolsas, ❄️) · caldo de Chris Young (en la nevera, en la olla exprés).
+- **Decidido:** no más caldo (tandas 3 y 4 canceladas, no hacen falta huesos) · crema de calabaza congelada y sin nata, **sin fecha** (calabaza pocha, tirada; comprar otra) · wagyu japonés de importación, ½ kg limpio, contrafibra, 2–3 mm, láminas ~10 g · primera fritura de patatas hasta notar resistencia con la espátula, vitro al 9.
+- **Comprado:** patata Agria (2 kg). **Rabo de toro:** encargado, se recoge esta noche en el paseo de Laika → se guisa el sáb 19.
+- **Lista:** + filtros de café (Mercadona) · − huesos del caldo. Mercadona: lo urgente es el **AOVE arbequina** para el aceite de albahaca del sáb 19.
+- **Pendiente:** embolsar patatas esta noche · sáb 19 lo primero desgrasar el Chris Young y vaciar la olla antes del rabo · cata de los dos caldos · confirmar el encargo del wagyu (pieza, grado, precio, hora del 31) · fotos de los tiques (patata, rabo) para `plan/gastos.md` · espátulas de silicona al horno.

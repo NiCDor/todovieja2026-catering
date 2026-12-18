@@ -39,18 +39,21 @@
 - [ ] Antes de yoga: pasar a la nevera **las carrilleras** (están congeladas; tardan 36–48 h)
 
 ### Vie 18 · Mañana en casa + tarde
-- [x] ~~Tarde: crema de calabaza~~ (calabaza pocha, tirada) → en su lugar, **caldo de Chris Young** con el pollo asado (17:41–18:41) → desgrasar → ❄️
+- [x] ~~Tarde: crema de calabaza~~ (calabaza pocha, tirada) → en su lugar, **caldo de Chris Young** con el pollo asado (17:41–18:41) → colado apretando suave → baño de hielo → **nevera, en la misma olla exprés** (se desgrasa el sáb 19)
 - [ ] **Comprar otra calabaza** y buscar día para la crema
 - [ ] **Espátulas de silicona** que huelen/saben a detergente: al horno a **180 °C, 30 min** (mirar que el mango aguante); si siguen oliendo, antes remojo con bicarbonato una noche
-- [ ] **Grasa de los caldos**: guardada en tarro en la nevera (para rehogar, patatas, arroz)
-- [ ] **Mañana (18 dic, cambio): patatas fritas día 1 y rabo de toro en la exprés**, si hay rabo, patata Agria y aceite en casa (si no, primero la compra)
-- [ ] **Encargos**: wagyu en Cárnico y **11 salmonetes grandes (~200–250 g) en lomos con piel** en Ayala, para el mar 22
-- [ ] Mañana: **caldo, tanda 2** (o la versión ganadora de la cata)
+- [x] **Grasa de los caldos**: guardada en tarro en la nevera (para rehogar, patatas, arroz)
+- [x] **Patatas fritas día 1** (tarde): 2 kg de Agria → cocción con vinagre → 1ª fritura → bandejas al congelador a las 19:30 → **antes de dormir, a bolsas de 1 L (~250 g)**
+- [ ] ~~Rabo de toro en la exprés~~ → no se cocina hoy: **recoger el rabo encargado** en el paseo de Laika (~19:45) → nevera → se guisa el **sáb 19**
+- [ ] **Encargos**: wagyu en Cárnico (**½ kg limpio de japonés**, ver ficha; confirmar si quedó encargado) · [x] **11 salmonetes grandes (~200–250 g) en lomos con piel** en Ayala, para el mar 22
+- [x] **Caldo tanda 2**: desgrasado → 4,5 bolsas de 1 L → ❄️ · **no se harán más tandas**
 - [ ] Paseo de las 13:00 · **ruta de siempre**: **Cárnico** (Eloy Gonzalo) → comprar **1 kg de rabo** y **hacer todos los encargos** (lomo alto, wagyu, pieza del tartar, croquetas, carnes del canelón, pollo del coronation) → **Hermanos Ortiz** (encurtidos, c/ Fernando el Católico): aceitunas rellenas de anchoa y piparras dulces → **Bienvenuti in Italia** (Blasco de Garay, 26): pan pergamino del tartar → vuelta por Galileo: **Típicos Market** → totopos (+ lo que se te ocurra) → **Black Pepper Co** (Meléndez Valdés) → furikake y sésamo umeboshi → casa
-- [ ] Tarde: **patatas fritas, día 1** (agua con vinagre + fritura relámpago) → ❄️
 - [x] ~~Llamar a la pescadería para **encargar el salmonete en lomos** para el mar 22~~ ✅ **Encargado (18 dic)**: recogida el mar 22 a las **18:30**, después de trabajar
 
 ### Sáb 19 · Día largo
+- [ ] ⚠️ **Lo primero: desgrasar el caldo de Chris Young** (está en la olla exprés, en la nevera) → bolsas planas → ❄️ → contar bolsas. **Hay que vaciar la olla antes de guisar el rabo**
+- [ ] Cata: Chris Young vs. tanda de huesos (sabor, cuerpo, gelatina, color) → anotar en la ficha del caldo
+- [ ] Comprar **AOVE arbequina** (aceite de albahaca) si no se compró el vie en Mercadona
 - [ ] Mañana temprano: **Frutería San Miguel** (verdura y patata de los gnocchi) + **Lidl o Mercadona** (bonito, aceite de freír y AOVE)
 - [ ] Mañana: **rabo y carrilleras**, mismo sofrito y vino tinto. Rabo 3–4 h, carrilleras 2 h 30–3 h. En paralelo, en el horno: **asar la calabaza, la zanahoria y las patatas de los gnocchi**
 - [ ] Tarde: **gnocchi** (receta ×1, ~50 uds) → bandeja → ❄️ fase 1 → bolsa

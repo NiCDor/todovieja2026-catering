@@ -21,7 +21,7 @@
 - Pollo asado: hacer el caldo **como mucho 3–4 días después de comprar el pollo** y congelarlo. **Sin sal** (el pollo ya va salado), se ajusta el 31.
 
 El anfitrión quiere **probar también esta versión y compararla** con la de huesos asados antes de decidir cuál va el 31. Receta en [la ficha de Chris Young](fuentes/caldo-chris-young.md): pollo asado entero (carne, piel y huesos) desmenuzado muy fino, cebolla, zanahoria y ajo dorados, 2 L de agua hirviendo, **40–60 min a presión** y despresurización natural.
-- [x] Hacer la prueba → **vie 18 dic**: presión alta (2ª raya) a las **17:41**, **1 h** → fuera a las **18:41**, despresurización natural y abrir en caliente. Sin sal; rehogado con grasa de los caldos. Huesos y carne, a la basura (ya no aportan; huesos cocidos lejos de Laika)
+- [x] Hacer la prueba → **vie 18 dic**: presión alta (2ª raya) a las **17:41**, **1 h** → fuera a las **18:41**, despresurización natural y abrir en caliente. Sin sal; rehogado con grasa de los caldos. Huesos y carne, a la basura (ya no aportan; huesos cocidos lejos de Laika). Colado **apretando suave** (estrujar enturbia) → **baño de agua con hielo** → nevera en la misma olla. Color dorado y bastante limpio. **Sáb 19: desgrasar → bolsas → ❄️, contar bolsas y catar**
 - [ ] Cata comparada con la tanda de huesos: sabor, cuerpo, gelatina y color. Anotar aquí cuál gana.
 
 ## ✅ Receta de tanda (la que se repite · fijada el 17 dic)

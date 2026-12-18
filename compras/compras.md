@@ -24,7 +24,7 @@
 
 ## Vie 18 · Ruta de siempre (paseo de las 13:00)
 **Cárnico**
-- [ ] Rabo de toro **1 kg** (para guisar el sáb 19)
+- [ ] Rabo de toro **1 kg** (para guisar el sáb 19) → **encargado; se recoge el vie 18 por la noche**
 - [ ] **Encargar:**
   - Lomo alto sin hueso: **2–3 piezas de ~0,5 kg** → recoger el **31 por la mañana** con el wagyu y el tartar
   - Wagyu **japonés de importación**, **½ kg limpio** (sin grasa exterior), fileteado a contrafibra, 2–3 mm, láminas de ~10 g (encargo vie 18) → recoger el **31 por la mañana** con el tartar (paseo de Laika)
@@ -85,7 +85,7 @@
 - [ ] **Crackers de maíz** para ~36 cuadrados de tortilla
 
 **Frutería San Miguel**
-- [ ] Patatas: **tortilla ~2 kg** (Kennebec; si no hay, **Spunta**) · **fritas: Agria** (se compran el vie 18) · **ensaladilla**: 3 medianas o 2 grandes por tanda (ver ficha para 35)
+- [ ] Patatas: **tortilla ~2 kg** (Kennebec; si no hay, **Spunta**) · ~~fritas: Agria~~ ✅ **comprada el vie 18** (2 kg) · **ensaladilla**: 3 medianas o 2 grandes por tanda (ver ficha para 35)
 - [ ] Zanahoria (ensaladilla)
 - [ ] **Huevos: ~12 para la tortilla + 3 duros y 1 para la mayonesa por tanda de ensaladilla + margen** (se pasteurizan el 30 en el roner)
 - [ ] **Tomate tipo Raf de invierno, pequeño: ~10–11** (fuera de la nevera)
@@ -166,7 +166,7 @@
 **Black Pepper Co:** añadir **chipotle** (junto al furikake y el sésamo umeboshi)
 **Covirán** (otro día, a 100 m): tostas de maíz
 
-**Sáb 19 · Frutería San Miguel** (temprano, en el paseo de Laika): verdura para rabo, carrilleras y crema de calabaza + **patata Agria** para las fritas
+**Sáb 19 · Frutería San Miguel** (temprano, en el paseo de Laika): verdura para rabo, carrilleras y crema de calabaza (la patata Agria de las fritas ya está comprada) + **otra calabaza** para la crema (la del 18 salió pocha)
 
 **Panic** (cambiado)
 - Mié 30: **2 moldes de pan integral** (recena) — reserva ya cambiada del 23 al 30
