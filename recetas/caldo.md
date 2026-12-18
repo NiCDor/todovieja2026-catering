@@ -11,7 +11,13 @@
 
 **Fuentes:** método base de [Carnes y Fuegos](fuentes/caldo-carnes-y-fuegos.md) (cocción muy larga, con vinagre). Alternativa rápida en olla a presión: [Chris Young](fuentes/caldo-chris-young.md).
 
-## Prueba comparativa: pollo asado (Chris Young / Fat Duck)
+## 🆕 Plan del 18 dic: dos caldos a elegir
+- **No habrá tanda extra de huesos** (la compra de huesos va por 2 tandas en Mercadona).
+- Se hace además el **caldo de pollo asado de Chris Young** (el pollo asado ya está en casa) y el 31 **se da a elegir** entre uno y otro.
+- **Ni los niños ni quien llegue tarde toman caldo**: va en la bienvenida y a las 15:00 no se recalienta.
+- **Cuenta:** ~25 adultos a **15 cl** son unas 25 copitas, unos **3,75 L**. 2 tandas de huesos (4–5 bolsas de 1 L, ~0,9 L de líquido cada una, unos **3,6–4,5 L**) + Chris Young (2 L de agua → **~1,6–1,8 L**) suman **~5,2–6,3 L** → hay margen, aunque haya quien pruebe los dos.
+- Pollo asado: hacer el caldo **como mucho 3–4 días después de comprar el pollo** y congelarlo. **Sin sal** (el pollo ya va salado), se ajusta el 31.
+
 El anfitrión quiere **probar también esta versión y compararla** con la de huesos asados antes de decidir cuál va el 31. Receta en [la ficha de Chris Young](fuentes/caldo-chris-young.md): pollo asado entero (carne, piel y huesos) desmenuzado muy fino, cebolla, zanahoria y ajo dorados, 2 L de agua hirviendo, **40–60 min a presión** y despresurización natural.
 - [ ] Hacer la prueba (fecha por decidir)
 - [ ] Cata comparada con la tanda de huesos: sabor, cuerpo, gelatina y color. Anotar aquí cuál gana.

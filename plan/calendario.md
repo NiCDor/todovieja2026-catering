@@ -35,6 +35,7 @@
 - [ ] **Desgrasar el caldo de la tanda 1** → bolsas planas → ❄️ (anotar los litros y si gelifica)
 - [ ] **Prueba del caldo de pollo asado (Chris Young / Fat Duck):** comprar un pollo asado en el paseo de las 13:00 → 40–60 min a presión durante la tarde de trabajo, antes de yoga → colar, enfriar → nevera
 - [ ] Cata comparada con la tanda 1 (puede ser el vie): ¿cuál va el 31? Anotarlo en la ficha del caldo
+  - **18 dic:** el Chris Young se hace igualmente como **segundo caldo, a elegir el 31** (pollo asado ya en casa). Fecha por decidir, como mucho 3–4 días después de comprar el pollo
 - [ ] Antes de yoga: pasar a la nevera **las carrilleras** (están congeladas; tardan 36–48 h)
 
 ### Vie 18 · Mañana en casa + tarde
