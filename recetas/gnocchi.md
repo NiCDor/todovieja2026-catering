@@ -5,7 +5,7 @@
 | Planificación | |
 |---|---|
 | Estado | ✅ Receta probada con éxito (prueba del 8 dic) |
-| Cuándo | Asado de verduras el **sáb 19** · masa y formado el **dom 20** (con ×1, menos de 1 h) |
+| Cuándo | **Todo el sáb 19** (decidido el 18 dic): asado de verduras por la mañana, masa y formado por la tarde (con ×1, menos de 1 h) |
 | ¿Congela? | Sí, en dos fases. Se cuecen **directamente congelados** |
 | Cantidad 35 pax | **1 por persona** → ~50 uds = **receta ×1** |
 | Día 31 | **Cena** · salsa terminada antes, y cocción + mantecado en tandas de ~10 min |

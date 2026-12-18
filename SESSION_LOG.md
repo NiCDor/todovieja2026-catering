@@ -218,3 +218,7 @@ Registro de sesiones de trabajo con Claude.
 - **Comprado:** patata Agria (2 kg). **Rabo de toro:** encargado, se recoge esta noche en el paseo de Laika → se guisa el sáb 19.
 - **Lista:** + filtros de café (Mercadona) · − huesos del caldo. Mercadona: lo urgente es el **AOVE arbequina** para el aceite de albahaca del sáb 19.
 - **Pendiente:** embolsar patatas esta noche · sáb 19 lo primero desgrasar el Chris Young y vaciar la olla antes del rabo · cata de los dos caldos · confirmar el encargo del wagyu (pieza, grado, precio, hora del 31) · fotos de los tiques (patata, rabo) para `plan/gastos.md` · espátulas de silicona al horno.
+
+## 2026-12-18 (noche) · Gnocchi
+- **20:19 · Gnocchi: se hacen el sáb 19** (asado de verduras por la mañana, masa y formado por la tarde → bandeja → ❄️ → bolsa). Se resuelve la discrepancia entre el calendario (sáb 19) y el congelador/ficha (dom 20). Calendario, congelador y ficha cambiados.
+- [ ] Pendiente: ¿la salsa de tomate de los gnocchi se congela o se hace fresca el 30? (el calendario la tiene el 30)
