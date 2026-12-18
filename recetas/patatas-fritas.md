@@ -6,23 +6,23 @@
 | Servicio | **Cena** |
 | Cuándo | Día 1 (cocción en agua con vinagre + fritura relámpago) el **vie 18** → ❄️ · fritura final el **31**, directamente congeladas |
 | ¿Congela? | **Sí**: es parte del método (mínimo 12 h) y resuelve la logística |
-| Cantidad 35 pax | **~3 kg** de patata (receta ×1,3–1,5) |
+| Cantidad 35 pax | **2 kg** de patata en crudo (decidido el 18 dic) → ~8 bolsas de ~250 g |
 | Delegable | No |
 
 **Fuente:** [receta original](fuentes/patatas-fritas-diegodoal.md) ([vídeo](https://youtube.com/shorts/5AHKtKjbSZ0))
 
-## Ingredientes (3 kg)
-| | Original (2–2,5 kg) | **3 kg** |
+## Ingredientes (2 kg)
+| | Original (2–2,5 kg) | **2 kg (elegido)** |
 |---|---|---|
-| Patata **Agria** (recomendada para este método; Kennebec como alternativa) | 2–2,5 kg | 3 kg |
-| Agua | 3 L | 4,5 L (o 2 tandas de 3 L) |
-| Vinagre blanco | 60 ml | 90 ml (20 ml/L) |
+| Patata **Agria** (recomendada para este método; Kennebec como alternativa) | 2–2,5 kg | 2 kg |
+| Agua | 3 L | 3 L (una sola olla) |
+| Vinagre blanco | 60 ml | 60 ml (20 ml/L) |
 | Aceite de girasol o alto oleico | abundante | abundante |
 | Sal fina (o Maldon) | al gusto | al gusto |
 
 ## Día 1 · vie 18
 1. Pelar y cortar bastones de **0,8–1 cm**, todos iguales.
-2. Patatas en agua fría con vinagre → fuego alto → **10 min desde que rompe a hervir** (el vinagre mantiene la pectina: no se rompen). Con 3 kg, mejor 2 ollas o 2 tandas.
+2. Patatas en agua fría con vinagre → fuego alto → **10 min desde que rompe a hervir** (el vinagre mantiene la pectina: no se rompen). Con 2 kg cabe en una olla con 3 L.
 3. Escurrir con cuidado → bandeja con papel → que se sequen y enfríen.
 4. **Fritura relámpago a 200 °C, 50 s**, en tandas pequeñas, moviéndolas. Salen pálidas, y así tiene que ser.
 5. Escurrir → enfriar del todo → **bandejas extendidas al congelador** (fase 1) → cuando estén duras, a **bolsas zip sin aire** (~4 L).
@@ -43,4 +43,4 @@
 - El anfitrión no quiere matarse a freír el 31 ni hacer tandas grandes. Patata **Agria**, confirmado.
 - **Propuesta: bajar a ~2 kg** de patata en crudo (1 bocado por persona, a la baja): ~1 kg de fritas, unos 6–8 bastones por persona. Congelador: ~2,5 L.
 - **Congelar en bolsas de una tanda (~250 g)**: el 31 se abre una bolsa por tanda, sin pesar nada. Unas 4–5 tandas de 3 min 30 s → ~20–25 min de freír.
-- [ ] Confirmar la cantidad: 2 kg o los 3 kg de la receta.
+- [x] **Confirmado (18 dic, 16:23): 2 kg** de patata en crudo, en bolsas de una tanda (~250 g).
