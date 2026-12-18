@@ -222,3 +222,4 @@ Registro de sesiones de trabajo con Claude.
 ## 2026-12-18 (noche) · Gnocchi
 - **20:19 · Gnocchi: se hacen el sáb 19** (asado de verduras por la mañana, masa y formado por la tarde → bandeja → ❄️ → bolsa). Se resuelve la discrepancia entre el calendario (sáb 19) y el congelador/ficha (dom 20). Calendario, congelador y ficha cambiados.
 - [ ] Pendiente: ¿la salsa de tomate de los gnocchi se congela o se hace fresca el 30? (el calendario la tiene el 30)
+- **20:20 · Compras del sáb 19 por la mañana:** **Mercadona** + **Frutería San Miguel** (allí compra la **albahaca** del aceite, además de la verdura y la patata de los gnocchi y la calabaza nueva). Calendario cambiado.

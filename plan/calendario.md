@@ -54,7 +54,7 @@
 - [ ] ⚠️ **Lo primero: desgrasar el caldo de Chris Young** (está en la olla exprés, en la nevera) → bolsas planas → ❄️ → contar bolsas. **Hay que vaciar la olla antes de guisar el rabo**
 - [ ] Cata: Chris Young vs. tanda de huesos (sabor, cuerpo, gelatina, color) → anotar en la ficha del caldo
 - [ ] Comprar **AOVE arbequina** (aceite de albahaca) si no se compró el vie en Mercadona
-- [ ] Mañana temprano: **Frutería San Miguel** (verdura y patata de los gnocchi) + **Lidl o Mercadona** (bonito, aceite de freír y AOVE)
+- [ ] Mañana temprano (✅ confirmado el 18 dic): **Frutería San Miguel** (verdura y patata de los gnocchi, **calabaza** nueva y **albahaca** para el aceite) + **Mercadona** (bonito, aceite de freír y AOVE arbequina)
 - [ ] Mañana: **rabo y carrilleras**, mismo sofrito y vino tinto. Rabo 3–4 h, carrilleras 2 h 30–3 h. En paralelo, en el horno: **asar la calabaza, la zanahoria y las patatas de los gnocchi**
 - [ ] Tarde: **gnocchi** (✅ confirmado el 18 dic: se hacen el sáb 19) (receta ×1, ~50 uds) → bandeja → ❄️ fase 1 → bolsa
 - [ ] **Aceite de albahaca** para el tomate (15 min) → porciones → ❄️
