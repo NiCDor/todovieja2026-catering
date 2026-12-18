@@ -22,7 +22,8 @@ Arroz, nikiri y estación → [`sushi-base.md`](sushi-base.md).
 5. Acabado: una pincelada de nikiri (o unas escamas de sal + cebollino), y servir al momento.
 
 ## Dudas
-- ¿Qué corte y qué origen? (wagyu japonés A5 frente a cruce nacional: precio y grasa muy distintos.) Encargar antes del 23.
+- ✅ **Origen: wagyu japonés de importación** (18 dic, seguro). Pendiente: qué pieza, grado (¿A5?), precio y hora de apertura de Cárnico el 31.
+- Siendo japonés, mucha grasa: valorar láminas de ~10 g (ver abajo).
 - La grasa de un A5 empalaga: con láminas algo más pequeñas (~10 g) también saldrían 40 con menos carne.
 
 ## Soplete (17 dic)
