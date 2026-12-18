@@ -230,3 +230,4 @@ Registro de sesiones de trabajo con Claude.
 - **20:23 · Sáb 19:** empieza a las 9:00 con el paseo de Laika. Horario propuesto añadido al calendario (rabo en exprés y carrilleras en cazuela a la vez).
 - **20:24 · Sáb 19, horario real:** 9:00 paseo + San Miguel, cocina hasta las 13:00; tarde 17:00–20:00. Mercadona encajado a las 17:00 (pendiente si mejor por la mañana). Carrilleras en cazuela y rabo en exprés a la vez.
 - **20:25 · Sáb 19 rehecho:** una sola tapa de exprés → todo en secuencia: crema (2 tandas, Thermomix ~20 min) → rabo → carrilleras (por la tarde, con los gnocchi en paralelo). Carrilleras quizá sin descongelar (se acordó tarde): al agua fría en su bolsa de vacío. Mercadona movido a la mañana (caldo de brick para la crema).
+- **20:26 · Caldo de pollo de brick:** hay 1 L en casa; se usa para crema, rabo y carrilleras (~3–3,5 L en total) → **comprar 3 L** en el Mercadona del sáb 19 por la mañana (la crema va primero). **Vino tinto: ya hay en casa.**

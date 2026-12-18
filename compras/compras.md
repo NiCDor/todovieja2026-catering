@@ -150,7 +150,7 @@
 - [ ] Comté (sin abrir aguanta hasta el 31)
 - [ ] Aceitunas rellenas de anchoa (ensaladilla)
 - [ ] Aceite de girasol (mayonesa)
-- [ ] Caldo de pollo de brick (crema de calabaza)
+- [ ] Caldo de pollo de brick: **3 L** (sáb 19: crema ×2 tandas ~1,8 L + rabo y carrilleras ~0,6 L cada uno; ya hay 1 L en casa) · vino tinto: ya hay en casa
 - [ ] Vino blanco (caldo y crema)
 - [ ] Boquerones en vinagre **solo si la fecha llega al 31**
 - [ ] Mirar si tienen **Tabasco verde de jalapeño** (si no, Típicos Market)
