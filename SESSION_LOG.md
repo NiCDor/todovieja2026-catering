@@ -253,3 +253,4 @@ Registro de sesiones de trabajo con Claude.
 - **Pendiente:** esta noche patatas a bolsas y rabo a la nevera · rehacer `tareas.json` / hojas imprimibles con todos los cambios.
 - **21:06 · Sáb 19:** recoger lo primero un **pedido de Amazon** en el locker junto a la frutería San Miguel (plazo "recoger antes del 19"). Recordatorio puesto en el móvil a las 8:45.
 - **21:20 · Patatas fritas:** embolsando en zip de 1 L, ~236 g por bolsa (pesadas en báscula), menos llenas para sacar mejor el aire; se congelan en plano. Algunas aún un pelín blandas: meneo a la bolsa cuando estén duras para despegarlas.
+- **21:20 · Patatas fritas: 5 bolsas** de ~236 g (~1,2 kg tras pelar, recortar y la 1ª fritura) → ❄️. El 31 son 5 tandas de freidora. ✅ Hecho.

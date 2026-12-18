@@ -19,7 +19,7 @@
 | Rabo deshuesado + jugo (1 kg en crudo) | 1 bolsa plana | 1 L | 18 | 28 noche |
 | Carrilleras de ternera (reserva) | 2 bolsas | 2 L | 18 | 30 (solo si se prevé que hagan falta) |
 | Crema calabaza (4 L) | 3–4 bolsas planas | 4,5 L | ¿? | 30 (a nevera) |
-| Patatas fritas (triple cocción) | ~8 bolsas de ~250 g (2 kg en crudo) | ~2,5 L | 18 | **No**: se fríen congeladas |
+| Patatas fritas (triple cocción) | ❄️ **5 bolsas de ~236 g** (~1,2 kg; 2 kg en crudo) | ~2,5 L | 18 ✅ | **No**: se fríen congeladas |
 | Gnocchi (~80: ~50 Todovieja + resto para la familia) | 1 bolsa zip | 1 L | 19 | **No**: se cuecen congelados |
 | Salsa de tomate de los gnocchi (sin nata) | 1 bolsa plana | ~0,5 L | 19 | 29 noche (nevera) |
 | Relleno canelón | mangas planas | 2,5 L | 19 | 28 noche |
