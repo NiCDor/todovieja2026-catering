@@ -252,3 +252,4 @@ Registro de sesiones de trabajo con Claude.
 - **Otros cambios:** canelón adelantado del mié 23 al sáb 19 · croquetas, lomo alto, wagyu y tartar se recogen todos el 31 en Cárnico · crackers de nori y furikake extra para Guadalajara antes del 23 (lun 21) · mac n cheese con pasta rugosa (Rummo).
 - **Pendiente:** esta noche patatas a bolsas y rabo a la nevera · rehacer `tareas.json` / hojas imprimibles con todos los cambios.
 - **21:06 · Sáb 19:** recoger lo primero un **pedido de Amazon** en el locker junto a la frutería San Miguel (plazo "recoger antes del 19"). Recordatorio puesto en el móvil a las 8:45.
+- **21:20 · Patatas fritas:** embolsando en zip de 1 L, ~236 g por bolsa (pesadas en báscula), menos llenas para sacar mejor el aire; se congelan en plano. Algunas aún un pelín blandas: meneo a la bolsa cuando estén duras para despegarlas.
