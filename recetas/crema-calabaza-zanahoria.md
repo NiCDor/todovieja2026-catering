@@ -15,6 +15,7 @@
 - Puerro y ajo
 - AOVE
 - Un poco de vino blanco (opcional)
+- **Sin nata** (confirmado el 18 dic)
 - Caldo de pollo **comprado** (tipo Aneto), no el caldo casero
 - Curry: lo lleva normalmente, pero esta vez **quizá sin él**, una crema sencilla, porque en la cena hay platos muy fuertes
 
