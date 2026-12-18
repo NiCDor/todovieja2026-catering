@@ -3,7 +3,7 @@
 | Planificación | |
 |---|---|
 | Estado | ✅ Técnica definida · pendiente de elegir el corte |
-| Cuándo | Cortada en la carnicería **el 30 por la tarde o el 31 por la mañana** · formar **el 31** |
+| Cuándo | Fileteado en Cárnico y **recogido el 31 por la mañana**, en el paseo de Laika, junto con la carne del tartar (decidido el 18 dic) · formar **el 31** |
 | ¿Congela? | No hace falta (pieza entera de carne y sellada por fuera) |
 | Cantidad 35 pax | 35 uds → **~450 g** (12–15 g por lámina) |
 | Logística (16 dic) | **Llega ya fileteado fino de la carnicería**: el 31 solo hay que cortar las láminas al tamaño de cada nigiri |

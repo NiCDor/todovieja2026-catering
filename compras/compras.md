@@ -27,8 +27,8 @@
 - [ ] Rabo de toro **1 kg** (para guisar el sáb 19)
 - [ ] **Encargar:**
   - Lomo alto sin hueso: **2–3 piezas de ~0,5 kg** → recoger el **30**
-  - Wagyu **fileteado fino** (encargo: vie 18, decidir corte y origen al encargar) con cortafiambres (~450 g, láminas de 7–8 cm) → recoger el **30 por la tarde** (o el 31 por la mañana)
-  - **Tartar: cortada a cuchillo**, ~1,05 kg limpia → recoger el **31 a primera hora**, en el paseo de Laika. Plan B: pieza entera el 30
+  - Wagyu **fileteado fino** (encargo: vie 18, decidir corte y origen al encargar) con cortafiambres (~450 g, láminas de 7–8 cm) → recoger el **31 por la mañana** con el tartar (paseo de Laika)
+  - **Tartar: picaña de ternera (no de vaca), ~1 kg limpia, cortada a cuchillo** → recoger el **31 a primera hora**, en el paseo de Laika. Plan B: pieza entera el 30
   - Croquetas: **3 bandejas de 12** → recoger el **30**
   - Carnes del canelón (pollo, morcillo y cabecera de lomo, ver ficha) → el **vie 18** o el **mié 23**
   - Pollo del coronation (muslos y contramuslos) → el **29**
@@ -109,7 +109,7 @@ Por teléfono: encargar el **salmonete en lomos con piel: 11 salmonetes grandes 
 - [ ] **Panic**: pan de semillas rebanado (encargado) + **1 pan de molde para la recena** (el 30 es miércoles: hay)
 
 **Cárnico**
-- [ ] Lomo alto · croquetas · wagyu fileteado (el tartar, **no**: se recoge el 31)
+- [ ] Lomo alto · croquetas (el wagyu y el tartar, **no**: se recogen el 31)
 
 ---
 

@@ -28,7 +28,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | 9 | [Croqueta](recetas/croqueta.md) | **Se compra fresca** (Cárnico) el 29–30 · se fríe el 31 | No | 35 (3 bandejas) | ✅ comprada |
 | 10 | 🌙 [Crema calabaza y zanahoria](recetas/crema-calabaza-zanahoria.md) | **28–29**, en tandas | **No: nevera** | 35 copitas (~7 L a 20 cl) | ✅ |
 | 11 | [Nigiri de salmonete](recetas/nigiri-salmonete.md) · [base sushi](recetas/sushi-base.md) | Congelar **el 22**, montaje 31 | Pescado sí (obligatorio) | 35 uds (~18 salmonetes) | ✅ técnica |
-| 12 | [Nigiri de Wagyu](recetas/nigiri-wagyu.md) | Fileteado en Cárnico, recoger el 30 · montaje 31 | No | 35 uds (~450 g) · shari 13 g | ✅ técnica |
+| 12 | [Nigiri de Wagyu](recetas/nigiri-wagyu.md) | Fileteado en Cárnico, recoger el 31 por la mañana (con el tartar) · montaje 31 | No | 35 uds (~450 g) · shari 13 g | ✅ técnica |
 | 13 | [Cogollo](recetas/cogollo.md) · comida (miso y naranja) **+ 🌙 cena** (manzana y mostaza) | Lavado y vinagretas el 30, aliño al momento | No | 35 cuartos en cada servicio → ~9 + ~9 cogollos (+ hojas del saam) | ✅ |
 | 14 | 🌙 [Gnocchi](recetas/gnocchi.md) | 19–20 | ✅ Sí (2 fases) | **1 gnocchi por persona** (en cucharita) → ~50 uds con margen = **receta base ×1** | 🧪→✅ |
 | 15 | [Canelón](recetas/canelon.md) | Relleno 21; montaje 29 | ✅ Relleno sí | 35 uds (Ruscalleda al ~52 %) | ✅ |
