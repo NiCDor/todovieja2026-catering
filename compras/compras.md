@@ -151,7 +151,7 @@
 - [ ] Aceitunas rellenas de anchoa (ensaladilla)
 - [ ] Aceite de girasol (mayonesa)
 - [ ] Caldo de pollo de brick: **3 L** (sáb 19: crema ×2 tandas ~1,8 L + rabo y carrilleras ~0,6 L cada uno; ya hay 1 L en casa) · vino tinto: ya hay en casa
-- [ ] Salsa de los gnocchi (sáb 19): **tomate concentrado de Mercadona: comprar seguro** (salsa de gnocchi ~4 cdas + sofrito del rabo y las carrilleras) · cebolla y ajo · **nata para cocinar** (~400 ml, se usa el 30; puede comprarse más adelante)
+- [ ] Salsa de los gnocchi (sáb 19): **tomate concentrado de Mercadona: comprar seguro** (salsa de gnocchi ~4 cdas + sofrito del rabo y las carrilleras) · cebolla y ajo · nata: ver bloque del mac n cheese (nata para montar 35 %, ~750 ml entre los dos platos)
 - [ ] Vino blanco (caldo y crema)
 - [ ] Boquerones en vinagre **solo si la fecha llega al 31**
 - [ ] Mirar si tienen **Tabasco verde de jalapeño** (si no, Típicos Market)
@@ -183,5 +183,5 @@
 - [ ] **Pasta rugosa** de trigo duro, ~700 g (Rummo o similar)
 - [ ] **Quesos en Mercadona, en pieza** (no rallados de bolsa): ~450 g de cheddar maduro / gouda / gruyère + ~190 g de mozzarella baja humedad · **parmesano: comprar una cuña de ~250 g** (no llega el de casa: mac n cheese ~115 g + gratinar, masa de los gnocchi, queso por encima de los canelones)
 - [ ] **Mantequilla**: un paquete de 250 g (mac n cheese ~75 g + lo que surja)
-- [ ] **Nata** (brik UHT, aguanta): **~750 ml en total** → mac n cheese ~350 ml (la bechamel ×1,5 lleva ~1,1 L: ~750 ml de leche entera + ~350 ml de nata) + salsa de los gnocchi ~400 ml (el 30)
+- [ ] **Nata para montar 35 %** (no la de cocinar: aguanta el calor sin cortarse y sabe más a nata): **~750 ml en total** → mac n cheese ~350 ml (la bechamel ×1,5 lleva ~1,1 L: ~750 ml de leche entera + ~350 ml de nata) + salsa de los gnocchi ~400 ml (el 30)
 - [ ] **Leche entera**: 1 L (bechamel del mac n cheese)

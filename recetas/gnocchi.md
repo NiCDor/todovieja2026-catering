@@ -30,7 +30,7 @@
 | Salsa | Tomate concentrado | 2 cdas generosas | ~6–7 cdas (~140 g) |
 | Salsa | Desglasado | vino 60–80 ml / vodka 40–50 / ginebra 25–30 | ×3 |
 | Salsa | Agua caliente para triturar | 50–60 ml | ~180 ml |
-| Salsa | Nata para cocinar | 150–200 ml | ~550–600 ml |
+| Salsa | Nata para montar 35 % (decidido el 18 dic) | 150–200 ml | ~550–600 ml |
 | Servicio | Agua de cocción | sal 10 g/L | olla grande, 10 g/L |
 
 > En crudo, para obtener el puré: ~0,7 kg de calabaza+zanahoria y ~0,9 kg de patata harinosa (el asado reduce un 25–35 % del peso).

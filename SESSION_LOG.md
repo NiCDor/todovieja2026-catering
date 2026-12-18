@@ -243,3 +243,11 @@ Registro de sesiones de trabajo con Claude.
 - **20:38 · Mercadona (sáb 19):** + quesos del mac n cheese (~450 g cheddar/gouda/gruyère, ~190 g mozzarella baja humedad, en pieza) + **mantequilla** (250 g).
 - **20:38 · Mercadona (sáb 19):** + **nata** (~750 ml: mac n cheese ~350 ml + salsa de gnocchi ~400 ml) + leche entera 1 L.
 - **20:38 · Parmesano:** el de casa no llega → comprar una cuña de ~250 g en el Mercadona del sáb 19 (mac n cheese, gnocchi, canelones).
+- **20:39 · Nata:** **para montar, 35 %** (no la de cocinar), ~750 ml entre mac n cheese y salsa de gnocchi.
+
+### Cierre de la sesión (18 dic, 20:40)
+- **Sáb 19 (franjas 9–13 y 17–20, una sola olla, todo en secuencia):** 9:00 paseo + San Miguel + Mercadona → desgrasar Chris Young → 2 tandas de crema (Thermomix ~20 min) → rabo · en paralelo: verduras de gnocchi al horno, **80 gnocchi** mientras el rabo está a presión, **salsa de tomate** (congelada sin nata) · tarde: carrilleras en la olla + **canelón** al horno (rustido y relleno → ❄️) + aceite de albahaca + cata de caldos. Carrilleras quizá sin descongelar: al agua fría en su bolsa.
+- **San Miguel:** 1 calabaza mediana-grande, ~7 zanahorias, puerro, ajo, albahaca (+ espinacas opcional). Patata: la Kennebec de casa.
+- **Mercadona:** AOVE arbequina, aceite de freír, bonito, 3 L de caldo de pollo de brick, tomate concentrado, carnes del canelón, quesos del mac n cheese en pieza, cuña de parmesano ~250 g, mantequilla 250 g, nata para montar ~750 ml, leche entera 1 L (+ resto de la lista). Vino tinto: hay en casa.
+- **Otros cambios:** canelón adelantado del mié 23 al sáb 19 · croquetas, lomo alto, wagyu y tartar se recogen todos el 31 en Cárnico · crackers de nori y furikake extra para Guadalajara antes del 23 (lun 21) · mac n cheese con pasta rugosa (Rummo).
+- **Pendiente:** esta noche patatas a bolsas y rabo a la nevera · rehacer `tareas.json` / hojas imprimibles con todos los cambios.
