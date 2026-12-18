@@ -43,7 +43,7 @@
 - [ ] Mañana: **caldo, tanda 2** (o la versión ganadora de la cata)
 - [ ] Paseo de las 13:00 · **ruta de siempre**: **Cárnico** (Eloy Gonzalo) → comprar **1 kg de rabo** y **hacer todos los encargos** (lomo alto, wagyu, pieza del tartar, croquetas, carnes del canelón, pollo del coronation) → **Hermanos Ortiz** (encurtidos, c/ Fernando el Católico): aceitunas rellenas de anchoa y piparras dulces → **Bienvenuti in Italia** (Blasco de Garay, 26): pan pergamino del tartar → vuelta por Galileo: **Típicos Market** → totopos (+ lo que se te ocurra) → **Black Pepper Co** (Meléndez Valdés) → furikake y sésamo umeboshi → casa
 - [ ] Tarde: **patatas fritas, día 1** (agua con vinagre + fritura relámpago) → ❄️
-- [ ] Llamar a la pescadería del Mercado de Ayala para **encargar el salmonete en lomos** para el mar 22
+- [x] ~~Llamar a la pescadería para **encargar el salmonete en lomos** para el mar 22~~ ✅ **Encargado (18 dic)**: recogida el mar 22 a las **18:30**, después de trabajar
 
 ### Sáb 19 · Día largo
 - [ ] Mañana temprano: **Frutería San Miguel** (verdura y patata de los gnocchi) + **Lidl o Mercadona** (bonito, aceite de freír y AOVE)
@@ -63,7 +63,8 @@
 - [ ] Tarde: **rabo** → desgrasar, deshuesar, desmigar, reducir la salsa → bolsa → ❄️ · **carrilleras** → bolsas → ❄️
 
 ### Mar 22 · Oficina por la mañana + tarde · 🚇 Mercado de Ayala
-- [ ] Tarde (~17:00–19:00, en metro, unas 2 h): **Mercado de Ayala** → **costilla Duroc** (~1,5 kg) + **salmonete en lomos con piel** (si se compra allí). Comprobar antes el horario de tarde del mercado
+- [ ] **18:30 · recoger los salmonetes encargados** (después de trabajar) ✅ encargo hecho el 18
+- [ ] Tarde (~17:00–19:00, en metro, unas 2 h): **Mercado de Ayala** → **costilla Duroc** (~1,5 kg). Comprobar antes el horario de tarde del mercado
 - [ ] Al volver: **salmonete** → secar, envasar en plano → ❄️ **ese mismo día** (necesita ≥ 5 días: el 30 lleva 8)
 - [ ] **~19:30 · costilla al roner**, 65 °C, 18 h → sale el mié a las ~13:30
 

@@ -51,7 +51,7 @@
 **Tienda china junto al Mercado de los Mostenses** (cualquier día antes del 23; aguantan)
 - [ ] **Crackers de nori individuales: 4 paquetes de 10**
 
-Por teléfono: encargar el **salmonete en lomos con piel: 11 salmonetes grandes de ~200–250 g (~2,5 kg), lomos con piel y sin espinas** (4 nigiris por salmonete) en la pescadería del Mercado de Ayala para el mar 22.
+✅ **Encargado el 18 dic** · recogida mar 22 a las **18:30**, después de trabajar. ~~Por teléfono: encargar el **salmonete en lomos con piel: 11 salmonetes grandes de ~200–250 g (~2,5 kg), lomos con piel y sin espinas** (4 nigiris por salmonete) en la pescadería del Mercado de Ayala para el mar 22.~~
 
 ## Sáb 19 · Mañana temprano
 **Frutería San Miguel** · gnocchi + albahaca
@@ -70,7 +70,7 @@ Por teléfono: encargar el **salmonete en lomos con piel: 11 salmonetes grandes 
 
 ## Mar 22 · Mercado de Ayala (tarde, en metro)
 - [ ] **Costilla Duroc ~1,5 kg** → roner esa misma noche
-- [ ] **Salmonete en lomos con piel** → congelar esa misma noche
+- [ ] **Salmonete en lomos con piel** (✅ encargado · **recoger a las 18:30**) → congelar esa misma noche
 
 ## Mié 23
 - [ ] Cebolla roja ×2 y vinagre de manzana (encurtido del saam)

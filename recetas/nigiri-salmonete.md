@@ -11,6 +11,8 @@
 Arroz, nikiri y estación → [`sushi-base.md`](sushi-base.md).
 
 ## Día 22 · pescadería → congelador
+✅ **Encargados el 18 dic.** Recogida el **mar 22 a las 18:30**, después de trabajar.
+
 1. Que te los desescamen y te saquen los lomos **con piel**, o hazlo tú. Quitar las espinas con pinzas (el salmonete tiene muchas finas en la línea central).
 2. **Secar muy bien** con papel de cocina.
 3. Envasar en plano, con film muy ceñido o al vacío, los lomos sin solaparse → ❄️ ese mismo día.
