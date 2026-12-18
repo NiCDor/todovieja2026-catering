@@ -226,3 +226,4 @@ Registro de sesiones de trabajo con Claude.
 - **20:20 · Gnocchi: ~70–75 unidades = receta ×1,5.** ~1 por persona el 31 con algo de margen; el resto se lo lleva a Salamanca y Guadalajara. Compra en crudo: ~350 g de calabaza+zanahoria y ~450 g de patata harinosa. Ficha, calendario y congelador cambiados.
 - **20:21 · Gnocchi: 80 unidades** (receta ×1,6; harina ~155–160 g, 2 yemas). La compra en crudo no cambia: ~350 g de calabaza+zanahoria y ~450 g de patata harinosa. Compras del sáb 19 confirmadas.
 - **20:22 · Compra San Miguel sáb 19:** 1 calabaza mediana-grande (~2 kg: ~250 g gnocchi + 2 tandas de crema), ~7 zanahorias, ~450 g de patata harinosa, puerro y ajo, albahaca.
+- **20:22 · Gnocchi:** tiene patata **Kennebec** en casa → se usa esa (~450 g), no se compra patata el sáb 19.
