@@ -39,7 +39,7 @@
 - [ ] Antes de yoga: pasar a la nevera **las carrilleras** (están congeladas; tardan 36–48 h)
 
 ### Vie 18 · Mañana en casa + tarde
-- [ ] ~~Tarde: crema de calabaza~~ (calabaza pocha, tirada) → en su lugar, **caldo de Chris Young** con el pollo asado → ❄️
+- [x] ~~Tarde: crema de calabaza~~ (calabaza pocha, tirada) → en su lugar, **caldo de Chris Young** con el pollo asado (17:41–18:41) → desgrasar → ❄️
 - [ ] **Comprar otra calabaza** y buscar día para la crema
 - [ ] **Espátulas de silicona** que huelen/saben a detergente: al horno a **180 °C, 30 min** (mirar que el mango aguante); si siguen oliendo, antes remojo con bicarbonato una noche
 - [ ] **Grasa de los caldos**: guardada en tarro en la nevera (para rehogar, patatas, arroz)
@@ -145,10 +145,10 @@
 ## 🔄 Replan del 17 dic (noche) · manda sobre lo de arriba
 - **Jue 17:** caldo **tanda 2** (empieza ~21:30, acaba ~24:00) · **carrilleras del congelador a la nevera** esta noche.
 - **Vie 18 (teletrabajo, en casa):** Mercadona (huesos de 2 tandas, AOVE, carne del canelón y lista de `compras.md`) · rabo de toro en la carnicería del barrio · 10:00 llamar a Panic.
-- **Sáb 19:** San Miguel temprano → **rabo de toro y carrilleras** en la olla exprés, uno detrás de otro → ❄️ · crema de calabaza (pendiente, calabaza nueva) · ~~patatas fritas~~ (hechas el vie 18) → ❄️. Ese día la olla va a tope: caldo solo si sobra tiempo.
-- **Dom 20:** **pirólisis del horno, nivel 1** (primera vez: probar el suave, ~1 h 15 + ~1 h de enfriado; si no queda limpio, otro día nivel 2 o 3). Ventana abierta y puerta de la cocina cerrada (la campana no está encima del horno) (cuando esté solo en casa: ventana abierta). 2–3 h + enfriado, horno bloqueado; antes sacar bandejas, rejillas y raíles y quitar la grasa suelta; después trapo húmedo para la ceniza. Laika lejos de la cocina. Confirmado: el domingo está en casa y Clara en su ensayo. El resto del día queda libre para adelantar (p. ej. una tanda de caldo después de la pirólisis).
-- **Lun 21:** caldo **tanda 3** (teletrabajo).
-- **Mié 23 (mañana):** caldo **tanda 4**, terminada antes de la ópera.
-- Si el finde sobra hueco, se puede adelantar una tanda de caldo (los huesos ya estarán comprados).
+- **Sáb 19:** San Miguel temprano → **rabo de toro y carrilleras** en la olla exprés, uno detrás de otro → ❄️ · crema de calabaza (pendiente, calabaza nueva) · ~~patatas fritas~~ (hechas el vie 18) → ❄️. Ese día la olla va a tope.
+- **Dom 20:** **pirólisis del horno, nivel 1** (primera vez: probar el suave, ~1 h 15 + ~1 h de enfriado; si no queda limpio, otro día nivel 2 o 3). Ventana abierta y puerta de la cocina cerrada (la campana no está encima del horno) (cuando esté solo en casa: ventana abierta). 2–3 h + enfriado, horno bloqueado; antes sacar bandejas, rejillas y raíles y quitar la grasa suelta; después trapo húmedo para la ceniza. Laika lejos de la cocina. Confirmado: el domingo está en casa y Clara en su ensayo. El resto del día queda libre para adelantar.
+- **Lun 21:** ~~caldo tanda 3~~ (cancelada el 18: no se hace más caldo).
+- **Mié 23 (mañana):** ~~caldo tanda 4~~ (cancelada el 18).
+- Caldo **terminado**: tanda 1 + tanda 2 + Chris Young. No hacen falta más huesos.
 - **Que Clara cate el shari** el día de la prueba con 250 g.
 - ⚠️ **Una sola olla exprés:** días de caldo = nada de guisos en ella.
