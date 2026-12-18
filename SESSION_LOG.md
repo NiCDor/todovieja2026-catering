@@ -204,3 +204,4 @@ Registro de sesiones de trabajo con Claude.
 - **16:41 · Crema de calabaza: sin nata** (confirmado).
 - **16:45 · Calabaza pocha** (blanda por dentro) → tirada; **crema sin fecha**, hay que comprar otra calabaza. En su lugar: **desgrasando la tanda 2 de caldo** y empezando la **prueba del caldo de Chris Young** (pollo asado). Patatas cociendo.
 - **17:04 · Caldo, tanda 2:** desgrasado y embolsado → **4 bolsas y media** de 1 L (gelatiniza bien). Guardada la grasa de los caldos en la nevera (para rehogar el Chris Young y otros usos).
+- **18:04 · Patatas, fritura 1:** las fríe **hasta notar un poco de resistencia con la espátula**, sin color (50 s se quedan cortos). Ficha cambiada. **Chris Young:** a presión desde las 17:41, 1 h.

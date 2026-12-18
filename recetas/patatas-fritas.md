@@ -25,6 +25,7 @@
 2. Patatas en agua fría con vinagre → fuego alto → **10 min desde que rompe a hervir** (el vinagre mantiene la pectina: no se rompen). Con 2 kg cabe en una olla con 3 L.
 3. Escurrir con cuidado → bandeja con papel → que se sequen y enfríen.
 4. **Fritura relámpago a 200 °C, 50 s**, en tandas pequeñas, moviéndolas. Salen pálidas, y así tiene que ser.
+   > **Ajuste del anfitrión (18 dic):** 50 s se quedan cortos (salen blandurrias, sobre todo si el aceite no vuelve a 200 °C). Las fríe **hasta que nota un poco de resistencia al moverlas con la espátula**, a punto de dorar pero **sin color**.
 5. Escurrir → enfriar del todo → **bandejas extendidas al congelador** (fase 1) → cuando estén duras, a **bolsas zip sin aire** (~4 L).
 
 ## Día 31 · cena
