@@ -37,3 +37,4 @@
 - La nevera va a ir llena: vaciarla antes, quitar bebidas y botellas. Las bebidas van a cubos con hielo o neveras portátiles.
 - **El balcón no es una nevera.** En Madrid, a mediodía de diciembre, puede pasar de 10 °C. Solo vale para bebidas.
 - Neveras portátiles con acumuladores para lo que no quepa (huevos, quesos curados, encurtidos y verduras sí pueden ir ahí).
+- **Patata de la tortilla (30→31):** patata cocinada en aceite, en bolsa cerrada → **siempre en nevera** (≤ 4 °C), nunca toda la noche fuera. Bolsas zip de 1 L en plano. El 31 se templa en el horno antes de mezclar con el huevo (ver `plan/dia-31.md`).
