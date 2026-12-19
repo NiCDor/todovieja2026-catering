@@ -8,5 +8,6 @@
 | Fecha | Tienda | Qué | Importe | Nota |
 |---|---|---|---|---|
 | (antes del 17 dic) | — | Carrilleras de ternera (1,5 kg, 2 paquetes) | 15,67 € | 7,79 € + 7,88 € |
+| 18 dic | Carnicería del barrio | Rabo de toro (~1 kg) | 28,95 € | |
 
-**Total:** 15,67 €
+**Total:** 44,62 €
