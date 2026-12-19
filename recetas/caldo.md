@@ -22,7 +22,7 @@
 
 El anfitrión quiere **probar también esta versión y compararla** con la de huesos asados antes de decidir cuál va el 31. Receta en [la ficha de Chris Young](fuentes/caldo-chris-young.md): pollo asado entero (carne, piel y huesos) desmenuzado muy fino, cebolla, zanahoria y ajo dorados, 2 L de agua hirviendo, **40–60 min a presión** y despresurización natural.
 - [x] Hacer la prueba → **vie 18 dic**: presión alta (2ª raya) a las **17:41**, **1 h** → fuera a las **18:41**, despresurización natural y abrir en caliente. Sin sal; rehogado con grasa de los caldos. Huesos y carne, a la basura (ya no aportan; huesos cocidos lejos de Laika). Colado **apretando suave** (estrujar enturbia) → **baño de agua con hielo** → nevera en la misma olla. Color dorado y bastante limpio. **Sáb 19: desgrasar → bolsas → ❄️, contar bolsas y catar**
-- [ ] Cata comparada con la tanda de huesos: sabor, cuerpo, gelatina y color. Anotar aquí cuál gana.
+- [x] Cata (sáb 19, 10:18, al desgrasar): **el Chris Young gusta más** — "muy bueno, mucho más fino". Se plantea **hacer otra tanda** (fecha por decidir; la olla exprés va llena el sáb 19). Desgrasado imperfecto (no enfrió del todo): queda algo de grasa, se quita al usarlo.
 
 ## ✅ Receta de tanda (la que se repite · fijada el 17 dic)
 **Huesos por tanda:** 1 cuarto trasero de pollo · 2 huesos de espinazo · 1 rabo de cerdo · 2 carcasas de pollo · 5 patas de pollo
