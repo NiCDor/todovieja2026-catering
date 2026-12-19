@@ -24,7 +24,7 @@
 1b. En la misma olla, sofrito de puerro, zanahoria y ajo → devolver la calabaza.
 2. Chorrito de vino blanco si se usa, y el caldo.
 3. **5 min a presión alta (2ª raya)**, no más (decidido el 19 dic). El sabor no cambia con la presión: el Maillard ya va en el dorado.
-4. Triturar.
+4. Triturar en la Thermomix **~10 min a velocidad máxima** (empezar en baja y subir: salpica). Más rato no la hace más fina. Sin colar.
 5. Enfriar rápido → **bolsas planas → ❄️**.
 
 ## Día 31

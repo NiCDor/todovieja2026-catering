@@ -288,3 +288,6 @@ Registro de sesiones de trabajo con Claude.
 - **11:19 · Crema:** **presión 2 (alta), 5 min**. La presión no cambia el sabor, solo lo tierna que queda para triturar fino. Ficha cambiada.
 - **11:35 · Crema: 3 tandas** (no 2), por cantidad. Tanda 1 triturándose. **Arroz lavado y escurriendo desde las ~11:30** → a la olla en cuanto se vacíe (~11:40), antes que la tanda 2. Plan: arroz 11:40–12:15 → crema 2 ~12:20 → crema 3 a las 17:00 → rabo → carrilleras (o dom 20). Ojo: caldo de brick ~3 L se lo comen casi todo las 3 cremas; rabo y carrilleras, con agua o una bolsa de caldo de huesos. Guardar ~250 g de calabaza para los gnocchi. Calendario cambiado.
 - **11:36 · Crema: al final 2 tandas** (no 3): así queda calabaza para los gnocchi (~250 g) y caldo de brick para el rabo. Tanda 2 en la olla; arroz escurrido ~10 min → remojo en bol con su agua → olla ~12:00. Calendario cambiado.
+- **11:42 · Crema:** triturar **10 min** en la Thermomix a tope, sin colar. Ficha cambiada.
+- **11:42 · Gnocchi:** se guardan **441 g de calabaza** → asar, pesar el puré y usar ~215 g de calabaza(+zanahoria); lo que sobre de puré, a la crema o al congelador.
+- **11:42 · Rabo adelantado:** a la exprés en cuanto salga el arroz (~12:20). La tarde queda solo para carrilleras (+ gnocchi, salsa, aceite de albahaca). Calendario cambiado.
