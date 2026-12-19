@@ -276,3 +276,4 @@ Registro de sesiones de trabajo con Claude.
 - **10:03 · Patata de la tortilla:** empieza a freír a las 10:03. Se saca cuando **empieza a hacer resistencia** (ya no blanda) y antes de dorar: luego se ablanda reposando en el huevo (método del anfitrión). Escurrir poco, sobre un plato con su aceite; ya fría, **a bolsa zip de 1 L, una por tanda** (ver cuánta cabe, para el 30).
 - **10:13 · Gastos:** carrilleras **7,79 € + 7,88 € = 15,67 €** → `plan/gastos.md`.
 - **10:13 · Gastos:** rabo de toro **28,95 €** → total 44,62 €.
+- **10:14 · Patata de la tortilla:** fuera a los **~10 min** (10:03→~10:13), empezando a dorar un pelín, bien. Para el 30 (~2 kg): calcular ~4 tandas × ~10 min (+ recuperar temperatura entre tandas). Pendiente: peso frita y escurrida.
