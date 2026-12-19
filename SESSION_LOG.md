@@ -277,3 +277,4 @@ Registro de sesiones de trabajo con Claude.
 - **10:13 · Gastos:** carrilleras **7,79 € + 7,88 € = 15,67 €** → `plan/gastos.md`.
 - **10:13 · Gastos:** rabo de toro **28,95 €** → total 44,62 €.
 - **10:14 · Patata de la tortilla:** fuera a los **~10 min** (10:03→~10:13), empezando a dorar un pelín, bien. Para el 30 (~2 kg): calcular ~4 tandas × ~10 min (+ recuperar temperatura entre tandas). Pendiente: peso frita y escurrida.
+- **10:15 · Patata de la tortilla, rendimiento:** 479 g sin pelar → **217 g frita y ligeramente escurrida** (~45 %). ~72 g frita por huevo → para 12 huevos ~870 g frita ≈ **~1,9 kg sin pelar** (cuadra con los 2 kg del plan).
