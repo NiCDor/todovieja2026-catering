@@ -257,3 +257,7 @@ Registro de sesiones de trabajo con Claude.
 
 ## 2026-12-18 (noche, 2) · Lomo ibérico, nuevo nombre
 - **23:12 · Lomo ibérico:** pasa a llamarse **"lomo ibérico de Esther y Javi"** (antes "de la madre de Nico" / "de tu madre"). Cambiado en la web (v1.47, publicado directamente en `main` de `claraynico`), README, `plan/dia-31.md` y la ficha.
+
+## 2026-12-19 (mañana) · Comida con los padres
+- **09:24 · San Miguel:** compra hecha (verdura de crema, gnocchi, rabo, carrilleras y canelón; albahaca).
+- **09:34 · Sáb 19 cambiado:** vienen los padres a comer → **nigiri de salmón y atún** (del congelador, se gastan) y, si da tiempo, **wagyu**. **Canelón fuera de hoy** (propuesta: lun 21). Mañana: **crema + rabo**. Gnocchi a la tarde con las carrilleras. El arroz va en la misma exprés: rabo fuera antes de las 13:00. Calendario cambiado.
