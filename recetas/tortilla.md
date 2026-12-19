@@ -17,7 +17,7 @@ Para 3 tortillas: **~2 kg de patata y 9 huevos** (+ 2–3 de margen).
 
 ## Elaboración (método de siempre)
 1. Patata pelada y cortada **muy fina con el pelador**.
-2. Huevo batido con **movimientos laterales**, sin meter aire ni hacer burbujas.
+2. Huevo batido con **movimientos laterales**, sin meter aire ni hacer burbujas: **cero espuma** (no se busca esponjosa). El huevo pasteurizado monta menos, así que en eso ayuda (por confirmar en la prueba del 19 dic).
 3. Freír la patata en AOVE a **180 °C** (antes de que humee), hasta que **casi se dore, sin llegar a dorarse**.
 4. **Directa e inmediatamente al huevo batido**, recién salida del aceite.
 5. Reposo en el huevo **5 min, 10 como mucho**.
