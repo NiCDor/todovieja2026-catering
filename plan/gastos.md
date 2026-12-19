@@ -10,5 +10,6 @@
 | (antes del 17 dic) | — | Carrilleras de ternera (1,5 kg, 2 paquetes) | 15,67 € | 7,79 € + 7,88 € |
 | 18 dic | Carnicería del barrio | Rabo de toro (~1 kg) | 28,95 € | |
 | 19 dic | Covirán | Caldo de pollo Aneto 2 L, tomate doble concentrado 2 × 170 g, AOVE arbequina, filtros de café, papel de cocina (3 capas), hielo 2 bolsas | 26,91 € | |
+| 19 dic | Cárnico | Lomo bajo de wagyu A5 japonés, 130 g (prueba de nigiri) | 34,97 € | 269 €/kg |
 
-**Total:** 71,53 €
+**Total:** 106,50 €
