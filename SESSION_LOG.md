@@ -266,3 +266,5 @@ Registro de sesiones de trabajo con Claude.
 - **09:36 · Covirán:** + **hielo** (~2 bolsas: crema, rabo, albahaca escaldada y carrilleras por la tarde).
 - **09:41 · Crema de calabaza:** la calabaza se marca **primero sola** y se retira; luego sofrito de puerro, zanahoria y ajo, y se devuelve (más Maillard). Ficha cambiada.
 - **09:41 · Wagyu (comida de hoy, si da tiempo a ir a Cárnico):** sin soplete hoy (el de 2007 está sin probar) → **sartén muy caliente, marcado solo por un lado ~1 s**, cara marcada hacia arriba, montar templado. La prueba del soplete, otro día con calma.
+- **09:46 · Covirán:** comprado también **papel de cocina** (se gasta mucho). Pendiente: foto del tique para `plan/gastos.md`.
+- **09:46 · Prueba de tortilla hoy (comida con los padres):** con **huevo pasteurizado** (roner 57 °C, 75 min; la olla del roner se calienta antes en el fuego hasta ~55 °C, se apaga y termina el roner, nunca con fuego debajo). **Patata de la tortilla, lo primero**, y reposa en su aceite un par de horas (simula el 30→31). Tortilla pequeña.
