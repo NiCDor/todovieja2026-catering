@@ -41,7 +41,7 @@ Basado en tus pruebas: [cuaderno de prácticas (PDF)](fuentes/sushi-cuaderno-pra
 | Mirin | **0** (va al nikiri, no al arroz) |
 
 ### Proceso
-1. Lavar 3–4 veces con agua fría hasta que salga clara → **escurrir 10–15 min** en colador (cronometrado, así el agua que queda pegada al grano es siempre la misma).
+1. Lavar 3–4 veces con agua fría hasta que salga clara (**en bol: llenar, remover suave con la mano y tirar el agua; sin chorro directo**, que parte el grano) → **escurrir 10–15 min** en colador (cronometrado, así el agua que queda pegada al grano es siempre la misma).
 2. En la olla con el agua → **remojo de 15–20 min**.
 3. Vitro de casa: olla cerrada en frío, **fuego a 7** (de 9) → cuando asome entera la **primera raya naranja** de la válvula (presión baja), **bajar a 4** (a 1–2 la raya baja) y contar **5 min** → apagar → despresurización natural en la placa apagada (en inducción deja de calentar al momento; en vitro de resistencia, a una rejilla) → **en cuanto baje del todo el indicador, aún caliente, mover el selector DESPACIO a abrir**, dejar salir el vapor que queda, agitar un poco y abrir. **No dejarla enfriar cerrada**: se hace vacío y la tapa se bloquea (17 dic: se quedó atascada horas). Nada de agua fría ni salida rápida con arroz (espuma).
    > ⚠️ Si se bloquea: mover un momento el selector a cerrado y volver a abrir (seguro de presión residual). Revisar debajo del mango (bolita de la válvula, junta del indicador; el almidón se acumula) y el estado de la goma; si está dura o agrietada, cambiarla por una original WMF y probar la olla antes del 31.

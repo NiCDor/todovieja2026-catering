@@ -291,3 +291,5 @@ Registro de sesiones de trabajo con Claude.
 - **11:42 · Crema:** triturar **10 min** en la Thermomix a tope, sin colar. Ficha cambiada.
 - **11:42 · Gnocchi:** se guardan **441 g de calabaza** → asar, pesar el puré y usar ~215 g de calabaza(+zanahoria); lo que sobre de puré, a la crema o al congelador.
 - **11:42 · Rabo adelantado:** a la exprés en cuanto salga el arroz (~12:20). La tarde queda solo para carrilleras (+ gnocchi, salsa, aceite de albahaca). Calendario cambiado.
+- **11:44 · Rabo vuelve a la tarde** (a las 13:00 sale con Laika: no se puede dejar la olla al fuego). Carrilleras, probablemente al dom 20; se decide por la tarde. Ahora: arroz al bol con 250 g de agua; calabaza de los gnocchi al horno; arroz a la olla al salir la crema 2 (~12:00).
+- **11:44 · Shari:** lavar en bol removiendo suave, **sin chorro directo** (parte el grano). Ficha cambiada.
