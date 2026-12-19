@@ -85,7 +85,7 @@
 - [ ] **Crackers de maíz** para ~36 cuadrados de tortilla
 
 **Frutería San Miguel**
-- [ ] Patatas: **tortilla ~2 kg** (Kennebec; si no hay, **Spunta**) · ~~fritas: Agria~~ ✅ **comprada el vie 18** (2 kg) · **ensaladilla**: 3 medianas o 2 grandes por tanda (ver ficha para 35)
+- [ ] Patatas: **tortilla ~2 kg** (480 g sin pelar por tortilla de 3 huevos × 3 = ~1,45 kg + margen) (Kennebec; si no hay, **Spunta**) · ~~fritas: Agria~~ ✅ **comprada el vie 18** (2 kg) · **ensaladilla**: 3 medianas o 2 grandes por tanda (ver ficha para 35)
 - [ ] Zanahoria (ensaladilla)
 - [ ] **Huevos: ~12 para la tortilla + 3 duros y 1 para la mayonesa por tanda de ensaladilla + margen** (se pasteurizan el 30 en el roner)
 - [ ] **Tomate tipo Raf de invierno, pequeño: ~10–11** (fuera de la nevera)

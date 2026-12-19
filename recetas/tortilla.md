@@ -9,15 +9,16 @@
 | Delegable | Cortar y emplatar: sí |
 
 ## Ingredientes (por tortilla)
-- Patata: **600–700 g** → 3 pequeñas, 2 medianas o 1 grande. **Kennebec** (la favorita: es la que menos dora y queda más clara); si no hay, **Spunta**
+- Patata: **objetivo ~480 g sin pelar** (decidido el 19 dic; antes 600–700 g). **Kennebec** (la favorita: es la que menos dora y queda más clara); si no hay, **Spunta**
 - **3 huevos** (los de siempre, medianos-grandes)
 - AOVE para freír y sal
 
-Para 3 tortillas: **~2 kg de patata y 9 huevos** (+ 2–3 de margen).
+Para 3 tortillas: **~1,45 kg de patata sin pelar y 9 huevos** (+ margen: comprar ~2 kg y 12 huevos).
 
 ## 🧪 Prueba del 19 dic (comida con los padres, 3 huevos pasteurizados)
 - **Muy jugosa**, pero **demasiado líquida**: no se echó toda la patata (de 479 g sin pelar → 217 g frita).
-- **Próxima vez: toda la patata de la proporción** → así no se desmorona. Ojo: la ficha dice **600–700 g sin pelar por 3 huevos**; la prueba fue con 479 g (y ni siquiera entera). Usar al menos los 479 g enteros, mejor ir hacia los 600.
+- Costó meter toda la patata: se apartaron **~100 g o más** (se comieron aparte) y por eso quedó líquida.
+- ✅ **Decidido (18:05): objetivo 480 g sin pelar por 3 huevos, y echarla TODA** (~217 g frita). Así no se desmorona.
 - **Corte:** costó cortarla; salieron **8 trozos** (objetivo: **12**). Con más patata cuajará más firme. Reposar 10 min antes de cortar, cuchillo largo y húmedo, cortes rectos en cuadrícula (3 × 4), no en cuñas.
 - Huevo pasteurizado: sin problema (el batido sin espuma, bien).
 
