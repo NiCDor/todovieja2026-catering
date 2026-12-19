@@ -264,3 +264,5 @@ Registro de sesiones de trabajo con Claude.
 - **09:34 · Pescado:** salmón y atún aptos para crudo (confirmado). **Aceite de albahaca hoy con el AOVE normal de casa** (no arbequina), para no ir al Mercadona por eso.
 - **09:36 · Covirán (ahora):** caldo de pollo de brick, aceite y **filtros de café**. Tomate concentrado: queda un poco en casa (vale para el rabo); en Covirán probablemente no hay → para la salsa de los gnocchi (~4 cdas) mirar por la tarde.
 - **09:36 · Covirán:** + **hielo** (~2 bolsas: crema, rabo, albahaca escaldada y carrilleras por la tarde).
+- **09:41 · Crema de calabaza:** la calabaza se marca **primero sola** y se retira; luego sofrito de puerro, zanahoria y ajo, y se devuelve (más Maillard). Ficha cambiada.
+- **09:41 · Wagyu (comida de hoy, si da tiempo a ir a Cárnico):** sin soplete hoy (el de 2007 está sin probar) → **sartén muy caliente, marcado solo por un lado ~1 s**, cara marcada hacia arriba, montar templado. La prueba del soplete, otro día con calma.

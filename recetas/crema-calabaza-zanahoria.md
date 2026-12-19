@@ -20,7 +20,8 @@
 - Curry: lo lleva normalmente, pero esta vez **quizá sin él**, una crema sencilla, porque en la cena hay platos muy fuertes
 
 ## Elaboración (todo en la olla exprés)
-1. Verduras en trozos finos, rehogadas en AOVE **a fuego muy vivo** para que se doren (Maillard).
+1. **Primero la calabaza sola**, en trozos, marcada en AOVE a fuego muy vivo hasta que se dore (Maillard) → **retirar**. Así se dora mejor que si va con todo (método del anfitrión, 19 dic).
+1b. En la misma olla, sofrito de puerro, zanahoria y ajo → devolver la calabaza.
 2. Chorrito de vino blanco si se usa, y el caldo.
 3. **5 min a presión**, no más.
 4. Triturar.
