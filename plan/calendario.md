@@ -53,7 +53,7 @@
 ### Sáb 19 · Día largo
 > 🔄 **Cambio del sáb 19 (9:34) · manda sobre el horario de abajo.** Vienen los padres a comer → **prueba de nigiri** de salmón y atún (los dos del congelador) y, si da tiempo, wagyu (Cárnico, paseo de las 13:00, solo unas láminas).
 > - **Canelón fuera de hoy** → propuesta: **lun 21** (rustido en el horno durante la jornada). No comprar sus carnes hoy.
-> - **Mañana (10:40, cambiado):** crema (2 tandas) → **arroz** en la exprés. **El rabo pasa a la tarde**, detrás o delante de las carrilleras (17:00–20:00).
+> - **Mañana (11:35, cambiado otra vez):** crema tanda 1 → **arroz ya** (olla libre a las ~11:40, remojo 20 min, cocer ~12:00, abrir ~12:15) → **crema tanda 2** (~12:20). **La crema son 3 tandas** (por cantidad); la **tanda 3, a las 17:00**, antes del rabo. Carrilleras: si no caben, al **dom 20** (la olla está libre; el horno, con la pirólisis). **El rabo pasa a la tarde**, detrás o delante de las carrilleras (17:00–20:00).
 > - **Pescado:** a la nevera ya, en su envase; si a las 13:00 sigue duro, al agua fría en bolsa cerrada. Solo vale para crudo si lleva **≥ 5 días a −18 °C o menos**.
 > - **Arroz:** va en la **misma olla exprés**, justo después de las cremas. Lavar y escurrir el arroz mientras el rabo despresuriza; cocer al vaciar la olla; reposo 15–30 min. Sushi-zu: hacerlo hoy (se adelanta del 28). Cuenta como **práctica de shari** (la del lun 21 sigue).
 > - **Tarde (17–20):** **rabo y carrilleras** en la exprés, uno detrás de otro + **gnocchi** (pasan de la mañana) + salsa de tomate + aceite de albahaca + cata de caldos.
