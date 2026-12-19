@@ -261,3 +261,4 @@ Registro de sesiones de trabajo con Claude.
 ## 2026-12-19 (mañana) · Comida con los padres
 - **09:24 · San Miguel:** compra hecha (verdura de crema, gnocchi, rabo, carrilleras y canelón; albahaca).
 - **09:34 · Sáb 19 cambiado:** vienen los padres a comer → **nigiri de salmón y atún** (del congelador, se gastan) y, si da tiempo, **wagyu**. **Canelón fuera de hoy** (propuesta: lun 21). Mañana: **crema + rabo**. Gnocchi a la tarde con las carrilleras. El arroz va en la misma exprés: rabo fuera antes de las 13:00. Calendario cambiado.
+- **09:34 · Pescado:** salmón y atún aptos para crudo (confirmado). **Aceite de albahaca hoy con el AOVE normal de casa** (no arbequina), para no ir al Mercadona por eso.
