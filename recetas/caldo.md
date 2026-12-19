@@ -63,6 +63,7 @@ _(Abajo, la versión larga y las notas de pruebas anteriores.)_
    - Fuera (terraza) solo vale para **terminar** de enfriar, con la olla ya fría al tacto, tapada, si la noche está por debajo de 4–5 °C, y entrándola antes de que le dé el sol. Una olla caliente tarda horas en bajar al aire libre.
 8. Sal al recalentar el 31 (que hierva antes de servir).
 9. ✅ **19 dic, Chris Young con fino: brutal.** Medida probada: **~5 cl de fino por ½ L de caldo** (~10 %), "quizá un pelín menos" → para el 31, empezar en **~4 cl por ½ L (~8 %)** y subir probando. Con ~4 L de caldo son **~0,3–0,4 L de fino → 1 botella de 75 cl**.
+   **Fino al final, con el caldo caliente pero sin hervir → mantiene el alcohol: se sirve como un "cóctel" de fiesta (idea del anfitrión, 19 dic).** Tener **una jarra o termo sin fino** para quien no beba alcohol (niños, conductores).
    **Toque de jerez el 31 (nota anterior):** oloroso (más redondo) o **manzanilla** (la que hay en casa: más seca y salina). Un chorrito por litro al calentar, añadido poco a poco y probando. Si se quiere quitar el punto alcohólico, 1 min de hervor suave después de echarlo. **No echarlo durante la cocción** (se pierde el aroma).
 
 ## Notas de la tanda 1 (16 dic)
