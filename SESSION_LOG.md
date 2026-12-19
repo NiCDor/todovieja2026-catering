@@ -293,3 +293,5 @@ Registro de sesiones de trabajo con Claude.
 - **11:42 · Rabo adelantado:** a la exprés en cuanto salga el arroz (~12:20). La tarde queda solo para carrilleras (+ gnocchi, salsa, aceite de albahaca). Calendario cambiado.
 - **11:44 · Rabo vuelve a la tarde** (a las 13:00 sale con Laika: no se puede dejar la olla al fuego). Carrilleras, probablemente al dom 20; se decide por la tarde. Ahora: arroz al bol con 250 g de agua; calabaza de los gnocchi al horno; arroz a la olla al salir la crema 2 (~12:00).
 - **11:44 · Shari:** lavar en bol removiendo suave, **sin chorro directo** (parte el grano). Ficha cambiada.
+- **11:45 · Arroz:** en remojo desde las 11:45 → a la olla con su agua a las **12:05**.
+- **11:53 · Crema tanda 1:** **"color y sabor espectacular"** (calabaza marcada aparte + presión alta 5 min + 10 min de Thermomix). Enfriando en baño de hielo en recipiente metálico → bolsas planas → ❄️.

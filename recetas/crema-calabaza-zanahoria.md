@@ -19,6 +19,8 @@
 - Caldo de pollo **comprado** (tipo Aneto), no el caldo casero
 - Curry: lo lleva normalmente, pero esta vez **quizá sin él**, una crema sencilla, porque en la cena hay platos muy fuertes
 
+> ✅ **19 dic: tanda 1 con calabaza marcada aparte → color y sabor espectaculares.** Método que se queda.
+
 ## Elaboración (todo en la olla exprés)
 1. **Primero la calabaza sola**, en trozos, marcada en AOVE a fuego muy vivo hasta que se dore (Maillard) → **retirar**. Así se dora mejor que si va con todo (método del anfitrión, 19 dic).
 1b. En la misma olla, sofrito de puerro, zanahoria y ajo → devolver la calabaza.
