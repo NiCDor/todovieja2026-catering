@@ -263,3 +263,4 @@ Registro de sesiones de trabajo con Claude.
 - **09:34 · Sáb 19 cambiado:** vienen los padres a comer → **nigiri de salmón y atún** (del congelador, se gastan) y, si da tiempo, **wagyu**. **Canelón fuera de hoy** (propuesta: lun 21). Mañana: **crema + rabo**. Gnocchi a la tarde con las carrilleras. El arroz va en la misma exprés: rabo fuera antes de las 13:00. Calendario cambiado.
 - **09:34 · Pescado:** salmón y atún aptos para crudo (confirmado). **Aceite de albahaca hoy con el AOVE normal de casa** (no arbequina), para no ir al Mercadona por eso.
 - **09:36 · Covirán (ahora):** caldo de pollo de brick, aceite y **filtros de café**. Tomate concentrado: queda un poco en casa (vale para el rabo); en Covirán probablemente no hay → para la salsa de los gnocchi (~4 cdas) mirar por la tarde.
+- **09:36 · Covirán:** + **hielo** (~2 bolsas: crema, rabo, albahaca escaldada y carrilleras por la tarde).
