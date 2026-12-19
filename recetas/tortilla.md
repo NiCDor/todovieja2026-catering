@@ -15,6 +15,12 @@
 
 Para 3 tortillas: **~2 kg de patata y 9 huevos** (+ 2–3 de margen).
 
+## 🧪 Prueba del 19 dic (comida con los padres, 3 huevos pasteurizados)
+- **Muy jugosa**, pero **demasiado líquida**: no se echó toda la patata (de 479 g sin pelar → 217 g frita).
+- **Próxima vez: toda la patata de la proporción** → así no se desmorona. Ojo: la ficha dice **600–700 g sin pelar por 3 huevos**; la prueba fue con 479 g (y ni siquiera entera). Usar al menos los 479 g enteros, mejor ir hacia los 600.
+- **Corte:** costó cortarla; salieron **8 trozos** (objetivo: **12**). Con más patata cuajará más firme. Reposar 10 min antes de cortar, cuchillo largo y húmedo, cortes rectos en cuadrícula (3 × 4), no en cuñas.
+- Huevo pasteurizado: sin problema (el batido sin espuma, bien).
+
 ## Elaboración (método de siempre)
 1. Patata pelada y cortada **muy fina con el pelador**.
 2. Huevo batido con **movimientos laterales**, sin meter aire ni hacer burbujas: **cero espuma** (no se busca esponjosa). El huevo pasteurizado monta menos, así que en eso ayuda (por confirmar en la prueba del 19 dic).
