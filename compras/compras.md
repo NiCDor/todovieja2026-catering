@@ -128,7 +128,7 @@
 - [ ] Termómetro de nevera
 - [ ] Harina de repostería (gnocchi) + harina normal (bechamel), tomate concentrado
 - [ ] Pasta corta (mac n cheese), placas de canelón
-- [ ] Vinagre de sidra (caldo), brandy, Jerez dulce y seco (canelón), Pedro Ximénez (carrilleras), manteca de cerdo
+- [ ] **Fino: 1 botella de 75 cl** para el caldo del 31 (~4–5 cl por ½ L) · Vinagre de sidra (caldo), brandy, Jerez dulce y seco (canelón), Pedro Ximénez (carrilleras), manteca de cerdo
 - [ ] Sushi: dashi o kombu + katsuobushi, wasabi bueno
 - [ ] Saam: chipotle en adobo, bolsas de vacío
 - [ ] Coronation: curry suave, chutney de mango

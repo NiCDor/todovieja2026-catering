@@ -27,7 +27,7 @@ Basado en tus pruebas: [cuaderno de prácticas (PDF)](fuentes/sushi-cuaderno-pra
 | Agua | 200 g | 200 g + sobrante | **200 g** (185–190 g si se quiere más firme) |
 | Vinagre de ume | ~35 ml | ~45 ml | **~35 g** |
 | Sal | ~3,5 g | exceso | **4,5–5 g** |
-| Mirin / azúcar | mucho mirin | 0,5 cda de mirin | **0 mirin + 4–5 g de azúcar** (17 dic: con el arroz reposado gusta mucho así; **se mantiene**. Pendiente: que lo cate Clara) |
+| Mirin / azúcar | mucho mirin | 0,5 cda de mirin | **0 mirin + 4–5 g de azúcar** (17 dic: con el arroz reposado gusta mucho así; **se mantiene**. ✅ **19 dic: Clara lo aprueba**) |
 | Veredicto | grano de 10, sabor soso | exterior pastoso, centro crudo, ácido | — |
 
 ### Fórmula para el 31 · 700 g de arroz en seco (×3,5)
@@ -39,6 +39,8 @@ Basado en tus pruebas: [cuaderno de prácticas (PDF)](fuentes/sushi-cuaderno-pra
 | Sal fina | **16–17 g** |
 | Azúcar | **14–17 g** (~6 g por tanda de 250 g) |
 | Mirin | **0** (va al nikiri, no al arroz) |
+
+> ✅ **Prueba del 19 dic (250 g, comida con los padres): nigiris brutales.** Aliño perfecto, **no se cambia ni una gota** (44 g vinagre de ume, 6 g sal, 6 g azúcar por 250 g). **Reposo de ~2 h con paño húmedo**, fuera de la nevera: le va genial. Clara lo aprueba.
 
 ### Proceso
 1. Lavar 3–4 veces con agua fría hasta que salga clara (**en bol: llenar, remover suave con la mano y tirar el agua; sin chorro directo**, que parte el grano) → **escurrir 10–15 min** en colador (cronometrado, así el agua que queda pegada al grano es siempre la misma).

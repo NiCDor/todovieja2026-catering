@@ -304,3 +304,10 @@ Registro de sesiones de trabajo con Claude.
 - **14:12 · Wagyu:** el filete trae la **tira de grasa exterior** en un lado → quitarla antes de cortar los rectángulos (el veteado se queda) y usarla para engrasar la sartén al marcar.
 - **14:35 · Wagyu para el 31 (idea):** de un filete como el de hoy (~130 g) salen **8 nigiris** finos → 5 filetes = **40 nigiris** (35 + margen), ~650 g ≈ **~175 €**. Si se quiere más barato, pedir láminas más finas. Hoy se prueban 8 con poco arroz.
 - **14:35 · Comida de prueba (padres):** caldo Chris Young, crema, tomate (sin aceite de albahaca: arbequina + sal en escamas), cogollo con vinagreta de miso y naranja + sésamo umeboshi, tortilla y nigiris de salmón, atún y wagyu.
+
+## 2026-12-19 (tarde) · Resultado de la comida con los padres
+- **18:00 · Crema y caldo: brutales. Un éxito.**
+- **Cogollo:** vinagreta con **un buen chorro de vinagre, generoso**; cogollos **empapados ~5 min** para que queden más jugosos; **comté muy bien**; **sésamo umeboshi = punto de 10**. Ficha cambiada.
+- **Nigiris: brutales.** **Clara lo aprueba.** Reposo de ~2 h con paño mojado: genial. **Aliño del arroz perfecto: no se cambia ni una gota.** Ficha del sushi cambiada.
+- **Wagyu:** tostado **por un lado ~20 s a toda pastilla** en sartén; **anchura de la carne perfecta**; le falta **un pelín de sal → escamas por encima**. No se probó crudo; se prefiere ligeramente tostado; **si el soplete no funciona, la sartén vale**. Ficha cambiada.
+- **Caldo Chris Young + fino:** **~5 cl de fino por ½ L** (quizá un pelín menos) → brutal. Para el 31: empezar en ~4 cl por ½ L y probar; ~1 botella de 75 cl. Ficha del caldo y compras cambiadas.

@@ -2,7 +2,7 @@
 
 | Planificación | |
 |---|---|
-| Estado | ✅ Técnica definida · pendiente de elegir el corte |
+| Estado | ✅ **Probado el 19 dic: brutal** · corte elegido: lomo bajo A5 japonés (Cárnico) |
 | Cuándo | Fileteado en Cárnico y **recogido el 31 por la mañana**, en el paseo de Laika, junto con la carne del tartar (decidido el 18 dic) · formar **el 31** |
 | ¿Congela? | No hace falta (pieza entera de carne y sellada por fuera) |
 | Cantidad 35 pax | **Pedir ½ kg limpio** (18 dic): que recorten la grasa exterior antes de pesar y filetear → láminas de ~10–15 g → 35–50 nigiris |
@@ -10,6 +10,13 @@
 | Delegable | No |
 
 Arroz, nikiri y estación → [`sushi-base.md`](sushi-base.md).
+
+## ✅ Prueba del 19 dic (comida con los padres): brutal
+- **Corte:** filete de **lomo bajo (entrecot, "striploin") A5 japonés** de Cárnico, 269 €/kg, cortado en el momento a lo ancho de la pieza (rodaja de la sección → ya a contrafibra). 130 g = 34,97 €. Quitar la tira de grasa exterior del borde.
+- **8 nigiris por filete** en tiras horizontales: **la anchura de la carne, perfecta**. Para el 31: **5 filetes → 40 nigiris, ~650 g, ~175 €** (más barato si se piden más finos).
+- **Sin soplete: sartén a toda pastilla, ~20 s por un solo lado**, engrasada con la propia grasa del wagyu. Cara tostada hacia arriba, montar templado.
+- Le falta **un pelín de sal → escamas por encima** al servir.
+- No se probó crudo del todo; se prefiere **ligeramente tostado**. Si el soplete no funciona, **la sartén vale** para el 31.
 
 ## Elaboración
 1. **Idea del anfitrión: que lo corten muy fino en la carnicería**, con cortafiambres. Es viable si se cumple esto:

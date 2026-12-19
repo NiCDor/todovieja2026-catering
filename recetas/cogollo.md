@@ -4,7 +4,7 @@
 |---|---|
 | Estado | ✅ Decidido: **un cogollo en la comida y otro en la cena**, con vinagretas distintas |
 | Papel | Comida: la verdura del mediodía. Cena: **abreapetito**, de los primeros platos |
-| Cuándo | Lavar y secar **el 30** · vinagretas **el 30** · aliñar **al momento** el 31 |
+| Cuándo | Lavar y secar **el 30** · vinagretas **el 30** · el 31, **empapar ~5 min en la vinagreta** justo antes de sacar |
 | ¿Congela? | No |
 | Cantidad 35 pax | Comida: **~9 cogollos** (36 cuartos, 1 por persona) · Cena: **~6–7** (menos hambre) · + **~40 hojas** para el saam → comprar **~3 bandejas de 6** |
 | Delegable | **Sí**: montar y aliñar |
@@ -15,6 +15,12 @@
 - **Aprovechamiento:** las 2–3 hojas exteriores de cada cogollo (más grandes y abiertas) son las mejores para el saam, y el corazón queda más compacto para los cuartos. Separarlas al lavar el 30.
 
 ## Comida · vinagreta fina de miso, naranja y sésamo
+> ✅ **Prueba del 19 dic (comida con los padres): un éxito.** Aprendizajes:
+> - **Vinagre: un buen chorro, generoso** (más que las 1–2 cdas de la tabla). Ajustar probando.
+> - **Cogollos empapados en la vinagreta ~5 min** antes de servir: quedan mucho más jugosos.
+> - **Comté** en lascas: muy bien. **Sésamo umeboshi** por encima: le da el punto de 10.
+> - Versión rápida de casa: 1 cda de miso, zumo de ½ naranja, vinagre generoso, 3 cdas de aceite, gotas de sésamo tostado.
+
 Proporción de partida (~250 ml, para 6 cogollos):
 | Ingrediente | Cantidad |
 |---|---|

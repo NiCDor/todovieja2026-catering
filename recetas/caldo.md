@@ -62,7 +62,8 @@ _(Abajo, la versión larga y las notas de pruebas anteriores.)_
 7. Colar → **enfriar rápido** (baño de hielo en el fregadero, < 2 h hasta < 10 °C) → nevera toda la noche → retirar la capa de grasa → bolsas planas → ❄️.
    - Fuera (terraza) solo vale para **terminar** de enfriar, con la olla ya fría al tacto, tapada, si la noche está por debajo de 4–5 °C, y entrándola antes de que le dé el sol. Una olla caliente tarda horas en bajar al aire libre.
 8. Sal al recalentar el 31 (que hierva antes de servir).
-9. **Toque de jerez el 31:** oloroso (más redondo) o **manzanilla** (la que hay en casa: más seca y salina). Un chorrito por litro al calentar, añadido poco a poco y probando. Si se quiere quitar el punto alcohólico, 1 min de hervor suave después de echarlo. **No echarlo durante la cocción** (se pierde el aroma).
+9. ✅ **19 dic, Chris Young con fino: brutal.** Medida probada: **~5 cl de fino por ½ L de caldo** (~10 %), "quizá un pelín menos" → para el 31, empezar en **~4 cl por ½ L (~8 %)** y subir probando. Con ~4 L de caldo son **~0,3–0,4 L de fino → 1 botella de 75 cl**.
+   **Toque de jerez el 31 (nota anterior):** oloroso (más redondo) o **manzanilla** (la que hay en casa: más seca y salina). Un chorrito por litro al calentar, añadido poco a poco y probando. Si se quiere quitar el punto alcohólico, 1 min de hervor suave después de echarlo. **No echarlo durante la cocción** (se pierde el aroma).
 
 ## Notas de la tanda 1 (16 dic)
 - Fin de la presión ~21:40. La olla se abrió en cuanto bajó la presión y se dejó **con la tapa puesta pero sin cerrar** (girada, sin encajar) durante un paseo de 45 min: sigue muy caliente (> 60 °C) y la tapa no se pega. Al volver: colar → baño de hielo → frío al tacto → nevera tapado. **Desgrasar el jue 17**, ya con la grasa cuajada.
