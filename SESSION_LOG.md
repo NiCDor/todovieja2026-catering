@@ -295,3 +295,7 @@ Registro de sesiones de trabajo con Claude.
 - **11:44 · Shari:** lavar en bol removiendo suave, **sin chorro directo** (parte el grano). Ficha cambiada.
 - **11:45 · Arroz:** en remojo desde las 11:45 → a la olla con su agua a las **12:05**.
 - **11:53 · Crema tanda 1:** **"color y sabor espectacular"** (calabaza marcada aparte + presión alta 5 min + 10 min de Thermomix). Enfriando en baño de hielo en recipiente metálico → bolsas planas → ❄️.
+- **~12:00 · Huevos pasteurizados** fríos → nevera, **marcados** para no confundirlos. El 31, sacarlos ~30 min antes de batir.
+- **~12:00 · Crema:** ya fría, a bolsas zip de 1 L en plano y, si faltan bolsas, a **tarros de cristal** (bote de aceitunas de ~800 ml): llenar ¾, tapa floja hasta que congele, descongelar en nevera. **Nunca fuera en la calle** (no está a < 5 °C).
+- **~12:10 · Shari de 250 g (prueba):** remojo 11:45–12:05 → placa a 8 → primera raya → **5 min** (quizá +30 s) → despresurización natural corta y soltado el resto a mano (no se bloqueó) → grano entero y brillante, sin agua; pegado en el fondo ~50 g (no se usa). Aliño 44 g vinagre de ume + 6 g sal + 6 g azúcar, agitado en bote. Abanico improvisado; tapado con paño húmedo bien escurrido, fuera de la nevera. **250 g en seco ≈ 45 nigiris de 13 g** → el 31 (~90 nigiris) son 2 tandas, 3 con margen.
+- **12:26 · Espátulas de silicona** (horno 180 °C, 30 min): pasan al **lun 21** (hoy el horno va con la calabaza y el dom 20 con la pirólisis); si no, mié 23. Calendario cambiado.

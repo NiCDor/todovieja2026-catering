@@ -85,6 +85,7 @@
 - Nada. Si al final no os vais: adelantar el trabajo del lunes.
 
 ### Lun 21 · Teletrabajo + tarde
+- [ ] **Espátulas de silicona** que huelen a detergente: horno a **180 °C, 30 min** (mirar que el mango aguante); si siguen oliendo, remojo con bicarbonato una noche y repetir el mié 23. Antes o después del rustido del canelón (movido aquí desde el vie 18)
 - [ ] Durante la jornada: **prueba del shari** con 250 g (lo que se cocerá en cada tanda del 31) y prueba de tamaño de nigiri con 13 g · **práctica de formado** (bolear y montar muchas piezas) · **que Clara cate el arroz** (el dulzor del aliño)
 - [ ] Tarde: **rabo** → desgrasar, deshuesar, desmigar, reducir la salsa → bolsa → ❄️ · **carrilleras** → bolsas → ❄️
 
