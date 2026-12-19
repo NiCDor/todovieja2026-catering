@@ -285,3 +285,4 @@ Registro de sesiones de trabajo con Claude.
 - **10:48 · Arroz de hoy (prueba de shari con 250 g, la tanda del 31):** lavar ~11:10 → escurrir hasta 11:30 → a la olla con el agua (250 g) y remojo 20 min → cocer ~11:50 → abrir ~12:15 → aliño (~44 g vinagre de ume, ~6 g sal, ~6 g azúcar) → templar ~2 h (le gustó así) → listo hacia las 14:15. Sustituye a la prueba del lun 21.
 - **11:00 · Patata de la tortilla en bolsa:** los **217 g fritos caben de sobra en una zip de 1 L** (foto). Reposo antes de embolsar: **~1 h o algo menos**. Para el 30 (~870 g fritos): **~4 bolsas de 1 L**, una por tanda.
 - **11:01 · Patata de la tortilla 30→31:** en **nevera**, en las zip de 1 L en plano. Nunca fuera toda la noche (patata en aceite y sin aire). El 31 se templa en el horno. `seguridad.md` cambiado.
+- **11:19 · Crema:** **presión 2 (alta), 5 min**. La presión no cambia el sabor, solo lo tierna que queda para triturar fino. Ficha cambiada.

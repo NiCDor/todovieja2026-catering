@@ -23,7 +23,7 @@
 1. **Primero la calabaza sola**, en trozos, marcada en AOVE a fuego muy vivo hasta que se dore (Maillard) → **retirar**. Así se dora mejor que si va con todo (método del anfitrión, 19 dic).
 1b. En la misma olla, sofrito de puerro, zanahoria y ajo → devolver la calabaza.
 2. Chorrito de vino blanco si se usa, y el caldo.
-3. **5 min a presión**, no más.
+3. **5 min a presión alta (2ª raya)**, no más (decidido el 19 dic). El sabor no cambia con la presión: el Maillard ya va en el dorado.
 4. Triturar.
 5. Enfriar rápido → **bolsas planas → ❄️**.
 
