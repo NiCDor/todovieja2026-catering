@@ -273,3 +273,5 @@ Registro de sesiones de trabajo con Claude.
 - **10:05 · Prueba de tortilla, fritura:** placa de inducción a **180 °C** (mide el fondo, no el aceite) → al marcar 180 se dejó **~5–7 min más** para que el aceite llegase; el termómetro de pincho marcaba ~158 °C antes. Fritura con burbujeo vivo sin pasarse; objetivo: patata **sin dorar nada**. Patata pelada sin pesar (se pesará frita y escurrida).
 - **10:05 · Termómetro de pincho:** marca **~1 °C de menos** (56,1 con el roner a 57). Comprobar otro día en agua hirviendo (~98 °C en Madrid).
 - **~10:05 · Huevos:** 5 al roner a 57 °C, 75 min → **recordatorio a las 11:20** para sacarlos al agua con hielo.
+- **10:03 · Patata de la tortilla:** empieza a freír a las 10:03. Se saca cuando **empieza a hacer resistencia** (ya no blanda) y antes de dorar: luego se ablanda reposando en el huevo (método del anfitrión). Escurrir poco, sobre un plato con su aceite; ya fría, **a bolsa zip de 1 L, una por tanda** (ver cuánta cabe, para el 30).
+- **10:13 · Gastos:** carrilleras **7,79 € + 7,88 € = 15,67 €** → `plan/gastos.md`.

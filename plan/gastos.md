@@ -7,6 +7,6 @@
 
 | Fecha | Tienda | Qué | Importe | Nota |
 |---|---|---|---|---|
-| | | | | |
+| (antes del 17 dic) | — | Carrilleras de ternera (1,5 kg, 2 paquetes) | 15,67 € | 7,79 € + 7,88 € |
 
-**Total:** 0 €
+**Total:** 15,67 €
