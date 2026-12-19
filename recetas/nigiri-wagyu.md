@@ -17,6 +17,7 @@ Arroz, nikiri y estación → [`sushi-base.md`](sushi-base.md).
 - **Sin soplete: sartén a toda pastilla, ~20 s por un solo lado**, engrasada con la propia grasa del wagyu. Cara tostada hacia arriba, montar templado.
 - Le falta **un pelín de sal → escamas por encima** al servir.
 - No se probó crudo del todo; se prefiere **ligeramente tostado**. Si el soplete no funciona, **la sartén vale** para el 31.
+- **Etiqueta de la pieza:** 牛サーロイン (sirloin = lomo bajo), **5等級 (grado 5) → A5**: A = mejor rendimiento de la canal; 5 = máxima calidad (veteado, color, firmeza, grasa). Pone **加熱用 = "para cocinar"** → el 31, **siempre marcado** (sartén o soplete), no crudo.
 
 ## Elaboración
 1. **Idea del anfitrión: que lo corten muy fino en la carnicería**, con cortafiambres. Es viable si se cumple esto:

@@ -314,3 +314,6 @@ Registro de sesiones de trabajo con Claude.
 - **18:02 · Tortilla (prueba):** **muy jugosa pero demasiado líquida** (no se echó toda la patata). Próxima: **toda la patata de la proporción** (ficha: 600–700 g sin pelar por 3 huevos; hoy 479 g) para que no se desmorone. Costó cortarla: **8 trozos** de 3 huevos; el objetivo son 12 → cuadrícula 3 × 4, reposo 10 min, cuchillo húmedo. Ficha cambiada.
 - **18:03 · Caldo con fino:** el fino se echa **al final, con el caldo caliente sin hervir** → mantiene el alcohol: **va como un cóctel de fiesta**. Para el 31: un termo aparte **sin fino**. Ficha cambiada.
 - **18:05 · Tortilla, patata decidida:** **objetivo 480 g sin pelar por 3 huevos**, echándola toda (hoy se apartaron ~100 g o más y quedó líquida). 3 tortillas = ~1,45 kg; se compran ~2 kg con margen. Ficha y compras cambiadas.
+
+## 2026-12-20 (madrugada)
+- **00:24 · Wagyu A5:** la etiqueta pone 5等級 (grado 5) y **加熱用 ("para cocinar")** → el 31 siempre marcado, no crudo. Ficha cambiada.
