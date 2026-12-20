@@ -25,11 +25,11 @@
 ## Vie 18 · Ruta de siempre (paseo de las 13:00)
 **Cárnico**
 - [ ] Rabo de toro **1 kg** (para guisar el sáb 19) → **encargado; se recoge el vie 18 por la noche**
-- [ ] **Encargar** → ⚠️ **pendiente (20 dic): llamar a Cárnico** para encargar **wagyu, carne del steak tartar y croquetas**:
-  - Lomo alto sin hueso: **2–3 piezas de ~0,5 kg** → recoger el **31 por la mañana** con el wagyu y el tartar
-  - Wagyu **japonés de importación**, **½ kg limpio** (sin grasa exterior), fileteado a contrafibra, 2–3 mm, láminas de ~10 g (encargo vie 18) → recoger el **31 por la mañana** con el tartar (paseo de Laika)
-  - **Tartar: picaña de ternera (no de vaca), ~1 kg limpia, cortada a cuchillo** → recoger el **31 a primera hora**, en el paseo de Laika. Plan B: pieza entera el 30
-  - Croquetas: **3 bandejas de 12** → recoger el **31 por la mañana**, con el resto de encargos
+- [ ] **Encargar** → ⚠️ **pendiente (20 dic): llamar a Cárnico**. **Encargo definitivo (20 dic), 4 cosas, todo se recoge el 31 por la mañana:**
+  - **Wagyu: 5 filetes, lo más finos posible** (como el de la prueba: ~130 g → 8 nigiris cada uno → ~40 nigiris)
+  - **Croquetas: 4 bandejas** de 12 (por si acaso)
+  - **Steak tartar: 1 kg de picaña de ternera, cortada a cuchillo** → a primera hora, en el paseo de Laika
+  - **Lomo alto: 3 filetes muy gordos** (de la finca o el lomo alto que más le guste allí)
   - Carnes del canelón (pollo, morcillo y cabecera de lomo, ver ficha) → el **vie 18** o el **mié 23**
   - Pollo del coronation (muslos y contramuslos) → el **29**
 

@@ -53,7 +53,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 
 ### Mañana (9:00–13:45)
 - [ ] 9:00 · Repaso: sacar a la vista la lista de bandejas del 30
-- [ ] **Paseo de Laika de primera hora → Cárnico**: recoger la carne del tartar (picaña de ternera) cortada a cuchillo, **el wagyu fileteado, el lomo alto y las croquetas (3 bandejas de 12)** → directa a la nevera, en lo más frío
+- [ ] **Paseo de Laika de primera hora → Cárnico**: recoger la carne del tartar (picaña de ternera) cortada a cuchillo, **el wagyu (5 filetes muy finos), el lomo alto (3 filetes muy gordos) y las croquetas (4 bandejas de 12)** → directa a la nevera, en lo más frío
 - [ ] **Langostinos**: pelar → nevera sobre hielo (se sirven crudos: lo más tarde posible)
 - [ ] **Wagyu**: cortar las láminas al tamaño de cada nigiri → nevera
 - [ ] **Rabo**: regenerar en el fuego → en caliente hasta el servicio
@@ -69,7 +69,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 | Hora | Anfitrión | Ayudantes |
 |---|---|---|
 | 14:00 | Caldo a copitas | _Gildas · lomo ibérico de Esther y Javi · copitas de caldo_ |
-| 14:15 | **Freír croquetas** (170–180 °C) | _Tortilla sobre cracker de maíz · croquetas a las bandejas_ |
+| 14:15 | **Freír croquetas** (170–180 °C) · **ese aceite se tira** después | _Tortilla sobre cracker de maíz · croquetas a las bandejas_ |
 | 14:20 | **Mac n cheese al horno** (25–30 min) | |
 | ~14:35 | | _Ensaladilla sobre corteza + sal de anchoa · coronation sobre pan de semillas_ |
 | 14:55 | **Mac n cheese fuera** → reposo | |
@@ -87,7 +87,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 - [ ] _Calentar la crema hasta que hierva_ · _calentar la salsa de los gnocchi_
 - [ ] **Saam**: regenerar la costilla y glasear con la reducción
 - [ ] 21:00 · **Lomo alto** al horno a 120 °C con sonda, **directo de la nevera** (sin atemperar) (meter dentro la tabla o los platos al final para que se calienten)
-- [ ] Aceite de freír a 200 °C para las patatas
+- [ ] **Aceite limpio** (no el de las croquetas) a 200 °C para las patatas fritas de la cena, que acompañan a la carne
 
 ### Cena (22:00–23:30)
 | Orden | Anfitrión | Ayudantes |

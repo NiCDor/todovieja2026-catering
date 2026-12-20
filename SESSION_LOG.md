@@ -358,3 +358,5 @@ Registro de sesiones de trabajo con Claude.
 - **21:34 · AOVE:** hay **~3 L + algo de hojiblanca** → de sobra según el anfitrión. Colar y reutilizar el aceite de freír.
 - **21:35 · Cortezas de trigo («palomas») de la ensaladilla:** no existen en Madrid → **las compra la madre en Salamanca y se las da el 25 dic**. Pendiente: recordárselo. Compras cambiado.
 - **21:35 · Pendiente: llamar a Cárnico** (no a Nico: corregido) para encargar **wagyu, carne del steak tartar y croquetas** (recogida el 31 por la mañana).
+- **21:37 · Encargo de Cárnico definitivo** (recoger todo el 31 por la mañana): **wagyu 5 filetes lo más finos posible** · **croquetas 4 bandejas** · **picaña de ternera 1 kg cortada a cuchillo** (tartar) · **lomo alto 3 filetes muy gordos** (de la finca o el que guste). Pendiente llamar. Compras y día 31 cambiados.
+- **21:37 · Fritura del 31:** **croquetas** en una tanda para la comida → **ese aceite se tira**. **Patatas fritas de la cena** (con la carne) en **aceite limpio**. Día 31 cambiado.
