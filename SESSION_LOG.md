@@ -352,3 +352,4 @@ Registro de sesiones de trabajo con Claude.
 - **21:28 · Compra:** **cinta de carrocero y bolsas zip ya en casa** 🟢. `compras/compras.md` cambiado.
 - **21:28 · Compra:** **rotulador permanente** ya en casa 🟢. **Cebolla encurtida** del saam: el mié 23 (aguanta 2–3 semanas en nevera; al 31 va una semana).
 - **21:31 · Lun 21 por la tarde: compra grande** de todo lo seco, botes, bebidas de cocina y material (ruta por tiendas en `plan/calendario.md`). Lo fresco sigue el 28–29.
+- **21:32 · Compra lun 21 (tarde):** + **carnes del canelón** en Cárnico (rustir lun 21 o mar 22 como tarde) + **huevos** (aguantan en nevera; mirar caducidad) + pasta de canelón y de mac n cheese, quesos y mantequilla. **Patata: NO** hasta el 29 (con calefacción en casa se ablanda, brota o verdea).
