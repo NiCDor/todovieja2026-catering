@@ -12,7 +12,7 @@
 |---|---|---|---|---|---|
 | Mié 17 dic | Prueba de shari | ~13:45 | **16:32** (dato preciso: se fue probando todo el rato) | **~2 h 45 min** | No |
 | Antes | — | — | — | 6–7 h (veces anteriores, aprox.) | No |
-| **Dom 20 dic** | **Carrilleras de ternera (1,5 kg, con su salsa)** | **13:25** | _pendiente_ | _pendiente_ | **Sí, desde el primer momento** |
+| **Dom 20 dic** | **Carrilleras de ternera (1,5 kg, con su salsa)** | **13:25** | **~15:09** | **~1 h 45 min** | **Sí, desde el primer momento** |
 
 ## Dom 20 dic · en curso
 - **13:25** · Bloqueada al terminar las carrilleras.
@@ -21,6 +21,7 @@
 - Intentos:
   - [ ] 14:25 ·
   - [ ] 14:55 ·
+  - [x] ~15:09 · **Abierta** (con la olla ya bien fría)
   - [ ] 15:25 ·
   - [ ] 15:55 ·
   - [ ] 16:25 ·
