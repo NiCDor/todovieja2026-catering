@@ -85,6 +85,7 @@
 - Nada. Si al final no os vais: adelantar el trabajo del lunes.
 
 ### Lun 21 · Teletrabajo + tarde
+- [ ] **Tarde · compra grande de secos y botes** (decidido el 20 dic: todo lo que aguanta, ya comprado): **Típicos Market + Black Pepper Co** (totopos, aceite de sésamo tostado, furikake ×2 con Guadalajara, sésamo umeboshi) · **Hermanos Ortiz** (aceitunas rellenas de anchoa, piparras; mirar fechas) · **tienda china de Mostenses** (crackers de nori, extra para Guadalajara) · **Covirán** (crackers de maíz) · **súper** (jalapeños, Tabasco verde, pepinillos, alcaparras, Dijon, Worcestershire, mostaza antigua, curry suave, chutney de mango, chipotle en adobo, pasta corta, placas de canelón, harinas, fino, brandy, Jerez, PX) · **material** (palillos, servilletas, papel de horno, bolsas de vacío, chuches)
 - [ ] **Espátulas de silicona** que huelen a detergente: horno a **180 °C, 30 min** (mirar que el mango aguante); si siguen oliendo, remojo con bicarbonato una noche y repetir el mié 23. Antes o después del rustido del canelón (movido aquí desde el vie 18)
 - [ ] Durante la jornada: **prueba del shari** con 250 g (lo que se cocerá en cada tanda del 31) y prueba de tamaño de nigiri con 13 g · **práctica de formado** (bolear y montar muchas piezas) · **que Clara cate el arroz** (el dulzor del aliño)
 - [ ] Tarde: **rabo** → desgrasar, deshuesar, desmigar, reducir la salsa → bolsa → ❄️ · **carrilleras** → bolsas → ❄️
