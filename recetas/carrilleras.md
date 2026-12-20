@@ -33,13 +33,8 @@
 5. Sacar las carrilleras → **triturar la verdura con el líquido y colar** → reducir a la mitad hasta que nape y brille.
 6. Carrilleras a la salsa → **enfriar rápido** → bolsas planas → ❄️.
 
-## ⚠️ Olla exprés: la tapa se queda bloqueada (dom 20)
-- Al terminar las carrilleras en la exprés (válvula arriba 12:26 → fuego apagado ~13:11), **la tapa se quedó enganchada por vacío**, no por presión. Le pasa a veces con esta olla.
-- **Ya probado otras veces y no funciona:** girar o levantar la válvula, el botón de seguridad, volver a calentarla. **Lo único que sirve es esperar.** La vez anterior (prueba de shari): bloqueada ~13:45 → **se abrió sola a las 16:32 (~2 h 45 min)**; otras veces, 6–7 h. Hoy, desde ~13:11 → cuenta con **~16:00** como pronto.
-- **Nunca forzar la tapa.**
-- Mientras espera, **enfriar la olla cerrada en el fregadero con agua fría/hielo** para no dejar la comida horas en zona de peligro (enfriar puede alargar el vacío, pero la comida va primero).
-- Al abrir: a la nevera. Después, **recalentar una sola vez** para triturar/colar y reducir la salsa → enfriar → bolsas → ❄️.
-- Para la próxima: vigilar la olla al final (hoy fue un despiste de un segundo) y dejar que baje la presión sola sin enfriarla de golpe.
+## ⚠️ Olla bloqueada (dom 20)
+- La tapa se quedó pegada por vacío a las **13:25**, con las carrilleras dentro. Seguimiento en la incidencia: [`incidencias/olla-expres-bloqueada.md`](../incidencias/olla-expres-bloqueada.md).
 
 ## Tanda real del dom 20 (exprés)
 - 1,5 kg, ya marcadas (buena costra; sin sal antes de marcar: se corrige en la salsa).
