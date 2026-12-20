@@ -341,3 +341,5 @@ Registro de sesiones de trabajo con Claude.
 - **19:22 · Aceite de albahaca:** se hace ahora (antes del paseo de Laika, mientras siguen las carrilleras). Patata de los gnocchi: Kennebec (~450 g).
 - **19:27 · Aceite de albahaca:** 36 g de hojas sin tallo + 250 g de AOVE (pesado). Escaldado 30 s → agua con hielo picado ~1 min → secar → batidora (hojas solas, luego todo el aceite 20–30 s) → filtro de café en la nevera.
 - **19:32 · Caldo de huesos → para la hermana** del anfitrión. El 31 solo va **Chris Young**: se plantean **2 tandas más** (recomendado, ~5,5 L en total con las 2 bolsas congeladas; con 1 tanda quedaría justo, ~3,8 L para ~3,75 L). Ficha del caldo cambiada.
+- **19:46 · Aceite de albahaca:** 253 g de AOVE; batido en ~10 golpes cortos de 1 s con la batidora de mano (foto: verde, trocitos finos, algo turbio → normal). A colar con filtro de café en la nevera.
+- **~19:40 · Carrilleras:** 35 min a fuego medio, olla abierta → ya se parten con la cuchara; 10–15 min más hasta que se deshagan solas. Vigilar el líquido.
