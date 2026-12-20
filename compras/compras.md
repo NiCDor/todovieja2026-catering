@@ -25,7 +25,7 @@
 ## Vie 18 · Ruta de siempre (paseo de las 13:00)
 **Cárnico**
 - [ ] Rabo de toro **1 kg** (para guisar el sáb 19) → **encargado; se recoge el vie 18 por la noche**
-- [ ] **Encargar:**
+- [ ] **Encargar** → ⚠️ **pendiente (20 dic): llamar a Nico** para encargar **wagyu, carne del steak tartar y croquetas**:
   - Lomo alto sin hueso: **2–3 piezas de ~0,5 kg** → recoger el **31 por la mañana** con el wagyu y el tartar
   - Wagyu **japonés de importación**, **½ kg limpio** (sin grasa exterior), fileteado a contrafibra, 2–3 mm, láminas de ~10 g (encargo vie 18) → recoger el **31 por la mañana** con el tartar (paseo de Laika)
   - **Tartar: picaña de ternera (no de vaca), ~1 kg limpia, cortada a cuchillo** → recoger el **31 a primera hora**, en el paseo de Laika. Plan B: pieza entera el 30
@@ -63,7 +63,7 @@
 - [x] 🟢 AOVE: ya hay en casa, **~3 L + algo de hojiblanca** (20 dic): según el anfitrión, de sobra. Reutilizar el de freír colado con filtro de café (patata de la tortilla el 30 → patatas y cortezas el 31)
 - [ ] **AOVE arbequina** (suave) para el aceite de albahaca: la hojiblanca es más amarga y picante
 - [ ] Bonito del norte, bote grande (~350 ml), para la ensaladilla
-- [ ] Cortezas de trigo secas, tamaño bocado (si las hay allí; si no, donde las compres siempre)
+- [ ] **Cortezas de trigo («palomas»)**: no hay en Madrid → **las compra la madre del anfitrión en Salamanca y se las da el 25 dic**. ⚠️ Recordárselo a la madre
 - [ ] Jalapeños en rodajas (nachos)
 - [ ] Vino blanco y tinto para cocinar
 - [ ] Soplete si no se ha pedido (ver abajo)
