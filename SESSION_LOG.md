@@ -343,3 +343,7 @@ Registro de sesiones de trabajo con Claude.
 - **19:32 · Caldo de huesos → para la hermana** del anfitrión. El 31 solo va **Chris Young**: se plantean **2 tandas más** (recomendado, ~5,5 L en total con las 2 bolsas congeladas; con 1 tanda quedaría justo, ~3,8 L para ~3,75 L). Ficha del caldo cambiada.
 - **19:46 · Aceite de albahaca:** 253 g de AOVE; batido en ~10 golpes cortos de 1 s con la batidora de mano (foto: verde, trocitos finos, algo turbio → normal). A colar con filtro de café en la nevera.
 - **~19:40 · Carrilleras:** 35 min a fuego medio, olla abierta → ya se parten con la cuchara; 10–15 min más hasta que se deshagan solas. Vigilar el líquido.
+
+## 2026-12-20 (noche)
+- **Carrilleras:** con la cocción extra quedaron **más tiernas** → ya en el congelador ✅.
+- **21:25 · Carrilleras con parmentier:** el parmentier **se hace el mié 30** (no se congela) → nevera con film pegado → el 31 a fuego bajo con un chorrito de leche o nata. ~1 kg de patata a la compra. Ficha, calendario y compras cambiados.

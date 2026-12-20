@@ -6,7 +6,8 @@
 | Papel | **Plato aparte de reserva**, no es de los principales. Se deja hecho por si alguien se queda con hambre |
 | Cuándo | Guisadas el **dom 20** en la exprés (ver abajo) · antes previstas el **sáb 19**, a la vez que el rabo (comparten sofrito y vino) · a bolsas el **dom 20**. Ya están **congeladas en crudo**: pasarlas a la nevera la noche del **jue 17** (1,5 kg tarda 36–48 h en descongelarse). Una vez guisadas se pueden volver a congelar sin problema |
 | ¿Congela? | Sí, con su salsa, en bolsas planas (~2 L). **Partidas en cuartos** (20 dic), ya frías, y bien cubiertas de salsa, sin aire. No se desmigan |
-| Servicio | **En plato, no en totopo**, para quien se quede con hambre: **¼ de carrillera por ración**, con su salsa |
+| Servicio | **En plato, no en totopo**, para quien se quede con hambre: **¼ de carrillera por ración**, con su salsa, **sobre parmentier** (decidido el 20 dic) |
+| Parmentier | **Se hace el mié 30** (no se congela: la patata queda arenosa y suelta agua) → nevera con **film pegado al puré** → el 31 calentar a fuego bajo con un chorrito de leche o nata, removiendo. ~10–12 raciones: **~1 kg de patata**, mantequilla, leche/nata |
 | Cantidad | 1,5 kg en crudo ≈ 4–5 piezas → **~10–12 raciones de picoteo** si se cortan |
 | Delegable | — |
 
@@ -42,7 +43,7 @@
 - Sofrito con puerro, apio (solo tallos, sin hojas), zanahoria, ajo en camisa (se cuela). **Sin tomillo ni romero** (el rabo ya lleva tomillo): solo **1 hoja de laurel**.
 - **1 cucharada generosa de tomate concentrado**, tostada; sin tomate triturado.
 - **Vino blanco**, reducido antes de cerrar; caldo hasta casi cubrir.
-- Exprés **~40 min desde que sube la válvula** (+5 min por un corte de luz).
+- Exprés **~40 min desde que sube la válvula** (+5 min por un corte de luz). **Se quedaron poco melosas** → cocción extra con la olla abierta y agua (~19:00–19:55) → **más tiernas** ✅ → ❄️.
 
 ## Si hacen falta el 31
 - Decidir el **29**: si hay pinta de necesitarlas, pasar a la nevera (24–36 h).

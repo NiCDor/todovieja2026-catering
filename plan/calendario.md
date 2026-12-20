@@ -149,6 +149,7 @@
 - [ ] **Ensaladilla** con mayonesa de huevo pasteurizado → nevera · **freír las cortezas de trigo** → bolsas
 - [ ] **Salsa de los gnocchi** (congelada el sáb 19, sin nata): ya en la nevera desde la noche del 29 → añadir la nata y terminarla → nevera (el 31 solo se calienta)
 - [ ] **Coronation**: mezclar la salsa con el pollo → nevera
+- [ ] **Parmentier de las carrilleras** (~1 kg de patata) → nevera con film pegado al puré · carrilleras: pasarlas a la nevera la noche del 29 (solo si se prevé que hagan falta)
 
 **Tarde**
 - [ ] ~~Croquetas en Cárnico~~ (se recogen el 31 con el resto, decidido el 18 dic) · **pan de Panic** (semillas + molde de la recena)
