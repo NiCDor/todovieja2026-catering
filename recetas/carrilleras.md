@@ -35,7 +35,7 @@
 
 ## ⚠️ Olla exprés: la tapa se queda bloqueada (dom 20)
 - Al terminar las carrilleras en la exprés (válvula arriba 12:26 → fuego apagado ~13:11), **la tapa se quedó enganchada por vacío**, no por presión. Le pasa a veces con esta olla.
-- **Ya probado otras veces y no funciona:** girar o levantar la válvula, el botón de seguridad, volver a calentarla. **Lo único que sirve es esperar: 3–4 h.**
+- **Ya probado otras veces y no funciona:** girar o levantar la válvula, el botón de seguridad, volver a calentarla. **Lo único que sirve es esperar.** La vez anterior (prueba de shari): bloqueada ~13:45 → **se abrió sola a las 16:32 (~2 h 45 min)**; otras veces, 6–7 h. Hoy, desde ~13:11 → cuenta con **~16:00** como pronto.
 - **Nunca forzar la tapa.**
 - Mientras espera, **enfriar la olla cerrada en el fregadero con agua fría/hielo** para no dejar la comida horas en zona de peligro (enfriar puede alargar el vacío, pero la comida va primero).
 - Al abrir: a la nevera. Después, **recalentar una sola vez** para triturar/colar y reducir la salsa → enfriar → bolsas → ❄️.
