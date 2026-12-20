@@ -122,8 +122,8 @@
 
 ## Material y secos (cuando se pueda)
 - [ ] **Soplete** (nigiris + saam): cabezal que se enrosca a cartucho de gas (tipo Iwatani o Bernzomatic), ~30–40 € + cartuchos
-- [ ] **Cinta de carrocero (urgente, 20 dic)**: el rotulador directo en la bolsa se borra con la escarcha → reetiquetar los caldos y todo lo congelado
-- [ ] Bolsas zip de congelación (~40 de 1 L y ~20 de 3 L), rotulador permanente
+- [x] 🟢 **Cinta de carrocero** (comprada, 20 dic): el rotulador directo en la bolsa se borra con la escarcha → reetiquetar los caldos y todo lo congelado
+- [x] 🟢 Bolsas zip de congelación (ya hay, 20 dic) · [ ] rotulador permanente
 - [ ] Palillos cortos (100 gildas + ~40 tomate)
 - [ ] **Servilletas: muchas** (todo se come con la mano), mangas pasteleras, papel de horno, film y aluminio
 - [ ] Termómetro de nevera
@@ -158,7 +158,7 @@
 - [ ] Mirar si tienen **Tabasco verde de jalapeño** (si no, Típicos Market)
 - [ ] **Altramuces**
 - [ ] **Filtros de café** (para colar el aceite de freír usado y el aceite de albahaca)
-- [ ] **Bolsas zip de congelación**: ~40 de 1 L y ~20 de 3 L (caldos, guisos, crema, gnocchi, patatas)
+- [x] 🟢 **Bolsas zip de congelación** (ya hay, 20 dic): ~40 de 1 L y ~20 de 3 L (caldos, guisos, crema, gnocchi, patatas)
 - ❌ Grana Padano no: se usa el parmesano de casa
 
 **Vie 18 · otras**

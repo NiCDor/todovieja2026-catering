@@ -349,3 +349,4 @@ Registro de sesiones de trabajo con Claude.
 - **21:25 · Carrilleras con parmentier:** el parmentier **se hace el mié 30** (no se congela) → nevera con film pegado → el 31 a fuego bajo con un chorrito de leche o nata. ~1 kg de patata a la compra. Ficha, calendario y compras cambiados.
 - **21:25 · Caldo Chris Young tanda 2: esta noche**, al volver del paseo de Laika. Pollo asado comprado **hoy** (dom 20), en la nevera → dentro de plazo. Mismo método que la tanda 1 (sin sal, presión alta 1 h, despresurización natural, abrir en caliente, colar suave, hielo → nevera; desgrasar y embolsar mañana). En paralelo, horno con las verduras de los gnocchi.
 - **21:26 · Parmentier: patata Agria** (~1 kg). Compras cambiado.
+- **21:28 · Compra:** **cinta de carrocero y bolsas zip ya en casa** 🟢. `compras/compras.md` cambiado.
