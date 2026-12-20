@@ -8,7 +8,13 @@
 3. **Componentes, no platos montados.** Relleno de canelón en manga plana, no canelones en bandeja. Salsa del mac n cheese aparte, no el gratinado.
 4. **Un cajón reservado para bandejas** (fase 1 de croquetas y gnocchi) hasta el día 20. Truco: si quitas el cajón de arriba, la bandeja suele caber sobre el estante de cristal.
 5. **Nunca meter algo caliente.** Primero se enfría en nevera o con baño de hielo (ver `../seguridad.md`). Mete poco cada vez para no subir la temperatura de lo que ya está congelado.
-6. **Etiqueta cada bolsa** con plato, cantidad y fecha. Rotulador permanente y cinta de carrocero.
+6. **Etiqueta cada bolsa** con plato, cantidad y fecha. Rotulador permanente **sobre cinta de carrocero** (directo en la bolsa se borra con la escarcha: pasó el 20 dic con los caldos).
+
+## 🧊 Reparto por cajones (20 dic)
+- **Cajón de arriba: caldo Chris Young** (2 bolsas de 1 L, 19 dic · bolsas Toppits nº 2887 y 2888)
+- **Cajón de abajo: caldo de huesos** (tandas 1 y 2 · en la foto del 20: 2891 "Caldo 1 17-dic" + 2881, 2882, 2883)
+- Si hay dudas al descongelar (el 29, en nevera): **el de huesos gelifica** (flan), **el Chris Young se queda líquido**.
+- ⚠️ Cuenta pendiente: en la foto del 20 hay **4 bolsas de huesos**, pero la tanda 2 dio 4,5 y la tanda 1 nunca se contó → buscar si hay más bolsas en otro cajón.
 
 ## Estimación de ocupación
 

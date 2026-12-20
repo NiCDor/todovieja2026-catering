@@ -317,3 +317,8 @@ Registro de sesiones de trabajo con Claude.
 
 ## 2026-12-20 (madrugada)
 - **00:24 · Wagyu A5:** la etiqueta pone 5等級 (grado 5) y **加熱用 ("para cocinar")** → el 31 siempre marcado, no crudo. Ficha cambiada.
+
+## 2026-12-20 (mañana) · Guisos y caldos en el congelador
+- **10:33 · Caldos por cajón:** **arriba, Chris Young** (2 bolsas: 2887, 2888); **abajo, caldo de huesos** (2891 "Caldo 1 17-dic" + 2881–2883). Las etiquetas de rotulador se estaban borrando; identificadas por las que se leen, el color y la cuenta del repo. Al descongelar: el de huesos gelifica, el Chris Young no. Pendiente: solo se ven 4 bolsas de huesos (deberían ser 4,5 de la tanda 2 + las de la tanda 1). `plan/congelador.md` cambiado.
+- **10:33 · Compra:** **cinta de carrocero** (urgente) para reetiquetar. `compras/compras.md` cambiado.
+
