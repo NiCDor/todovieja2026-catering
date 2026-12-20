@@ -322,3 +322,10 @@ Registro de sesiones de trabajo con Claude.
 - **10:33 · Caldos por cajón:** **arriba, Chris Young** (2 bolsas: 2887, 2888); **abajo, caldo de huesos** (2891 "Caldo 1 17-dic" + 2881–2883). Las etiquetas de rotulador se estaban borrando; identificadas por las que se leen, el color y la cuenta del repo. Al descongelar: el de huesos gelifica, el Chris Young no. Pendiente: solo se ven 4 bolsas de huesos (deberían ser 4,5 de la tanda 2 + las de la tanda 1). `plan/congelador.md` cambiado.
 - **10:33 · Compra:** **cinta de carrocero** (urgente) para reetiquetar. `compras/compras.md` cambiado.
 
+## 2026-12-20 (mediodía) · Rabo terminado, carrilleras y olla bloqueada
+- **~12:00 · Corte de luz por potencia:** pirólisis + placa + campana + calefacción a la vez. La pirólisis se cortó a la ~½ h (pone 0000, programa borrado) → **se repite otro día, sin nada más encendido**, y antes poner la hora. Dentro del horno solo agua y papel; KH-7 solo por fuera.
+- **Rabo (salsa):** colado, solo líquido, reducido hasta que **nape la cuchara con capa opaca** (~mitad) → fuera del fuego (vitro: apartar el cazo) → **40–50 g de mantequilla fría en dados**, removiendo, sin hervir → "**espectacular**". **Sal: no añadir** (ya salado; el totopo lleva sal).
+- **Rabo (carne):** mezclada en caliente con la salsa, **hebras cortitas sin trozos gordos**, sin quitar grasa. Enfriado en el fregadero con hielo → bolsas etiquetadas, planas → **nevera unas horas y luego congelador**. Ojo: puede costar sacarlo de la bolsa; descongelar en nevera y, si se pega, bolsa en agua tibia.
+- **Rabo, rendimiento:** ~1,5 kg con hueso → **da de sobra** para los nachos (bocado pequeño, que se note el maíz); las carrilleras de reserva.
+- **13:11 · Carrilleras (exprés, vino blanco):** terminadas. **La tapa se quedó bloqueada por vacío.** Ya probado otras veces: válvula, botón y recalentar **no funcionan → solo esperar 3–4 h, sin forzar**. Mientras, olla cerrada **enfriándose en agua fría** para salvar la comida. Luego: nevera → recalentar **una sola vez** para reducir la salsa → enfriar → bolsas → ❄️. Ficha de carrilleras cambiada.
+
