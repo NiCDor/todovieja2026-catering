@@ -361,3 +361,12 @@ Registro de sesiones de trabajo con Claude.
 - **21:37 · Encargo de Cárnico definitivo** (recoger todo el 31 por la mañana): **wagyu 5 filetes lo más finos posible** · **croquetas 4 bandejas** · **picaña de ternera 1 kg cortada a cuchillo** (tartar) · **lomo alto 3 filetes muy gordos** (de la finca o el que guste). Pendiente llamar. Compras y día 31 cambiados.
 - **21:37 · Fritura del 31:** **croquetas** en una tanda para la comida → **ese aceite se tira**. **Patatas fritas de la cena** (con la carne) en **aceite limpio**. Día 31 cambiado.
 - **21:38 · Huevos: ~30** el lun 21 (tortilla 9, 5 yemas del tartar, ensaladilla 6 duros + 2 mayonesa, 1 mayonesa de chipotle, + margen). **Chipotle, furikake y sésamo umeboshi en Black Pepper Co** (Meléndez Valdés), lun 21. Compras y calendario cambiados.
+- **21:40 · Repaso memoria ↔ repo:** fichas de lomo alto, nigiri de wagyu, croqueta y steak tartar actualizadas con el encargo de Cárnico del 20 dic. Resto ya estaba en el repo.
+
+## Estado al cerrar (dom 20, 21:40) · se retoma en ~1 h (cena)
+- **Esta noche:** caldo Chris Young tanda 2 (pollo asado de hoy) + verduras de los gnocchi al horno (sin pirólisis a la vez).
+- **❄️ Congelado:** Chris Young 2 bolsas (cajón de arriba) · caldo de huesos 4 bolsas (abajo, para la hermana) · crema de calabaza 2 tandas · rabo desmigado · carrilleras en cuartos · patatas fritas 5 bolsas · langostinos.
+- **Lun 21:** desgrasar/embolsar el Chris Young · gnocchi + salsa · canelón (rustido + relleno; carnes de Cárnico) · espátulas al horno · tarde: compra grande (Black Pepper Co con chipotle, Típicos, Hermanos Ortiz, Mostenses, Covirán, súper) + ~30 huevos · llamar a Cárnico (encargo del 31).
+- **Mar 22:** Ayala (costilla) · salmonete 18:30 → ❄️ · costilla al roner ~19:30.
+- **Mié 23:** costilla fuera ~13:30 → ❄️ · cebolla encurtida · inventario.
+- **Pendientes:** ¿otra tanda más de Chris Young? · recordar a la madre las cortezas (25 dic) · localizar bolsas de caldo de huesos que faltan · reetiquetar con cinta.

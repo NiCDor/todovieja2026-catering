@@ -5,7 +5,7 @@
 | Estado | ✅ Decidido: **se compran hechas** en **Cárnico (c/ Eloy Gonzalo, Madrid)**, la carnicería habitual |
 | Cuándo | **Comprar el 29–30** (frescas) → nevera → freír al momento el 31 |
 | ¿Congela? | No: **vienen frescas** y no ocupan congelador |
-| Cantidad 35 pax | **1 por persona → ~36–40 uds → 3 bandejas** si son de 12 (por confirmar cuántas trae cada bandeja) |
+| Cantidad 35 pax | ✅ **4 bandejas de 12** (encargo del 20 dic, por si acaso) · 1 por persona · **fritura en una tanda en la comida; ese aceite se tira** |
 | Delegable | No (freír lo hace el anfitrión) |
 
 ## Pendiente de confirmar en Cárnico

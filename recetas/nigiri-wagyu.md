@@ -5,7 +5,7 @@
 | Estado | ✅ **Probado el 19 dic: brutal** · corte elegido: lomo bajo A5 japonés (Cárnico) |
 | Cuándo | Fileteado en Cárnico y **recogido el 31 por la mañana**, en el paseo de Laika, junto con la carne del tartar (decidido el 18 dic) · formar **el 31** |
 | ¿Congela? | No hace falta (pieza entera de carne y sellada por fuera) |
-| Cantidad 35 pax | **Pedir ½ kg limpio** (18 dic): que recorten la grasa exterior antes de pesar y filetear → láminas de ~10–15 g → 35–50 nigiris |
+| Cantidad 35 pax | ✅ **Encargo del 20 dic: 5 filetes, lo más finos posible** (→ ~40 nigiris) · antes: pedir ½ kg limpio (18 dic): que recorten la grasa exterior antes de pesar y filetear → láminas de ~10–15 g → 35–50 nigiris |
 | Logística (16 dic) | **Llega ya fileteado fino de la carnicería**: el 31 solo hay que cortar las láminas al tamaño de cada nigiri |
 | Delegable | No |
 
