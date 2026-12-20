@@ -335,3 +335,4 @@ Registro de sesiones de trabajo con Claude.
 
 ## 2026-12-20 (tarde-noche) · Segunda tanda de caldo Chris Young
 - **19:15 · Caldo Chris Young, tanda 2:** el anfitrión retoma para hacer **otra tanda** (la cata del 19 lo prefirió al de huesos). Receta: `recetas/fuentes/caldo-chris-young.md` + notas de la tanda 1 en `recetas/caldo.md` (sin sal, presión alta 1 h, despresurización natural, colar apretando suave, hielo). Ojo: la olla exprés estaba con la cocción extra de las carrilleras (desde ~18:55).
+- **19:17 · Caldo Chris Young, tanda 2:** el pollo asado ya está en casa. Se aplaza a la vuelta del paseo de Laika (hay que estar pendiente). Pollo en la nevera mientras tanto.
