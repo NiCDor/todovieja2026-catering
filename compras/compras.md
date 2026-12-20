@@ -87,7 +87,7 @@
 **Frutería San Miguel**
 - [ ] Patatas: **tortilla ~2 kg** (480 g sin pelar por tortilla de 3 huevos × 3 = ~1,45 kg + margen) (Kennebec; si no hay, **Spunta**) · ~~fritas: Agria~~ ✅ **comprada el vie 18** (2 kg) · **parmentier de las carrilleras: ~1 kg de Agria** · **ensaladilla**: 3 medianas o 2 grandes por tanda (ver ficha para 35)
 - [ ] Zanahoria (ensaladilla)
-- [ ] **Huevos: ~12 para la tortilla + 3 duros y 1 para la mayonesa por tanda de ensaladilla + margen** (se pasteurizan el 30 en el roner)
+- [ ] **Huevos → se compran el lun 21** (no el 28–30): ~12 para la tortilla + 3 duros y 1 para la mayonesa por tanda de ensaladilla + margen** (se pasteurizan el 30 en el roner)
 - [ ] **Tomate tipo Raf de invierno, pequeño: ~10–11** (fuera de la nevera)
 - [ ] **Salmón ahumado: 2 paquetes** (crackers de nori) → nevera
 - [ ] Cogollos (~3 bandejas de 6), naranjas, limones, hierbas, cebolla, ajo, chalota
@@ -131,7 +131,7 @@
 - [ ] Pasta corta (mac n cheese), placas de canelón
 - [ ] **Fino: 1 botella de 75 cl** para el caldo del 31 (~4–5 cl por ½ L) · Vinagre de sidra (caldo), brandy, Jerez dulce y seco (canelón), Pedro Ximénez (carrilleras), manteca de cerdo
 - [ ] Sushi: dashi o kombu + katsuobushi, wasabi bueno
-- [ ] Saam: chipotle en adobo, bolsas de vacío
+- [ ] Saam: chipotle en adobo · 🟢 bolsas de vacío (ya hay)
 - [ ] Coronation: curry suave, chutney de mango
 - [ ] **Chuches** para toda la partida (salen en la web como "Power-up"), y algún bol para ponerlas
 - [ ] Vinagre blanco (patatas fritas, 60 ml)
