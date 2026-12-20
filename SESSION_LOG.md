@@ -354,3 +354,4 @@ Registro de sesiones de trabajo con Claude.
 - **21:31 · Lun 21 por la tarde: compra grande** de todo lo seco, botes, bebidas de cocina y material (ruta por tiendas en `plan/calendario.md`). Lo fresco sigue el 28–29.
 - **21:32 · Compra lun 21 (tarde):** + **carnes del canelón** en Cárnico (rustir lun 21 o mar 22 como tarde) + **huevos** (aguantan en nevera; mirar caducidad) + pasta de canelón y de mac n cheese, quesos y mantequilla. **Patata: NO** hasta el 29 (con calefacción en casa se ablanda, brota o verdea).
 - **21:33 · Huevos:** se compran el **lun 21**, no el 28–30. **Bolsas de vacío: ya hay** 🟢. Calendario y compras cambiados.
+- **21:33 · AOVE: ya hay en casa** 🟢 → fuera de la compra del lun 21.
