@@ -123,7 +123,7 @@
 ## Material y secos (cuando se pueda)
 - [ ] **Soplete** (nigiris + saam): cabezal que se enrosca a cartucho de gas (tipo Iwatani o Bernzomatic), ~30–40 € + cartuchos
 - [x] 🟢 **Cinta de carrocero** (comprada, 20 dic): el rotulador directo en la bolsa se borra con la escarcha → reetiquetar los caldos y todo lo congelado
-- [x] 🟢 Bolsas zip de congelación (ya hay, 20 dic) · [ ] rotulador permanente
+- [x] 🟢 Bolsas zip de congelación (ya hay, 20 dic) · 🟢 rotulador permanente (ya hay)
 - [ ] Palillos cortos (100 gildas + ~40 tomate)
 - [ ] **Servilletas: muchas** (todo se come con la mano), mangas pasteleras, papel de horno, film y aluminio
 - [ ] Termómetro de nevera
