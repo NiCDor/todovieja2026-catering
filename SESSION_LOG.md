@@ -355,3 +355,4 @@ Registro de sesiones de trabajo con Claude.
 - **21:32 · Compra lun 21 (tarde):** + **carnes del canelón** en Cárnico (rustir lun 21 o mar 22 como tarde) + **huevos** (aguantan en nevera; mirar caducidad) + pasta de canelón y de mac n cheese, quesos y mantequilla. **Patata: NO** hasta el 29 (con calefacción en casa se ablanda, brota o verdea).
 - **21:33 · Huevos:** se compran el **lun 21**, no el 28–30. **Bolsas de vacío: ya hay** 🟢. Calendario y compras cambiados.
 - **21:33 · AOVE: ya hay en casa** 🟢 → fuera de la compra del lun 21.
+- **21:34 · AOVE:** hay **~3 L + algo de hojiblanca** → de sobra según el anfitrión. Colar y reutilizar el aceite de freír.

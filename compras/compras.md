@@ -60,7 +60,7 @@
 
 **Lidl / Mercadona**
 - [ ] **Aceite para freír** (girasol alto oleico, ~5 L: patatas fritas, croquetas)
-- [x] 🟢 AOVE: ya hay en casa (20 dic) · comprobar que llega también para freír (patatas y cortezas)
+- [x] 🟢 AOVE: ya hay en casa, **~3 L + algo de hojiblanca** (20 dic): según el anfitrión, de sobra. Reutilizar el de freír colado con filtro de café (patata de la tortilla el 30 → patatas y cortezas el 31)
 - [ ] **AOVE arbequina** (suave) para el aceite de albahaca: la hojiblanca es más amarga y picante
 - [ ] Bonito del norte, bote grande (~350 ml), para la ensaladilla
 - [ ] Cortezas de trigo secas, tamaño bocado (si las hay allí; si no, donde las compres siempre)
