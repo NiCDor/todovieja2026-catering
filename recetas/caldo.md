@@ -11,6 +11,11 @@
 
 **Fuentes:** método base de [Carnes y Fuegos](fuentes/caldo-carnes-y-fuegos.md) (cocción muy larga, con vinagre). Alternativa rápida en olla a presión: [Chris Young](fuentes/caldo-chris-young.md).
 
+## 🔄 Cambio del 20 dic: solo Chris Young el 31
+- **El caldo de huesos (tandas 1 y 2) se lo lleva la hermana del anfitrión.** El 31 solo va **Chris Young**.
+- Cuenta: ~25 adultos × 15 cl = **~3,75 L**. Hay 2 bolsas de Chris Young congeladas (~2 L) y cada tanda da ~1,6–1,8 L → con 1 tanda más, ~3,8 L (justo); **con 2 tandas, ~5,5 L (con margen) → recomendado 2 tandas**.
+- Tanda 2: dom 20 por la noche (pollo ya en casa). Tanda 3: otro pollo asado, otro día con la olla libre (hacerla como mucho 3–4 días después de comprar el pollo).
+
 ## 🆕 Plan del 18 dic: dos caldos a elegir
 - ✅ **Decidido (18 dic, 18:16): NO se hacen más caldos.** Total: tanda 1 + tanda 2 (4,5 bolsas) + Chris Young. Se cancelan las tandas 3 (lun 21) y 4 (mié 23).
 - **Tanda 2 (18 dic): 4 bolsas y media de 1 L**, gelatinizada.
