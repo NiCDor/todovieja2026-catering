@@ -338,3 +338,4 @@ Registro de sesiones de trabajo con Claude.
 - **19:17 · Caldo Chris Young, tanda 2:** el pollo asado ya está en casa. Se aplaza a la vuelta del paseo de Laika (hay que estar pendiente). Pollo en la nevera mientras tanto.
 - **19:18 · Dom 20 noche:** el **caldo Chris Young tanda 2** pasa a **la noche** (~1 h 30 en total: 1 h de presión + rehogar, subir y bajar presión, colar; ~20 min de trabajo real). En paralelo, **horno: verduras de los gnocchi** (asado para el puré; tanda ×1,6 → ~80 gnocchi, puré ~535 g).
 - **19:19 · Gnocchi:** los **441 g de calabaza** apartados el 19 siguen **crudos** → se asan esta noche junto con la patata. Se pesa todo antes de hornear.
+- **19:22 · Aceite de albahaca:** se hace ahora (antes del paseo de Laika, mientras siguen las carrilleras). Patata de los gnocchi: Kennebec (~450 g).
