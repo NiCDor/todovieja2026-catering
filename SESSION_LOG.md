@@ -409,4 +409,4 @@ Registro de sesiones de trabajo con Claude.
 - **21:17 · Compra:** falta **sal** en casa → añadida a la segunda compra de Mercadona (mar 22 o mié 23). `compras/compras.md` cambiado.
 - **21:29 · Caldo Chris Young:** echar también el **jugo de las bolsas del pollo asado** con los 2 L de agua (el otro día se olvidó). Ficha del caldo cambiada.
 - **21:30 · Pollo asado para el caldo:** el caldito del de **Mercadona** es "1000 veces mejor" que el del **Lidl** (probados los dos) → comprar el de Mercadona. Ficha del caldo cambiada.
-- **21:31 · Coronation:** el pollo se compra en **Mercadona** el 29 (ya no en Cárnico). **Ya asado, el que viene en 4 trozos** → no se asa en casa. Cantidad por confirmar (2–3 pollos). Ficha, compras y calendario cambiados.
+- **21:31 · Coronation:** el pollo se compra en **Mercadona** el 29 (ya no en Cárnico). **Ya asado, el que viene en 4 trozos** → no se asa en casa. **1 pollo entero** (21:32), con la salsa reescalada a ×1,6. Ficha, compras y calendario cambiados.

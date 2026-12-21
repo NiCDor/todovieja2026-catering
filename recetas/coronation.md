@@ -13,7 +13,9 @@
 
 > ⚖️ **Reescalado a 35 bocados (16 dic):** la tabla está calculada para ×4. Para 35 tartaletas, usar **×3,5 → ~1,4 kg de pollo asado (~2,2 kg en crudo)** y el resto en proporción.
 
-> 🛒 **Pollo: de Mercadona** (21 dic: "es el mejor"; ya no de Cárnico). Se compra el **29**. **Pollo ya asado, el que viene en 4 trozos** → no hay que asar nada. Para ~1,4 kg de carne limpia harían falta 2–3 pollos (estimación; por confirmar). Ya lleva sal: probar antes de añadir más.
+> 🛒 **Pollo: de Mercadona** (21 dic: "es el mejor"; ya no de Cárnico). Se compra el **29**. **Pollo ya asado, el que viene en 4 trozos** → no hay que asar nada. **1 pollo entero** (decidido por el anfitrión el 21 dic). Ya lleva sal: probar antes de añadir más.
+
+> ⚖️ **21 dic: 1 solo pollo · manda sobre las tablas ×4 y ×3,5.** Un pollo asado da ~600–700 g de carne (estimación) → ~18–20 g por bocado para 35. **Salsa ×1,6 de la receta original** (~40 % de la columna ×4): 1½ cebollas · 1½ cdas de tomate concentrado · 3 cdtas de curry · 1½ cdtas de pimentón picante · ~80 ml de vino blanco · ~250–300 ml de caldo · ~100 g de mayonesa · ~80 g de yogur griego (con 1 basta) · 2 cdas de mermelada · 1½ cdtas de Dijon. Añadir la salsa al pollo poco a poco.
 
 ## Ingredientes ×4
 | | Original | **×4** |

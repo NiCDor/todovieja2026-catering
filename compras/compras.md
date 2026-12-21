@@ -104,7 +104,7 @@
 - [ ] Mostaza a la antigua, miel, vinagre de manzana (vinagretas del cogollo)
 
 **Cárnico**
-- [ ] Pollo del coronation → **Mercadona, el 29: pollo ya asado, en 4 trozos, 2–3 uds (cantidad por confirmar)** (cambio del 21 dic: ya no de Cárnico; si se llegó a encargar allí, anularlo)
+- [ ] Pollo del coronation → **Mercadona, el 29: pollo ya asado, en 4 trozos, 1 pollo entero** (cambio del 21 dic: ya no de Cárnico; si se llegó a encargar allí, anularlo)
 
 ## Mié 30 · Recoger (tarde)
 - [ ] **Panic**: pan de semillas rebanado (encargado) + **1 pan de molde para la recena** (el 30 es miércoles: hay)
