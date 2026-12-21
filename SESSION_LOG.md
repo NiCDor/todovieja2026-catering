@@ -370,3 +370,6 @@ Registro de sesiones de trabajo con Claude.
 - **Mar 22:** Ayala (costilla) · salmonete 18:30 → ❄️ · costilla al roner ~19:30.
 - **Mié 23:** costilla fuera ~13:30 → ❄️ · cebolla encurtida · inventario.
 - **Pendientes:** ¿otra tanda más de Chris Young? · recordar a la madre las cortezas (25 dic) · localizar bolsas de caldo de huesos que faltan · reetiquetar con cinta.
+
+## 2026-12-21 (lun, mañana) · Gnocchi
+- **10:00 · Se retoma Todovieja.** Hoy, mañana y tarde: **gnocchi ×1,6 (~80 uds) + salsa de tomate ×2 sin nata** → ❄️. Pendiente confirmar si las verduras se asaron anoche.
