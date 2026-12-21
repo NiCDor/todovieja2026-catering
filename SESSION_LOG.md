@@ -408,3 +408,4 @@ Registro de sesiones de trabajo con Claude.
 - **21:09 · Plan de esta noche (dicho por el anfitrión):** en paralelo, **relleno del canelón** (toda la carne comprada y la verdura) + **caldo Chris Young tanda 3** (olla exprés) + **guiso de pollo con verduras** en la cocotte (~45 min; estilo carrilleras; **NO es de Todovieja**, es para casa) + una **ensalada**. La **salsa de tomate de los gnocchi** (×2, sin nata), prevista para hoy, no la ha mencionado → sigue pendiente.
 - **21:17 · Compra:** falta **sal** en casa → añadida a la segunda compra de Mercadona (mar 22 o mié 23). `compras/compras.md` cambiado.
 - **21:29 · Caldo Chris Young:** echar también el **jugo de las bolsas del pollo asado** con los 2 L de agua (el otro día se olvidó). Ficha del caldo cambiada.
+- **21:30 · Pollo asado para el caldo:** el caldito del de **Mercadona** es "1000 veces mejor" que el del **Lidl** (probados los dos) → comprar el de Mercadona. Ficha del caldo cambiada.

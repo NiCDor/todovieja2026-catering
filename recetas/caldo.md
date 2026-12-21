@@ -18,6 +18,7 @@
 - **21 dic:** tanda 2 → **2 bolsas de 1 L** ❄️ (desgrasada en congelador ~1 h 30). **Tanda 3: lun 21 por la noche** (pollo asado del Mercadona de hoy).
 
 - ⚠️ **No olvidar (21 dic): el juguito que viene en las bolsas del pollo asado va a la olla con los 2 L de agua hirviendo** (muchísimo sabor; en una tanda anterior se olvidó). Lleva sal: seguir sin añadir más.
+- ⭐ **Pollo asado: comprarlo en Mercadona, no en Lidl.** El caldito que trae el de Mercadona tiene muchísimo más sabor (probados los dos, 21 dic).
 
 ## 🆕 Plan del 18 dic: dos caldos a elegir
 - ✅ **Decidido (18 dic, 18:16): NO se hacen más caldos.** Total: tanda 1 + tanda 2 (4,5 bolsas) + Chris Young. Se cancelan las tandas 3 (lun 21) y 4 (mié 23).
