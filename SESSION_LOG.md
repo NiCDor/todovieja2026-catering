@@ -385,3 +385,5 @@ Registro de sesiones de trabajo con Claude.
 - **~13:00–16:31 · Gnocchi formados: ~80 uds** (rulos, cortes de ~7,5–8 g, velo de harina en las caras cortadas) → bandeja al congelador (fase 1) → **16:31 a bolsas zip** (fase 2). Falta: salsa de tomate ×2 sin nata.
 - **16:42 · Gnocchi embolsados:** 2 bolsas zip (casi sin aire) → ❄️. Quizá esta noche se pasan a bolsa de vacío (vacío suave/pulso, parando antes de que apriete). Etiquetar con cinta de carrocero.
 - **16:44 · Gnocchi: 80 exactos (40 + 40).** Reparto: **40 Nochevieja** (35 + 5 de margen) · **20 Nochebuena** · **20 Navidad**. Ficha, README, congelador y calendario cambiados.
+- **17:16 · Chris Young tanda 2:** **2 bolsas de 1 L** congeladas ✅.
+- **17:16 · Replan de la tarde:** ahora **Mercadona** (1 pollo asado para la **tanda 3 de Chris Young** + **carnes del canelón** + verdura barata + lo que quede de su lista + huevos). El resto de la compra, en el paseo de Laika. **Se trabaja desde las 20:30**: canelón (rustido + relleno), caldo tanda 3 y salsa de tomate ×2 sin nata. Espátulas, otro día. Calendario, caldo, canelón y congelador cambiados.
