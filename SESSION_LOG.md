@@ -402,3 +402,4 @@ Registro de sesiones de trabajo con Claude.
 - **18:51 · Lección:** antes de pasar por caja, repasar la lista completa del repo (`compras/compras.md`), no de memoria.
 - **19:06 · Covirán:** Tabasco normal 🟢 · **Tabasco verde de jalapeño (el que le gusta): no hay → Típicos Market ahora** · crackers de maíz: no hay, pregunta cuándo los traen (margen hasta el 29) · Worcestershire: hay una antigua en casa, olerla antes de comprar otra.
 - **19:27 · Gastos:** tique de Covirán (7,74 €: 1 yogur griego, Tabasco 60 ml, 2 paquetes de placas de canelón = 40 placas) apuntado. Total: 202,52 €. Placas: **40** (hacen falta ~20: los canelones mini se parten). En el tique sale **1 solo yogur griego** y **no salen jalapeños**.
+- **19:45 · Espátulas de silicona al horno** ahora (180 °C, 30 min), antes del rustido del canelón de las 20:30.
