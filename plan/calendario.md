@@ -87,12 +87,12 @@
 ### Lun 21 · Teletrabajo + tarde
 > 🔄 **Cambio del lun 21 (17:16) · manda sobre lo de abajo.**
 > - **Ya:** Chris Young tanda 2 → **2 bolsas de 1 L** ❄️ · gnocchi 80 ❄️.
-> - **~17:20 · Mercadona:** **1 pollo asado** (Chris Young tanda 3) + **carnes del canelón** (pollo ~1,05 kg, morcillo ~0,9 kg, cabecera de lomo ~1,2 kg) + verdura del rustido + lo que quede de la lista de Mercadona + **~30 huevos**.
+> - **~17:20 · Mercadona:** **1 pollo asado** (Chris Young tanda 3) + **carnes del canelón** (pollo ~1,05 kg, morcillo ~0,9 kg, cabecera de lomo ~1,2 kg) + verdura del rustido + lo que quede de la lista de Mercadona. **Huevos: NO hoy** → Frutería San Miguel, la semana del 28 (ver mar 29).
 > - **Paseo de Laika:** el resto de la compra (Black Pepper Co, Típicos, Hermanos Ortiz, Mostenses).
 > - **Desde las 20:30 (Laika ya paseada):** canelón (rustido + relleno) · caldo Chris Young tanda 3 · salsa de tomate ×2 sin nata.
 > - Espátulas → otro día (horno ocupado con el canelón).
 - [ ] **Tarde · Cárnico: carnes del relleno del canelón** (pollo ~1,05 kg, morcillo ~0,9 kg, cabecera de lomo ~1,2 kg) → nevera → **rustir el mar 22 como tarde** (carne fresca, 1–2 días)
-- [ ] **Tarde · huevos: ~30** (tortilla, yemas del tartar, huevos duros y mayonesa de la ensaladilla, mayonesa de chipotle + margen; caducidad después del 31) → nevera
+- [ ] ~~**Tarde · huevos: ~30**~~ → **cambio (21 dic, 18:06): se compran en Frutería San Miguel la semana del 28** (antes del roner del mié 30 a las 9:00) · (tortilla, yemas del tartar, huevos duros y mayonesa de la ensaladilla, mayonesa de chipotle + margen; caducidad después del 31) → nevera
 - [ ] **Tarde · compra grande de secos y botes** (decidido el 20 dic: todo lo que aguanta, ya comprado): **Típicos Market + Black Pepper Co** (totopos, aceite de sésamo tostado, furikake ×2 con Guadalajara, sésamo umeboshi, **chipotle en adobo**) · **Hermanos Ortiz** (aceitunas rellenas de anchoa, piparras; mirar fechas) · **tienda china de Mostenses** (crackers de nori, extra para Guadalajara) · **Covirán** (crackers de maíz) · **súper** (jalapeños, Tabasco verde, pepinillos, alcaparras, Dijon, Worcestershire, mostaza antigua, curry suave, chutney de mango, pasta corta rugosa del mac n cheese, placas de canelón, quesos del mac n cheese en pieza, mantequilla extra, harinas, fino, brandy, Jerez, PX; y lo que aguanta una semana: girasol de la mayonesa, bonito, comté, cheddar y emmental en pieza sin abrir, parmesano, mantequilla, vino blanco; boquerones solo si la fecha llega al 31) · **material** (palillos, servilletas, papel de horno, chuches (bolsas de vacío: ya hay))
 - [ ] **Espátulas de silicona** que huelen a detergente: horno a **180 °C, 30 min** (mirar que el mango aguante); si siguen oliendo, remojo con bicarbonato una noche y repetir el mié 23. Antes o después del rustido del canelón (movido aquí desde el vie 18)
 - [ ] Durante la jornada: **prueba del shari** con 250 g (lo que se cocerá en cada tanda del 31) y prueba de tamaño de nigiri con 13 g · **práctica de formado** (bolear y montar muchas piezas) · **que Clara cate el arroz** (el dulzor del aliño)
@@ -141,7 +141,7 @@
 
 ### Mar 29 · Mañana y tarde
 - [ ] **Covirán**: crackers de maíz (tortilla)
-- [ ] Mañana · **compra fresca**: Frutería San Miguel (patatas Kennebec para la tortilla, patatas y zanahoria de la ensaladilla, cogollos (huevos: ya comprados el lun 21), **tomates Raf**, **salmón ahumado**, limones, hierbas) + Cárnico (pollo del coronation)
+- [ ] Mañana · **compra fresca**: Frutería San Miguel (patatas Kennebec para la tortilla, patatas y zanahoria de la ensaladilla, cogollos, **~30 huevos** (cambio del 21 dic: se compran aquí, no el lun 21), **tomates Raf**, **salmón ahumado**, limones, hierbas) + Cárnico (pollo del coronation)
 - [ ] Resto de la crema (si quedó alguna tanda)
 - [ ] **Coronation**: asar el pollo + base de curry reducida → nevera
 - [ ] **Gildas** (100) → táper en nevera, en capas con papel

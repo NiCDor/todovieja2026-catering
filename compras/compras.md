@@ -88,7 +88,7 @@
 **Frutería San Miguel**
 - [ ] Patatas: **tortilla ~2 kg** (480 g sin pelar por tortilla de 3 huevos × 3 = ~1,45 kg + margen) (Kennebec; si no hay, **Spunta**) · ~~fritas: Agria~~ ✅ **comprada el vie 18** (2 kg) · **parmentier de las carrilleras: ~1 kg de Agria** · **ensaladilla**: 3 medianas o 2 grandes por tanda (ver ficha para 35)
 - [ ] Zanahoria (ensaladilla)
-- [ ] **Huevos → se compran el lun 21** (no el 28–30): **~30 (2½ docenas)**. Cuenta: tortilla 9 · yemas del steak tartar 5 · ensaladilla 2 tandas (6 duros + 2 para la mayonesa) · mayonesa de chipotle 1 → ~23 + margen. **Se pasteurizan el 30 en el roner** los de tortilla, yemas y mayonesas (los duros no hace falta)
+- [ ] **Huevos: ~30 (2½ docenas) en Frutería San Miguel, el 28 o el 29** (cambio del 21 dic, 18:06: ya no el lun 21). Antes del roner del mié 30 a las 9:00. Cuenta: tortilla 9 · yemas del steak tartar 5 · ensaladilla 2 tandas (6 duros + 2 para la mayonesa) · mayonesa de chipotle 1 → ~23 + margen. **Se pasteurizan el 30 en el roner** los de tortilla, yemas y mayonesas (los duros no hace falta)
 - [ ] **Tomate tipo Raf de invierno, pequeño: ~10–11** (fuera de la nevera)
 - [ ] **Salmón ahumado: 2 paquetes** (crackers de nori) → nevera
 - [ ] Cogollos (~3 bandejas de 6), naranjas, limones, hierbas, cebolla, ajo, chalota
