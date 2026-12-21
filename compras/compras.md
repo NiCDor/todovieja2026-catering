@@ -200,7 +200,7 @@
 - Mac n cheese: pasta corta rugosa, cheddar curado en pieza, mozzarella baja humedad, panko, pimentón ahumado
 - Canelón: emmental rallado · Recena: emmental en lonchas y pavo (solo si caducan después del 31)
 - Cogollo: mostaza a la antigua, miel
-- Despensa: harina de repostería y normal, fino (1 botella), PX, vino blanco, girasol (mayonesas)
+- Despensa: **sal** (añadida el 21 dic, 21:17) · harina de repostería y normal, fino (1 botella), PX, vino blanco, girasol (mayonesas)
 - Gildas: boquerones solo si la fecha llega al 31
 - Material: papel de horno, film, aluminio, servilletas (muchas), palillos cortos (~150), chuches
 - Ya NO: bonito (2 botes, Lidl 20 dic) · tomate concentrado (Covirán 19 dic) · brandy y Jerez dulce (sustituidos)
