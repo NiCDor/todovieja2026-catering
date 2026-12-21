@@ -379,3 +379,4 @@ Registro de sesiones de trabajo con Claude.
 - **10:29 · Aceite de albahaca → congelador ✅** en bote de cristal, de pie, lleno casi a ras (decisión del anfitrión). **Recordatorio: sacarlo a la nevera la noche del mar 29.** Congelador y calendario cambiados.
 - **10:31 · Nigiri de salmonete:** crudo **no es recio** (carne fina, sabor casi a marisco; en Japón *himeji*, casi siempre con piel soasada). Montaje **piel arriba**, cortes muy superficiales en la piel **en la tabla, antes de montar**, soplete justo antes de servir. **Primera vez → prueba obligatoria: lun 28** con 1 lomo apartado el 22 (6 días congelado, apto). Ficha y calendario cambiados.
 - **10:32 · Prueba del salmonete: sin arroz**, solo el lomo sopleteado para ver cómo responde la piel. Ficha y calendario cambiados.
+- **10:37 · Gastos:** tique de Lidl del 20 dic (36,73 €) apuntado; tique del rabo (Carnicería Noviciado 20, 1,565 kg, 28,95 €) ya estaba, se completa. Total: 143,23 €.
