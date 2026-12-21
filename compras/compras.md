@@ -99,7 +99,7 @@
 - [ ] Lácteos: leche entera ~2,5 L, nata, mantequilla (mac n cheese y bechamel) + **recena: 1 pastilla de mantequilla de 250 g**
 - [ ] **Recena** (5 sándwiches): emmental en lonchas ~200 g (10 lonchas) y pavo en lonchas ~150 g (10–15 lonchas)
 - [ ] Quesos del mac n cheese (cheddar maduro, mozzarella baja humedad) y Emmental del canelón
-- [ ] Yogur griego, mermelada de albaricoque, almendra laminada (coronation)
+- [ ] Yogur griego (**2, comprados en Mercadona el 21**, si la fecha llega al 31), mermelada de albaricoque, almendra laminada (coronation)
 - [ ] Tartar: pepinillos, alcaparras, Dijon, Worcestershire, Tabasco (+ **Tabasco verde de jalapeño**)
 - [ ] Mostaza a la antigua, miel, vinagre de manzana (vinagretas del cogollo)
 

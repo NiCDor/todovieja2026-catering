@@ -391,3 +391,4 @@ Registro de sesiones de trabajo con Claude.
 - **18:09 · Cebolla roja encurtida (saam):** se hace **estos días** (lun 21–mié 23) y se deja hecha en nevera (aguanta 2–3 semanas). Ingredientes al Mercadona de hoy: 2 cebollas rojas medianas + vinagre de manzana. Compras cambiado.
 - **18:09 · Miga del canelón:** pan del día cortado en dados y secado al aire hasta las 20:30 (o unos minutos en el horno al precalentar).
 - **18:12 · Coronation: sin chutney de mango.** Estaba mal en compras y calendario; la ficha (Diego Doal) no lo lleva. Corregido.
+- **18:12 · Coronation:** se compran hoy **2 yogures griegos** en Mercadona (ficha: ~200 g). Mirar que caduquen después del 31.
