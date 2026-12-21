@@ -373,3 +373,4 @@ Registro de sesiones de trabajo con Claude.
 
 ## 2026-12-21 (lun, mañana) · Gnocchi
 - **10:00 · Se retoma Todovieja.** Hoy, mañana y tarde: **gnocchi ×1,6 (~80 uds) + salsa de tomate ×2 sin nata** → ❄️. Pendiente confirmar si las verduras se asaron anoche.
+- **10:01 · Verduras de los gnocchi: no se asaron anoche** → se asan ahora en el horno. Pauta: **200 °C**, una sola capa, sin tapar. En crudo: **~450 g de patata Kennebec** entera con piel y pinchada (entra la primera, 50–60 min) + **~250 g de calabaza y ~100 g de zanahoria** en trozos de 2–3 cm (entran a los ~20 min, 30–40 min hasta que estén tiernas y algo secas). Bandeja: ~½ patata, ~⅓ calabaza, el resto zanahoria.
