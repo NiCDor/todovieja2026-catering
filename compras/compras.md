@@ -133,7 +133,7 @@
 - [ ] **Fino: 1 botella de 75 cl** para el caldo del 31 (~4–5 cl por ½ L) · Vinagre de sidra (caldo), brandy, Jerez dulce y seco (canelón), Pedro Ximénez (carrilleras), manteca de cerdo
 - [ ] Sushi: dashi o kombu + katsuobushi, wasabi bueno
 - [ ] Saam: chipotle en adobo → **en Black Pepper Co** (lun 21) · 🟢 bolsas de vacío (ya hay)
-- [ ] Coronation: curry suave, chutney de mango
+- [ ] Coronation: curry suave (ficha de Diego Doal: sin chutney)
 - [ ] **Chuches** para toda la partida (salen en la web como "Power-up"), y algún bol para ponerlas
 - [ ] Vinagre blanco (patatas fritas, 60 ml)
 
