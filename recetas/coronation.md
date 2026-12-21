@@ -25,7 +25,7 @@
 | Caldo de pollo | 150–200 ml | 600–800 ml (**del caldo de huesos**) |
 | Mayonesa (comercial o con huevo pasteurizado) | 4 cdas | ~16 cdas (~250 g) |
 | Yogur griego | 3 cdas | ~12 cdas (~200 g) |
-| Mermelada de albaricoque | 1–2 cdas | 4–8 cdas |
+| Mermelada de **melocotón** (21 dic: al anfitrión le gusta más; antes albaricoque) | 1–2 cdas | 4–8 cdas |
 | Dijon | 1 cdta | 4 cdtas |
 | Base | **pan de semillas rebanado de Panic** (decidido el 16 dic) | ~40 trozos. **Encargarlo con antelación**: se agota |
 | Topping | almendra laminada tostada, cilantro o cebollino | almendra + cebollino |

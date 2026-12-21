@@ -11,6 +11,7 @@
 **Fuente:** [receta original completa](fuentes/canelon-ruscalleda.md) ([vídeo](https://youtu.be/7ksoHXcrKdQ)).
 
 > 🔄 **21 dic: se hace la MITAD del relleno** (al anfitrión siempre le sobra): pollo ~0,5 kg (comprado 1,06) · cerdo en tacos 0,58 kg · añojo en tacos 0,486 kg · verduras a la mitad (1–2 cebollas moradas, 1 zanahoria, 1 puerro, trocito de apio, ½ cabeza de ajo, 2 tomates) · miga ~40 g · nata ~50 ml. Bechamel y placas, igual (35).
+> 🔄 **21 dic:** **sin brandy ni Jerez dulce** → chorro de **vino blanco** + un chorrito de **vinagre de manzana** (que no domine) · **manteca → grasa de pollo** de los caldos Chris Young (tarro en la nevera).
 
 > ⚖️ **Reescalado a 35 canelones (16 dic):** la tabla está calculada al 60 % (40 uds). Para 35, usar **~52 % del original → pollo ~1,05 kg, morcillo ~0,9 kg, cabecera de lomo ~1,2 kg** y el resto en proporción. La bechamel se queda igual (sobra un poco para cubrir bien).
 

@@ -187,3 +187,20 @@
 - [ ] **Mantequilla**: un paquete de 250 g (mac n cheese ~75 g + lo que surja)
 - [ ] **Nata para montar 35 %** (no la de cocinar: aguanta el calor sin cortarse y sabe más a nata): **~750 ml en total** → mac n cheese ~350 ml (la bechamel ×1,5 lleva ~1,1 L: ~750 ml de leche entera + ~350 ml de nata) + salsa de los gnocchi ~400 ml (el 30)
 - [ ] **Leche entera**: 1 L (bechamel del mac n cheese)
+
+---
+
+## 🛒 21 dic (tarde) · Lo que queda tras Mercadona
+**Covirán (ahora):** yogur griego ×2 (solo si caduca después del 31) · Tabasco normal y verde (no había en Mercadona) · **jalapeños en rodajas** (se olvidaron en Mercadona) · placas de canelón (~45) · crackers de maíz (~40, si hay) · nata si hay buena opción.
+
+**Segunda compra en Mercadona (mar 22 o mié 23):**
+- **Nata para montar: faltan ~800 ml** (hay 2 × 600 ml = 1,2 L; hacen falta ~2 L: bechamel 750 ml, salsa de gnocchi 300–400 ml, mac n cheese)
+- Tartar: pepinillos, alcaparras, Dijon, Worcestershire
+- Coronation: curry suave, pimentón picante, almendra laminada
+- Mac n cheese: pasta corta rugosa, cheddar curado en pieza, mozzarella baja humedad, panko, pimentón ahumado
+- Canelón: emmental rallado · Recena: emmental en lonchas y pavo (solo si caducan después del 31)
+- Cogollo: mostaza a la antigua, miel
+- Despensa: harina de repostería y normal, fino (1 botella), PX, vino blanco, girasol (mayonesas)
+- Gildas: boquerones solo si la fecha llega al 31
+- Material: papel de horno, film, aluminio, servilletas (muchas), palillos cortos (~150), chuches
+- Ya NO: bonito (2 botes, Lidl 20 dic) · tomate concentrado (Covirán 19 dic) · brandy y Jerez dulce (sustituidos)
