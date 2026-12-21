@@ -31,7 +31,8 @@ Pasar a la nevera **sobre rejilla y papel absorbente** para que se descongelen d
 
 ## 🧪 Prueba (21 dic: primera vez → hay que probarlo)
 - **Cuándo:** lun 28, en la práctica de nigiri. Se aparta **1 lomo** del lote del mar 22 (envasado aparte): el 28 lleva 6 días congelado (≥ 5 → apto para crudo). La noche del 27, a la nevera.
-- **Qué probar:** profundidad de los cortes en la piel (muy superficiales: el lomo es fino y se parte) · cortes **antes de montar, en la tabla** · cuánto soplete (piel ampollada y dorada, carne cruda debajo) · ¿soplete sobre el nigiri ya montado o antes? · acabado: nikiri vs. sal en escamas vs. gotas de lima.
+- **Formato (21 dic): sin arroz**, solo el lomo en la tabla para ver cómo funciona el sopleteado.
+- **Qué probar:** profundidad de los cortes en la piel (muy superficiales: el lomo es fino y se parte) · cortes **antes de montar, en la tabla** · cuánto soplete (piel ampollada y dorada, carne cruda debajo) · acabado: nikiri vs. sal en escamas vs. gotas de lima.
 - **Necesita el soplete** listo para el 28.
 - Notas del 21 dic: el salmonete crudo **no es recio**: carne fina y delicada, sabor casi a marisco. En Japón (*himeji*) se ve en barras de nivel, casi siempre con la piel soasada (cruda, la piel queda gomosa). Montaje: **piel hacia arriba**, soplete justo antes de servir.
 
