@@ -142,7 +142,7 @@
 - [ ] **Sal de anchoa** → táper seco, fuera de la nevera
 - [ ] **Las dos vinagretas** del cogollo → nevera
 - [ ] **Saam**: bolsas al roner (~60 °C) → sacar el jugo → clarificar y reducir → nevera · deshuesar la costilla · mayonesa de chipotle
-- [ ] Noche: pasar a la nevera el **salmonete** y el **aceite de albahaca**
+- [ ] Noche: pasar a la nevera el **salmonete** y el **aceite de albahaca** (⚠️ está en el congelador desde el 21 dic, en bote de cristal: **no olvidar sacarlo**)
 
 ### Mié 30 · Mañana y tarde · la víspera
 **Mañana**

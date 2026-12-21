@@ -32,6 +32,7 @@
 | Costilla del saam (al vacío, 1,5 kg) | bolsas de vacío planas | ~1,5 L | 21 | 29 (nevera) |
 | Salmonete (lomos) | envasado plano | 1,5 L | 22–23 | 30 (nevera, 24 h) |
 | Langostinos crudos (~35, ya en el congelador) | caja | ~1,5 L | ya está | 30 (nevera, 24 h) |
+| **Aceite de albahaca** (~250 g, filtrado) | bote de cristal, de pie, lleno casi a ras | ~0,3 L | 21 ✅ | **29 noche (nevera)** → tomate del 31 |
 | **Total** | | **~36 L netos ≈ 50 L con huecos** | | |
 
 ✅ Cabe con disciplina de bolsa plana. ❌ No cabría con tápers ni con platos montados.
