@@ -393,3 +393,4 @@ Registro de sesiones de trabajo con Claude.
 - **18:12 · Coronation: sin chutney de mango.** Estaba mal en compras y calendario; la ficha (Diego Doal) no lo lleva. Corregido.
 - **18:12 · Coronation:** se compran hoy **2 yogures griegos** en Mercadona (ficha: ~200 g). Mirar que caduquen después del 31.
 - **18:23 · Mercadona, ya en el carro:** 4 L de leche entera UHT · 2 pastillas de mantequilla · 2 yogures griegos (coronation) · pan (miga del canelón) · cerveza sin gluten (Clara) · **2 tomates** (+2 en casa = 4 del rustido) · **cebollas** (rojas: encurtido + rustido; 1 normal para el caldo). Ahora: puerro y apio.
+- **18:28 · Carnes del canelón (Mercadona):** ya en el carro **2 cuartos traseros de pollo**. Objetivo de la ficha (35 uds, ~52 %): pollo ~1,05 kg · morcillo ~0,9 kg · cabecera de lomo ~1,2 kg.
