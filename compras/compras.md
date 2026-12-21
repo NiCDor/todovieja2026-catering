@@ -31,7 +31,7 @@
   - **Steak tartar: 1 kg de picaña de ternera, cortada a cuchillo** → a primera hora, en el paseo de Laika
   - **Lomo alto: 3 filetes muy gordos** (de la finca o el lomo alto que más le guste allí)
   - Carnes del canelón (pollo, morcillo y cabecera de lomo, ver ficha) → el **vie 18** o el **mié 23**
-  - Pollo del coronation (muslos y contramuslos) → el **29**
+  - ~~Pollo del coronation~~ → **pollo ya asado en 4 trozos, en Mercadona, el 29** (cambio del 21 dic)
 
 **Hermanos Ortiz**
 - [ ] Aceitunas rellenas de anchoa: **~6 botes** de ~350 g (200 para 100 gildas + 1 bote para la ensaladilla). Revisar cuántas trae cada bote
@@ -104,7 +104,7 @@
 - [ ] Mostaza a la antigua, miel, vinagre de manzana (vinagretas del cogollo)
 
 **Cárnico**
-- [ ] Pollo del coronation (encargado)
+- [ ] Pollo del coronation → **Mercadona, el 29: pollo ya asado, en 4 trozos, 2–3 uds (cantidad por confirmar)** (cambio del 21 dic: ya no de Cárnico; si se llegó a encargar allí, anularlo)
 
 ## Mié 30 · Recoger (tarde)
 - [ ] **Panic**: pan de semillas rebanado (encargado) + **1 pan de molde para la recena** (el 30 es miércoles: hay)

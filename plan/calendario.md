@@ -137,14 +137,14 @@
 - [ ] **Nikiri y sushi-zu** (aguantan semanas)
 - [ ] **Práctica de nigiri** en la comida (150 g de arroz, formado de 13 g, con pescado barato o atún congelado apto para crudo) · 🧪 **prueba del nigiri de salmonete** (primera vez): el lomo apartado el 22 (a la nevera la noche del 27) · **sin arroz**: solo el lomo, cortes en la piel + soplete · **soplete listo**
 - [ ] **Encargar en Panic el pan de semillas rebanado y el pan de molde de la recena** para recoger el 30 (el de molde solo lo hay miércoles y viernes)
-- [ ] Llamar a Cárnico: confirmar los encargos (**todo se recoge el 31 por la mañana**: croquetas, **lomo alto y wagyu fileteado**, el pollo del 29 y **el tartar cortado a cuchillo para el 31 a primera hora** (preguntar a qué hora abren el 31; se recoge en el paseo de Laika)
+- [ ] Llamar a Cárnico: confirmar los encargos (**todo se recoge el 31 por la mañana**: croquetas, **lomo alto y wagyu fileteado** y **el tartar cortado a cuchillo para el 31 a primera hora** (preguntar a qué hora abren el 31; se recoge en el paseo de Laika)
 - [ ] Noche: pasar a la nevera **el caldo** y la **costilla del saam** (sin abrir la bolsa)
 
 ### Mar 29 · Mañana y tarde
 - [ ] **Covirán**: crackers de maíz (tortilla)
-- [ ] Mañana · **compra fresca**: Frutería San Miguel (patatas Kennebec para la tortilla, patatas y zanahoria de la ensaladilla, cogollos, **~30 huevos** (cambio del 21 dic: se compran aquí, no el lun 21), **tomates Raf**, **salmón ahumado**, limones, hierbas) + Cárnico (pollo del coronation)
+- [ ] Mañana · **compra fresca**: Frutería San Miguel (patatas Kennebec para la tortilla, patatas y zanahoria de la ensaladilla, cogollos, **~30 huevos** (cambio del 21 dic: se compran aquí, no el lun 21), **tomates Raf**, **salmón ahumado**, limones, hierbas) + **Mercadona (pollo asado en 4 trozos para el coronation**; cambio del 21 dic, ya no Cárnico)
 - [ ] Resto de la crema (si quedó alguna tanda)
-- [ ] **Coronation**: asar el pollo + base de curry reducida → nevera
+- [ ] **Coronation**: desmenuzar el pollo asado de Mercadona (ya no se asa en casa) + base de curry reducida → nevera
 - [ ] **Gildas** (100) → táper en nevera, en capas con papel
 - [ ] **Sal de anchoa** → táper seco, fuera de la nevera
 - [ ] **Las dos vinagretas** del cogollo → nevera

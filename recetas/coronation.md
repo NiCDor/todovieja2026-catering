@@ -4,7 +4,7 @@
 |---|---|
 | Estado | ✅ Receta elegida |
 | Servicio | Comida, primeros fríos (14:00–15:00) |
-| Cuándo | Pollo asado el **29** · base de curry el **29** · mezcla el **30** (mejor de un día para otro) · montaje el 31 |
+| Cuándo | Pollo ya asado (Mercadona) comprado y desmenuzado el **29** · base de curry el **29** · mezcla el **30** (mejor de un día para otro) · montaje el 31 |
 | ¿Congela? | No |
 | Cantidad 35 pax | **Receta ×4** → ~1,6 kg de pollo asado desmenuzado (~2,5 kg de muslos y contramuslos en crudo) → ~40 montaditos |
 | Delegable | **Montaje sí** |
@@ -12,6 +12,8 @@
 **Fuente:** [receta original](fuentes/coronation-diegodoal.md) ([vídeo, receta nº 4](https://youtu.be/QCg-7yvhjSc))
 
 > ⚖️ **Reescalado a 35 bocados (16 dic):** la tabla está calculada para ×4. Para 35 tartaletas, usar **×3,5 → ~1,4 kg de pollo asado (~2,2 kg en crudo)** y el resto en proporción.
+
+> 🛒 **Pollo: de Mercadona** (21 dic: "es el mejor"; ya no de Cárnico). Se compra el **29**. **Pollo ya asado, el que viene en 4 trozos** → no hay que asar nada. Para ~1,4 kg de carne limpia harían falta 2–3 pollos (estimación; por confirmar). Ya lleva sal: probar antes de añadir más.
 
 ## Ingredientes ×4
 | | Original | **×4** |
@@ -31,7 +33,7 @@
 | Topping | almendra laminada tostada, cilantro o cebollino | almendra + cebollino |
 
 ## Elaboración
-1. **29 de diciembre:** asar los muslos y contramuslos → enfriar rápido → desmenuzar → nevera.
+1. **29 de diciembre:** pollo asado de Mercadona (en 4 trozos) → quitar piel y huesos → desmenuzar → nevera.
 2. **29 de diciembre:** pochar la cebolla → concentrado + curry + pimentón 1 min → vino blanco → caldo → **reducir hasta que quede una pasta densa** → **enfriar del todo** (si se mezcla caliente con la mayonesa, se corta).
 3. **30 de diciembre:** mayonesa + yogur + mermelada + Dijon + la pasta de curry fría → pollo → probar de sal (y unas gotas de limón si hace falta) → nevera tapado.
 4. **31 de diciembre:** montar sobre el pan **justo antes** de sacarlas (si no, se reblandecen) → almendra y cebollino → en tandas desde la nevera (regla de 2 h).
