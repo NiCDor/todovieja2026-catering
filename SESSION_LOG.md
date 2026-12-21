@@ -392,3 +392,4 @@ Registro de sesiones de trabajo con Claude.
 - **18:09 · Miga del canelón:** pan del día cortado en dados y secado al aire hasta las 20:30 (o unos minutos en el horno al precalentar).
 - **18:12 · Coronation: sin chutney de mango.** Estaba mal en compras y calendario; la ficha (Diego Doal) no lo lleva. Corregido.
 - **18:12 · Coronation:** se compran hoy **2 yogures griegos** en Mercadona (ficha: ~200 g). Mirar que caduquen después del 31.
+- **18:23 · Mercadona, ya en el carro:** 4 L de leche entera UHT · 2 pastillas de mantequilla · 2 yogures griegos (coronation) · pan (miga del canelón) · cerveza sin gluten (Clara) · **2 tomates** (+2 en casa = 4 del rustido) · **cebollas** (rojas: encurtido + rustido; 1 normal para el caldo). Ahora: puerro y apio.
