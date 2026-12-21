@@ -2,7 +2,7 @@
 
 | Planificación | |
 |---|---|
-| Estado | ✅ Técnica definida (avozmechef) · pendiente de prueba |
+| Estado | ✅ Técnica definida (avozmechef) · 🧪 **prueba obligatoria antes del 31** (primera vez que lo hace; decidido el 21 dic) |
 | Cuándo | Comprar **ya en lomos** en la pescadería y **congelar el mar 22** (Mercado de Ayala, misma visita que la costilla) · nevera **el 30** (24 h) · el 31 solo atemperar, soplete y formar |
 | ¿Congela? | **Obligatorio** (anisakis): ≥ 5 días en congelador doméstico de 3 estrellas |
 | Cantidad 35 pax | 40 uds → **4 piezas por salmonete** (2 por lomo) → **11 salmonetes grandes de ~200–250 g** (unos 22–25 cm; ~2,5 kg), 1 de margen (decidido el 18 dic) |
@@ -28,6 +28,12 @@ Pasar a la nevera **sobre rejilla y papel absorbente** para que se descongelen d
 5. Los lomos están en nevera hasta 15–20 min antes; luego se atemperan ligeramente.
 
 > El aburi **no sustituye** la congelación: la seguridad viene de los 5 días a −18 °C.
+
+## 🧪 Prueba (21 dic: primera vez → hay que probarlo)
+- **Cuándo:** lun 28, en la práctica de nigiri. Se aparta **1 lomo** del lote del mar 22 (envasado aparte): el 28 lleva 6 días congelado (≥ 5 → apto para crudo). La noche del 27, a la nevera.
+- **Qué probar:** profundidad de los cortes en la piel (muy superficiales: el lomo es fino y se parte) · cortes **antes de montar, en la tabla** · cuánto soplete (piel ampollada y dorada, carne cruda debajo) · ¿soplete sobre el nigiri ya montado o antes? · acabado: nikiri vs. sal en escamas vs. gotas de lima.
+- **Necesita el soplete** listo para el 28.
+- Notas del 21 dic: el salmonete crudo **no es recio**: carne fina y delicada, sabor casi a marisco. En Japón (*himeji*) se ve en barras de nivel, casi siempre con la piel soasada (cruda, la piel queda gomosa). Montaje: **piel hacia arriba**, soplete justo antes de servir.
 
 ## Dudas
 - ¿Sal en escamas o ralladura de lima sobre la piel en vez de nikiri en alguna pieza? (variante típica del salmonete en aburi)

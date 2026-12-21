@@ -95,7 +95,7 @@
 ### Mar 22 · Oficina por la mañana + tarde · 🚇 Mercado de Ayala
 - [ ] **18:30 · recoger los salmonetes encargados** (después de trabajar) ✅ encargo hecho el 18
 - [ ] Tarde (~17:00–19:00, en metro, unas 2 h): **Mercado de Ayala** → **costilla Duroc** (~1,5 kg). Comprobar antes el horario de tarde del mercado
-- [ ] Al volver: **salmonete** → secar, envasar en plano → ❄️ **ese mismo día** (necesita ≥ 5 días: el 30 lleva 8)
+- [ ] Al volver: **salmonete** → secar, envasar en plano → ❄️ **ese mismo día** (necesita ≥ 5 días: el 30 lleva 8) · **apartar 1 lomo en bolsa aparte para la prueba del 28**
 - [ ] **~19:30 · costilla al roner**, 65 °C, 18 h → sale el mié a las ~13:30
 
 ### Mié 23 · Teletrabajo · ópera a las 19:00
@@ -128,7 +128,7 @@
 - [ ] Mañana · **compra**: Frutería San Miguel (crema: calabaza, zanahoria, puerro, ajo) + **Lidl o Mercadona** (boquerones, lácteos, quesos, caldo comprado para la crema, lo que falte de secos)
 - [ ] Crema de calabaza (fecha por decidir: la del 18 no se hizo)
 - [ ] **Nikiri y sushi-zu** (aguantan semanas)
-- [ ] **Práctica de nigiri** en la comida (150 g de arroz, formado de 13 g, con pescado barato o atún congelado apto para crudo)
+- [ ] **Práctica de nigiri** en la comida (150 g de arroz, formado de 13 g, con pescado barato o atún congelado apto para crudo) · 🧪 **prueba del nigiri de salmonete** (primera vez): el lomo apartado el 22 (a la nevera la noche del 27) · cortes en la piel + soplete · **soplete listo**
 - [ ] **Encargar en Panic el pan de semillas rebanado y el pan de molde de la recena** para recoger el 30 (el de molde solo lo hay miércoles y viernes)
 - [ ] Llamar a Cárnico: confirmar los encargos (**todo se recoge el 31 por la mañana**: croquetas, **lomo alto y wagyu fileteado**, el pollo del 29 y **el tartar cortado a cuchillo para el 31 a primera hora** (preguntar a qué hora abren el 31; se recoge en el paseo de Laika)
 - [ ] Noche: pasar a la nevera **el caldo** y la **costilla del saam** (sin abrir la bolsa)
