@@ -411,4 +411,4 @@ Registro de sesiones de trabajo con Claude.
 - **21:30 · Pollo asado para el caldo:** el caldito del de **Mercadona** es "1000 veces mejor" que el del **Lidl** (probados los dos) → comprar el de Mercadona. Ficha del caldo cambiada.
 - **21:31 · Coronation:** el pollo se compra en **Mercadona** el 29 (ya no en Cárnico). **Ya asado, el que viene en 4 trozos** → no se asa en casa. **1 pollo entero** (21:32), con la salsa reescalada a ×1,6. Ficha, compras y calendario cambiados.
 - **21:47 · Caldo Chris Young tanda 3:** a presión (2ª raya), con el jugo de las bolsas y 2 L de agua, sin sal. **1 h** → apagar hacia las **22:50**, despresurización natural.
-- **21:49 · Cebolla encurtida:** quedan solo 2 cebollas rojas y se quiere hacer un **tarro entero** → comprar más. `compras/compras.md` cambiado.
+- **21:49 · Cebolla encurtida:** quedan solo 2 cebollas rojas y se quiere hacer un **tarro entero** → al momento cambia: **tarro más pequeño con las 2 que hay**; comprar más queda como opcional. `compras/compras.md` cambiado.
