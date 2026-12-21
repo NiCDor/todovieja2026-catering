@@ -19,6 +19,14 @@
 
 > ⚖️ **Cantidad definitiva (16 dic): 1 gnocchi por persona**, servido en cucharita con su salsa → 35 + margen = ~50 uds → **la receta base tal cual (×1)**: 335 g de puré, 95–100 g de harina, 1 yema; salsa ×1 (o ×1,5 para ir holgado). La tabla de abajo (×3,3) queda solo como referencia.
 
+## 📝 Tanda real del lun 21 dic (lo que funcionó)
+- **Asado:** 200 °C, papel de horno, **sin aceite**, sin tapar. Patata Kennebec (555 g en crudo, pequeñas, enteras, lavadas, secadas y pinchadas) al fondo; a los ~25 min, calabaza pelada (259 g) + zanahoria pelada (124 g) en dados de 2 cm delante. Unos 30–35 min más. Zanahoria algo tostada en los bordes: suma (punto caramelizado), solo quitar lo negro.
+- **Puré:** patata pelada en caliente y pasada por **aplastapatatas** (solo presionar, sin remover) → 350 g · calabaza+zanahoria **con batidora, sin agua**, golpes cortos → 180 g · total **530 g**. Mezclar con espátula, envolvente. Templar **destapado** en el mismo bol (salió una llamada: ~1 h 30 fuera, sin problema).
+- **Masa:** **1 sola yema** (huevo mediano-grande) · **29 g de parmesano** rallado fino · pizca de sal · pellizco de nuez moscada · harina de repostería: **solo ~⅓ de la prevista (~50 g de 159 g)** → bola lisa, compacta, que no se pega. El puré salió muy seco (asado sin aceite, Kennebec, rato destapado, menos calabaza) → **pide mucha menos harina que la ficha. Menos harina = más ligeros.**
+- **Juntar:** con espátula y al final con la mano, **apretando muy poco** (si se aprieta, salen densos). Si sale arenosa y con grietas, juntar un poco más antes de añadir harina.
+- **Tamaño elegido: ~7,5 g** (báscula de precisión) → **unos 100 gnocchi**. Formar cortando el rulo (almohadillas), **no bolear** uno a uno. Rebozado: solo un velo de harina, sacudido.
+- **Prueba de cocción:** agua con sal a **hervor suave**: burbujitas pequeñas que mueven el agua, **sin borbotones** (foto del 21 dic). Flota → 20–30 s más → espumadera. Aguantó entera.
+
 ## Ingredientes (×3,3 para 35 pax)
 | Bloque | Ingrediente | Receta base (2 rac.) | ×3,3 |
 |---|---|---|---|
