@@ -4,7 +4,7 @@
 
 | Planificación | |
 |---|---|
-| Estado | ❄️ **Hechos y congelados el lun 21 dic: ~80 uds** (prueba del 8 dic ✅) |
+| Estado | ❄️ **Hechos y congelados el lun 21 dic: 80 uds exactas** → **40 Nochevieja** · 20 Nochebuena · 20 Navidad (prueba del 8 dic ✅) |
 | Cuándo | **Todo el sáb 19** (decidido el 18 dic): asado de verduras por la mañana, masa y formado por la tarde (con ×1, menos de 1 h) |
 | ¿Congela? | Sí, en dos fases. Se cuecen **directamente congelados** |
 | Cantidad 35 pax | **1 por persona** + algo de margen; se hacen **~80 uds = receta ×1,6** (lo que sobre, para la familia en Salamanca y Guadalajara; decidido el 18 dic) |

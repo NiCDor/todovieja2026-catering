@@ -106,7 +106,7 @@
 - [ ] Inventario rápido del congelador y nevera casi vacía antes de irte
 
 ### 🎒 Para llevar a Guadalajara (jue 24) · añadido el 18 dic
-- [ ] **Gnocchi** de la tanda del sáb 19 (los que sobran de los ~80) → nevera portátil con acumuladores, que no se descongelen por el camino
+- [ ] **Gnocchi: 40 para la familia** (20 Nochebuena + 20 Navidad; los otros 40 se quedan para el 31) de la tanda del lun 21 → nevera portátil con acumuladores, que no se descongelen por el camino
 - [ ] **Crackers de nori** (tienda china junto al Mercado de los Mostenses) y **furikake** (Black Pepper Co): comprar **extra** para hacer en Guadalajara el plato de cracker de alga con salmón y furikake (se lo han pedido). **Límite: antes del mié 23.** Mejor el **lun 21 por la tarde** (el mar 22 la tarde va con Ayala y los salmonetes), junto con los de Todovieja. El salmón ahumado, allí
 
 ## 24–27 · Fuera
