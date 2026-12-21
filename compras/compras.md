@@ -74,7 +74,7 @@
 - [ ] **Salmonete en lomos con piel** (✅ encargado · **recoger a las 18:30**) → congelar esa misma noche
 
 ## Mié 23
-- [ ] Cebolla roja ×2 y vinagre de manzana (encurtido del saam)
+- [ ] Cebolla roja ×2 y vinagre de manzana (encurtido del saam) → **adelantado al Mercadona del lun 21** (se hace estos días)
 
 ## Lun 28 · Frutería San Miguel · crema
 - [ ] Calabaza (½ mediana por tanda), zanahorias (2–3 por tanda), puerro, ajo

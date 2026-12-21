@@ -388,3 +388,5 @@ Registro de sesiones de trabajo con Claude.
 - **17:16 · Chris Young tanda 2:** **2 bolsas de 1 L** congeladas ✅.
 - **17:16 · Replan de la tarde:** ahora **Mercadona** (1 pollo asado para la **tanda 3 de Chris Young** + **carnes del canelón** + verdura barata + lo que quede de su lista + huevos). El resto de la compra, en el paseo de Laika. **Se trabaja desde las 20:30**: canelón (rustido + relleno), caldo tanda 3 y salsa de tomate ×2 sin nata. Espátulas, otro día. Calendario, caldo, canelón y congelador cambiados.
 - **18:06 · Huevos:** no se compran hoy en Mercadona → **Frutería San Miguel, la semana que viene** (28 o 29, antes de pasteurizarlos el mié 30). Calendario y compras cambiados.
+- **18:09 · Cebolla roja encurtida (saam):** se hace **estos días** (lun 21–mié 23) y se deja hecha en nevera (aguanta 2–3 semanas). Ingredientes al Mercadona de hoy: 2 cebollas rojas medianas + vinagre de manzana. Compras cambiado.
+- **18:09 · Miga del canelón:** pan del día cortado en dados y secado al aire hasta las 20:30 (o unos minutos en el horno al precalentar).
