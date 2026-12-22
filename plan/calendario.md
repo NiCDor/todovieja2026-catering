@@ -178,7 +178,7 @@
   - **Servir:** ~25 copitas, ~30 chupitos, ~40 cucharitas, 5–6 bandejas, platos y tenedores para ~10 niños, fuentes, termo o jarra, servilletas, palillos
   - **Limpieza:** papel de cocina, trapos, bolsas de basura (el 31 por la noche y el 1 por la mañana no hay recogida)
   - ⚡ **Luz:** el 20 dic saltó con horno, placa, campana y calefacción a la vez. El 31, con horno y placa a tope (14:15 y 22:30), **calefacción, lavavajillas y lavadora apagados**
-  - **Sin apuntar en el repo:** bebidas, copas y uvas. ¿Quién se encarga?
+  - ✅ **Bebidas, copas y uvas: se encarga Clara**, va aparte (22 dic, 21:28)
 - [ ] Repasar la compra del 28 y el 29
 
 ### Lun 28 · Mañana y tarde
