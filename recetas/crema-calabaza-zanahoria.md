@@ -2,7 +2,7 @@
 
 | Planificación | |
 |---|---|
-| Estado | ❄️ **2 tarros grandes de aceitunas, ~1 L** (19 dic) · 🔲 **falta ½ L más: mié 23 por la mañana → 1 tarro más** (decidido el 22 dic) |
+| Estado | ❄️ **2 tarros grandes de aceitunas, ~1 L** (19 dic) · 🔲 **falta ½ L más: mié 23 por la mañana → 1 tarro más, o 2 si se ve con fuerzas** (con la calabaza que hay en casa, que si no se estropea) |
 | Uso | **Un chupito por persona, en la cena** (22 dic; antes, copita de ~20 cl) |
 | Cuándo | ✅ Hecha el **sáb 19** · a la nevera el **mar 29 a las 10:00**, con el caldo (los tarros tardan más que una bolsa plana) · calentar el 31 |
 | ¿Congela? | **Sí** (decisión del 18): bolsas planas al congelador. El 30, a la nevera para descongelar |

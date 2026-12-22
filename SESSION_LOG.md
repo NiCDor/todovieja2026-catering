@@ -472,7 +472,7 @@ Registro de sesiones de trabajo con Claude.
 - **21:09 · Tarta de queso de Toti: la hace Clara y la receta la controla ella.** Falta su lista de ingredientes para la compra del 28.
 - **21:10 · Crema de calabaza: no se hace más.** Hay poca, pero va en **chupito**, como mucho uno por persona, para quien se quede a cenar (cree que serán menos de 40). Ficha, README, congelador, calendario y día 31 cambiados.
 - **21:11 · Crema, cantidad real: 2 tarros grandes de aceitunas de Mercadona, ~1 L en total.** Calcula **~30 personas** a cenar y chupitos de ~5 cl o un poco más → harían falta ~1,5 L. Propuesta: alargarla con caldo de Chris Young, del que sobra.
-- **21:12 · Crema, decidido:** nada de alargarla con caldo. **Mañana (mié 23) por la mañana hace ½ L más y llena otro tarro** → ~1,5 L en 3 tarros. Ficha, README, congelador, calendario y compras cambiados.
+- **21:12 · Crema, decidido:** nada de alargarla con caldo. **Mañana (mié 23) por la mañana hace ½ L más y llena otro tarro** → ~1,5 L en 3 tarros. La calabaza ya la tiene (si no, se estropea); si se ve con fuerzas, hace 2 más. Ficha, README, congelador, calendario y compras cambiados.
 
 **Pendiente**
 - [x] Los lomos llevan piel (confirmado, 15:19)
