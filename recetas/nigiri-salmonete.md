@@ -3,9 +3,9 @@
 | Planificación | |
 |---|---|
 | Estado | ✅ Técnica definida (avozmechef) · 🧪 **prueba obligatoria antes del 31** (primera vez que lo hace; decidido el 21 dic) |
-| Cuándo | ✅ **Comprados** · cortar en tiras y **congelar hoy, mar 22** · nevera **el 30 a las 9:00** · el 31 cortar cada tira en 2, formar y soplete |
+| Cuándo | ✅ **Cortados en tiras y al vacío el mar 22** (8 bolsas, 44 tiras) · nevera **el 30 a las 9:00: 3 bolsas de 6** · el 31 cortar (gruesa en 3, fina en 2), formar y soplete |
 | ¿Congela? | **Obligatorio** (anisakis): ≥ 5 días completos en congelador doméstico de 3 estrellas, contados desde que entra |
-| Cantidad 35 pax | 40 uds → los lomos han salido enormes: **~5 piezas por lomo** (tira gruesa en 3, fina en 2) → **8 lomos** + 4 de margen + 2 de práctica = **14** (antes: 2 por lomo) |
+| Cantidad 35 pax | 40 uds → los lomos han salido enormes: **~5 piezas por lomo** (tira gruesa en 3, fina en 2) → **3 bolsas de 6 tiras (~45 piezas)** + 2 bolsas de margen |
 | Delegable | No |
 
 Arroz, nikiri y estación → [`sushi-base.md`](sushi-base.md).
@@ -13,7 +13,7 @@ Arroz, nikiri y estación → [`sushi-base.md`](sushi-base.md).
 ## 📏 Lo que ha llegado (22 dic): lomos enormes
 - **Comprados ✅** en el Mercado de la Paz (Ayala): 3,380 kg en el tique, 131,79 €.
 - Medidos a ojo con la moneda de 1 € de la foto: **~15–17 cm de largo × ~4–4,5 cm de ancho**. Es el doble de lo que pide un nigiri a lo largo **y** a lo ancho → de cada lomo salen **4 piezas**, no 2.
-- Peso estimado por lomo: ~70 g (supone ~11 peces y que el tique es el peso del pescado entero). **Por confirmar: contar los lomos y pesar uno.**
+- Peso estimado por lomo: ~70 g (supone ~11 peces y que el tique es el peso del pescado entero). **Confirmado:** 22 lomos (44 tiras); el primero pesó ~65–70 g.
 - **Con piel ✅** (confirmado por el anfitrión, 22 dic, 15:19).
 - En la foto de la piel: clara, plateada, con restos amarillos y rojizos, y parece desescamada. **Pasar el dedo de la cola a la cabeza**; si raspa, quitar las escamas con el dorso del cuchillo, suave, que la piel es fina.
 - La **franja amarillo verdosa** es color de la piel, no bilis: va por el lado del lomo, no por la tripa (visto de cerca el 22 dic, 16:30). **No se quita.**
@@ -38,15 +38,18 @@ Arroz, nikiri y estación → [`sushi-base.md`](sushi-base.md).
 4. La cola es más fina: cortar esa pieza algo más larga.
 - Cuchillo muy afilado y un solo trazo; al final, apretar con decisión para cortar la piel. **Probar primero con un lomo:** si la carne se rompe, congelar los demás enteros, y el corte a lo largo se hace el 31 con el lomo aún medio firme.
 
-### Cuentas
-| | Lomos | Piezas |
+### ❄️ Lo que hay en el congelador (dicho por el anfitrión, 22 dic, 20:30)
+| Bolsas | Tiras | Para qué |
 |---|---|---|
-| Servicio del 31 | 10 | 40 |
-| Margen | 2 | 8 |
-| Práctica del 28 | 2 | 8 |
-| **Total para nigiri** | **14** | **56** |
+| 3 de 6 | 18 | **Nigiris del 31** (~45 piezas; hacen falta 40) |
+| 2 de 6 | 12 | Margen: se quedan congeladas, por si una bolsa falla |
+| 2 de 5 | 10 | Sobrante: sin destino todavía |
+| 1 de 4 | 4 | **Prueba del 28** |
+| **8 bolsas** | **44** | = 22 lomos |
 
-- **Lo que sobre de 14** (~8 lomos si han venido 22): a la plancha, hoy o mañana mié 23; o congelado aparte, para cocinar.
+- Cuenta: tira gruesa en 3 y fina en 2, media de 2,5 nigiris por tira. En total darían ~110.
+- Primera bolsa etiquetada `SALMONETES CONG 22-DIC 16:47` (6 tiras). **Falta la hora de la última**: los 5 días cuentan desde esa.
+- **Sacar solo lo que se vaya a usar**: lo descongelado no se vuelve a congelar.
 
 ## Día 22 · al congelador hoy (plan definitivo, 15:24)
 **Decisión: hoy solo un corte, a lo largo.** Quita las espinas y adelanta lo pesado. El corte a medida y el grosor se dejan para el 31: cuanto más pequeña es la pieza, más jugo pierde y más se seca al congelar, y la prueba del 28 dirá qué grosor gusta.
@@ -99,10 +102,10 @@ Para 40 nigiris hacen falta ~520 g ya limpios.
 > **Ninguna prueba en crudo hoy**, ni siquiera soasada: sin los 5 días de congelador, este pescado solo se come bien hecho.
 
 ## Día 30
-**9:00** · **abrir las bolsas de vacío** y pasar las tiras a la nevera (con los langostinos) **sobre rejilla y papel absorbente**, tapadas. No la noche del 29: es un pescado delicado y las tiras son finas.
+**9:00** · sacar **3 bolsas de 6** (el resto se queda congelado), **abrirlas** y pasar las tiras a la nevera (con los langostinos) **sobre rejilla y papel absorbente**, tapadas. No la noche del 29: es un pescado delicado y las tiras son finas.
 
 ## Día 31
-1. Por la mañana: secar de nuevo y cortar cada tira en 2 (ver arriba) → nevera, tapadas, con la piel hacia arriba.
+1. Por la mañana: secar de nuevo y cortar en diagonal, **tira gruesa en 3 y fina en 2** (ver arriba) → nevera, tapadas, con la piel hacia arriba.
 2. **Kakushibocho:** 3–4 incisiones muy superficiales en la piel, para que no encoja con el soplete y retenga el nikiri.
 3. Formar el nigiri (shari de **13 g** + un punto de wasabi), **piel hacia arriba**.
 4. **Aburi:** soplete solo sobre la piel, unos segundos, ya en la bandeja de metal → pincelada de nikiri → servir. El salmonete con la piel tostada es la gracia del plato.
@@ -111,7 +114,7 @@ Para 40 nigiris hacen falta ~520 g ya limpios.
 > El aburi **no sustituye** la congelación: la seguridad viene de los 5 días a −18 °C.
 
 ## 🧪 Prueba (21 dic: primera vez → hay que probarlo)
-- **Cuándo:** lun 28, en la práctica de nigiri. Se apartan **2 lomos (4 tiras)** del lote del mar 22, envasados aparte. **Sacarlos el 28 por la mañana**, no la noche del 27 (así pasan de sobra los 5 días): son tiras finas, 3–5 h en nevera; si a mediodía siguen duras, bolsa cerrada en agua fría.
+- **Cuándo:** lun 28, en la práctica de nigiri. Es la **bolsa de 4 tiras** del mar 22. **Sacarlos el 28 por la mañana**, no la noche del 27 (así pasan de sobra los 5 días): son tiras finas, 3–5 h en nevera; si a mediodía siguen duras, bolsa cerrada en agua fría.
 - **Formato (21 dic): sin arroz**, solo el lomo en la tabla para ver cómo funciona el sopleteado.
 - **Qué probar:** el corte en 2 y **tres grosores: 6, 8 y 10 mm** · profundidad de los cortes en la piel (muy superficiales: el lomo es fino y se parte) · cortes **antes de montar, en la tabla** · cuánto soplete (piel ampollada y dorada, carne cruda debajo) · acabado: nikiri vs. sal en escamas vs. gotas de lima.
 - **Necesita el soplete** listo para el 28.

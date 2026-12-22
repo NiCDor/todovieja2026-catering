@@ -107,7 +107,7 @@
 - [ ] **Típicos Market + Black Pepper Co** (no dio tiempo el lun 21): hoy o el mié 23 → lista en `compras/compras.md`
 - [x] **Salmonetes recogidos** ✅ (lomos enormes: 4 piezas por lomo)
 - [x] **Costilla Duroc** ✅ (840 g, no 1,5 kg: bocados de ~12 g)
-- [ ] **Salmonete** (~40 min): escribir las bolsas → secar → **cortar 14 lomos a lo largo**, quitando la línea de espinas → tiras en bandeja 45–60 min al congelador → al vacío (4 bolsas de 6) → ❄️ **hoy** · 2 lomos (4 tiras) en bolsa aparte para el 28 · el resto, plancha hoy o mañana. Detalle en [la ficha](../recetas/nigiri-salmonete.md)
+- [x] **Salmonete** ✅ cortado en tiras y al vacío: 5 bolsas de 6 + 2 de 5 + 1 de 4 (44 tiras). Falta apuntar la hora de la última. Detalle en [la ficha](../recetas/nigiri-salmonete.md)
 - [ ] **Lo primero · costilla al roner** (como tarde a las 19:30), 65 °C, 18 h → si entra a las 17:30, sale el mié a las 11:30
 
 ### Mié 23 · Teletrabajo · ópera a las 19:00
@@ -142,7 +142,7 @@
 - [ ] Mañana · **compra**: Frutería San Miguel (crema: calabaza, zanahoria, puerro, ajo) + **Lidl o Mercadona** (boquerones, lácteos, quesos, caldo comprado para la crema, lo que falte de secos)
 - [ ] Crema de calabaza (fecha por decidir: la del 18 no se hizo)
 - [ ] **Nikiri y sushi-zu** (aguantan semanas)
-- [ ] **Práctica de nigiri** en la comida (150 g de arroz, formado de 13 g, con pescado barato o atún congelado apto para crudo) · 🧪 **prueba del nigiri de salmonete** (primera vez): los 2 lomos apartados el 22 (**a la nevera el mismo 28 a primera hora**) · **sin arroz**: solo el lomo, cortes en la piel + soplete · **soplete listo**
+- [ ] **Práctica de nigiri** en la comida (150 g de arroz, formado de 13 g, con pescado barato o atún congelado apto para crudo) · 🧪 **prueba del nigiri de salmonete** (primera vez): la **bolsa de 4 tiras** (**a la nevera el mismo 28 a primera hora**) · **sin arroz**: solo el lomo, cortes en la piel + soplete · **soplete listo**
 - [ ] **Encargar en Panic el pan de semillas rebanado y el pan de molde de la recena** para recoger el 30 (el de molde solo lo hay miércoles y viernes)
 - [ ] Llamar a Cárnico: confirmar los encargos (**todo se recoge el 31 por la mañana**: croquetas, **lomo alto y wagyu fileteado** y **el tartar cortado a cuchillo para el 31 a primera hora** (preguntar a qué hora abren el 31; se recoge en el paseo de Laika)
 - [ ] Noche: pasar a la nevera **el caldo** y la **costilla del saam** (sin abrir la bolsa)
@@ -160,7 +160,7 @@
 
 ### Mié 30 · Mañana y tarde · la víspera
 **Mañana**
-- [ ] 9:00 · Pasar los **langostinos** y el **salmonete** a la nevera (24 h; se sirven crudos, así que no antes). El salmonete, sobre rejilla y papel
+- [ ] 9:00 · Pasar los **langostinos** y **3 bolsas de 6 de salmonete** a la nevera (24 h; se sirven crudos, así que no antes). El salmonete, sobre rejilla y papel
 - [ ] 9:00 · **Huevos pasteurizados en el roner**: 57 °C, 75 min, con cáscara → agua con hielo → nevera (tortilla ~12 + mayonesa de la ensaladilla)
 - [ ] Mientras: **patata de la tortilla** (pelador, AOVE a 180 °C, casi sin dorar) → táper con su aceite → nevera
 - [ ] **Ensaladilla** con mayonesa de huevo pasteurizado → nevera · **freír las cortezas de trigo** → bolsas

@@ -71,7 +71,7 @@
 
 ## Mar 22 · Mercado de Ayala (tarde, en metro)
 - [x] **Costilla Duroc** ✅ 840 g (Las Viandas de Julián) → roner hoy
-- [x] **Salmonete en lomos** ✅ (Pescadería José Ramón, puestos 4–8) → cortar y congelar hoy
+- [x] **Salmonete en lomos** ✅ (Pescadería José Ramón, puestos 4–8) → 8 bolsas al vacío
 
 ## Mié 23
 - [ ] Cebolla roja ×2 y vinagre de manzana (encurtido del saam) → **adelantado al Mercadona del lun 21** (se hace estos días)
