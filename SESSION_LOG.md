@@ -434,3 +434,6 @@ Registro de sesiones de trabajo con Claude.
 - [ ] Mercadona (hoy o mié 23): sal, nata y el resto de `compras/compras.md`. Al volver, foto del tique para `plan/gastos.md`.
 - [ ] Mié 23: costilla fuera ~13:30 → hielo → ❄️ · cebolla encurtida · inventario del congelador.
 - [ ] Jue 24: llevar 40 gnocchi, crackers de nori y furikake a Guadalajara · recordar a la madre las cortezas de trigo (las da el 25).
+
+## 2026-12-22 (mar, mañana)
+- **09:32 · Repaso chat ↔ repo:** todo lo del lun 21 estaba subido. Añadido a la segunda compra: **jalapeños** (no se compraron), **1 yogur griego más** si el de Covirán es pequeño, espátula grande (opcional). Sin saber aún: qué se compró en Típicos/Black Pepper Co (Tabasco verde, totopos, sésamo tostado, chipotle, furikake ×2, sésamo umeboshi).

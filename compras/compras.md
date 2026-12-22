@@ -194,6 +194,9 @@
 **Covirán (19:06):** 🟢 Tabasco normal comprado · ❌ crackers de maíz: no hay (preguntar cuándo los traen; margen hasta el 29) · **Tabasco verde (jalapeño): no hay → Típicos Market** · yogur griego ×2 (solo si caduca después del 31) · Tabasco normal y verde (no había en Mercadona) · **jalapeños en rodajas** (se olvidaron en Mercadona) · placas de canelón (~45) · crackers de maíz (~40, si hay) · nata si hay buena opción.
 
 **Segunda compra en Mercadona (mar 22 o mié 23):**
+- **Jalapeños en rodajas** (no se compraron el 21: ni Mercadona ni Covirán)
+- **Yogur griego: 1 más** si el de Covirán es pequeño (solo hay 1; hacen falta ~200 g)
+- (Opcional) espátula de silicona grande, de una pieza: la grande se rajó en el horno el 21
 - **Nata para montar: faltan ~800 ml** (hay 2 × 600 ml = 1,2 L; hacen falta ~2 L: bechamel 750 ml, salsa de gnocchi 300–400 ml, mac n cheese)
 - Tartar: pepinillos, alcaparras, Dijon · Worcestershire: hay una antigua en casa → olerla; solo comprar si huele rara o está turbia
 - Coronation: curry suave, pimentón picante, almendra laminada
