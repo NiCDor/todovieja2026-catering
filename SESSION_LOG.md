@@ -482,6 +482,7 @@ Registro de sesiones de trabajo con Claude.
 - **21:18 · Coronation, corregido por el anfitrión:** se hace **exactamente la receta de Diego Doal**. Montaje: tosta de pan, coronation y **piparra encima, nada más** (ni almendra ni cebollino). Ficha, hoja de montaje y compras cambiados; ~150 piparras en total.
 - **21:21 · Pan del coronation: se queda como estaba, se recoge el 31** en Panic y se corta (5 min) y tuesta ese día; así no se pone duro. **Ayudantes: serán dos**, uno más intensivo en la cocina con él y otro dedicado a servir; los nombres, en los días previos. Corrige lo apuntado a las 21:16.
 - **21:22 · Vinagretas del cogollo: las dos, el mié 30** (el día de antes). **Cortezas de trigo:** dudaba entre el 30 y el 31 → se fríen el **30**, frías del todo y bien cerradas. Calendario y ficha cambiados.
+- **21:22 · Steak tartar:** la **cebolla muy picada y el pepinillo** se dejan picados el **mié 30**, en táper bien cerrado o bolsa zip. Ojo: la receta de Diego Doal no lleva cebolla, y sí alcaparras y piparras → por confirmar. Calendario y ficha cambiados.
 
 **Pendiente**
 - [x] Los lomos llevan piel (confirmado, 15:19)
