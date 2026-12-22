@@ -114,7 +114,7 @@
 ### Mié 23 · Teletrabajo · ópera a las 19:00 · después, Guadalajara
 > ⚠️ **Todo lo de esta lista, cerrado antes de salir a la ópera.** La nevera portátil, preparada; los gnocchi salen del congelador en el último momento.
 - [x] ~~Mañana: **canelón** → rustido~~ → adelantado al **sáb 19**
-- [ ] **Mañana · crema de calabaza, ½ L más** → enfriar con hielo → 1 tarro, o 2 si hay fuerzas (¾, etiquetados antes de llenarlos; la calabaza ya está en casa) → ❄️ antes de irse
+- [ ] **Mañana · crema de calabaza, ½ L más** (tiene todos los ingredientes) → enfriar en **agua fría del grifo**, cambiándola (sale muy fría; no hace falta hielo) → 1 tarro, o 2 si hay fuerzas (¾, etiquetados antes de llenarlos; la calabaza ya está en casa) → ❄️ antes de irse
 - [ ] **Compra, ruta corta: Típicos Market** (con los **crackers de nori**, ya no en Mostenses) **+ Black Pepper Co** (especias) **+ Frutería San Miguel** (salmón ahumado para Guadalajara) → lista en `compras/compras.md`. Al volver, foto del tique
 - [ ] **~16:30 (18 h después de meterla) · costilla fuera del roner**, con hielo preparado → agua con hielo en la bolsa → ❄️ sin abrir
 - [x] ~~Relleno del canelón~~ (sáb 19) · **cebolla roja encurtida** para el saam (10 min, aguanta 2–3 semanas)
