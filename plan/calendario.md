@@ -109,13 +109,13 @@
 - [x] **Salmonetes recogidos** ✅ (lomos enormes: 4 piezas por lomo)
 - [x] **Costilla Duroc** ✅ (840 g, no 1,5 kg: bocados de ~12 g)
 - [x] **Salmonete** ✅ cortado en tiras y al vacío: 5 bolsas de 6 + 2 de 5 + 1 de 4 (44 tiras). Falta apuntar la hora de la última. Detalle en [la ficha](../recetas/nigiri-salmonete.md)
-- [ ] **Costilla: salmuera de 2 h** (~20:35, en la nevera) → secar, sin más sal → vacío → **roner ~22:45**, 65 °C, 18 h → sale el mié a las ~16:45
+- [ ] **Costilla: salmuera de 2 h** (puesta a las ~20:15 ✅) → fuera ~22:15 → secar, sin más sal → vacío → **roner ~22:30**, 65 °C, 18 h → sale el mié a las ~16:30
 
 ### Mié 23 · Teletrabajo · ópera a las 19:00 · después, Guadalajara
 > ⚠️ **Todo lo de esta lista, cerrado antes de salir a la ópera.** La nevera portátil, preparada; los gnocchi salen del congelador en el último momento.
 - [x] ~~Mañana: **canelón** → rustido~~ → adelantado al **sáb 19**
 - [ ] Paseo de las 13:00: recoger en Cárnico las carnes del canelón si no se compraron el 18 (o comprarlas el vie y tenerlas en nevera)
-- [ ] **~16:45 (18 h después de meterla) · costilla fuera del roner**, con hielo preparado → agua con hielo en la bolsa → ❄️ sin abrir
+- [ ] **~16:30 (18 h después de meterla) · costilla fuera del roner**, con hielo preparado → agua con hielo en la bolsa → ❄️ sin abrir
 - [x] ~~Relleno del canelón~~ (sáb 19) · **cebolla roja encurtida** para el saam (10 min, aguanta 2–3 semanas)
 - [ ] **Antes de irse:** congelador a −20 °C y botón **Holiday apagado** (pone la nevera a 17 °C)
 - [ ] **Vaso con hielo y una moneda encima** en el cajón del salmonete (avisa si hubo un corte de luz entre el 24 y el 27)

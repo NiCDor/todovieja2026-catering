@@ -464,6 +464,7 @@ Registro de sesiones de trabajo con Claude.
 - **21:00 · Decidido por el anfitrión:** la **salsa de los gnocchi se hace en Guadalajara** (cocina de la suegra, tiene unas horas) y sirve de **prueba**; la del 31, a la vuelta. Antes de irse solo quedan de cocina **la costilla y la cebolla encurtida**; el resto, a la vuelta de Guadalajara y Salamanca. Ficha, calendario y congelador cambiados.
 - **21:01 · Caldo: todo en el congelador ✅** (dicho por el anfitrión), incluida la tanda 3 de Chris Young. Calendario, congelador y ficha cambiados.
 - **21:02 · Caldo tanda 3: 2 bolsas de 1 L, muy llenas.** Total Chris Young: 6 bolsas, ~6 L (hacen falta ~3,75 L). No hace falta más caldo.
+- **21:03 · Costilla:** salmuera puesta desde las **~20:15** → roner entre las 22:15 y las 22:30 → sale el mié 23 a las ~16:30. Ficha y calendario cambiados.
 
 **Pendiente**
 - [x] Los lomos llevan piel (confirmado, 15:19)

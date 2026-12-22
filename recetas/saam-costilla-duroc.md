@@ -15,7 +15,7 @@
 
 ## 🕒 Horario real (22–23 dic)
 - 🧂 **Salmuera de 2 h en agua fría, siempre** (costumbre del anfitrión, dicho el 22 dic, 20:32). Su proporción de sal: **por apuntar**. Referencia si hace falta: 60 g de sal por litro (~1,5 L y 90 g para esta tira), que la cubra entera, **en la nevera**.
-- **Horario:** salmuera ~20:35 → fuera ~22:35 → roner ~22:45 → **sale el mié 23 a las ~16:45** → agua con hielo 30–45 min → ❄️ antes de salir a la ópera (19:00). Si la salmuera empieza más tarde, todo se corre igual.
+- **Horario:** salmuera puesta a las ~20:15 (22 dic) → fuera ~22:15 → roner ~22:15–22:30 → **sale el mié 23 a las ~16:30** → agua con hielo 30–45 min → ❄️ hacia las 17:15, antes de la ópera (19:00). Si entra más tarde, todo se corre igual.
 - Sacarla de su envase, cortarla en 2 trozos, salmuera, **secar muy bien, sin añadir más sal**, y envasar en **bolsas de vacío propias** (la de la tienda no dice que sirva para cocinar). Escribir antes: `COSTILLA SAAM · 22-dic`.
 - **Pesar la carne limpia al deshuesar** y apuntarlo aquí: es la referencia que faltaba.
 - Si se quiere más margen: otra tira igual antes del 23, o repartir a 12 g sin repetir (por defecto).
