@@ -146,7 +146,7 @@
 - [ ] **Panic:** el pan de semillas y los 2 bastones se recogen **el 31**, como estaba (decidido el 22 dic, 21:21: recién hecho no se pone duro). El molde de la recena, el 30. Confirmar la reserva y que abren el 31
 - [ ] **Cárnico:** no consta la llamada del encargo
 
-**Compras que no tenían día → lun 28:** Hermanos Ortiz (aceitunas, piparras), Bienvenuti (pan pergamino), anchoas y pan rallado (sal de anchoa: no estaban en ninguna lista), dashi o kombu + katsuobushi (nikiri), segunda compra de Mercadona. Ver `compras/compras.md`.
+**Compras que no tenían día → lun 28:** Hermanos Ortiz (aceitunas, piparras), Bienvenuti (pan pergamino), anchoas y pan rallado (sal de anchoa: no estaban en ninguna lista), dashi o kombu + katsuobushi (nikiri), y el resto, en **Lidl**. Ver `compras/compras.md`.
 
 ### 🦅 Vista de pájaro · 27 al 31 (diseñada el 22 dic, 21:09; por confirmar)
 **Si algo no coincide con las listas de abajo, manda esta.** Horas del anfitrión: dom desde las **18:00** (2 h, hasta el paseo de Laika); lun, mar y mié, enteros (al mediodía, paseador). **Objetivo: el jueves, lo mínimo de lo mínimo: descansar, sin agobio y sin llegar cansado a las uvas.**
@@ -154,8 +154,8 @@
 | Día | Idea | Tareas |
 |---|---|---|
 | **Dom 27** (18–20 h) | Arrancar | Mirar el congelador (moneda en el hielo) · afilar cuchillos · repasar la compra · **relleno del canelón a la nevera** |
-| **Lun 28** | Comprar y probar | **9:00** bolsa de prueba del salmonete a la nevera · compra: Hermanos Ortiz, Bienvenuti, Mercadona · confirmar Cárnico y Panic · nikiri, sal de anchoa, **salsa de los gnocchi sin nata** · prueba del salmonete con soplete y práctica de nigiri · **chequeo de herramientas** (lo que falte se compra el 29) · noche: **costilla a la nevera** |
-| **Mar 29** | Montar | **10:00 caldo (en boles) y crema a la nevera** · compra fresca: San Miguel, Mercadona (pollo asado), Covirán · coronation (pollo + base) · gildas · jugo de la costilla, deshuesar y mayonesa de chipotle · **canelones montados** · noche: **rabo y aceite de albahaca a la nevera** |
+| **Lun 28** | Comprar y probar | **9:00** bolsa de prueba del salmonete a la nevera · compra: Hermanos Ortiz, Bienvenuti, **Lidl** · confirmar Cárnico y Panic · nikiri, sal de anchoa, **salsa de los gnocchi sin nata** · prueba del salmonete con soplete y práctica de nigiri · **chequeo de herramientas** (lo que falte se compra el 29) · noche: **costilla a la nevera** |
+| **Mar 29** | Montar | **10:00 caldo (en boles) y crema a la nevera** · compra fresca: San Miguel, Mercadona (pollo asado, boquerones y lo que no hubiera en Lidl), Covirán · coronation (pollo + base) · gildas · jugo de la costilla, deshuesar y mayonesa de chipotle · **canelones montados** · noche: **rabo y aceite de albahaca a la nevera** |
 | **Mié 30** | La víspera (acabar pronto y dormir) | **9:00** salmonete y langostinos a la nevera, huevos al roner · patata de la tortilla y cortezas (mismo aceite) · ensaladilla · **las 2 vinagretas** · mezclar coronation · mac n cheese · cogollos, salmón cortado, **lomo ibérico cortado y al vacío** · recoger Panic (molde) y, si Cárnico puede, **croquetas y lomo alto; salar el lomo esa noche** · bandejas preparadas con su nota · **Clara:** bizcocho y tarta de queso (horno) |
 | **Jue 31** | Lo mínimo | **Mañana:** Cárnico y Panic con Laika, sin madrugar · **picar cebolla roja y pepinillo del tartar** (5 min) · cortar (5 min) y tostar el pan del coronation · cortar el salmonete, pelar langostinos, tortillas y arroz · **Comida:** croquetas, tartar, nigiris · **18:00–20:30, descanso** (los ayudantes recogen, lavan cucharitas y calientan) · **Cena:** gnocchi, lomo alto con patatas y saam |
 
@@ -171,10 +171,18 @@
 ### Dom 27 · Tarde (desde las ~18:00)
 - [ ] Pasar a la nevera: **relleno del canelón** (se monta el 29) · el **rabo**, la noche del 29
 - [ ] **Afilar los cuchillos** (el cebollero y alguno pequeño de reserva)
+- [ ] **Repaso de flecos, juntos** (pedido por el anfitrión el 22 dic), antes de comprar el lunes. Mirar en casa y tachar:
+  - **Comida:** aceite de freír que queda, sal fina y en escamas, harina, girasol, nata, mantequilla, especias
+  - **Frío:** hielo (30 y 31), nevera portátil y acumuladores
+  - **Aparatos:** soplete con gas, sonda, báscula de precisión y pilas, roner, envasadora y bolsas de vacío, olla exprés (goma y válvula)
+  - **Servir:** ~25 copitas, ~30 chupitos, ~40 cucharitas, 5–6 bandejas, platos y tenedores para ~10 niños, fuentes, termo o jarra, servilletas, palillos
+  - **Limpieza:** papel de cocina, trapos, bolsas de basura (el 31 por la noche y el 1 por la mañana no hay recogida)
+  - ⚡ **Luz:** el 20 dic saltó con horno, placa, campana y calefacción a la vez. El 31, con horno y placa a tope (14:15 y 22:30), **calefacción, lavavajillas y lavadora apagados**
+  - **Sin apuntar en el repo:** bebidas, copas y uvas. ¿Quién se encarga?
 - [ ] Repasar la compra del 28 y el 29
 
 ### Lun 28 · Mañana y tarde
-- [ ] Mañana · **compra**: **Hermanos Ortiz** (aceitunas, piparras) + **Bienvenuti in Italia** (pan pergamino) + **Mercadona** (boquerones, lácteos, quesos, anchoas, pan rallado y lo que falte de secos) → lista del lun 28 en `compras/compras.md`
+- [ ] Mañana · **compra**: **Hermanos Ortiz** (aceitunas, piparras) + **Bienvenuti in Italia** (pan pergamino) + **Lidl** (quesos del mac n cheese, Dijon, pepinillo y el resto) → lista del lun 28 en `compras/compras.md`
 - [x] ~~Crema de calabaza~~ ✅ hecha el sáb 19 (2 tandas) y congelada
 - [ ] **Nikiri y sushi-zu** (aguantan semanas)
 - [ ] **Práctica de nigiri** en la comida (150 g de arroz, formado de 13 g, con pescado barato o atún congelado apto para crudo) · 🧪 **prueba del nigiri de salmonete** (primera vez): la **bolsa de 4 tiras** (**a la nevera el mismo 28 a primera hora**) · **sin arroz**: solo el lomo, cortes en la piel + soplete · **soplete listo**

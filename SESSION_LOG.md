@@ -488,6 +488,7 @@ Registro de sesiones de trabajo con Claude.
 - **21:24 · Tartar, más simple:** solo **cebolla roja y pepinillo agridulce**; fuera alcaparras y piparras. El pepinillo se compra **mañana (mié 23) en el paseo**. Piparras en total: ~140. Ficha, montaje, día 31 y compras cambiados.
 - **21:24 · Mostaza de Dijon:** el tartar la lleva y hay que comprarla → mañana, con el pepinillo.
 - **21:24 · Tartar, ingredientes cerrados:** carne, cebolla roja, pepinillo agridulce, Dijon, Perrins (hay), Tabasco (hay) y yema de huevo. Ficha y compras cambiados.
+- **21:25 · Lunes 28: Lidl en lugar de Mercadona** (quesos del mac n cheese, Dijon, pepinillo y el resto). Lista única en `compras/compras.md`. **Repaso de flecos** pedido por el anfitrión: hielo, cosas de cocina… → lista en el dom 27 del calendario. Avisos nuevos: aceite para freír, límite de potencia de la luz, menaje de los niños, y bebidas y uvas sin apuntar.
 
 **Pendiente**
 - [x] Los lomos llevan piel (confirmado, 15:19)

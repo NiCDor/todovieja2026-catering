@@ -9,6 +9,8 @@ Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de co
 - Manos lavadas. Cucharas y pinzas distintas para lo crudo y lo cocinado.
 - Bandeja vacía → a la cocina → lavar → siguiente plato (hay 5–6).
 
+- ⚡ **Con horno y placa a tope (14:15 y 22:30), calefacción, lavavajillas y lavadora apagados**: el 20 dic saltó la luz.
+
 ## Antes de las 14:00
 | Hora | Quién | Qué |
 |---|---|---|

@@ -40,7 +40,7 @@
 5. **Aliñar por tandas** (por ejemplo, 2 tandas): el ácido de los encurtidos y de la Worcestershire "cocina" la carne y le cambia el color.
 
 > ✅ **Versión del anfitrión, más simple** (22 dic, 21:24): **solo cebolla roja y pepinillo agridulce**, muy picados. **Sin alcaparras ni piparras** (la receta de Diego Doal sí las lleva).
-> **Ingredientes, cerrados:** picaña de ternera · cebolla roja · pepinillo agridulce · mostaza de Dijon · salsa Perrins 🟢 · Tabasco 🟢 · yema de huevo (pasteurizada el 30) · más AOVE, sal y pimienta de la receta. **Falta comprar:** pepinillo y Dijon (mié 23), cebolla roja (mar 29), pan pergamino (lun 28).
+> **Ingredientes, cerrados:** picaña de ternera · cebolla roja · pepinillo agridulce · mostaza de Dijon · salsa Perrins 🟢 · Tabasco 🟢 · yema de huevo (pasteurizada el 30) · más AOVE, sal y pimienta de la receta. **Falta comprar:** pepinillo y Dijon (Lidl, lun 28), cebolla roja (mar 29), pan pergamino (lun 28).
 
 ## Seguridad
 - **Pieza entera**, nunca carne ya picada. Cortarla el mismo día, siempre fría.

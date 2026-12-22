@@ -77,13 +77,24 @@
 - [ ] Cebolla roja ×2 y vinagre de manzana (encurtido del saam) → **adelantado al Mercadona del lun 21** (se hace estos días)
 
 ## Lun 28 · compra (rehecha el 22 dic)
-> La crema ya está hecha: no hace falta calabaza. El mié 23 no se va a Mercadona, así que **la «segunda compra en Mercadona» de más abajo pasa a este día**.
+> **22 dic, 21:25: el lunes se va al LIDL, no a Mercadona.** Esta lista sustituye a la «segunda compra en Mercadona» de más abajo. Lo que no haya en Lidl → Mercadona, el mar 29 (se va igualmente, por el pollo asado).
 - [ ] **Hermanos Ortiz:** aceitunas rellenas de anchoa (~6 botes) y **~140 piparras** (100 gildas + ~40 coronation, a una por tosta; el tartar ya no lleva)
 - [ ] **Bienvenuti in Italia:** pan pergamino (~40 trozos)
-- [ ] **Mercadona:** lista de la «segunda compra» + boquerones en vinagre + **anchoas y pan rallado** (sal de anchoa; no estaban en ninguna lista)
+- [ ] **LIDL**
+  - [ ] **Mac n cheese:** ~450 g de cheddar curado (o gouda / gruyère) en pieza · ~190 g de mozzarella de baja humedad · cuña de parmesano ~250 g · ~700 g de pasta corta rugosa · panko
+  - [ ] **Tartar:** mostaza de Dijon (también coronation y mac n cheese) · pepinillo agridulce
+  - [ ] **Canelón y recena:** emmental rallado · emmental en lonchas ~200 g · pavo en lonchas ~150 g
+  - [ ] **Cogollo:** comté ~200 g · mostaza a la antigua · miel
+  - [ ] **Sal de anchoa:** anchoas en aceite · pan rallado
+  - [ ] **Gildas:** boquerones en vinagre, ~50 filetes (los de siempre son de Mercadona → mar 29)
+  - [ ] **Nacho:** jalapeños en rodajas, si no los hubo en Típicos
+  - [ ] **Lácteos:** nata para montar 35 %, ~600 ml (hay ~1,1 L, menos la que vaya a Guadalajara) · mantequilla para la recena, si no queda
+  - [ ] **Despensa:** sal fina, girasol (mayonesa y vinagreta), harina si falta, vino blanco, fino (1 botella)
+  - [ ] **Aceite para freír:** mirar cuánto queda. El 31 hacen falta **dos aceites**: uno para croquetas (se tira) y otro limpio para las patatas, más el de la tortilla y las cortezas el 30 → ~4–5 L en total (estimado), colando y reutilizando
+  - [ ] **Material:** servilletas (muchas), palillos cortos (~150), papel de horno, papel de cocina, film, aluminio, bolsas de basura, chuches
 - [ ] **Nikiri:** dashi (o kombu) y katsuobushi · wasabi bueno, si se quiere
 - [ ] **Sal en escamas** (langostino, tomate, wagyu, tartar; no estaba en ninguna lista)
-- [ ] **Hielo para el 31** (langostino y tartar): comprarlo el 30 o el 31
+- [ ] **Hielo:** 1 bolsa para el 30 (enfriar los huevos del roner) y 2 para el 31 (langostino, tartar). En Lidl el lunes, si cabe en el congelador; si no, en Covirán
 - [ ] **Tarta de queso de Toti y bizcocho de chocolate (los dos los hace Clara, con sus recetas):** pedirle la lista de ingredientes
 
 ## Mar 29 · Compra fresca
@@ -105,7 +116,7 @@
 - [ ] **Recena** (5 sándwiches): emmental en lonchas ~200 g (10 lonchas) y pavo en lonchas ~150 g (10–15 lonchas)
 - [ ] Quesos del mac n cheese (cheddar maduro, mozzarella baja humedad) y Emmental del canelón
 - [ ] Yogur griego (**2, comprados en Mercadona el 21**, si la fecha llega al 31), mermelada de melocotón 🟢 (coronation; **sin almendra**)
-- [ ] Tartar: ~~pepinillos~~ (mié 23), ~~alcaparras~~, Dijon (mié 23) · 🟢 Perrins y Tabasco: ya hay (+ **Tabasco verde de jalapeño**, en Típicos)
+- [ ] Tartar: ~~alcaparras~~, Dijon y pepinillo (Lidl, lun 28) · 🟢 Perrins y Tabasco: ya hay (+ **Tabasco verde de jalapeño**, en Típicos)
 - [ ] Mostaza a la antigua, miel, vinagre de manzana (vinagretas del cogollo)
 
 **Cárnico**
@@ -200,13 +211,13 @@
 
 **🚶 Mié 23 · ruta corta: Típicos Market + Black Pepper Co** (el lun 21 no dio tiempo, no se compró nada):
 - [ ] **Típicos:** totopos grandes y gruesos (2 bolsas) · aceite de sésamo tostado · Tabasco verde de jalapeño · **crackers de nori: 5 paquetes de 10** (4 Todovieja + 1 Guadalajara) · mirar si hay jalapeños en rodajas y crackers de maíz (~40)
-- [ ] **Pepinillo agridulce, 1 bote** (tartar) y **mostaza de Dijon, 1 bote** (tartar, coronation y mac n cheese): mañana, donde pille de paso en el paseo. Opción: Covirán, al lado de casa. Lo que no encuentre, Mercadona el lun 28
+- ~~Pepinillo agridulce y mostaza de Dijon~~ → **Lidl, lun 28**
 - [ ] **Hielo** (1–2 bolsas), en la misma ruta, camino de Típicos: para enfriar la costilla a las 16:30
 - [ ] **Black Pepper Co (especias):** furikake ×2 (uno para Guadalajara) · sésamo umeboshi · chipotle en adobo · mirar curry suave, pimentón picante y pimentón ahumado (estaban en la lista de Mercadona)
 - 🟢 Calabaza para la crema del mié 23: **ya hay una en casa**, y el resto de ingredientes también (confirmado)
 - [ ] **Frutería San Miguel: salmón ahumado** (dicho el 22 dic, 21:05): el de **Guadalajara**. El de Todovieja (2 paquetes) sigue para el 29, salvo que la fecha pase del 31
 
-**Segunda compra en Mercadona (mar 22 o mié 23):**
+**Segunda compra en Mercadona** → ❌ **sustituida por la lista de LIDL del lun 28** (arriba); queda como referencia:
 - **Jalapeños en rodajas** (no se compraron el 21: ni Mercadona ni Covirán)
 - **Yogur griego: 1 más** si el de Covirán es pequeño (solo hay 1; hacen falta ~200 g)
 - (Opcional) espátula de silicona grande, de una pieza: la grande se rajó en el horno el 21
