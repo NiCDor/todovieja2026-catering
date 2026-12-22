@@ -115,6 +115,7 @@
 - [ ] Paseo de las 13:00: recoger en Cárnico las carnes del canelón si no se compraron el 18 (o comprarlas el vie y tenerlas en nevera)
 - [ ] **18 h después de meterla (11:30–13:30) · costilla fuera del roner** → agua con hielo en la bolsa → ❄️ sin abrir
 - [x] ~~Relleno del canelón~~ (sáb 19) · **cebolla roja encurtida** para el saam (10 min, aguanta 2–3 semanas)
+- [ ] **Antes de irse:** congelador a −20 °C y botón **Holiday apagado** (pone la nevera a 17 °C)
 - [ ] **Vaso con hielo y una moneda encima** en el cajón del salmonete (avisa si hubo un corte de luz entre el 24 y el 27)
 - [ ] Inventario rápido del congelador y nevera casi vacía antes de irte
 
