@@ -485,6 +485,7 @@ Registro de sesiones de trabajo con Claude.
 - **21:22 · Steak tartar:** la **cebolla muy picada y el pepinillo** se dejan picados el **mié 30**, en táper bien cerrado o bolsa zip. Ojo: la receta de Diego Doal no lleva cebolla, y sí alcaparras y piparras → por confirmar. Calendario y ficha cambiados.
 - **21:23 · Tartar: cebolla roja, confirmado.** Siempre lo hace así. Alcaparras y piparras se mantienen, como en la receta. Añadidas 1–2 cebollas rojas a la compra del 29.
 - **21:23 · Tartar, cambio:** cebolla y encurtidos **se pican el jueves 31, pronto** (5 min), y se dejan listos en la nevera; ya no el 30. Calendario, día 31, hoja de montaje y ficha cambiados.
+- **21:24 · Tartar, más simple:** solo **cebolla roja y pepinillo agridulce**; fuera alcaparras y piparras. El pepinillo se compra **mañana (mié 23) en el paseo**. Piparras en total: ~140. Ficha, montaje, día 31 y compras cambiados.
 
 **Pendiente**
 - [x] Los lomos llevan piel (confirmado, 15:19)

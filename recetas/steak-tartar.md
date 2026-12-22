@@ -22,7 +22,7 @@
 |---|---|---|
 | Carne (solomillo, lomo bajo o entrecot), pieza entera y limpia | 250 g | **1,25 kg limpios** (~1,4 kg en bruto) |
 | **Cebolla roja**, picada muy fina (toque del anfitrión) | — | al gusto (~1 mediana, estimado) |
-| Pepinillos, alcaparras y piparras, picados muy finos | al gusto | ~100 g de cada uno (las piparras, las mismas de las gildas) |
+| **Pepinillo agridulce**, picado muy fino | al gusto | al gusto (~1 bote, estimado) · ~~alcaparras y piparras~~ |
 | Yema de huevo | 1 | **5 yemas pasteurizadas** (ver seguridad) |
 | Dijon | 1 cdta | 5 cdtas |
 | Salsa Worcestershire (Perrins) | 2 cdtas | ~3 cdas |
@@ -33,13 +33,13 @@
 
 ## Elaboración
 1. **30 de diciembre:** mezclar el aliño seco (Dijon + Worcestershire + Tabasco) en un frasco.
-1b. **31 de diciembre, por la mañana, pronto (~12:05, al volver de Cárnico; 5 min):** picar muy fino la **cebolla roja**, el **pepinillo**, las alcaparras y las piparras → escurrir → táper cerrado, nevera, hasta las 16:15 (decidido el 22 dic: se pica el jueves, no la víspera).
+1b. **31 de diciembre, por la mañana, pronto (~12:05, al volver de Cárnico; 5 min):** picar muy fino la **cebolla roja** y el **pepinillo agridulce** → escurrir → táper cerrado, nevera, hasta las 16:15 (decidido el 22 dic: se pica el jueves, no la víspera).
 2. **31 de diciembre, 1 h antes:** la carne ya cortada por Cárnico (o, en el plan B, la pieza 15–20 min en el congelador y cortada a cuchillo) → bol metálico frío **sobre hielo**. **Yemas: de los huevos pasteurizados en el roner el 30** (4 yemas).
 3. **Justo antes de servir:** carne + encurtidos + sal + pimienta + AOVE → yemas mezcladas con el aliño → mezclar con energía unos segundos hasta que brille → probar y rectificar.
 4. Montar sobre las bases y servir al momento. Acabado: escamas de sal y pimienta.
 5. **Aliñar por tandas** (por ejemplo, 2 tandas): el ácido de los encurtidos y de la Worcestershire "cocina" la carne y le cambia el color.
 
-> ✅ **Cebolla roja, siempre** (22 dic, 21:23): es el toque del anfitrión, "queda genial"; la receta de Diego Doal no la lleva. Pepinillo, alcaparras y piparras siguen como en la receta.
+> ✅ **Versión del anfitrión, más simple** (22 dic, 21:24): **solo cebolla roja y pepinillo agridulce**, muy picados. **Sin alcaparras ni piparras** (la receta de Diego Doal sí las lleva). El aliño, igual.
 
 ## Seguridad
 - **Pieza entera**, nunca carne ya picada. Cortarla el mismo día, siempre fría.

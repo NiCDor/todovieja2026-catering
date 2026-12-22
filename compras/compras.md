@@ -78,7 +78,7 @@
 
 ## Lun 28 · compra (rehecha el 22 dic)
 > La crema ya está hecha: no hace falta calabaza. El mié 23 no se va a Mercadona, así que **la «segunda compra en Mercadona» de más abajo pasa a este día**.
-- [ ] **Hermanos Ortiz:** aceitunas rellenas de anchoa (~6 botes) y **~150 piparras** (100 gildas + ~40 coronation, a una por tosta + las del tartar)
+- [ ] **Hermanos Ortiz:** aceitunas rellenas de anchoa (~6 botes) y **~140 piparras** (100 gildas + ~40 coronation, a una por tosta; el tartar ya no lleva)
 - [ ] **Bienvenuti in Italia:** pan pergamino (~40 trozos)
 - [ ] **Mercadona:** lista de la «segunda compra» + boquerones en vinagre + **anchoas y pan rallado** (sal de anchoa; no estaban en ninguna lista)
 - [ ] **Nikiri:** dashi (o kombu) y katsuobushi · wasabi bueno, si se quiere
@@ -105,7 +105,7 @@
 - [ ] **Recena** (5 sándwiches): emmental en lonchas ~200 g (10 lonchas) y pavo en lonchas ~150 g (10–15 lonchas)
 - [ ] Quesos del mac n cheese (cheddar maduro, mozzarella baja humedad) y Emmental del canelón
 - [ ] Yogur griego (**2, comprados en Mercadona el 21**, si la fecha llega al 31), mermelada de melocotón 🟢 (coronation; **sin almendra**)
-- [ ] Tartar: pepinillos, alcaparras, Dijon, Worcestershire, Tabasco (+ **Tabasco verde de jalapeño**)
+- [ ] Tartar: ~~pepinillos~~ (mié 23), ~~alcaparras~~, Dijon, Worcestershire, Tabasco (+ **Tabasco verde de jalapeño**)
 - [ ] Mostaza a la antigua, miel, vinagre de manzana (vinagretas del cogollo)
 
 **Cárnico**
@@ -200,6 +200,7 @@
 
 **🚶 Mié 23 · ruta corta: Típicos Market + Black Pepper Co** (el lun 21 no dio tiempo, no se compró nada):
 - [ ] **Típicos:** totopos grandes y gruesos (2 bolsas) · aceite de sésamo tostado · Tabasco verde de jalapeño · **crackers de nori: 5 paquetes de 10** (4 Todovieja + 1 Guadalajara) · mirar si hay jalapeños en rodajas y crackers de maíz (~40)
+- [ ] **Pepinillo agridulce, 1 bote** (tartar): mañana, donde pille de paso en el paseo. Opción: Covirán, al lado de casa. Si no lo encuentra, Mercadona el lun 28
 - [ ] **Hielo** (1–2 bolsas), en la misma ruta, camino de Típicos: para enfriar la costilla a las 16:30
 - [ ] **Black Pepper Co (especias):** furikake ×2 (uno para Guadalajara) · sésamo umeboshi · chipotle en adobo · mirar curry suave, pimentón picante y pimentón ahumado (estaban en la lista de Mercadona)
 - 🟢 Calabaza para la crema del mié 23: **ya hay una en casa**, y el resto de ingredientes también (confirmado)
@@ -210,7 +211,7 @@
 - **Yogur griego: 1 más** si el de Covirán es pequeño (solo hay 1; hacen falta ~200 g)
 - (Opcional) espátula de silicona grande, de una pieza: la grande se rajó en el horno el 21
 - **Nata para montar: faltan ~800 ml** (hay 2 × 600 ml = 1,2 L; hacen falta ~2 L: bechamel 750 ml, salsa de gnocchi 300–400 ml, mac n cheese)
-- Tartar: pepinillos, alcaparras, Dijon · Worcestershire: hay una antigua en casa → olerla; solo comprar si huele rara o está turbia
+- Tartar: Dijon (pepinillo agridulce: mié 23; sin alcaparras) · Worcestershire: hay una antigua en casa → olerla; solo comprar si huele rara o está turbia
 - Coronation: curry suave, pimentón picante (**sin almendra**)
 - Mac n cheese: pasta corta rugosa, cheddar curado en pieza, mozzarella baja humedad, panko, pimentón ahumado
 - Canelón: emmental rallado · Recena: emmental en lonchas y pavo (solo si caducan después del 31)

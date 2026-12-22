@@ -13,7 +13,7 @@ Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de co
 | Hora | Quién | Qué |
 |---|---|---|
 | ~12:00 | A | Vuelta de Cárnico y Panic: la carne, a la nevera. Salar el lomo alto si no se hizo la víspera |
-| 12:05 | A | **Tartar:** picar muy fino cebolla roja, pepinillo, alcaparras y piparras (5 min) → escurrir → táper cerrado, nevera |
+| 12:05 | A | **Tartar:** picar muy fino cebolla roja y pepinillo agridulce (5 min) → escurrir → táper cerrado, nevera |
 | 12:15 | A | Salmonete: secar, cortar en diagonal (tira gruesa en 3, fina en 2), cortes superficiales en la piel → nevera, piel arriba. Wagyu: 8 piezas por filete → nevera |
 | 12:30 | 1 | Langostinos: pelar dejando la cola, quitar el intestino → nevera, sobre hielo |
 | 12:45 | A | Patata de la tortilla al horno, tapada, 150 °C → huevo → reposo → cuajar → reposo → cortar 3 × 4 |
@@ -66,7 +66,7 @@ Cracker → trozo de salmón ahumado → furikake.
 Empapar 5 min en la vinagreta (agitar antes) → bandeja → comté en lascas → sésamo umeboshi.
 
 ### 16:15 · Steak tartar · A aliña, 1 monta · 35
-Carne + cebolla roja (escurrida) + encurtidos + sal, pimienta y aceite → yemas pasteurizadas con el aliño → remover hasta que brille → probar. Pan pergamino → ~30 g → escamas de sal. En 2 tandas.
+Carne + cebolla roja y pepinillo (escurridos) + sal, pimienta y aceite → yemas pasteurizadas con el aliño → remover hasta que brille → probar. Pan pergamino → ~30 g → escamas de sal. En 2 tandas.
 
 ### 16:30 · Nacho con rabo · 2 calienta desde las 16:00, 1 monta · 35
 Rabo a hervir → totopo → cucharada → rodaja de jalapeño. **Sacar cada bandeja al minuto.**
