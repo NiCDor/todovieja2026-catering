@@ -15,7 +15,7 @@
 | Dom 20 | ✅ **En casa** (confirmado el 17: Clara tiene ensayo y no está) |
 | Lun 21 | Teletrabajo · tarde libre desde las 17:00–18:00 hasta las 20:00 |
 | Mar 22 | **Mañana en la oficina** · tarde libre desde las 17:00–18:00 hasta las 20:00 |
-| Mié 23 | Teletrabajo · tarde corta: **ópera desde las ~19:00** |
+| Mié 23 | Teletrabajo · tarde corta: **ópera desde las ~19:00** · **después de la ópera, salida a Guadalajara** (confirmado el 22 dic) |
 | Jue 24 – dom 27 | ❌ Guadalajara o Salamanca. El dom 27 por la mañana se deja a Clara en un ensayo |
 | Dom 27 | Tarde libre desde las ~17:00 (ya de vacaciones) |
 | Lun 28 – mié 30 | **Mañanas y tardes enteras** |
@@ -111,7 +111,8 @@
 - [x] **Salmonete** ✅ cortado en tiras y al vacío: 5 bolsas de 6 + 2 de 5 + 1 de 4 (44 tiras). Falta apuntar la hora de la última. Detalle en [la ficha](../recetas/nigiri-salmonete.md)
 - [ ] **Costilla: salmuera de 2 h** (~20:35, en la nevera) → secar, sin más sal → vacío → **roner ~22:45**, 65 °C, 18 h → sale el mié a las ~16:45
 
-### Mié 23 · Teletrabajo · ópera a las 19:00
+### Mié 23 · Teletrabajo · ópera a las 19:00 · después, Guadalajara
+> ⚠️ **Todo lo de esta lista, cerrado antes de salir a la ópera.** La nevera portátil, preparada; los gnocchi salen del congelador en el último momento.
 - [x] ~~Mañana: **canelón** → rustido~~ → adelantado al **sáb 19**
 - [ ] Paseo de las 13:00: recoger en Cárnico las carnes del canelón si no se compraron el 18 (o comprarlas el vie y tenerlas en nevera)
 - [ ] **Caldo tanda 3** (cocido el lun 21): si sigue en la nevera, desgrasar → bolsas etiquetadas → ❄️ **antes de irse**, sin falta
@@ -121,7 +122,7 @@
 - [ ] **Vaso con hielo y una moneda encima** en el cajón del salmonete (avisa si hubo un corte de luz entre el 24 y el 27)
 - [ ] Inventario rápido del congelador y nevera casi vacía antes de irte
 
-### 🎒 Para llevar a Guadalajara (jue 24) · añadido el 18 dic
+### 🎒 Para llevar a Guadalajara (mié 23, después de la ópera) · añadido el 18 dic
 - [ ] **Gnocchi: 40 para la familia** (20 Nochebuena + 20 Navidad; los otros 40 se quedan para el 31) de la tanda del lun 21 → nevera portátil con acumuladores, que no se descongelen por el camino
 - [ ] **Salsa de los gnocchi: se hace allí**, en la cocina de la suegra (receta ×1 para 40 gnocchi; sirve de prueba para la del 31). Llevar o comprar allí: 1 cebolla pequeña, 1 diente de ajo, 2 cdas de tomate concentrado (hay en casa: mirar cuánto queda), 60–80 ml de vino blanco, 150–200 ml de nata para montar 35 %, parmesano. Preguntar si hay **batidora**. Apuntar cómo sale
 - [ ] **Crackers de nori** (tienda china junto al Mercado de los Mostenses) y **furikake** (Black Pepper Co): comprar **extra** para hacer en Guadalajara el plato de cracker de alga con salmón y furikake (se lo han pedido). **Límite: antes del mié 23.** Mejor el **lun 21 por la tarde** (el mar 22 la tarde va con Ayala y los salmonetes), junto con los de Todovieja. El salmón ahumado, allí

@@ -13,9 +13,9 @@
 
 > 🥄 **Cucharas (16 dic):** se usan **las mismas ~40 cucharitas del canelón** (no hay 80). El canelón sale en la comida; por la tarde se lavan y secan, y en la cena van los gnocchi.
 
-> 🍅 **Salsa (18 dic): se hace el sáb 19 y se congela SIN la nata** (la nata congelada puede cortarse). Salsa ×2 para ~80 gnocchi. El 30: a la nevera ya descongelada, se calienta, se añade la nata (~300–400 ml) y se termina.
+> 🍅 ~~Salsa (18 dic): se hace el sáb 19 y se congela sin la nata, ×2~~ → cambiado, ver el 22 dic aquí abajo.
 
-> 🔄 **Salsa, decidido el 22 dic (21:00) · manda sobre lo de abajo:** no se congela. **1)** ×1 en Guadalajara, en la cocina de la suegra, para los 40 gnocchi de la familia: es la prueba. **2)** ×1 para los 40 del 31, el **mié 30**, sin nata → nevera; la nata, el 31 al calentarla. **×1** = 1 cebolla pequeña, 1 diente de ajo, 2 cdas de tomate concentrado, 60–80 ml de vino, 50–60 ml de agua, 150–200 ml de nata.
+> 🔄 **Salsa, decidido el 22 dic (21:00) · manda sobre el resto de la ficha:** no se congela. **1)** ×1 en Guadalajara, en la cocina de la suegra, para los 40 gnocchi de la familia: es la prueba. **2)** ×1 para los 40 del 31, el **mié 30**, sin nata → nevera; la nata, el 31 al calentarla. **×1** = 1 cebolla pequeña, 1 diente de ajo, 2 cdas de tomate concentrado, 60–80 ml de vino, 50–60 ml de agua, 150–200 ml de nata.
 
 > 🧮 **Tanda del sáb 19 (18 dic): receta ×1,6 → ~80 gnocchi.** Puré asado ~535 g (~215 g calabaza-zanahoria + ~320 g patata) → en crudo **~350 g de calabaza+zanahoria y ~450 g de patata harinosa**; harina ~155–160 g (+ extra para la encimera); **2 yemas** pequeñas (o 1 grande); parmesano de casa, sal y nuez moscada al gusto.
 
