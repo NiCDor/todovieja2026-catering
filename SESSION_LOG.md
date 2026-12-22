@@ -478,7 +478,8 @@ Registro de sesiones de trabajo con Claude.
 - **21:16 · Wagyu: imprescindible, es la estrella.** No se quita. **A Cárnico va él** el 31 con Laika, sin madrugar.
 - **21:16 · Coronation, pan:** el pan (se entiende que el de semillas de Panic, ya encargado) **se corta el 30 en porciones individuales** y el **31 se tuesta en el horno**. Encima, piparra (entendido por voz, por confirmar). Consecuencia: hay que recogerlo el **30**, no el 31. Ficha, calendario, día 31 y compras cambiados.
 - **21:17 · Montajes complicados del 31** (preguntado): nigiris, saam, tartar y lomo con patatas. Detectado un choque: el aliño del tartar (15:30) caía en pleno montaje de los nigiris → pasa a las 16:15. Día 31 cambiado.
-- **21:17 · Hoja de montaje del jueves** creada en `delegados/montaje-31.md`: plato a plato, con hora, quién y pasos. El reparto entre ayudantes 1 y 2 y algunas horas de la cena son propuesta. Al final, lo que falta: ayudantes, alergias, copitas, sal en escamas, piparra, soplete y hielo.
+- **21:17 · Hoja de montaje del jueves** creada en `delegados/montaje-31.md`: plato a plato, con hora, quién y pasos. El reparto entre ayudantes 1 y 2 y algunas horas de la cena son propuesta. Al final, lo que falta: ayudantes, alergias, copitas, sal en escamas, soplete y hielo.
+- **21:18 · Coronation, corregido por el anfitrión:** se hace **exactamente la receta de Diego Doal**. Montaje: tosta de pan, coronation y **piparra encima, nada más** (ni almendra ni cebollino). Ficha, hoja de montaje y compras cambiados; ~150 piparras en total.
 
 **Pendiente**
 - [x] Los lomos llevan piel (confirmado, 15:19)

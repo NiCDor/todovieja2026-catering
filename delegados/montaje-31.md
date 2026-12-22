@@ -44,7 +44,7 @@ Panko, mantequilla y parmesano por encima → horno 190–200 °C, 25–30 min (
 Corteza de trigo → cucharada pequeña → **sal de anchoa** por encima.
 
 ### 14:35 · Coronation · 1 · 35–40
-Tosta fría → cucharada (~20 g) → almendra tostada → cebollino → piparra _(por confirmar)_.
+Tosta fría → cucharada de coronation (~20 g) → **piparra. Nada más.**
 
 ### 15:15 · Tomate · 1 · ~36
 Cortar en 4 al momento → aceite de albahaca → sal en escamas → **un palillo en cada cuarto**.
@@ -109,6 +109,5 @@ Mantequilla fuera a la 1:30. Pan, pavo, emmental, pan → mantequilla por fuera 
 - [ ] **Alergias o intolerancias** de los invitados (gluten, marisco, huevo, frutos secos…). Nunca se han preguntado
 - [ ] **Copitas:** ¿hay ~25 para el caldo y ~30 vasos de chupito para la crema?
 - [ ] **Sal en escamas y limones:** la sal no estaba en ninguna lista (langostino, tomate, wagyu, tartar)
-- [ ] **Piparra en el coronation:** por confirmar; si va, comprar ~10–15 más (en rodajas)
 - [ ] **Soplete** con gas, probado el 28
 - [ ] **Hielo** para el langostino el 31

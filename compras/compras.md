@@ -78,7 +78,7 @@
 
 ## Lun 28 · compra (rehecha el 22 dic)
 > La crema ya está hecha: no hace falta calabaza. El mié 23 no se va a Mercadona, así que **la «segunda compra en Mercadona» de más abajo pasa a este día**.
-- [ ] **Hermanos Ortiz:** aceitunas rellenas de anchoa (~6 botes) y ~100 piparras (+ las del tartar)
+- [ ] **Hermanos Ortiz:** aceitunas rellenas de anchoa (~6 botes) y **~150 piparras** (100 gildas + ~40 coronation, a una por tosta + las del tartar)
 - [ ] **Bienvenuti in Italia:** pan pergamino (~40 trozos)
 - [ ] **Mercadona:** lista de la «segunda compra» + boquerones en vinagre + **anchoas y pan rallado** (sal de anchoa; no estaban en ninguna lista)
 - [ ] **Nikiri:** dashi (o kombu) y katsuobushi · wasabi bueno, si se quiere
@@ -104,7 +104,7 @@
 - [ ] Lácteos: leche entera ~2,5 L, nata, mantequilla (mac n cheese y bechamel) + **recena: 1 pastilla de mantequilla de 250 g**
 - [ ] **Recena** (5 sándwiches): emmental en lonchas ~200 g (10 lonchas) y pavo en lonchas ~150 g (10–15 lonchas)
 - [ ] Quesos del mac n cheese (cheddar maduro, mozzarella baja humedad) y Emmental del canelón
-- [ ] Yogur griego (**2, comprados en Mercadona el 21**, si la fecha llega al 31), mermelada de albaricoque, almendra laminada (coronation)
+- [ ] Yogur griego (**2, comprados en Mercadona el 21**, si la fecha llega al 31), mermelada de melocotón 🟢 (coronation; **sin almendra**)
 - [ ] Tartar: pepinillos, alcaparras, Dijon, Worcestershire, Tabasco (+ **Tabasco verde de jalapeño**)
 - [ ] Mostaza a la antigua, miel, vinagre de manzana (vinagretas del cogollo)
 
@@ -211,7 +211,7 @@
 - (Opcional) espátula de silicona grande, de una pieza: la grande se rajó en el horno el 21
 - **Nata para montar: faltan ~800 ml** (hay 2 × 600 ml = 1,2 L; hacen falta ~2 L: bechamel 750 ml, salsa de gnocchi 300–400 ml, mac n cheese)
 - Tartar: pepinillos, alcaparras, Dijon · Worcestershire: hay una antigua en casa → olerla; solo comprar si huele rara o está turbia
-- Coronation: curry suave, pimentón picante, almendra laminada
+- Coronation: curry suave, pimentón picante (**sin almendra**)
 - Mac n cheese: pasta corta rugosa, cheddar curado en pieza, mozzarella baja humedad, panko, pimentón ahumado
 - Canelón: emmental rallado · Recena: emmental en lonchas y pavo (solo si caducan después del 31)
 - Cogollo: mostaza a la antigua, miel
