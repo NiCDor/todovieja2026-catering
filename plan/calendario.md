@@ -149,15 +149,20 @@
 **Compras que no tenían día → lun 28:** Hermanos Ortiz (aceitunas, piparras), Bienvenuti (pan pergamino), anchoas y pan rallado (sal de anchoa: no estaban en ninguna lista), dashi o kombu + katsuobushi (nikiri), segunda compra de Mercadona. Ver `compras/compras.md`.
 
 ### 🦅 Vista de pájaro · 27 al 31 (diseñada el 22 dic, 21:09; por confirmar)
-**Si algo no coincide con las listas de abajo, manda esta.** Horas del anfitrión: dom desde las **18:00** (2 h, hasta el paseo de Laika); lun, mar y mié, enteros (al mediodía, paseador). **Objetivo: el jueves, trabajar lo menos posible.**
+**Si algo no coincide con las listas de abajo, manda esta.** Horas del anfitrión: dom desde las **18:00** (2 h, hasta el paseo de Laika); lun, mar y mié, enteros (al mediodía, paseador). **Objetivo: el jueves, lo mínimo de lo mínimo: descansar, sin agobio y sin llegar cansado a las uvas.**
 
 | Día | Idea | Tareas |
 |---|---|---|
 | **Dom 27** (18–20 h) | Arrancar | Mirar el congelador (moneda en el hielo) · afilar cuchillos · repasar la compra · **relleno del canelón a la nevera** |
-| **Lun 28** | Comprar y probar | **9:00** bolsa de prueba del salmonete a la nevera · compra: Hermanos Ortiz, Bienvenuti, Mercadona · confirmar Cárnico y Panic · nikiri, 2 vinagretas, sal de anchoa · prueba del salmonete con soplete y práctica de nigiri · noche: **costilla a la nevera** |
-| **Mar 29** | Montar | **10:00 caldo (en boles) y crema a la nevera** · compra fresca: San Miguel, Mercadona (pollo asado), Covirán · coronation (pollo + base) · gildas · jugo de la costilla, deshuesar y mayonesa de chipotle · **canelones montados** · noche: **rabo y aceite de albahaca a la nevera** |
-| **Mié 30** | La víspera | **9:00** salmonete y langostinos a la nevera, huevos al roner · patata de la tortilla y cortezas (mismo aceite) · ensaladilla · salsa de los gnocchi · mezclar coronation · mac n cheese · cogollos, encurtidos del tartar, salmón cortado · Panic · estación y herramientas · **Clara:** bizcocho y tarta de queso (horno) |
-| **Jue 31** | Lo mínimo | Recoger en Cárnico y Panic · tortillas · arroz y nigiris · croquetas · tartar · lomo alto con patatas · lo demás: calentar, hornear y montar |
+| **Lun 28** | Comprar y probar | **9:00** bolsa de prueba del salmonete a la nevera · compra: Hermanos Ortiz, Bienvenuti, Mercadona · confirmar Cárnico y Panic · nikiri, 2 vinagretas, sal de anchoa, **salsa de los gnocchi sin nata** · prueba del salmonete con soplete y práctica de nigiri · **chequeo de herramientas** (lo que falte se compra el 29) · noche: **costilla a la nevera** |
+| **Mar 29** | Montar | **10:00 caldo (en boles) y crema a la nevera** · compra fresca: San Miguel, Mercadona (pollo asado), Covirán · coronation (pollo + base) · gildas · jugo de la costilla, deshuesar y mayonesa de chipotle · **canelones montados** · encurtidos y aliño del tartar · noche: **rabo y aceite de albahaca a la nevera** |
+| **Mié 30** | La víspera (acabar pronto y dormir) | **9:00** salmonete y langostinos a la nevera, huevos al roner · patata de la tortilla y cortezas (mismo aceite) · ensaladilla · mezclar coronation · mac n cheese · cogollos, salmón cortado, **lomo ibérico cortado y al vacío** · recoger Panic (molde) y, si Cárnico puede, **croquetas y lomo alto; salar el lomo esa noche** · bandejas preparadas con su nota · **Clara:** bizcocho y tarta de queso (horno) |
+| **Jue 31** | Lo mínimo | **Mañana:** cortar el salmonete, pelar langostinos, tortillas y arroz · **Comida:** croquetas, tartar, nigiris · **18:00–20:30, descanso** (los ayudantes recogen, lavan cucharitas y calientan) · **Cena:** gnocchi, lomo alto con patatas y saam |
+
+**Para que el jueves sea de verdad ligero (propuesto, por decidir)**
+- [ ] **Quitar el nigiri de wagyu** y dejar solo el de salmonete: 40 piezas menos de formar (~25 min), una sola tanda de arroz y ~175 € menos. Decidir **antes de llamar a Cárnico**
+- [ ] **Que otra persona recoja** el 31 por la mañana en Cárnico (tartar) y Panic
+- [ ] **Poner nombre a los 1–2 ayudantes** y hacer una hoja de montaje por plato (`delegados/` está vacío)
 
 - El rabo sale el 29 y no el 27: serían 4 días descongelado.
 - **Parmentier, fuera**, salvo que se vea que hacen falta las carrilleras.
