@@ -7,9 +7,9 @@
 |---|---|
 | **Cárnico** (c/ Eloy Gonzalo) | **Toda la carne** y las croquetas |
 | **Hermanos Ortiz** (encurtidos, c/ Fernando el Católico, junto al Mercado de Vallehermoso) | Aceitunas rellenas de anchoa y piparras dulces |
-| **Típicos Market** (c/ Galileo) | Totopos, aceite de sésamo tostado (+ lo que surja) |
+| **Típicos Market** (c/ Galileo) | Totopos, aceite de sésamo tostado, **crackers de alga nori** (desde el 22 dic) (+ lo que surja) |
 | **Black Pepper Co** (c/ Meléndez Valdés, junto a Típicos Market) | Furikake, sésamo umeboshi |
-| **Tienda china junto al Mercado de los Mostenses** | Crackers de alga nori |
+| **Tienda china junto al Mercado de los Mostenses** | Solo de reserva: crackers de alga nori, si no hay en Típicos |
 | **Frutería San Miguel** (Conde Duque) | **Todo lo fresco**: verdura, patatas, huevos, cogollos, limones, hierbas |
 | **Lidl / Mercadona** | Botes y secos: bonito (Lidl, el que mejor queda; Mercadona también vale), boquerones en vinagre (Mercadona), **aceite de freír** (queda poco) y AOVE, quesos (el comté de aquí: el de la quesería de Conde Duque es demasiado caro para un plato con tantos ingredientes) |
 | **Bienvenuti in Italia · Mercato Italiano** (c/ Blasco de Garay, 26) | Pan pergamino (tartar). Aguanta: comprar ya en la ruta del vie 18 |
@@ -49,7 +49,7 @@
 - [ ] **Chipotle en adobo** (mayonesa del saam) → también aquí, en Black Pepper Co
 - [ ] **Sésamo umeboshi**
 
-**Tienda china junto al Mercado de los Mostenses** (cualquier día antes del 23; aguantan)
+**Crackers de nori** → ~~tienda china de Mostenses~~ **en Típicos Market, el mié 23** (cambio del 22 dic: ruta más corta)
 - [ ] **Crackers de nori individuales: 4 paquetes de 10**
 
 ✅ **Encargado el 18 dic** · recogida mar 22 a las **18:30**, después de trabajar. ~~Por teléfono: encargar el **salmonete en lomos con piel: 11 salmonetes grandes de ~200–250 g (~2,5 kg), lomos con piel y sin espinas** (4 nigiris por salmonete) en la pescadería del Mercado de Ayala para el mar 22.~~
@@ -178,7 +178,7 @@
 **Soplete:** tiene uno de butano recargable (regalo, de 2007, sin usar). Necesita **bote de gas butano de mecheros** (estanco/ferretería). Opciones: probarlo, comprar uno nuevo (~20–30 €) o pedir el del cuñado en Guadalajara. Si se practica nigiri con soplete antes del 31, hace falta antes.
 
 ## 🎒 Extra para Guadalajara (añadido el 18 dic)
-- [ ] Crackers de nori (tienda china, Mostenses): un paquete más, aparte de los de Todovieja
+- [ ] Crackers de nori (Típicos Market, mié 23): un paquete más, aparte de los de Todovieja
 - [ ] Furikake (Black Pepper Co): cantidad extra para el plato de alga con salmón en Guadalajara
 
 ## 🧀 Mac n cheese · Mercadona del **sáb 19** (añadido el 18 dic; los quesos en pieza y sin abrir aguantan hasta el 30 en nevera)
@@ -193,9 +193,10 @@
 ## 🛒 21 dic (tarde) · Lo que queda tras Mercadona
 **Covirán (19:06):** 🟢 Tabasco normal comprado · ❌ crackers de maíz: no hay (preguntar cuándo los traen; margen hasta el 29) · **Tabasco verde (jalapeño): no hay → Típicos Market** · yogur griego ×2 (solo si caduca después del 31) · Tabasco normal y verde (no había en Mercadona) · **jalapeños en rodajas** (se olvidaron en Mercadona) · placas de canelón (~45) · crackers de maíz (~40, si hay) · nata si hay buena opción.
 
-**Típicos Market + Black Pepper Co (mar 22 o mié 23; el lun 21 no dio tiempo, no se compró nada):**
-- Típicos: totopos grandes y gruesos (2 bolsas), aceite de sésamo tostado, Tabasco verde de jalapeño
-- Black Pepper Co: furikake ×2 (uno para Guadalajara: **antes del jue 24**), sésamo umeboshi, chipotle en adobo
+**🚶 Mié 23 · ruta corta: Típicos Market + Black Pepper Co** (el lun 21 no dio tiempo, no se compró nada):
+- [ ] **Típicos:** totopos grandes y gruesos (2 bolsas) · aceite de sésamo tostado · Tabasco verde de jalapeño · **crackers de nori: 5 paquetes de 10** (4 Todovieja + 1 Guadalajara) · mirar si hay jalapeños en rodajas y crackers de maíz (~40)
+- [ ] **Black Pepper Co (especias):** furikake ×2 (uno para Guadalajara) · sésamo umeboshi · chipotle en adobo · mirar curry suave, pimentón picante y pimentón ahumado (estaban en la lista de Mercadona)
+- [ ] **Salmón ahumado** (dicho el 22 dic, 21:05): el de **Guadalajara**. El de Todovieja (2 paquetes) sigue para el 29, salvo que la fecha pase del 31
 
 **Segunda compra en Mercadona (mar 22 o mié 23):**
 - **Jalapeños en rodajas** (no se compraron el 21: ni Mercadona ni Covirán)
