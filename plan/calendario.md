@@ -143,7 +143,7 @@
 - [ ] Pedir a Clara la lista de ingredientes de la tarta y del bizcocho antes de la compra del lun 28 (con los huevos: no están en la cuenta de ~30) y repartir el horno del 30
 - [x] **Crema:** hay 2 tarros, ~1 L; chupito en la cena para ~30 personas → **½ L más el mié 23 por la mañana**, 1 tarro
 - [ ] **Soplete** para la prueba del 28: pedir el del cuñado en Guadalajara (24–27) o comprar uno
-- [ ] **Panic:** confirmar que está reservado el pan del 31 (semillas rebanado + 2 bastones) y que abren ese día
+- [ ] **Panic:** el **pan de semillas tiene que recogerse el 30**, no el 31, porque se corta la víspera → comprobar para qué día está la reserva. **Propuesta:** recoger también ese día los 2 bastones, y el jueves solo hay que ir a Cárnico
 - [ ] **Cárnico:** no consta la llamada del encargo
 
 **Compras que no tenían día → lun 28:** Hermanos Ortiz (aceitunas, piparras), Bienvenuti (pan pergamino), anchoas y pan rallado (sal de anchoa: no estaban en ninguna lista), dashi o kombu + katsuobushi (nikiri), segunda compra de Mercadona. Ver `compras/compras.md`.
@@ -156,12 +156,12 @@
 | **Dom 27** (18–20 h) | Arrancar | Mirar el congelador (moneda en el hielo) · afilar cuchillos · repasar la compra · **relleno del canelón a la nevera** |
 | **Lun 28** | Comprar y probar | **9:00** bolsa de prueba del salmonete a la nevera · compra: Hermanos Ortiz, Bienvenuti, Mercadona · confirmar Cárnico y Panic · nikiri, 2 vinagretas, sal de anchoa, **salsa de los gnocchi sin nata** · prueba del salmonete con soplete y práctica de nigiri · **chequeo de herramientas** (lo que falte se compra el 29) · noche: **costilla a la nevera** |
 | **Mar 29** | Montar | **10:00 caldo (en boles) y crema a la nevera** · compra fresca: San Miguel, Mercadona (pollo asado), Covirán · coronation (pollo + base) · gildas · jugo de la costilla, deshuesar y mayonesa de chipotle · **canelones montados** · encurtidos y aliño del tartar · noche: **rabo y aceite de albahaca a la nevera** |
-| **Mié 30** | La víspera (acabar pronto y dormir) | **9:00** salmonete y langostinos a la nevera, huevos al roner · patata de la tortilla y cortezas (mismo aceite) · ensaladilla · mezclar coronation · mac n cheese · cogollos, salmón cortado, **lomo ibérico cortado y al vacío** · recoger Panic (molde) y, si Cárnico puede, **croquetas y lomo alto; salar el lomo esa noche** · bandejas preparadas con su nota · **Clara:** bizcocho y tarta de queso (horno) |
-| **Jue 31** | Lo mínimo | **Mañana:** cortar el salmonete, pelar langostinos, tortillas y arroz · **Comida:** croquetas, tartar, nigiris · **18:00–20:30, descanso** (los ayudantes recogen, lavan cucharitas y calientan) · **Cena:** gnocchi, lomo alto con patatas y saam |
+| **Mié 30** | La víspera (acabar pronto y dormir) | **9:00** salmonete y langostinos a la nevera, huevos al roner · patata de la tortilla y cortezas (mismo aceite) · ensaladilla · mezclar coronation · mac n cheese · cogollos, salmón cortado, **lomo ibérico cortado y al vacío** · recoger Panic (molde y **pan de semillas → cortado en ~40 porciones para el coronation**) y, si Cárnico puede, **croquetas y lomo alto; salar el lomo esa noche** · bandejas preparadas con su nota · **Clara:** bizcocho y tarta de queso (horno) |
+| **Jue 31** | Lo mínimo | **Mañana:** Cárnico con Laika, sin madrugar · tostar en el horno el pan del coronation · cortar el salmonete, pelar langostinos, tortillas y arroz · **Comida:** croquetas, tartar, nigiris · **18:00–20:30, descanso** (los ayudantes recogen, lavan cucharitas y calientan) · **Cena:** gnocchi, lomo alto con patatas y saam |
 
 **Para que el jueves sea de verdad ligero (propuesto, por decidir)**
-- [ ] **Quitar el nigiri de wagyu** y dejar solo el de salmonete: 40 piezas menos de formar (~25 min), una sola tanda de arroz y ~175 € menos. Decidir **antes de llamar a Cárnico**
-- [ ] **Que otra persona recoja** el 31 por la mañana en Cárnico (tartar) y Panic
+- [x] ~~Quitar el nigiri de wagyu~~ → **se queda: es la estrella, imprescindible** (22 dic, 21:16; el trabajo extra le da igual). Encargo de Cárnico, igual: 5 filetes
+- [x] ~~Que otra persona recoja en Cárnico~~ → **va él**, con Laika, sin madrugar. Preguntar el horario del 31 en la llamada
 - [ ] **Poner nombre a los 1–2 ayudantes** y hacer una hoja de montaje por plato (`delegados/` está vacío)
 
 - El rabo sale el 29 y no el 27: serían 4 días descongelado.

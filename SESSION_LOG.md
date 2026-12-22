@@ -475,6 +475,8 @@ Registro de sesiones de trabajo con Claude.
 - **21:12 · Crema, decidido:** nada de alargarla con caldo. **Mañana (mié 23) por la mañana hace ½ L más y llena otro tarro** → ~1,5 L en 3 tarros. La calabaza ya la tiene (si no, se estropea); si se ve con fuerzas, hace 2 más. Ficha, README, congelador, calendario y compras cambiados.
 - **21:13 · El jueves, lo mínimo de lo mínimo:** el anfitrión quiere descansar, sin estrés, y no llegar cansado a las uvas. Vista de pájaro rehecha: más trabajo al 28 y 29, y descanso el 31 de 18:00 a 20:30. Propuesto, por decidir: quitar el nigiri de wagyu, que otra persona recoja el 31, y nombres y hojas para los ayudantes.
 - **21:14 · Hielo:** lo compra mañana camino de Típicos, **para la costilla**. La crema se enfría con agua del grifo, que ahora sale muy fría (el lunes enfrió así el caldo muy rápido). Ingredientes de la crema: los tiene todos.
+- **21:16 · Wagyu: imprescindible, es la estrella.** No se quita. **A Cárnico va él** el 31 con Laika, sin madrugar.
+- **21:16 · Coronation, pan:** el pan (se entiende que el de semillas de Panic, ya encargado) **se corta el 30 en porciones individuales** y el **31 se tuesta en el horno**. Encima, piparra (entendido por voz, por confirmar). Consecuencia: hay que recogerlo el **30**, no el 31. Ficha, calendario, día 31 y compras cambiados.
 
 **Pendiente**
 - [x] Los lomos llevan piel (confirmado, 15:19)

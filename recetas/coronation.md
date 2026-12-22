@@ -31,11 +31,12 @@
 | Yogur griego | 3 cdas | ~12 cdas (~200 g) |
 | Mermelada de **melocotón** (21 dic: al anfitrión le gusta más; antes albaricoque) | 1–2 cdas | 4–8 cdas |
 | Dijon | 1 cdta | 4 cdtas |
-| Base | **pan de semillas rebanado de Panic** (decidido el 16 dic) | ~40 trozos. **Encargarlo con antelación**: se agota |
-| Topping | almendra laminada tostada, cilantro o cebollino | almendra + cebollino |
+| Base | **pan de semillas de Panic**, en porciones individuales **cortadas el 30** y **tostadas en el horno el 31** (decidido el 22 dic) | ~40 trozos. **Recogerlo el 30** |
+| Topping | almendra laminada tostada, cilantro o cebollino · **piparra** (dicho el 22 dic por voz; por confirmar) | almendra + cebollino + piparra |
 
 ## Elaboración
 1. **29 de diciembre:** pollo asado de Mercadona (en 4 trozos) → quitar piel y huesos → desmenuzar → nevera.
 2. **29 de diciembre:** pochar la cebolla → concentrado + curry + pimentón 1 min → vino blanco → caldo → **reducir hasta que quede una pasta densa** → **enfriar del todo** (si se mezcla caliente con la mayonesa, se corta).
 3. **30 de diciembre:** mayonesa + yogur + mermelada + Dijon + la pasta de curry fría → pollo → probar de sal (y unas gotas de limón si hace falta) → nevera tapado.
-4. **31 de diciembre:** montar sobre el pan **justo antes** de sacarlas (si no, se reblandecen) → almendra y cebollino → en tandas desde la nevera (regla de 2 h).
+3b. **30 de diciembre:** cortar el pan de semillas en ~40 porciones individuales → bolsa cerrada, fuera de la nevera.
+4. **31 de diciembre:** **golpe de horno al pan** a las ~13:30, en cuanto sale la patata de la tortilla y antes del mac n cheese (180–200 °C, ~5–8 min, vigilando) → **dejar enfriar del todo** → montar **justo antes** de sacarlas (si no, se reblandecen) → almendra, cebollino y piparra → en tandas desde la nevera (regla de 2 h).

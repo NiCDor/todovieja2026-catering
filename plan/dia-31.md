@@ -53,7 +53,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 
 ### Mañana (9:00–13:45)
 - [ ] 9:00 · Repaso: sacar a la vista la lista de bandejas del 30
-- [ ] **Paseo de Laika de primera hora → Cárnico**: recoger la carne del tartar (picaña de ternera) cortada a cuchillo, **el wagyu (5 filetes muy finos), el lomo alto (3 filetes muy gordos) y las croquetas (4 bandejas de 12)** → directa a la nevera, en lo más frío
+- [ ] **Paseo de Laika → Cárnico** (va el anfitrión, sin madrugar; de vuelta en casa hacia las 12:00): recoger la carne del tartar (picaña de ternera) cortada a cuchillo, **el wagyu (5 filetes muy finos), el lomo alto (3 filetes muy gordos) y las croquetas (4 bandejas de 12)** → directa a la nevera, en lo más frío
 - [ ] **Langostinos**: pelar → nevera sobre hielo (se sirven crudos: lo más tarde posible)
 - [ ] **Salmonete**: secar, cortar en diagonal: **tira gruesa en 3, tira fina en 2** (12–15 g por pieza; ajustar según la prueba del 28), incisiones en la piel → nevera, piel hacia arriba
 - [ ] **Wagyu**: cortar las láminas al tamaño de cada nigiri → nevera
@@ -62,6 +62,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 - [ ] 12:45 · **Tortillas**: templar la patata en el horno (tapada, ~150 °C) → al huevo pasteurizado → reposo de 5–10 min → cuajar (1 padrenuestro por lado) → reposo → cortar en 12 cuadrados
 - [ ] 13:30 · **Salar el lomo alto** → nevera
 - [ ] 13:00 · **Arroz de sushi** (2 tandas de 250 g seguidas): lavar, remojo, olla → abrir en caliente → aliñar → paño húmedo en la encimera. Se usa a las 15:50, con ~2 h de reposo
+- [ ] ~13:30 · **Tostar el pan del coronation** (ya cortado del 30): 180–200 °C, ~5–8 min, y enfriar. El horno queda libre entre la patata de la tortilla y el mac n cheese
 - [ ] 13:50 · Sacar el mac n cheese de la nevera
 - [ ] _Cortar los tomates en cuartos (al momento de servir) · sacar las gildas 20 min antes_
 - [ ] _Cortar muy fino el **lomo ibérico de Esther y Javi** → bandeja tapada; fuera de la nevera 20–30 min antes_
@@ -72,7 +73,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 | 14:00 | Caldo a copitas | _Gildas · lomo ibérico de Esther y Javi · copitas de caldo_ |
 | 14:15 | **Freír croquetas** (170–180 °C) · **ese aceite se tira** después | _Tortilla sobre cracker de maíz · croquetas a las bandejas_ |
 | 14:20 | **Mac n cheese al horno** (25–30 min) | |
-| ~14:35 | | _Ensaladilla sobre corteza + sal de anchoa · coronation sobre pan de semillas_ |
+| ~14:35 | | _Ensaladilla sobre corteza + sal de anchoa · coronation sobre el pan de semillas tostado, con piparra_ |
 | 14:55 | **Mac n cheese fuera** → reposo | |
 | **15:00** | | _Mac n cheese de los niños, en platos_ |
 | 15:15 | | _Tomate con aceite de albahaca y sal, un palillo por cuarto_ |
