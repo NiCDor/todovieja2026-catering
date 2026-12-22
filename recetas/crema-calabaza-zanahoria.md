@@ -2,11 +2,11 @@
 
 | Planificación | |
 |---|---|
-| Estado | ❄️ **Hecha y congelada: 2 tarros grandes de aceitunas, ~1 L en total** (a ojo, 22 dic) · **no se hace más** |
+| Estado | ❄️ **2 tarros grandes de aceitunas, ~1 L** (19 dic) · 🔲 **falta ½ L más: mié 23 por la mañana → 1 tarro más** (decidido el 22 dic) |
 | Uso | **Un chupito por persona, en la cena** (22 dic; antes, copita de ~20 cl) |
 | Cuándo | ✅ Hecha el **sáb 19** · a la nevera el **mar 29 a las 10:00**, con el caldo (los tarros tardan más que una bolsa plana) · calentar el 31 |
 | ¿Congela? | **Sí** (decisión del 18): bolsas planas al congelador. El 30, a la nevera para descongelar |
-| Cantidad | ~30 personas a cenar × chupito de ~5 cl = **~1,5 L**; hay ~1 L (**~3,5 cl por persona**). **Propuesta, por confirmar:** alargarla al calentar con el caldo de Chris Young que sobra (~300–500 ml, poco a poco, sin que quede aguada) |
+| Cantidad | ~30 personas a cenar × chupito de ~5 cl = **~1,5 L** → ~1 L que hay + ½ L del mié 23. **No se alarga con caldo** (descartado por el anfitrión) |
 | Delegable | Servir: sí |
 
 ## Ingredientes (por tanda)
@@ -20,6 +20,8 @@
 - Curry: lo lleva normalmente, pero esta vez **quizá sin él**, una crema sencilla, porque en la cena hay platos muy fuertes
 
 > ✅ **19 dic: tanda 1 con calabaza marcada aparte → color y sabor espectaculares.** Método que se queda.
+
+**Para el ½ L del mié 23 (cantidades estimadas):** ~300 g de calabaza limpia · 1 zanahoria · un trozo de puerro · 1 diente de ajo · ~250 ml de caldo de brick (sin bajar del mínimo de la olla exprés). Mismo método. **Tarro:** escribir contenido y fecha antes de llenarlo, crema ya fría, hasta ¾, tapa floja hasta que congele.
 
 ## Elaboración (todo en la olla exprés)
 1. **Primero la calabaza sola**, en trozos, marcada en AOVE a fuego muy vivo hasta que se dore (Maillard) → **retirar**. Así se dora mejor que si va con todo (método del anfitrión, 19 dic).

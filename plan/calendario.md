@@ -114,6 +114,7 @@
 ### Mié 23 · Teletrabajo · ópera a las 19:00 · después, Guadalajara
 > ⚠️ **Todo lo de esta lista, cerrado antes de salir a la ópera.** La nevera portátil, preparada; los gnocchi salen del congelador en el último momento.
 - [x] ~~Mañana: **canelón** → rustido~~ → adelantado al **sáb 19**
+- [ ] **Mañana · crema de calabaza, ½ L más** → enfriar con hielo → 1 tarro (¾, etiquetado antes de llenarlo) → ❄️ antes de irse
 - [ ] **Compra, ruta corta: Típicos Market** (con los **crackers de nori**, ya no en Mostenses) **+ Black Pepper Co** (especias) **+ Frutería San Miguel** (salmón ahumado para Guadalajara) → lista en `compras/compras.md`. Al volver, foto del tique
 - [ ] **~16:30 (18 h después de meterla) · costilla fuera del roner**, con hielo preparado → agua con hielo en la bolsa → ❄️ sin abrir
 - [x] ~~Relleno del canelón~~ (sáb 19) · **cebolla roja encurtida** para el saam (10 min, aguanta 2–3 semanas)
@@ -140,7 +141,7 @@
 **Sin resolver**
 - [x] **Tarta de queso de Toti:** **la hace Clara, con su receta** (22 dic, 21:09)
 - [ ] Pedir a Clara la lista de ingredientes de la tarta y del bizcocho antes de la compra del lun 28 (con los huevos: no están en la cuenta de ~30) y repartir el horno del 30
-- [x] **Crema:** 2 tarros, **~1 L**; no se hace más. Chupito en la cena para ~30 personas (22 dic, 21:11): a 5 cl harían falta ~1,5 L → chupito más corto o alargarla con caldo (ver ficha)
+- [x] **Crema:** hay 2 tarros, ~1 L; chupito en la cena para ~30 personas → **½ L más el mié 23 por la mañana**, 1 tarro
 - [ ] **Soplete** para la prueba del 28: pedir el del cuñado en Guadalajara (24–27) o comprar uno
 - [ ] **Panic:** confirmar que está reservado el pan del 31 (semillas rebanado + 2 bastones) y que abren ese día
 - [ ] **Cárnico:** no consta la llamada del encargo
@@ -160,7 +161,7 @@
 
 - El rabo sale el 29 y no el 27: serían 4 días descongelado.
 - **Parmentier, fuera**, salvo que se vea que hacen falta las carrilleras.
-- **Congelar:** no queda nada más por congelar después de la costilla del mié 23.
+- **Congelar:** después del mié 23 (costilla y tarro de crema) no queda nada más.
 
 ### Dom 27 · Tarde (desde las ~18:00)
 - [ ] Pasar a la nevera: **relleno del canelón** (se monta el 29) · el **rabo**, la noche del 29
@@ -178,7 +179,7 @@
 
 ### Mar 29 · Mañana y tarde
 - [ ] ⚠️ **10:00 · Caldo a la nevera, cada bolsa dentro de un bol o táper.** **Nunca metiendo la bolsa en agua**: van muy llenas y se pueden romper (preocupa al anfitrión: recordárselo). Lento, en nevera, hasta el 31
-- [ ] **10:00 · Los 2 tarros de crema de calabaza a la nevera.** Son de cristal: nada de agua caliente
+- [ ] **10:00 · Los 3 tarros de crema de calabaza a la nevera.** Son de cristal: nada de agua caliente
 - [ ] **Covirán**: crackers de maíz (tortilla)
 - [ ] Mañana · **compra fresca**: Frutería San Miguel (patatas Kennebec para la tortilla, patatas y zanahoria de la ensaladilla, cogollos, **~30 huevos** (cambio del 21 dic: se compran aquí, no el lun 21), **tomates Raf**, **salmón ahumado**, limones, hierbas) + **Mercadona (pollo asado en 4 trozos para el coronation**; cambio del 21 dic, ya no Cárnico)
 - [ ] **Coronation**: desmenuzar el pollo asado de Mercadona (ya no se asa en casa) + base de curry reducida → nevera
