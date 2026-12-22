@@ -96,7 +96,7 @@
 - [ ] **Huevos: ~30 (2½ docenas) en Frutería San Miguel, el 28 o el 29** (cambio del 21 dic, 18:06: ya no el lun 21). Antes del roner del mié 30 a las 9:00. Cuenta: tortilla 9 · yemas del steak tartar 5 · ensaladilla 2 tandas (6 duros + 2 para la mayonesa) · mayonesa de chipotle 1 → ~23 + margen. **Se pasteurizan el 30 en el roner** los de tortilla, yemas y mayonesas (los duros no hace falta)
 - [ ] **Tomate tipo Raf de invierno, pequeño: ~10–11** (fuera de la nevera)
 - [ ] **Salmón ahumado: 2 paquetes** (crackers de nori) → nevera
-- [ ] Cogollos (~3 bandejas de 6), naranjas, limones, hierbas, cebolla, ajo, chalota
+- [ ] Cogollos (~3 bandejas de 6), naranjas, limones, hierbas, cebolla, **1–2 cebollas rojas (tartar; las de casa se gastan en el encurtido)**, ajo, chalota
 
 **Lidl / Mercadona**
 - [ ] Boquerones en vinagre: ~50 filetes (4–5 tarrinas) para las gildas

@@ -209,7 +209,7 @@
 - [ ] **Canelones**: placas + bechamel → **cada canelón en su cucharita**, en la bandeja del horno → film → nevera
 - [ ] **Mac n cheese**: montar en la bandeja → nevera
 - [ ] **Cortar el salmón ahumado** en trozos → nevera, tapado
-- [ ] **Tartar**: picar muy fino la **cebolla** y el **pepinillo** (y alcaparras y piparras, si van) → escurrir → táper bien cerrado o bolsa zip, nevera; la cebolla, aparte · preparar el aliño seco
+- [ ] **Tartar**: picar muy fino la **cebolla roja**, el **pepinillo**, las alcaparras y las piparras → escurrir → táper bien cerrado o bolsa zip, nevera; la cebolla, aparte · preparar el aliño seco
 - [ ] Lavar y secar los **cogollos** y cortarlos en cuartos → nevera con papel húmedo
 - [ ] **Preparar la estación del 31**: copitas, cucharitas, palillos, bandejas, tabla del lomo, termo del caldo. Dejar cada bandeja con una nota de qué va en ella
 - [ ] **Chequeo de herramientas y utensilios del 31**: repasar receta por receta lo que hace falta (olla exprés, roner, termómetro, soplete, báscula, pelador, cebollero afilado, mangas, espátula del arroz, bol del tezu, cucharones, **abanico (pedírselo a Clara)**, papel, film, guantes…) y dejarlo a mano y localizado

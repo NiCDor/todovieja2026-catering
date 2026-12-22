@@ -65,7 +65,7 @@ Cracker → trozo de salmón ahumado → furikake.
 Empapar 5 min en la vinagreta (agitar antes) → bandeja → comté en lascas → sésamo umeboshi.
 
 ### 16:15 · Steak tartar · A aliña, 1 monta · 35
-Carne + encurtidos + sal, pimienta y aceite → yemas pasteurizadas con el aliño → remover hasta que brille → probar. Pan pergamino → ~30 g → escamas de sal. En 2 tandas.
+Carne + cebolla roja (escurrida) + encurtidos + sal, pimienta y aceite → yemas pasteurizadas con el aliño → remover hasta que brille → probar. Pan pergamino → ~30 g → escamas de sal. En 2 tandas.
 
 ### 16:30 · Nacho con rabo · 2 calienta desde las 16:00, 1 monta · 35
 Rabo a hervir → totopo → cucharada → rodaja de jalapeño. **Sacar cada bandeja al minuto.**

@@ -483,6 +483,7 @@ Registro de sesiones de trabajo con Claude.
 - **21:21 · Pan del coronation: se queda como estaba, se recoge el 31** en Panic y se corta (5 min) y tuesta ese día; así no se pone duro. **Ayudantes: serán dos**, uno más intensivo en la cocina con él y otro dedicado a servir; los nombres, en los días previos. Corrige lo apuntado a las 21:16.
 - **21:22 · Vinagretas del cogollo: las dos, el mié 30** (el día de antes). **Cortezas de trigo:** dudaba entre el 30 y el 31 → se fríen el **30**, frías del todo y bien cerradas. Calendario y ficha cambiados.
 - **21:22 · Steak tartar:** la **cebolla muy picada y el pepinillo** se dejan picados el **mié 30**, en táper bien cerrado o bolsa zip. Ojo: la receta de Diego Doal no lleva cebolla, y sí alcaparras y piparras → por confirmar. Calendario y ficha cambiados.
+- **21:23 · Tartar: cebolla roja, confirmado.** Siempre lo hace así. Alcaparras y piparras se mantienen, como en la receta. Añadidas 1–2 cebollas rojas a la compra del 29.
 
 **Pendiente**
 - [x] Los lomos llevan piel (confirmado, 15:19)
