@@ -16,7 +16,7 @@ Arroz, nikiri y estación → [`sushi-base.md`](sushi-base.md).
 - Peso estimado por lomo: ~70 g (supone ~11 peces y que el tique es el peso del pescado entero). **Por confirmar: contar los lomos y pesar uno.**
 - **Con piel ✅** (confirmado por el anfitrión, 22 dic, 15:19).
 - En la foto de la piel: clara, plateada, con restos amarillos y rojizos, y parece desescamada. **Pasar el dedo de la cola a la cabeza**; si raspa, quitar las escamas con el dorso del cuchillo, suave, que la piel es fina.
-- Hay una **franja amarillo verdosa en el borde de la tripa** de ese lomo: puede ser el color del pez o una mancha de bilis (amarga). Si está en la carne o huele amargo, recortarla.
+- La **franja amarillo verdosa** es color de la piel, no bilis: va por el lado del lomo, no por la tripa (visto de cerca el 22 dic, 16:30). **No se quita.**
 - En la bandeja hay un resto oscuro con un hilillo (esquina derecha, no está sobre el pescado): tirarlo con la bandeja y repasar los lomos con papel.
 
 ## 🔪 El corte: siempre cuerpo + piel

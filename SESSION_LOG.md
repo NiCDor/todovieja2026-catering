@@ -450,6 +450,7 @@ Registro de sesiones de trabajo con Claude.
 - **15:45 · Hecho:** congelador a −20 °C y Super Freeze encendido. Modelo: Haier HDPW7620ANPK.
 - **15:49 · Corte final del salmonete en diagonal** (~45°), no perpendicular: más elegante. Se hace el 31; se prueba el 28.
 - **16:24 · Primer lomo de salmonete cortado a lo largo:** tiras de ~40–45 g y ~25 g. El 31, la gruesa en 3 y la fina en 2 → ~5 nigiris por lomo. Lo de hoy no cambia (3 bolsas de 8 tiras + 1 de 4).
+- **16:30 · Salmonete:** espinas fuera (fácil, según el anfitrión). La franja amarilla es piel: se deja. Solo secar a toques antes de congelar.
 
 **Pendiente**
 - [x] Los lomos llevan piel (confirmado, 15:19)
