@@ -78,8 +78,8 @@
 
 ## Lun 28 · compra (rehecha el 22 dic)
 > **22 dic, 21:25: el lunes se va al LIDL, no a Mercadona.** Esta lista sustituye a la «segunda compra en Mercadona» de más abajo. Lo que no haya en Lidl → Mercadona, el mar 29 (se va igualmente, por el pollo asado).
-- [ ] **Hermanos Ortiz:** aceitunas rellenas de anchoa (~6 botes) y **~140 piparras** (100 gildas + ~40 coronation, a una por tosta; el tartar ya no lleva)
-- [ ] **Bienvenuti in Italia:** pan pergamino (~40 trozos)
+- ~~Hermanos Ortiz~~ → **mié 23** (piparras, y de paso las aceitunas; ver abajo). Lo que no se compre ese día, el lunes
+- [ ] **Bienvenuti in Italia:** pan pergamino (~40 trozos), **si no se compró el mié 23** (pilla de camino)
 - [ ] **LIDL**
   - [ ] **Mac n cheese:** ~450 g de cheddar curado (o gouda / gruyère) en pieza · ~190 g de mozzarella de baja humedad · cuña de parmesano ~250 g · ~700 g de pasta corta rugosa · panko
   - [ ] **Tartar:** mostaza de Dijon (también coronation y mac n cheese) · pepinillo agridulce
@@ -209,7 +209,9 @@
 ## 🛒 21 dic (tarde) · Lo que queda tras Mercadona
 **Covirán (19:06):** 🟢 Tabasco normal comprado · ❌ crackers de maíz: no hay (preguntar cuándo los traen; margen hasta el 29) · **Tabasco verde (jalapeño): no hay → Típicos Market** · yogur griego ×2 (solo si caduca después del 31) · Tabasco normal y verde (no había en Mercadona) · **jalapeños en rodajas** (se olvidaron en Mercadona) · placas de canelón (~45) · crackers de maíz (~40, si hay) · nata si hay buena opción.
 
-**🚶 Mié 23 · ruta corta: Típicos Market + Black Pepper Co** (el lun 21 no dio tiempo, no se compró nada):
+**🚶 Mié 23 · ruta: Hermanos Ortiz → (Bienvenuti) → Típicos Market → Black Pepper Co → Frutería San Miguel** (el orden lo dio el anfitrión el 22 dic, 21:26):
+- [ ] **Hermanos Ortiz:** **~140 piparras** (100 gildas + ~40 coronation), cubiertas de su líquido, nevera · _propuesto, ya que está allí:_ aceitunas rellenas de anchoa, ~6 botes (pesan)
+- [ ] _Propuesto:_ **Bienvenuti in Italia** (Blasco de Garay, 26), entre Ortiz y Típicos: pan pergamino, ~40 trozos (aguanta)
 - [ ] **Típicos:** totopos grandes y gruesos (2 bolsas) · aceite de sésamo tostado · Tabasco verde de jalapeño · **crackers de nori: 5 paquetes de 10** (4 Todovieja + 1 Guadalajara) · mirar si hay jalapeños en rodajas y crackers de maíz (~40)
 - ~~Pepinillo agridulce y mostaza de Dijon~~ → **Lidl, lun 28**
 - [ ] **Hielo** (1–2 bolsas), en la misma ruta, camino de Típicos: para enfriar la costilla a las 16:30
