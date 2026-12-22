@@ -2,11 +2,11 @@
 
 | Planificación | |
 |---|---|
-| Estado | ❄️ **Hecha el sáb 19 (2 tandas) y congelada** · **no se hace más** (22 dic) |
+| Estado | ❄️ **Hecha y congelada: 2 tarros grandes de aceitunas, ~1 L en total** (a ojo, 22 dic) · **no se hace más** |
 | Uso | **Un chupito por persona, en la cena** (22 dic; antes, copita de ~20 cl) |
-| Cuándo | ✅ Hecha el **sáb 19** · a la nevera la **noche del 29** · calentar el 31 |
+| Cuándo | ✅ Hecha el **sáb 19** · a la nevera el **mar 29 a las 10:00**, con el caldo (los tarros tardan más que una bolsa plana) · calentar el 31 |
 | ¿Congela? | **Sí** (decisión del 18): bolsas planas al congelador. El 30, a la nevera para descongelar |
-| Cantidad | 1 chupito (~5 cl) para quien se quede a cenar, menos de 40 → **con ~2 L basta** |
+| Cantidad | ~30 personas a cenar × chupito de ~5 cl = **~1,5 L**; hay ~1 L (**~3,5 cl por persona**). **Propuesta, por confirmar:** alargarla al calentar con el caldo de Chris Young que sobra (~300–500 ml, poco a poco, sin que quede aguada) |
 | Delegable | Servir: sí |
 
 ## Ingredientes (por tanda)

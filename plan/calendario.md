@@ -134,13 +134,13 @@
 ## Fase fresco
 **Objetivo: que el 31 solo quede calentar, hornear, freír, cuajar y montar.** Todo lo que aguanta en nevera se adelanta al 28–30, y el 30 se reparte para que no sea un muro.
 
-> ⚠️ **Nevera:** del 28 al 31 hay mucho líquido (caldo ~6 L + crema ~2 L). Vaciar la nevera antes del 24 y, si no cabe, sacar a una nevera portátil con acumuladores lo que lo permite (bebidas, encurtidos, huevos sin pasteurizar, quesos curados). Ver `../seguridad.md`.
+> ⚠️ **Nevera:** del 28 al 31 hay mucho líquido (caldo ~6 L + crema ~1 L). Vaciar la nevera antes del 24 y, si no cabe, sacar a una nevera portátil con acumuladores lo que lo permite (bebidas, encurtidos, huevos sin pasteurizar, quesos curados). Ver `../seguridad.md`.
 
 ### 🔎 Repaso del menú (22 dic, 21:07) · lo que se escapaba
 **Sin resolver**
 - [x] **Tarta de queso de Toti:** **la hace Clara, con su receta** (22 dic, 21:09)
 - [ ] Pedir a Clara la lista de ingredientes de la tarta y del bizcocho antes de la compra del lun 28 (con los huevos: no están en la cuenta de ~30) y repartir el horno del 30
-- [x] **Crema:** hay poca, pero **no se hace más**: un chupito por persona en la cena, y a cenar serán menos de 40 (22 dic, 21:10). Con ~2 L llega
+- [x] **Crema:** 2 tarros, **~1 L**; no se hace más. Chupito en la cena para ~30 personas (22 dic, 21:11): a 5 cl harían falta ~1,5 L → chupito más corto o alargarla con caldo (ver ficha)
 - [ ] **Soplete** para la prueba del 28: pedir el del cuñado en Guadalajara (24–27) o comprar uno
 - [ ] **Panic:** confirmar que está reservado el pan del 31 (semillas rebanado + 2 bastones) y que abren ese día
 - [ ] **Cárnico:** no consta la llamada del encargo
@@ -154,7 +154,7 @@
 |---|---|---|
 | **Dom 27** (18–20 h) | Arrancar | Mirar el congelador (moneda en el hielo) · afilar cuchillos · repasar la compra · **relleno del canelón a la nevera** |
 | **Lun 28** | Comprar y probar | **9:00** bolsa de prueba del salmonete a la nevera · compra: Hermanos Ortiz, Bienvenuti, Mercadona · confirmar Cárnico y Panic · nikiri, 2 vinagretas, sal de anchoa · prueba del salmonete con soplete y práctica de nigiri · noche: **costilla a la nevera** |
-| **Mar 29** | Montar | **10:00 caldo a la nevera, en boles** · compra fresca: San Miguel, Mercadona (pollo asado), Covirán · coronation (pollo + base) · gildas · jugo de la costilla, deshuesar y mayonesa de chipotle · **canelones montados** · noche: **rabo, crema y aceite de albahaca a la nevera** |
+| **Mar 29** | Montar | **10:00 caldo (en boles) y crema a la nevera** · compra fresca: San Miguel, Mercadona (pollo asado), Covirán · coronation (pollo + base) · gildas · jugo de la costilla, deshuesar y mayonesa de chipotle · **canelones montados** · noche: **rabo y aceite de albahaca a la nevera** |
 | **Mié 30** | La víspera | **9:00** salmonete y langostinos a la nevera, huevos al roner · patata de la tortilla y cortezas (mismo aceite) · ensaladilla · salsa de los gnocchi · mezclar coronation · mac n cheese · cogollos, encurtidos del tartar, salmón cortado · Panic · estación y herramientas · **Clara:** bizcocho y tarta de queso (horno) |
 | **Jue 31** | Lo mínimo | Recoger en Cárnico y Panic · tortillas · arroz y nigiris · croquetas · tartar · lomo alto con patatas · lo demás: calentar, hornear y montar |
 
@@ -178,6 +178,7 @@
 
 ### Mar 29 · Mañana y tarde
 - [ ] ⚠️ **10:00 · Caldo a la nevera, cada bolsa dentro de un bol o táper.** **Nunca metiendo la bolsa en agua**: van muy llenas y se pueden romper (preocupa al anfitrión: recordárselo). Lento, en nevera, hasta el 31
+- [ ] **10:00 · Los 2 tarros de crema de calabaza a la nevera.** Son de cristal: nada de agua caliente
 - [ ] **Covirán**: crackers de maíz (tortilla)
 - [ ] Mañana · **compra fresca**: Frutería San Miguel (patatas Kennebec para la tortilla, patatas y zanahoria de la ensaladilla, cogollos, **~30 huevos** (cambio del 21 dic: se compran aquí, no el lun 21), **tomates Raf**, **salmón ahumado**, limones, hierbas) + **Mercadona (pollo asado en 4 trozos para el coronation**; cambio del 21 dic, ya no Cárnico)
 - [ ] **Coronation**: desmenuzar el pollo asado de Mercadona (ya no se asa en casa) + base de curry reducida → nevera
@@ -185,7 +186,6 @@
 - [ ] **Sal de anchoa** → táper seco, fuera de la nevera
 - [ ] **Las dos vinagretas** del cogollo → nevera
 - [ ] **Saam**: bolsas al roner (~60 °C) → sacar el jugo → clarificar y reducir → nevera · deshuesar la costilla · mayonesa de chipotle **con mayonesa comercial** (ya hay; los huevos no están pasteurizados hasta el 30)
-- [ ] Noche: pasar a la nevera la **crema de calabaza** (dentro de un recipiente)
 - [ ] Noche: pasar a la nevera el **aceite de albahaca** (el salmonete, mejor el 30 a las 9:00) (⚠️ está en el congelador desde el 21 dic, en bote de cristal: **no olvidar sacarlo**)
 
 ### Mié 30 · Mañana y tarde · la víspera
