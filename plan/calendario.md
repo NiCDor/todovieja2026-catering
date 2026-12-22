@@ -134,7 +134,7 @@
 ## Fase fresco
 **Objetivo: que el 31 solo quede calentar, hornear, freír, cuajar y montar.** Todo lo que aguanta en nevera se adelanta al 28–30, y el 30 se reparte para que no sea un muro.
 
-> ⚠️ **Nevera:** del 28 al 31 hay mucho líquido (crema ~7 L + caldo ~7 L). Vaciar la nevera antes del 24 y, si no cabe, sacar a una nevera portátil con acumuladores lo que lo permite (bebidas, encurtidos, huevos sin pasteurizar, quesos curados). Ver `../seguridad.md`.
+> ⚠️ **Nevera:** del 28 al 31 hay mucho líquido (caldo ~6 L + crema ~2 L). Vaciar la nevera antes del 24 y, si no cabe, sacar a una nevera portátil con acumuladores lo que lo permite (bebidas, encurtidos, huevos sin pasteurizar, quesos curados). Ver `../seguridad.md`.
 
 ### 🔎 Repaso del menú (22 dic, 21:07) · lo que se escapaba
 **Sin resolver**
