@@ -477,6 +477,7 @@ Registro de sesiones de trabajo con Claude.
 - **21:14 · Hielo:** lo compra mañana camino de Típicos, **para la costilla**. La crema se enfría con agua del grifo, que ahora sale muy fría (el lunes enfrió así el caldo muy rápido). Ingredientes de la crema: los tiene todos.
 - **21:16 · Wagyu: imprescindible, es la estrella.** No se quita. **A Cárnico va él** el 31 con Laika, sin madrugar.
 - **21:16 · Coronation, pan:** el pan (se entiende que el de semillas de Panic, ya encargado) **se corta el 30 en porciones individuales** y el **31 se tuesta en el horno**. Encima, piparra (entendido por voz, por confirmar). Consecuencia: hay que recogerlo el **30**, no el 31. Ficha, calendario, día 31 y compras cambiados.
+- **21:17 · Montajes complicados del 31** (preguntado): nigiris, saam, tartar y lomo con patatas. Detectado un choque: el aliño del tartar (15:30) caía en pleno montaje de los nigiris → pasa a las 16:15. Día 31 cambiado.
 
 **Pendiente**
 - [x] Los lomos llevan piel (confirmado, 15:19)
