@@ -428,7 +428,7 @@ Registro de sesiones de trabajo con Claude.
 - [ ] ¿Se montan los canelones el **29** (ficha, README) o el **30** (calendario)? De eso depende sacar el relleno la noche del 27 o la del 28. **Los documentos no coinciden.**
 
 **Pendiente inmediato**
-- [ ] Caldo tanda 3: desgrasar → bolsas etiquetadas → ❄️ → contar.
+- [x] Caldo tanda 3: en el congelador (22 dic). Nº de bolsas por apuntar.
 - [ ] Salsa de tomate de los gnocchi ×2, sin nata → ❄️ **esta noche (mar 22) sin falta**.
 - [ ] Mar 22: **18:30 salmonetes** (Ayala) → ❄️ el mismo día, 1 lomo aparte para la prueba · **costilla Duroc** → roner ~19:30, 65 °C, 18 h.
 - [ ] Mercadona (hoy o mié 23): sal, nata y el resto de `compras/compras.md`. Al volver, foto del tique para `plan/gastos.md`.
@@ -462,7 +462,7 @@ Registro de sesiones de trabajo con Claude.
   - Propuesta (por confirmar): mañana por la mañana ×2 sin nata; la mitad de Guadalajara va en la nevera, sin congelar, y la otra mitad ❄️ para el 31. Calendario y ficha cambiados.
 - **21:01 · Confirmado:** se va a Guadalajara el **mié 23, después de la ópera** (no el jue 24). Calendario cambiado.
 - **21:00 · Decidido por el anfitrión:** la **salsa de los gnocchi se hace en Guadalajara** (cocina de la suegra, tiene unas horas) y sirve de **prueba**; la del 31, a la vuelta. Antes de irse solo quedan de cocina **la costilla y la cebolla encurtida**; el resto, a la vuelta de Guadalajara y Salamanca. Ficha, calendario y congelador cambiados.
-  - Excepción avisada: el **caldo tanda 3** (cocido el lun 21) no puede esperar en la nevera hasta el 27 → congelarlo antes de irse.
+- **21:01 · Caldo: todo en el congelador ✅** (dicho por el anfitrión), incluida la tanda 3 de Chris Young. Calendario, congelador y ficha cambiados.
 
 **Pendiente**
 - [x] Los lomos llevan piel (confirmado, 15:19)

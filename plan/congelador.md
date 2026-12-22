@@ -21,7 +21,7 @@
 - Tiene Wi-Fi: con la app hOn quizá se pueda mirar la temperatura desde Guadalajara.
 
 ## 🧊 Reparto por cajones (20 dic)
-- **Cajón de arriba: caldo Chris Young** (2 bolsas de 1 L, 19 dic · bolsas Toppits nº 2887 y 2888) + **tanda 2: 2 bolsas de 1 L** (21 dic) · tanda 3 hecha y colada (21 dic noche): **falta desgrasar, embolsar y contar**
+- **Cajón de arriba: caldo Chris Young** (2 bolsas de 1 L, 19 dic · bolsas Toppits nº 2887 y 2888) + **tanda 2: 2 bolsas de 1 L** (21 dic) · **tanda 3: congelada ✅** (confirmado el 22 dic; nº de bolsas por apuntar)
 - **Cajón de abajo: caldo de huesos** (tandas 1 y 2 · en la foto del 20: 2891 "Caldo 1 17-dic" + 2881, 2882, 2883)
 - Si hay dudas al descongelar (el 29, en nevera): **el de huesos gelifica** (flan), **el Chris Young se queda líquido**.
 - ⚠️ Cuenta pendiente: en la foto del 20 hay **4 bolsas de huesos**, pero la tanda 2 dio 4,5 y la tanda 1 nunca se contó → buscar si hay más bolsas en otro cajón.
