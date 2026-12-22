@@ -452,6 +452,7 @@ Registro de sesiones de trabajo con Claude.
 - **16:24 · Primer lomo de salmonete cortado a lo largo:** tiras de ~40–45 g y ~25 g. El 31, la gruesa en 3 y la fina en 2 → ~5 nigiris por lomo. Lo de hoy no cambia (3 bolsas de 8 tiras + 1 de 4).
 - **16:30 · Salmonete:** espinas fuera (fácil, según el anfitrión). La franja amarilla es piel: se deja. Solo secar a toques antes de congelar.
 - **16:36 · Salmonete:** 8 tiras no caben por bolsa → **bolsas de 6** (4 para el 31 + 1 de 4 para la prueba). Las tiras más estrechas miden como una moneda de 1 €: valen.
+- **16:38 · Primera bolsa de salmonete al vacío** (6 tiras, sin pasar antes por la bandeja; se tocan y alguna se monta un poco): vale, no se abre. En la foto no se ve etiqueta → pegarla por fuera. Al descongelar, separar las tiras cuando ya estén blandas, sin tirar.
 
 **Pendiente**
 - [x] Los lomos llevan piel (confirmado, 15:19)
