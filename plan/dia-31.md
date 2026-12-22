@@ -56,6 +56,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 ### Mañana (9:00–13:45)
 - [ ] 9:00 · Repaso: sacar a la vista la lista de bandejas del 30
 - [ ] **Paseo de Laika → Cárnico y Panic** (pan de semillas y 2 bastones) (va el anfitrión, sin madrugar; de vuelta en casa hacia las 12:00): recoger la carne del tartar (picaña de ternera) cortada a cuchillo, **el wagyu (5 filetes muy finos), el lomo alto (3 filetes muy gordos) y las croquetas (4 bandejas de 12)** → directa a la nevera, en lo más frío
+- [ ] **Tartar**: al volver de Cárnico, picar cebolla roja, pepinillo, alcaparras y piparras (5 min) → escurrir → táper en la nevera
 - [ ] **Langostinos**: pelar → nevera sobre hielo (se sirven crudos: lo más tarde posible)
 - [ ] **Salmonete**: secar, cortar en diagonal: **tira gruesa en 3, tira fina en 2** (12–15 g por pieza; ajustar según la prueba del 28), incisiones en la piel → nevera, piel hacia arriba
 - [ ] **Wagyu**: cortar las láminas al tamaño de cada nigiri → nevera

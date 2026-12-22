@@ -4,7 +4,7 @@
 |---|---|
 | Estado | ✅ Receta elegida |
 | Servicio | Comida, a partir de las 15:00 (al momento) |
-| Cuándo | Encargar en Cárnico **cortada a cuchillo** · **recoger el 31 a primera hora**, en el paseo de Laika · encurtidos **el 30** · aliñar **el 31, en la última hora** |
+| Cuándo | Encargar en Cárnico **cortada a cuchillo** · **recoger el 31 a primera hora**, en el paseo de Laika · picado de cebolla y encurtidos **el 31 por la mañana** · aliñar **el 31, en la última hora** |
 | Encargo (16 dic) | Llamar a Cárnico: *"carne para tartar cortada a cuchillo, ~1,05 kg limpia, para recoger el 31 a primera hora"* (preguntar a qué hora abren ese día). **No cortada el 30**: picada, la carne cruda tiene mucha superficie expuesta y no debe pasar una noche así para servirla cruda a 35 personas. Plan B si nadie puede ir el 31: recoger el 30 la **pieza entera** y cortarla tú el 31 (~20–30 min) |
 | Carne (18 dic) | **Picaña de ternera (no de vaca), ~1 kg**: es la que compra siempre, con muy buen resultado. Pedirla limpia, sin la capa de grasa |
 | ¿Congela? | No |
@@ -32,7 +32,8 @@
 | Base | **pan pergamino** (decidido el 16 dic) | ~40 trozos · Bienvenuti in Italia · Mercato Italiano (c/ Blasco de Garay, 26) |
 
 ## Elaboración
-1. **30 de diciembre:** picar muy fino la **cebolla roja** y el **pepinillo** (dicho por el anfitrión, 22 dic) y las alcaparras y piparras de la receta → escurrir bien → táper bien cerrado o bolsa zip, en nevera. La cebolla, en otro recipiente (suelta agua y olor). Mezclar el aliño seco (Dijon + Worcestershire + Tabasco) en un frasco.
+1. **30 de diciembre:** mezclar el aliño seco (Dijon + Worcestershire + Tabasco) en un frasco.
+1b. **31 de diciembre, por la mañana, pronto (~12:05, al volver de Cárnico; 5 min):** picar muy fino la **cebolla roja**, el **pepinillo**, las alcaparras y las piparras → escurrir → táper cerrado, nevera, hasta las 16:15 (decidido el 22 dic: se pica el jueves, no la víspera).
 2. **31 de diciembre, 1 h antes:** la carne ya cortada por Cárnico (o, en el plan B, la pieza 15–20 min en el congelador y cortada a cuchillo) → bol metálico frío **sobre hielo**. **Yemas: de los huevos pasteurizados en el roner el 30** (4 yemas).
 3. **Justo antes de servir:** carne + encurtidos + sal + pimienta + AOVE → yemas mezcladas con el aliño → mezclar con energía unos segundos hasta que brille → probar y rectificar.
 4. Montar sobre las bases y servir al momento. Acabado: escamas de sal y pimienta.
