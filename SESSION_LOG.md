@@ -448,6 +448,7 @@ Registro de sesiones de trabajo con Claude.
 - **15:24 · Salmonete, plan definitivo:** el anfitrión quiere manipularlo lo menos posible, congelar cuanto antes y no correr riesgos; le preocupa el grosor. → Hoy solo el corte a lo largo (fuera espinas), limpieza en seco, 45–60 min en bandeja y al vacío (3 bolsas de 8 tiras + 1 de 4 para la prueba). Corte a medida el 31. Objetivo: 13 g y 7–8 mm por pieza; el 28 se prueban 6, 8 y 10 mm.
 - **15:32 · Congelador Haier:** recomendado Super Freeze ya; congelador a −20 °C; no usar Holiday en Navidad (nevera a 17 °C). Detalle en `plan/congelador.md`.
 - **15:45 · Hecho:** congelador a −20 °C y Super Freeze encendido. Modelo: Haier HDPW7620ANPK.
+- **15:49 · Corte final del salmonete en diagonal** (~45°), no perpendicular: más elegante. Se hace el 31; se prueba el 28.
 
 **Pendiente**
 - [x] Los lomos llevan piel (confirmado, 15:19)

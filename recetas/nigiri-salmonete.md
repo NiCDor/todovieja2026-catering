@@ -33,7 +33,7 @@ Arroz, nikiri y estación → [`sushi-base.md`](sushi-base.md).
 ```
 
 1. **A lo largo (hoy, antes de congelar):** piel hacia abajo, un corte a cada lado de la línea central de espinas → se quita esa tirita (3–4 mm) con las espinas dentro. Quedan **2 tiras de ~16 × 2 cm**, sin espinas y con piel. Ahorra casi todo el trabajo de pinzas. Pasar el dedo: en la tira de abajo puede quedar alguna espina.
-2. **A lo ancho (el 31):** cada tira por la mitad, un poco en diagonal → **2 piezas de ~8 × 2 cm**, objetivo **12–15 g**.
+2. **A lo ancho (el 31):** cada tira por la mitad **en diagonal, a unos 45° vista desde arriba** (idea del anfitrión, 22 dic: más elegante) → **2 piezas de ~8 × 2 cm** (9 cm por el lado largo, 7 por el corto), objetivo **12–15 g**. Hoja casi vertical, no tumbada: así la piel cubre toda la pieza. Todas las diagonales hacia el mismo lado. El corte **a lo largo** de hoy sí va recto.
 3. **Si queda gruesa** (más de ~8 mm) o pasa de 15 g: **rebajar por debajo, por la carne**. La piel no se toca.
 4. La cola es más fina: cortar esa pieza algo más larga.
 - Cuchillo muy afilado y un solo trazo; al final, apretar con decisión para cortar la piel. **Probar primero con un lomo:** si la carne se rompe, congelar los demás enteros, y el corte a lo largo se hace el 31 con el lomo aún medio firme.
