@@ -200,7 +200,7 @@
 - Mac n cheese: pasta corta rugosa, cheddar curado en pieza, mozzarella baja humedad, panko, pimentón ahumado
 - Canelón: emmental rallado · Recena: emmental en lonchas y pavo (solo si caducan después del 31)
 - Cogollo: mostaza a la antigua, miel
-- _(Opcional)_ Cebollas rojas para la encurtida del saam: con las **2 que quedan** se hace un **tarro pequeño** (21 dic, 21:49). Comprar más solo si se gastan esta noche o se quiere un tarro entero
+- Cebollas rojas para la encurtida del saam: **mirar cuántas quedan** (el guiso del 21 llevó cebolla roja). Con las **2 que quedaban** se hace un **tarro pequeño** (21 dic, 21:49). Comprar más solo si se gastan esta noche o se quiere un tarro entero
 - Despensa: **sal** (añadida el 21 dic, 21:17) · harina de repostería y normal, fino (1 botella), PX, vino blanco, girasol (mayonesas)
 - Gildas: boquerones solo si la fecha llega al 31
 - Material: papel de horno, film, aluminio, servilletas (muchas), palillos cortos (~150), chuches

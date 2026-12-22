@@ -90,6 +90,7 @@
 > - **~17:20 · Mercadona:** **1 pollo asado** (Chris Young tanda 3) + **carnes del canelón** (pollo ~1,05 kg, morcillo ~0,9 kg, cabecera de lomo ~1,2 kg) + verdura del rustido + lo que quede de la lista de Mercadona. **Huevos: NO hoy** → Frutería San Miguel, la semana del 28 (ver mar 29).
 > - **Paseo de Laika:** el resto de la compra (Black Pepper Co, Típicos, Hermanos Ortiz, Mostenses).
 > - **Desde las 20:30 (Laika ya paseada):** canelón (rustido + relleno) · caldo Chris Young tanda 3 · salsa de tomate ×2 sin nata.
+>   - **Resultado (mar 22, 9:32):** relleno del canelón ✅ · caldo tanda 3 cocido y colado ✅ (falta desgrasar y embolsar) · **salsa de tomate: NO consta hecha → pendiente** (cabe el mar 22 o el mié 23).
 > - Espátulas → otro día (horno ocupado con el canelón).
 > - **Cebolla roja encurtida** del saam: estos días (lun 21–mié 23), cuando haya hueco · compra hoy en Mercadona.
 - [ ] **Tarde · Cárnico: carnes del relleno del canelón** (pollo ~1,05 kg, morcillo ~0,9 kg, cabecera de lomo ~1,2 kg) → nevera → **rustir el mar 22 como tarde** (carne fresca, 1–2 días)
@@ -100,6 +101,9 @@
 - [ ] Tarde: **rabo** → desgrasar, deshuesar, desmigar, reducir la salsa → bolsa → ❄️ · **carrilleras** → bolsas → ❄️
 
 ### Mar 22 · Oficina por la mañana + tarde · 🚇 Mercado de Ayala
+- [ ] **De anoche:** desgrasar el caldo tanda 3 → bolsas etiquetadas → ❄️ (contar) · confirmar que el relleno del canelón está en el congelador · mirar qué fecha ponía la nata
+- [ ] **Salsa de tomate de los gnocchi** ×2, sin nata → ❄️ (hoy o el mié 23)
+- [ ] **Segunda compra en Mercadona** (hoy o el mié 23): ver `compras/compras.md`
 - [ ] **18:30 · recoger los salmonetes encargados** (después de trabajar) ✅ encargo hecho el 18
 - [ ] Tarde (~17:00–19:00, en metro, unas 2 h): **Mercado de Ayala** → **costilla Duroc** (~1,5 kg). Comprobar antes el horario de tarde del mercado
 - [ ] Al volver: **salmonete** → secar, envasar en plano → ❄️ **ese mismo día** (necesita ≥ 5 días: el 30 lleva 8) · **apartar 1 lomo en bolsa aparte para la prueba del 28**

@@ -2,7 +2,7 @@
 
 | Planificación | |
 |---|---|
-| Estado | ✅ Receta elegida · pendiente de hacer |
+| Estado | ✅ **Relleno hecho la noche del lun 21** (por confirmar: que esté ya en el congelador y cuántas bolsas) · falta bechamel, montaje y horno |
 | Cuándo | Rustido + relleno: **lun 21 por la noche** (carnes del Mercadona del mismo día) · ~~sáb 19 por la tarde~~ (decidido el 18 dic; carnes compradas esa mañana) · bechamel y montaje: **mar 29** · horno: **31** |
 | ¿Congela? | El relleno sí (en mangas planas). La bechamel no: se hace el 29 |
 | Cantidad 35 pax | **~40 canelones → ~60 % de la receta original** |
@@ -14,6 +14,16 @@
 > 🔄 **21 dic:** **sin brandy ni Jerez dulce** → chorro de **vino blanco** + un chorrito de **vinagre de manzana** (que no domine) · **manteca → grasa de pollo** de los caldos Chris Young (tarro en la nevera).
 
 > ⚖️ **Reescalado a 35 canelones (16 dic):** la tabla está calculada al 60 % (40 uds). Para 35, usar **~52 % del original → pollo ~1,05 kg, morcillo ~0,9 kg, cabecera de lomo ~1,2 kg** y el resto en proporción. La bechamel se queda igual (sobra un poco para cubrir bien).
+
+## Tanda real del lun 21 dic (relleno, media cantidad)
+- **Carnes (Mercadona):** 1 cuarto trasero de pollo · cerdo en tacos 0,58 kg · añojo en tacos 0,486 kg. **Verdura:** cebolla roja, zanahoria, puerro, apio, 2 tomates maduros en las esquinas, ajos enteros con piel debajo del pollo. Laurel, canela, nuez moscada, pimienta, sal, AOVE.
+- **Horno: ~2 h 15 en total**, arriba y abajo **sin ventilador**: 190 °C 45 min → chorrito de vino blanco y de vinagre de manzana, vuelta a todo, 170 °C ~35 min → **pollo fuera (~22:40)** → tacos aún duros: **tapados con papel de aluminio a 160 °C ~50 min**, hasta que el tenedor entra.
+- Soltó muchísimo líquido al principio ("una piscina"): **no hizo falta agua**. Después se absorbió casi todo.
+- El fondo de la bandeja olía demasiado a tostado → no se desglasó del todo; se aprovechó solo el jugo.
+- **Mezcla:** pollo desmenuzado, añojo y cerdo picados, el jugo de la bandeja, la verdura cortada con tijeras → todo con las manos → **42 g de miga** en leche, escurrida → **algo más de 100 ml de nata** (el doble de lo previsto: la carne quedó seca) → un poco de sal. Textura de relleno de empanadilla, firme. **Resultado: "buenísimo".**
+- **Al montar:** si está seco, un chorrito de nata o de caldo y amasar.
+- ⚠️ **Nata por comprobar:** era un brick de 200 ml con la fecha pasada hacía **1 mes** (olía y sabía bien). **Mirar en el brick:** si pone *consumir preferentemente* y estaba sin abrir, es fecha de calidad; si pone *fecha de caducidad*, **no servir este relleno**.
+- **Próxima vez:** morcillo de ternera (más meloso) y en **trozos grandes**, no en tacos: el añojo y el cerdo se secaron. El anfitrión cree que otras veces no usó pollo de corral (el de esta vez da color amarillo).
 
 ## Ingredientes al 60 % (~40 canelones de ~70 g de relleno)
 ### Rustido

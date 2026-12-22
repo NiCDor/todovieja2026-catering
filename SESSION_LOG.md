@@ -412,3 +412,25 @@ Registro de sesiones de trabajo con Claude.
 - **21:31 · Coronation:** el pollo se compra en **Mercadona** el 29 (ya no en Cárnico). **Ya asado, el que viene en 4 trozos** → no se asa en casa. **1 pollo entero** (21:32), con la salsa reescalada a ×1,6. Ficha, compras y calendario cambiados.
 - **21:47 · Caldo Chris Young tanda 3:** a presión (2ª raya), con el jugo de las bolsas y 2 L de agua, sin sal. **1 h** → apagar hacia las **22:50**, despresurización natural.
 - **21:49 · Cebolla encurtida:** quedan solo 2 cebollas rojas y se quiere hacer un **tarro entero** → al momento cambia: **tarro más pequeño con las 2 que hay**; comprar más queda como opcional. `compras/compras.md` cambiado.
+
+## 2026-12-21 (lun, noche) · Canelón, caldo tanda 3 y guiso aparte
+- **Relleno del canelón ✅** (media receta, ~2 h 15 de horno, >100 ml de nata, "buenísimo"). Todos los detalles en `recetas/canelon.md`, sección "Tanda real del lun 21 dic".
+- **Caldo Chris Young tanda 3 ✅** cocido y colado. Detalles en `recetas/caldo.md`.
+- **Guiso de pollo (NO es de Todovieja, es para la hermana):** 3 cuartos traseros en muslo y contramuslo, sellados en la cocotte con grasa de pollo; puerro, zanahoria, apio y ajo (colados), tomate concentrado, vino blanco, 1 L de caldo Aneto; ~45 min. Muslos fuera a 87 °C. Sin piel ni huesos, en trozos de ~2 cm, con verduras al dente (champiñón, zanahoria, calabaza, cebolla roja). La salsa quedó bastante salada (Aneto) y no se redujo más. En 2 recipientes de cristal, en la nevera; **falta quitarle la grasa ya cuajada**. Próxima vez: champiñón en cuartos, no laminado.
+- **Etiquetas:** escribir fecha y contenido en la bolsa **antes** de llenarla. Recordárselo siempre que congele algo.
+- **Basura:** la noche del jue 24 y el vie 25 (mañana y tarde) no hay recogida en Madrid; la noche del 31 y la mañana del 1, tampoco.
+
+## Estado al cerrar (mar 22, 9:32) · se retoma en un chat nuevo
+**Por confirmar con el anfitrión**
+- [ ] ¿El relleno del canelón está en el congelador? ¿Cuántas bolsas?
+- [ ] ⚠️ Nata del relleno, 1 mes pasada de fecha: ¿"consumir preferentemente" o "fecha de caducidad"? Si es lo segundo, no servirlo.
+- [ ] ¿Cuántas cebollas rojas quedan para el encurtido?
+- [ ] ¿Se montan los canelones el **29** (ficha, README) o el **30** (calendario)? De eso depende sacar el relleno la noche del 27 o la del 28. **Los documentos no coinciden.**
+
+**Pendiente inmediato**
+- [ ] Caldo tanda 3: desgrasar → bolsas etiquetadas → ❄️ → contar.
+- [ ] Salsa de tomate de los gnocchi ×2, sin nata → ❄️ (hoy o mié 23).
+- [ ] Mar 22: **18:30 salmonetes** (Ayala) → ❄️ el mismo día, 1 lomo aparte para la prueba · **costilla Duroc** → roner ~19:30, 65 °C, 18 h.
+- [ ] Mercadona (hoy o mié 23): sal, nata y el resto de `compras/compras.md`. Al volver, foto del tique para `plan/gastos.md`.
+- [ ] Mié 23: costilla fuera ~13:30 → hielo → ❄️ · cebolla encurtida · inventario del congelador.
+- [ ] Jue 24: llevar 40 gnocchi, crackers de nori y furikake a Guadalajara · recordar a la madre las cortezas de trigo (las da el 25).
