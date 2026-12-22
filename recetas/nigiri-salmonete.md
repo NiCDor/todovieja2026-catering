@@ -5,7 +5,7 @@
 | Estado | ✅ Técnica definida (avozmechef) · 🧪 **prueba obligatoria antes del 31** (primera vez que lo hace; decidido el 21 dic) |
 | Cuándo | ✅ **Comprados** · cortar en tiras y **congelar hoy, mar 22** · nevera **el 30 a las 9:00** · el 31 cortar cada tira en 2, formar y soplete |
 | ¿Congela? | **Obligatorio** (anisakis): ≥ 5 días completos en congelador doméstico de 3 estrellas, contados desde que entra |
-| Cantidad 35 pax | 40 uds → los lomos han salido enormes: **4 piezas por lomo** → **10 lomos** + 2 de margen + 2 de práctica = **14** (antes: 2 por lomo) |
+| Cantidad 35 pax | 40 uds → los lomos han salido enormes: **~5 piezas por lomo** (tira gruesa en 3, fina en 2) → **8 lomos** + 4 de margen + 2 de práctica = **14** (antes: 2 por lomo) |
 | Delegable | No |
 
 Arroz, nikiri y estación → [`sushi-base.md`](sushi-base.md).
@@ -67,6 +67,14 @@ Arroz, nikiri y estación → [`sushi-base.md`](sushi-base.md).
 5. **Al vacío**, 8 tiras por bolsa en una capa → congelador, en plano y en lo más frío. **Apuntar la hora.**
 - Varias bolsas y no una: si una pierde el vacío, no se pierde todo.
 - Sobrantes de 14 lomos: a la plancha hoy o mañana, o en bolsa aparte `SALMONETE PLANCHA (cocinar) · 22-dic`.
+
+### ✅ Primer lomo cortado (22 dic, 16:24): datos reales
+- Tira de arriba (la gruesa, del lomo): **~40–45 g** (la báscula de la foto marca 39,9). Tira de abajo (tripa, más fina): **~25 g**. Total ~65–70 g.
+- **Las dos tiras no se cortan igual el 31:**
+  - **Gruesa → 3 piezas** de ~13–15 g, con diagonal marcada (unos 7–8 cm de punta a punta). En 2 saldrían de 20 g: demasiado bocado, o habría que tirar carne.
+  - **Fina → 2 piezas** de ~12 g.
+- → **5 nigiris por lomo.** Una bolsa de 8 tiras (4 lomos) = ~20 nigiris. Con 2 bolsas salen los 40; la tercera es margen.
+- El 28, probar con una tira gruesa el corte en 3 y con la otra el corte en 2 rebajado, y elegir.
 
 ### Peso por nigiri
 **13 g de pescado (12–14) + 13 g de arroz.** Al quitar las espinas se va ~10 %.

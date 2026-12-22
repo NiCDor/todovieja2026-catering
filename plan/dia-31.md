@@ -55,7 +55,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 - [ ] 9:00 · Repaso: sacar a la vista la lista de bandejas del 30
 - [ ] **Paseo de Laika de primera hora → Cárnico**: recoger la carne del tartar (picaña de ternera) cortada a cuchillo, **el wagyu (5 filetes muy finos), el lomo alto (3 filetes muy gordos) y las croquetas (4 bandejas de 12)** → directa a la nevera, en lo más frío
 - [ ] **Langostinos**: pelar → nevera sobre hielo (se sirven crudos: lo más tarde posible)
-- [ ] **Salmonete**: secar, cortar cada tira en 2 (~8 × 2 cm, 12–15 g; si es gruesa, rebajar por la carne), incisiones en la piel → nevera, piel hacia arriba
+- [ ] **Salmonete**: secar, cortar en diagonal: **tira gruesa en 3, tira fina en 2** (12–15 g por pieza; ajustar según la prueba del 28), incisiones en la piel → nevera, piel hacia arriba
 - [ ] **Wagyu**: cortar las láminas al tamaño de cada nigiri → nevera
 - [ ] **Rabo**: regenerar en el fuego → en caliente hasta el servicio
 - [ ] **Caldo**: calentar hasta que hierva + toque de jerez → fuego mínimo
