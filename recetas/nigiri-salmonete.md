@@ -56,7 +56,7 @@ Arroz, nikiri y estación → [`sushi-base.md`](sushi-base.md).
 
 **Preparar antes de sacar el pescado**
 - Congelación rápida puesta (si la tiene). Congelador de **3 estrellas (\*\*\*)** y ≤ −18 °C.
-- **Escribir 5 bolsas de vacío** (cinta de carrocero + rotulador), antes de llenarlas:
+- **Escribir 5 bolsas de vacío** (con el rotulador nuevo; la cinta de carrocero se despega), antes de llenarlas:
   - `SALMONETE NIGIRI 31 · 6 tiras · 22-dic` × 4 (8 no caben en una capa)
   - `SALMONETE PRUEBA 28 · 4 tiras · 22-dic`
 - Bandeja con papel de horno, tabla limpia, cuchillo recién afilado, papel de cocina, pinzas, báscula. Manos limpias y frías.

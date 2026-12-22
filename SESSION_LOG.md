@@ -457,6 +457,7 @@ Registro de sesiones de trabajo con Claude.
 - **20:32 · Costilla:** el anfitrión hace siempre una **salmuera de 2 h en agua fría** antes. → Roner hacia las 22:45, sale el mié a las ~16:45. Sin más sal después. Falta su proporción de sal.
 - **Super Freeze:** la nevera hace más ruido con la función puesta (no molesta). Normal.
 - **20:53 · Cierre del día:** el anfitrión sigue otro día. Repasado: todo lo hablado está subido.
+- **20:56 · Etiquetas:** la cinta de carrocero se despega. Prueba con las bolsas zip nuevas y el rotulador nuevo, que pinta mejor.
 
 **Pendiente**
 - [x] Los lomos llevan piel (confirmado, 15:19)
@@ -465,6 +466,6 @@ Registro de sesiones de trabajo con Claude.
 - [ ] Apuntar la hora de la **última** bolsa de salmonete y la de la costilla en el roner.
 - [ ] Confirmar si la costilla entró en el roner esta noche o se deja para otro día (cerrada en su envase caduca el 31).
 - [ ] Apuntar cuánta sal por litro usa en la salmuera.
-- [ ] **Etiquetas del salmonete:** en la foto van escritas directamente en la bolsa, y con los caldos eso se borró con la escarcha → ponerles cinta de carrocero escrita.
+- [ ] **Etiquetas:** comprobar el mié 23 que se leen las del salmonete (rotulador directo en la bolsa) y las de las bolsas zip nuevas.
 - [ ] Salsa de tomate de los gnocchi: pendiente esta noche (22 dic).
 - [ ] Saam, los documentos no coinciden: la ficha saca y reduce el jugo el **30**, el calendario el **29**.

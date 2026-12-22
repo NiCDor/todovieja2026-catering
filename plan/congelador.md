@@ -8,7 +8,7 @@
 3. **Componentes, no platos montados.** Relleno de canelón en manga plana, no canelones en bandeja. Salsa del mac n cheese aparte, no el gratinado.
 4. **Un cajón reservado para bandejas** (fase 1 de croquetas y gnocchi) hasta el día 20. Truco: si quitas el cajón de arriba, la bandeja suele caber sobre el estante de cristal.
 5. **Nunca meter algo caliente.** Primero se enfría en nevera o con baño de hielo (ver `../seguridad.md`). Mete poco cada vez para no subir la temperatura de lo que ya está congelado.
-6. **Etiqueta cada bolsa** con plato, cantidad y fecha, **antes de llenarla** (vacía y seca: luego no se escribe bien; el anfitrión pide que se le recuerde siempre). Rotulador permanente **sobre cinta de carrocero** (directo en la bolsa se borra con la escarcha: pasó el 20 dic con los caldos).
+6. **Etiqueta cada bolsa** con plato, cantidad y fecha, **antes de llenarla** (vacía y seca: luego no se escribe bien; el anfitrión pide que se le recuerde siempre). Rotulador permanente **sobre cinta de carrocero** (directo en la bolsa se borra con la escarcha: pasó el 20 dic con los caldos). **22 dic, 20:56:** la cinta de carrocero **se despega** en el congelador → el anfitrión prueba con las **bolsas zip nuevas y el rotulador nuevo**, que pinta mejor. Ver el mié 23 cómo han aguantado.
 
 ## 🎛️ Panel del Haier (22 dic)
 - ✅ **Puesto el mar 22 a las ~15:40:** congelador a −20 °C y Super Freeze encendido (visto en foto; Eco y Holiday apagados). Se apagará solo hacia las **17:40 del jue 24** y seguirá a −20 °C.
