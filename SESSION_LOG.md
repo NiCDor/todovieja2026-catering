@@ -422,8 +422,8 @@ Registro de sesiones de trabajo con Claude.
 
 ## Estado al cerrar (mar 22, 9:32) · se retoma en un chat nuevo
 **Por confirmar con el anfitrión**
-- [ ] ¿El relleno del canelón está en el congelador? ¿Cuántas bolsas?
-- [ ] ⚠️ Nata del relleno, 1 mes pasada de fecha: ¿"consumir preferentemente" o "fecha de caducidad"? Si es lo segundo, no servirlo.
+- [x] Relleno del canelón en el congelador: **2 bolsas llenas** (22 dic)
+- [x] Nata del relleno: *consumir preferentemente* → relleno bien, tema cerrado (22 dic)
 - [ ] ¿Cuántas cebollas rojas quedan para el encurtido?
 - [ ] ¿Se montan los canelones el **29** (ficha, README) o el **30** (calendario)? De eso depende sacar el relleno la noche del 27 o la del 28. **Los documentos no coinciden.**
 
@@ -437,3 +437,4 @@ Registro de sesiones de trabajo con Claude.
 
 ## 2026-12-22 (mar, mañana)
 - **09:32 · Repaso chat ↔ repo:** todo lo del lun 21 estaba subido. Añadido a la segunda compra: **jalapeños** (no se compraron), **1 yogur griego más** si el de Covirán es pequeño, espátula grande (opcional). Sin saber aún: qué se compró en Típicos/Black Pepper Co (Tabasco verde, totopos, sésamo tostado, chipotle, furikake ×2, sésamo umeboshi).
+- **09:39 · Confirmado por el anfitrión:** nata del relleno = *consumir preferentemente* → relleno bien, tema cerrado · relleno del canelón: **2 bolsas llenas en el congelador** · **Típicos Market y Black Pepper Co: no dio tiempo el lun 21** → hoy o mié 23.

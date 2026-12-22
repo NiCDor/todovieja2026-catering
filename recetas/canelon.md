@@ -2,7 +2,7 @@
 
 | Planificación | |
 |---|---|
-| Estado | ✅ **Relleno hecho la noche del lun 21** (por confirmar: que esté ya en el congelador y cuántas bolsas) · falta bechamel, montaje y horno |
+| Estado | ✅ **Relleno hecho la noche del lun 21** · ❄️ **2 bolsas llenas en el congelador** (confirmado el 22 dic) · falta bechamel, montaje y horno |
 | Cuándo | Rustido + relleno: **lun 21 por la noche** (carnes del Mercadona del mismo día) · ~~sáb 19 por la tarde~~ (decidido el 18 dic; carnes compradas esa mañana) · bechamel y montaje: **mar 29** · horno: **31** |
 | ¿Congela? | El relleno sí (en mangas planas). La bechamel no: se hace el 29 |
 | Cantidad 35 pax | **~40 canelones → ~60 % de la receta original** |
@@ -22,7 +22,7 @@
 - El fondo de la bandeja olía demasiado a tostado → no se desglasó del todo; se aprovechó solo el jugo.
 - **Mezcla:** pollo desmenuzado, añojo y cerdo picados, el jugo de la bandeja, la verdura cortada con tijeras → todo con las manos → **42 g de miga** en leche, escurrida → **algo más de 100 ml de nata** (el doble de lo previsto: la carne quedó seca) → un poco de sal. Textura de relleno de empanadilla, firme. **Resultado: "buenísimo".**
 - **Al montar:** si está seco, un chorrito de nata o de caldo y amasar.
-- ⚠️ **Nata por comprobar:** era un brick de 200 ml con la fecha pasada hacía **1 mes** (olía y sabía bien). **Mirar en el brick:** si pone *consumir preferentemente* y estaba sin abrir, es fecha de calidad; si pone *fecha de caducidad*, **no servir este relleno**.
+- ✅ **Nata comprobada (22 dic):** el brick pone *consumir preferentemente* → el anfitrión da el relleno por bueno. Tema cerrado.
 - **Próxima vez:** morcillo de ternera (más meloso) y en **trozos grandes**, no en tacos: el añojo y el cerdo se secaron. El anfitrión cree que otras veces no usó pollo de corral (el de esta vez da color amarillo).
 
 ## Ingredientes al 60 % (~40 canelones de ~70 g de relleno)

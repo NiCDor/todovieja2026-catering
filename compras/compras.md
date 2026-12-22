@@ -193,6 +193,10 @@
 ## 🛒 21 dic (tarde) · Lo que queda tras Mercadona
 **Covirán (19:06):** 🟢 Tabasco normal comprado · ❌ crackers de maíz: no hay (preguntar cuándo los traen; margen hasta el 29) · **Tabasco verde (jalapeño): no hay → Típicos Market** · yogur griego ×2 (solo si caduca después del 31) · Tabasco normal y verde (no había en Mercadona) · **jalapeños en rodajas** (se olvidaron en Mercadona) · placas de canelón (~45) · crackers de maíz (~40, si hay) · nata si hay buena opción.
 
+**Típicos Market + Black Pepper Co (mar 22 o mié 23; el lun 21 no dio tiempo, no se compró nada):**
+- Típicos: totopos grandes y gruesos (2 bolsas), aceite de sésamo tostado, Tabasco verde de jalapeño
+- Black Pepper Co: furikake ×2 (uno para Guadalajara: **antes del jue 24**), sésamo umeboshi, chipotle en adobo
+
 **Segunda compra en Mercadona (mar 22 o mié 23):**
 - **Jalapeños en rodajas** (no se compraron el 21: ni Mercadona ni Covirán)
 - **Yogur griego: 1 más** si el de Covirán es pequeño (solo hay 1; hacen falta ~200 g)

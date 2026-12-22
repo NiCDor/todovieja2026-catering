@@ -101,9 +101,10 @@
 - [ ] Tarde: **rabo** → desgrasar, deshuesar, desmigar, reducir la salsa → bolsa → ❄️ · **carrilleras** → bolsas → ❄️
 
 ### Mar 22 · Oficina por la mañana + tarde · 🚇 Mercado de Ayala
-- [ ] **De anoche:** desgrasar el caldo tanda 3 → bolsas etiquetadas → ❄️ (contar) · confirmar que el relleno del canelón está en el congelador · mirar qué fecha ponía la nata
+- [ ] **De anoche:** desgrasar el caldo tanda 3 → bolsas etiquetadas → ❄️ (contar) · ✅ relleno del canelón: 2 bolsas en el congelador, nata OK
 - [ ] **Salsa de tomate de los gnocchi** ×2, sin nata → ❄️ (hoy o el mié 23)
 - [ ] **Segunda compra en Mercadona** (hoy o el mié 23): ver `compras/compras.md`
+- [ ] **Típicos Market + Black Pepper Co** (no dio tiempo el lun 21): hoy o el mié 23 → lista en `compras/compras.md`
 - [ ] **18:30 · recoger los salmonetes encargados** (después de trabajar) ✅ encargo hecho el 18
 - [ ] Tarde (~17:00–19:00, en metro, unas 2 h): **Mercado de Ayala** → **costilla Duroc** (~1,5 kg). Comprobar antes el horario de tarde del mercado
 - [ ] Al volver: **salmonete** → secar, envasar en plano → ❄️ **ese mismo día** (necesita ≥ 5 días: el 30 lleva 8) · **apartar 1 lomo en bolsa aparte para la prueba del 28**
