@@ -17,7 +17,7 @@
 - Croquetas y gnocchi **no se descongelan**: van directos del congelador al aceite o al agua.
 
 ## Pescado crudo (nigiri de salmonete) · Anisakis
-- Para comerlo crudo o poco hecho hay que congelarlo antes: en congelador doméstico de 3 estrellas o más (≤ −18 °C), **mínimo 5 días** (criterio AESAN). Por eso se compra antes del 23 y se congela ese mismo día.
+- Para comerlo crudo o poco hecho hay que congelarlo antes: en congelador doméstico de 3 estrellas o más (≤ −18 °C), **mínimo 5 días** (criterio AESAN), contados desde que entra en el congelador. Por eso se compra antes del 23 y se congela ese mismo día.
 - Limpio, en lomos, bien seco y envasado al vacío o en film muy ceñido: así sufre menos.
 - El aburi (soplete) mejora el sabor, pero **no sustituye** la congelación.
 

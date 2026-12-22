@@ -4,18 +4,24 @@
 |---|---|
 | Estado | ✅ Técnica cerrada: **65 °C, 18 h** (libro de Joan Roca) |
 | Servicio | **Cena** |
-| Producto | **Costilla de cerdo Duroc**, del **Mercado de Ayala** (no se ha visto en otro sitio) |
-| Cuándo | Comprar el **~19–20** · baja temperatura el **20–21** (18 h) → enfriar → ❄️ en la misma bolsa · regenerar y glasear el **31** |
+| Producto | ✅ **Comprada el 22 dic**: 1 tira de **840 g** (tira de chuletero, 50 % Duroc, marca Eresma), 12,52 €, en Las Viandas de Julián (Mercado de la Paz, Ayala). Al vacío, **caduca el 31/12/2026** |
+| Cuándo | Baja temperatura del **mar 22 al mié 23** (18 h) → enfriar → ❄️ en la misma bolsa · regenerar y glasear el **31** |
 | ¿Congela? | **Sí**, envasada al vacío y en plano |
-| Cantidad 35 pax | 35 bocados muy pequeños (~15–20 g de carne) → **~1,5 kg de costilla con hueso** (ajustar con tu referencia) |
+| Cantidad 35 pax | 35 bocados de **~12 g** de carne. ⚠️ Son **840 g, no los 1,5 kg previstos**: quitando hueso y merma quedan ~400–450 g (estimación) → da para 35 bocados muy pequeños, **sin margen** |
 | Delegable | **Montaje sí** (hoja + costilla + mayo + cebolla encurtida) |
 
 ## Montaje del bocado
 **Una hoja de cogollo** (de las exteriores, ver [cogollo](cogollo.md)) + costilla glaseada con su reducción + punto de **mayonesa de chipotle** + **cebolla roja encurtida**.
 
+## 🕒 Horario real (22–23 dic)
+- **Meterla en cuanto se pueda**, sin esperar a las 19:30. Entra 17:30 → sale mié 11:30 · entra 19:30 → sale mié 13:30.
+- Sacarla de su envase, cortarla en 2 trozos, salar y envasar en **bolsas de vacío propias** (la de la tienda no dice que sirva para cocinar). Escribir antes: `COSTILLA SAAM · 22-dic`.
+- **Pesar la carne limpia al deshuesar** y apuntarlo aquí: es la referencia que faltaba.
+- Si se quiere más margen: otra tira igual antes del 23, o repartir a 12 g sin repetir (por defecto).
+
 ## Costilla a baja temperatura
 1. Salar (y especiar, si el libro lo pide) → envasar al vacío **en plano**, en porciones.
-2. **65 °C, 18 h** (libro de Joan Roca). Si empieza a las 18:00 del 20, sale a las 12:00 del 21.
+2. **65 °C, 18 h** (libro de Joan Roca). Ver el horario real arriba.
 3. **Al terminar, enfriar en agua con hielo en la misma bolsa** (≥ 30 min, hasta que esté fría por dentro) → **congelar en la misma bolsa**. Es la forma más segura: no se abre ni se manipula entre la cocción y el congelador.
 4. Descongelar en nevera desde el **29** (24–36 h).
 

@@ -105,15 +105,15 @@
 - [ ] **Salsa de tomate de los gnocchi** ×2, sin nata → ❄️ **esta noche sin falta** (decidido el 22 dic: que lleve al menos ~25 h de congelador antes de irse el jue 24)
 - [ ] **Segunda compra en Mercadona** (hoy o el mié 23): ver `compras/compras.md`
 - [ ] **Típicos Market + Black Pepper Co** (no dio tiempo el lun 21): hoy o el mié 23 → lista en `compras/compras.md`
-- [ ] **18:30 · recoger los salmonetes encargados** (después de trabajar) ✅ encargo hecho el 18
-- [ ] Tarde (~17:00–19:00, en metro, unas 2 h): **Mercado de Ayala** → **costilla Duroc** (~1,5 kg). Comprobar antes el horario de tarde del mercado
-- [ ] Al volver: **salmonete** → secar, envasar en plano → ❄️ **ese mismo día** (necesita ≥ 5 días: el 30 lleva 8) · **apartar 1 lomo en bolsa aparte para la prueba del 28**
-- [ ] **~19:30 · costilla al roner**, 65 °C, 18 h → sale el mié a las ~13:30
+- [x] **Salmonetes recogidos** ✅ (lomos enormes: 4 piezas por lomo)
+- [x] **Costilla Duroc** ✅ (840 g, no 1,5 kg: bocados de ~12 g)
+- [ ] **Salmonete** (~40 min): escribir las bolsas → secar → **cortar 14 lomos a lo largo**, quitando la línea de espinas → tiras en plano → ❄️ **hoy** · 2 lomos (4 tiras) en bolsa aparte para el 28 · el resto, plancha hoy o mañana. Detalle en [la ficha](../recetas/nigiri-salmonete.md)
+- [ ] **Lo primero · costilla al roner** (como tarde a las 19:30), 65 °C, 18 h → si entra a las 17:30, sale el mié a las 11:30
 
 ### Mié 23 · Teletrabajo · ópera a las 19:00
 - [x] ~~Mañana: **canelón** → rustido~~ → adelantado al **sáb 19**
 - [ ] Paseo de las 13:00: recoger en Cárnico las carnes del canelón si no se compraron el 18 (o comprarlas el vie y tenerlas en nevera)
-- [ ] **~13:30 · costilla fuera del roner** → agua con hielo en la bolsa → ❄️ sin abrir
+- [ ] **18 h después de meterla (11:30–13:30) · costilla fuera del roner** → agua con hielo en la bolsa → ❄️ sin abrir
 - [x] ~~Relleno del canelón~~ (sáb 19) · **cebolla roja encurtida** para el saam (10 min, aguanta 2–3 semanas)
 - [ ] Inventario rápido del congelador y nevera casi vacía antes de irte
 
@@ -140,7 +140,7 @@
 - [ ] Mañana · **compra**: Frutería San Miguel (crema: calabaza, zanahoria, puerro, ajo) + **Lidl o Mercadona** (boquerones, lácteos, quesos, caldo comprado para la crema, lo que falte de secos)
 - [ ] Crema de calabaza (fecha por decidir: la del 18 no se hizo)
 - [ ] **Nikiri y sushi-zu** (aguantan semanas)
-- [ ] **Práctica de nigiri** en la comida (150 g de arroz, formado de 13 g, con pescado barato o atún congelado apto para crudo) · 🧪 **prueba del nigiri de salmonete** (primera vez): el lomo apartado el 22 (a la nevera la noche del 27) · **sin arroz**: solo el lomo, cortes en la piel + soplete · **soplete listo**
+- [ ] **Práctica de nigiri** en la comida (150 g de arroz, formado de 13 g, con pescado barato o atún congelado apto para crudo) · 🧪 **prueba del nigiri de salmonete** (primera vez): los 2 lomos apartados el 22 (**a la nevera el mismo 28 a primera hora**) · **sin arroz**: solo el lomo, cortes en la piel + soplete · **soplete listo**
 - [ ] **Encargar en Panic el pan de semillas rebanado y el pan de molde de la recena** para recoger el 30 (el de molde solo lo hay miércoles y viernes)
 - [ ] Llamar a Cárnico: confirmar los encargos (**todo se recoge el 31 por la mañana**: croquetas, **lomo alto y wagyu fileteado** y **el tartar cortado a cuchillo para el 31 a primera hora** (preguntar a qué hora abren el 31; se recoge en el paseo de Laika)
 - [ ] Noche: pasar a la nevera **el caldo** y la **costilla del saam** (sin abrir la bolsa)
@@ -154,11 +154,11 @@
 - [ ] **Sal de anchoa** → táper seco, fuera de la nevera
 - [ ] **Las dos vinagretas** del cogollo → nevera
 - [ ] **Saam**: bolsas al roner (~60 °C) → sacar el jugo → clarificar y reducir → nevera · deshuesar la costilla · mayonesa de chipotle
-- [ ] Noche: pasar a la nevera el **salmonete** y el **aceite de albahaca** (⚠️ está en el congelador desde el 21 dic, en bote de cristal: **no olvidar sacarlo**)
+- [ ] Noche: pasar a la nevera el **aceite de albahaca** (el salmonete, mejor el 30 a las 9:00) (⚠️ está en el congelador desde el 21 dic, en bote de cristal: **no olvidar sacarlo**)
 
 ### Mié 30 · Mañana y tarde · la víspera
 **Mañana**
-- [ ] 9:00 · Pasar los **langostinos** a la nevera (24 h; se sirven crudos, así que no antes)
+- [ ] 9:00 · Pasar los **langostinos** y el **salmonete** a la nevera (24 h; se sirven crudos, así que no antes). El salmonete, sobre rejilla y papel
 - [ ] 9:00 · **Huevos pasteurizados en el roner**: 57 °C, 75 min, con cáscara → agua con hielo → nevera (tortilla ~12 + mayonesa de la ensaladilla)
 - [ ] Mientras: **patata de la tortilla** (pelador, AOVE a 180 °C, casi sin dorar) → táper con su aceite → nevera
 - [ ] **Ensaladilla** con mayonesa de huevo pasteurizado → nevera · **freír las cortezas de trigo** → bolsas

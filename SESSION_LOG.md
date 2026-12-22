@@ -439,3 +439,15 @@ Registro de sesiones de trabajo con Claude.
 - **09:32 · Repaso chat ↔ repo:** todo lo del lun 21 estaba subido. Añadido a la segunda compra: **jalapeños** (no se compraron), **1 yogur griego más** si el de Covirán es pequeño, espátula grande (opcional). Sin saber aún: qué se compró en Típicos/Black Pepper Co (Tabasco verde, totopos, sésamo tostado, chipotle, furikake ×2, sésamo umeboshi).
 - **09:39 · Confirmado por el anfitrión:** nata del relleno = *consumir preferentemente* → relleno bien, tema cerrado · relleno del canelón: **2 bolsas llenas en el congelador** · **Típicos Market y Black Pepper Co: no dio tiempo el lun 21** → hoy o mié 23.
 - **09:41 · Cocina que queda antes de irse (dicho por el anfitrión):** salsa de los gnocchi → **esta noche sin falta**, para que lleve al menos 25 h de congelador · costilla (roner + ❄️) · salmonetes (limpiar + ❄️).
+
+## 2026-12-22 (mar, tarde) · Duroc y salmonetes en casa
+- **14:38 · Comprado:** costilla Duroc (840 g, 12,52 €) y salmonetes (3,380 kg, 131,79 €). Tiques en `plan/gastos.md`. **Total: 346,83 €.**
+- **Salmonetes enormes** (preocupa el tamaño; el anfitrión quiere **cuerpo + piel** en cada pieza). Medidos con la moneda de la foto: ~15–17 × 4–4,5 cm. **Propuesta:** cortar a lo largo quitando la línea de espinas (hoy) y cada tira por la mitad (el 31) → 4 piezas de ~8 × 2 cm por lomo, todas con piel. Bastan 10 lomos + 2 de margen + 2 de práctica. Ficha `recetas/nigiri-salmonete.md` rehecha.
+- **Cambio:** el salmonete sale del congelador el **30 a las 9:00** (el calendario decía la noche del 29; ficha y congelador ya decían el 30). El de la práctica, el **28 por la mañana**, no la noche del 27, para cumplir los 5 días completos.
+- **Costilla: 840 g en vez de 1,5 kg** → bocados de ~12 g, sin margen. Entra al roner en cuanto se pueda.
+
+**Pendiente**
+- [ ] Contar los lomos, pesar uno y comprobar que todos llevan piel → ajustar la ficha.
+- [ ] ¿Qué se hace con los lomos que sobren de 14? (plancha hoy o mañana, o congelar para cocinar)
+- [ ] Apuntar la hora de entrada del salmonete en el congelador y la de la costilla en el roner.
+- [ ] Saam, los documentos no coinciden: la ficha saca y reduce el jugo el **30**, el calendario el **29**.

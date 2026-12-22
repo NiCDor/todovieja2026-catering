@@ -28,14 +28,14 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | 8 | [Nacho con rabo](recetas/nacho-con-rabo.md) | Rabo **sáb 19** (con las carrilleras) | ✅ Rabo sí | 35 nachos → **1 kg de rabo de toro en crudo** (dato probado por el anfitrión) | ✅ |
 | 9 | [Croqueta](recetas/croqueta.md) | **Se compra fresca** (Cárnico) el 29–30 · se fríe el 31 | No | 35 (3 bandejas) | ✅ comprada |
 | 10 | 🌙 [Crema calabaza y zanahoria](recetas/crema-calabaza-zanahoria.md) | ⚠️ **Fecha por decidir** (la calabaza del 18 salió pocha) | **Sí** (sin nata) | 35 copitas (~7 L a 20 cl) | 🔲 hay que hacerla |
-| 11 | [Nigiri de salmonete](recetas/nigiri-salmonete.md) · [base sushi](recetas/sushi-base.md) | Congelar **el 22**, montaje 31 | Pescado sí (obligatorio) | 35 uds (~18 salmonetes) | ✅ técnica |
+| 11 | [Nigiri de salmonete](recetas/nigiri-salmonete.md) · [base sushi](recetas/sushi-base.md) | Cortar en tiras y congelar **el 22** · nevera el 30 · montaje 31 | Pescado sí (obligatorio) | 40 uds → **10 lomos** (4 piezas por lomo) + margen | ✅ técnica |
 | 12 | [Nigiri de Wagyu](recetas/nigiri-wagyu.md) | Fileteado en Cárnico, recoger el 31 por la mañana (con el tartar) · montaje 31 | No | ~40 uds (**½ kg limpio**, japonés de importación, láminas ~10 g) · shari 13 g | ✅ técnica |
 | 13 | [Cogollo](recetas/cogollo.md) · comida (miso y naranja) **+ 🌙 cena** (manzana y mostaza) | Lavado y vinagretas el 30, aliño al momento | No | 35 cuartos en cada servicio → ~9 + ~9 cogollos (+ hojas del saam) | ✅ |
 | 14 | 🌙 [Gnocchi](recetas/gnocchi.md) | **21 dic ✅** | ✅ Sí (2 fases) | **1 gnocchi por persona** (en cucharita) · hechos **80** (~7,5–8 g): **40 Todovieja** + 20 Nochebuena + 20 Navidad | ❄️ |
 | 15 | [Canelón](recetas/canelon.md) | Relleno **21 ✅**; montaje 29 | ✅ Relleno sí | 35 uds (Ruscalleda al ~52 %) | ✅ |
 | 16 | 🌙 [Patatas fritas](recetas/patatas-fritas.md) | Método Diego Doal: día 1 **hecho el 18** → ❄️ · fritura el 31 (cena) | ✅ Sí | En fuentes, se cogen con la mano → **2 kg** de Agria, ~7–8 bolsas de 250 g | ❄️ |
 | 18 | [Tortilla](recetas/tortilla.md) | Huevos pasteurizados y patata el 30 · cuajar el 31 | No | **3 tortillas × 12 cuadrados** | ✅ |
-| 19 | 🌙 [Saam de costilla Duroc](recetas/saam-costilla-duroc.md) | Baja temperatura (**65 °C, 18 h**) el 20–21 → ❄️ | ✅ Sí, al vacío | 35 hojas → ~1,5 kg de costilla (Mercado de Ayala) | ✅ |
+| 19 | 🌙 [Saam de costilla Duroc](recetas/saam-costilla-duroc.md) | Baja temperatura (**65 °C, 18 h**) el 22–23 → ❄️ | ✅ Sí, al vacío | 35 hojas → **840 g** de costilla (comprada; bocados de ~12 g) | ✅ |
 | 21 | [Tomate de invierno](recetas/tomate.md) (comida) | Aceite de albahaca el 19 → ❄️ · tomate 29–30 · cortar el 31 | Aceite sí | 1 cuarto por persona → ~9 tomates pequeños tipo Raf | ✅ |
 | 22 | [Cracker de nori con salmón](recetas/cracker-nori-salmon.md) | Salmón el 29 · montar al momento el 31 | No | 40 crackers (4 paquetes de 10) + 2 paquetes de salmón ahumado | ✅ |
 | 20 | 🌙 [Lomo alto](recetas/lomo-alto.md) | 31 (sellado inverso, horno a 120 °C) | No | 2–3 piezas de ~0,5 kg | ✅ |

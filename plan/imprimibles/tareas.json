@@ -100,9 +100,8 @@
           ["—", "Comprobar el horario de tarde del Mercado de Ayala", "otro"]
         ]},
         {"nombre": "Tarde", "tareas": [
-          ["17:00", "Metro al Mercado de Ayala: costilla Duroc (~1,5 kg) + salmonete en lomos con piel", "compra"],
-          ["19:00", "Salmonete: secar, envasar en plano → congelar HOY (necesita 5 días o más)", "congela"],
-          ["19:30", "Costilla al roner: 65 °C, 18 h → sale el mié a las ~13:30", "cocina"]
+          ["17:00", "Costilla al roner (como tarde a las 19:30): 65 °C, 18 h", "cocina"],
+          ["18:00", "Salmonete: escribir las bolsas, secar, cortar 14 lomos a lo largo (fuera espinas) → congelar HOY · 4 tiras aparte para el 28", "congela"]
         ]}
       ]
     },
@@ -173,7 +172,7 @@
           ["17:00", "Sal de anchoa → táper seco, fuera de la nevera", "cocina"],
           ["17:30", "Las dos vinagretas del cogollo → nevera", "cocina"],
           ["18:00", "Saam: bolsas al roner (~60 °C) → sacar el jugo → clarificar y reducir → nevera · deshuesar la costilla · mayonesa de chipotle", "cocina"],
-          ["20:00", "Pasar a la nevera: salmonete y aceite de albahaca", "nevera"]
+          ["20:00", "Pasar a la nevera: aceite de albahaca", "nevera"]
         ]}
       ]
     },
@@ -182,7 +181,7 @@
       "resumen": "La víspera: tortilla, ensaladilla, canelones, mac and cheese y la estación del 31",
       "bloques": [
         {"nombre": "Mañana", "tareas": [
-          ["09:00", "Langostinos a la nevera (24 h; se sirven crudos, no antes)", "nevera"],
+          ["09:00", "Langostinos y salmonete a la nevera (24 h; se sirven crudos, no antes)", "nevera"],
           ["09:00", "Huevos pasteurizados en el roner: 57 °C, 75 min, con cáscara → agua con hielo → nevera", "cocina"],
           ["09:15", "Patata de la tortilla: pelador, AOVE a 180 °C, casi sin dorar → táper con su aceite → nevera", "cocina"],
           ["10:30", "Ensaladilla con mayonesa de huevo pasteurizado → nevera", "cocina"],

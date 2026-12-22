@@ -14,5 +14,7 @@
 | 20 dic | Lidl (Fuencarral 101) | AOVE 11,25 (−0,26 dto.) · pollo troceado 1,386 kg 8,72 · calabaza ecológica 1,212 kg 2,29 · bonito del norte 2 × 7,29 = 14,58 · bolsa 0,15 | 36,73 € | |
 | 21 dic | Mercadona (Fuencarral 77) | Pollo 2 cuartos traseros (4,98 + 4,26) · pollo asado troceado 8,35 (caldo) · cerdo y añojo en tacos (canelón) · apio, puerro, zanahoria 500 g, 2 cebollas rojas, 2 tomates pera · nata para montar ×2 · leche entera ×4 · mantequilla ×2 · mayonesa 500 ml · mermelada de melocotón · vinagre de manzana · barra de pan | 51,55 € | Tique total 71,19 €; se restan **19,64 € personales** (cerveza sin gluten 7,14 · altramuces 3,50 · gel con lejía 1,90 · kéfir 1,10 · chía 2,05 · aceitunas 1,40, aprox.: la columna de importes del tique sale desplazada) |
 | 21 dic | Covirán (San Bernardo 63) | Yogur griego natural ×1 1,59 · Tabasco 60 ml 3,25 · placas de canelón ×2 (2 × 1,45) 2,90 | 7,74 € | |
+| 21 dic | Pescadería José Ramón (Mercado de la Paz, c/ Ayala 28, puestos 4–8) | Salmonetes para nigiri, 3,380 kg a 38,99 €/kg | 131,79 € | Tique del 21 a las 13:51, sin nombre de producto (se deduce que son los salmonetes) |
+| 22 dic | Las Viandas de Julián (Mercado de la Paz, c/ Ayala 28) | Costilla de cerdo Duroc, 0,840 kg a 14,90 €/kg | 12,52 € | |
 
-**Total:** 202,52 €
+**Total:** 346,83 €
