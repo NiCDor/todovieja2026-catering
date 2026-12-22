@@ -14,13 +14,14 @@
 **Una hoja de cogollo** (de las exteriores, ver [cogollo](cogollo.md)) + costilla glaseada con su reducción + punto de **mayonesa de chipotle** + **cebolla roja encurtida**.
 
 ## 🕒 Horario real (22–23 dic)
-- **Meterla en cuanto se pueda**, sin esperar a las 19:30. Entra 17:30 → sale mié 11:30 · entra 19:30 → sale mié 13:30.
-- Sacarla de su envase, cortarla en 2 trozos, salar y envasar en **bolsas de vacío propias** (la de la tienda no dice que sirva para cocinar). Escribir antes: `COSTILLA SAAM · 22-dic`.
+- 🧂 **Salmuera de 2 h en agua fría, siempre** (costumbre del anfitrión, dicho el 22 dic, 20:32). Su proporción de sal: **por apuntar**. Referencia si hace falta: 60 g de sal por litro (~1,5 L y 90 g para esta tira), que la cubra entera, **en la nevera**.
+- **Horario:** salmuera ~20:35 → fuera ~22:35 → roner ~22:45 → **sale el mié 23 a las ~16:45** → agua con hielo 30–45 min → ❄️ antes de salir a la ópera (19:00). Si la salmuera empieza más tarde, todo se corre igual.
+- Sacarla de su envase, cortarla en 2 trozos, salmuera, **secar muy bien, sin añadir más sal**, y envasar en **bolsas de vacío propias** (la de la tienda no dice que sirva para cocinar). Escribir antes: `COSTILLA SAAM · 22-dic`.
 - **Pesar la carne limpia al deshuesar** y apuntarlo aquí: es la referencia que faltaba.
 - Si se quiere más margen: otra tira igual antes del 23, o repartir a 12 g sin repetir (por defecto).
 
 ## Costilla a baja temperatura
-1. Salar (y especiar, si el libro lo pide) → envasar al vacío **en plano**, en porciones.
+1. **Salmuera de 2 h** (ya no se sala después) y especiar si el libro lo pide → secar → envasar al vacío **en plano**, en porciones.
 2. **65 °C, 18 h** (libro de Joan Roca). Ver el horario real arriba.
 3. **Al terminar, enfriar en agua con hielo en la misma bolsa** (≥ 30 min, hasta que esté fría por dentro) → **congelar en la misma bolsa**. Es la forma más segura: no se abre ni se manipula entre la cocción y el congelador.
 4. Descongelar en nevera desde el **29** (24–36 h).
@@ -32,7 +33,7 @@ Decidido: **se congela todo junto** (carne + jugo en la misma bolsa) y el jugo s
 1. **30 de diciembre** (bolsas ya descongeladas en nevera desde el 29): el jugo frío es **gelatina**, así que hay que calentar las bolsas cerradas en el roner a ~60 °C, 30–45 min, hasta que se vuelva líquido.
 2. Abrir → **colar el jugo** a un cazo → la carne, a un táper en la nevera (o deshuesarla ya, en templado se hace mejor).
 3. **Clarificar:** llevar el jugo a hervor; las proteínas cuajan → colar por un paño o un colador fino.
-4. Reducir hasta que **nape y brille** (mucha gelatina: no necesita espesante). Equilibrar con un toque de soja, miel o vinagre de arroz si hace falta → frasco en nevera.
+4. Reducir hasta que **nape y brille** (mucha gelatina: no necesita espesante). **Probar antes de añadir soja o sal:** la salmuera ya sala el jugo y al reducir se concentra. Equilibrar con un toque de soja, miel o vinagre de arroz si hace falta → frasco en nevera.
 - Así, el 31 solo hay que calentar la reducción y glasear.
 - ¿Por qué no sacar el jugo en caliente al terminar la cocción? Habría que abrir y volver a envasar carne caliente y con líquido (difícil con la envasadora y más manipulación). Congelado todo junto, la bolsa no se abre hasta el 30.
 

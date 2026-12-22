@@ -114,7 +114,7 @@
         ]},
         {"nombre": "Mediodía", "tareas": [
           ["13:00", "Paseo: carnes del canelón en Cárnico, si no se compraron el 18", "compra"],
-          ["13:30", "Costilla fuera del roner → agua con hielo en la bolsa → congelar sin abrir", "congela"]
+          ["16:45", "Costilla fuera del roner → agua con hielo en la bolsa → congelar sin abrir", "congela"]
         ]},
         {"nombre": "Tarde (antes de las 19:00)", "tareas": [
           ["16:00", "Relleno del canelón → mangas planas → congelar", "congela"],

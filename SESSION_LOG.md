@@ -454,6 +454,8 @@ Registro de sesiones de trabajo con Claude.
 - **16:36 · Salmonete:** 8 tiras no caben por bolsa → **bolsas de 6** (4 para el 31 + 1 de 4 para la prueba). Las tiras más estrechas miden como una moneda de 1 €: valen.
 - **16:38 · Primera bolsa de salmonete al vacío** (6 tiras, sin pasar antes por la bandeja; se tocan y alguna se monta un poco): vale, no se abre. En la foto no se ve etiqueta → pegarla por fuera. Al descongelar, separar las tiras cuando ya estén blandas, sin tirar.
 - **20:30 · Salmonete, recuento final:** 5 bolsas de 6 + 2 de 5 + 1 de 4 = **8 bolsas, 44 tiras (22 lomos)**, ~110 nigiris posibles. La de 4 es la prueba del 28; el 30 se sacan 3 de 6. Primera bolsa etiquetada a las 16:47.
+- **20:32 · Costilla:** el anfitrión hace siempre una **salmuera de 2 h en agua fría** antes. → Roner hacia las 22:45, sale el mié a las ~16:45. Sin más sal después. Falta su proporción de sal.
+- **Super Freeze:** la nevera hace más ruido con la función puesta (no molesta). Normal.
 
 **Pendiente**
 - [x] Los lomos llevan piel (confirmado, 15:19)
