@@ -465,7 +465,7 @@ Registro de sesiones de trabajo con Claude.
 - **21:01 · Caldo: todo en el congelador ✅** (dicho por el anfitrión), incluida la tanda 3 de Chris Young. Calendario, congelador y ficha cambiados.
 - **21:02 · Caldo tanda 3: 2 bolsas de 1 L, muy llenas.** Total Chris Young: 6 bolsas, ~6 L (hacen falta ~3,75 L). No hace falta más caldo.
 - **21:03 · Costilla:** salmuera puesta desde las **~20:15** → roner entre las 22:15 y las 22:30 → sale el mié 23 a las ~16:30. Ficha y calendario cambiados.
-- **21:05 · Compra del mié 23, ruta corta:** **Típicos Market** (lo que quedaba + los **crackers de nori**, que ya no se compran en Mostenses) y las **especias** (Black Pepper Co). También **salmón** (se entiende que el ahumado de Guadalajara). Compras, calendario y ficha cambiados.
+- **21:05 · Compra del mié 23, ruta corta:** **Típicos Market** (lo que quedaba + los **crackers de nori**, que ya no se compran en Mostenses) y las **especias** (Black Pepper Co). También **salmón en la Frutería San Miguel** (se entiende que el ahumado de Guadalajara). Compras, calendario y ficha cambiados.
 
 **Pendiente**
 - [x] Los lomos llevan piel (confirmado, 15:19)

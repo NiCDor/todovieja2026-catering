@@ -196,7 +196,7 @@
 **🚶 Mié 23 · ruta corta: Típicos Market + Black Pepper Co** (el lun 21 no dio tiempo, no se compró nada):
 - [ ] **Típicos:** totopos grandes y gruesos (2 bolsas) · aceite de sésamo tostado · Tabasco verde de jalapeño · **crackers de nori: 5 paquetes de 10** (4 Todovieja + 1 Guadalajara) · mirar si hay jalapeños en rodajas y crackers de maíz (~40)
 - [ ] **Black Pepper Co (especias):** furikake ×2 (uno para Guadalajara) · sésamo umeboshi · chipotle en adobo · mirar curry suave, pimentón picante y pimentón ahumado (estaban en la lista de Mercadona)
-- [ ] **Salmón ahumado** (dicho el 22 dic, 21:05): el de **Guadalajara**. El de Todovieja (2 paquetes) sigue para el 29, salvo que la fecha pase del 31
+- [ ] **Frutería San Miguel: salmón ahumado** (dicho el 22 dic, 21:05): el de **Guadalajara**. El de Todovieja (2 paquetes) sigue para el 29, salvo que la fecha pase del 31
 
 **Segunda compra en Mercadona (mar 22 o mié 23):**
 - **Jalapeños en rodajas** (no se compraron el 21: ni Mercadona ni Covirán)
