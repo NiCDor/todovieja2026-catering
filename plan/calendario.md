@@ -101,7 +101,7 @@
 - [ ] Tarde: **rabo** → desgrasar, deshuesar, desmigar, reducir la salsa → bolsa → ❄️ · **carrilleras** → bolsas → ❄️
 
 ### Mar 22 · Oficina por la mañana + tarde · 🚇 Mercado de Ayala
-- [x] **De anoche:** caldo tanda 3 ❄️ ✅ (confirmado el 22 dic, 21:01: todo el caldo está en el congelador; falta saber cuántas bolsas) · ✅ relleno del canelón: 2 bolsas en el congelador, nata OK
+- [x] **De anoche:** caldo tanda 3 ❄️ ✅ (confirmado el 22 dic, 21:01: todo el caldo está en el congelador): **2 bolsas de 1 L muy llenas** · ✅ relleno del canelón: 2 bolsas en el congelador, nata OK
 - [x] ~~**Salsa de tomate de los gnocchi**~~ → ni hoy ni mañana (decidido el 22 dic, 21:00): **se hace en Guadalajara**, y la del 31, a la vuelta (mié 30)
 - [ ] **Cebolla roja encurtida** del saam: esta noche (10 min)
 - [ ] **Segunda compra en Mercadona** (hoy o el mié 23): ver `compras/compras.md`

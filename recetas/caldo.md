@@ -16,7 +16,7 @@
 - Cuenta: ~25 adultos × 15 cl = **~3,75 L**. Hay 2 bolsas de Chris Young congeladas (~2 L) y cada tanda da ~1,6–1,8 L → con 1 tanda más, ~3,8 L (justo); **con 2 tandas, ~5,5 L (con margen) → recomendado 2 tandas**.
 - Tanda 2: dom 20 por la noche (pollo ya en casa). Tanda 3: otro pollo asado, otro día con la olla libre (hacerla como mucho 3–4 días después de comprar el pollo).
 - **21 dic:** tanda 2 → **2 bolsas de 1 L** ❄️ (desgrasada en congelador ~1 h 30). **Tanda 3: lun 21 por la noche** (pollo asado del Mercadona de hoy).
-- ✅ **Tanda 3 hecha (lun 21):** 1 cebolla pequeña picada, 1 zanahoria pequeña y 2 ajos dorados en grasa de pollo → pollo desmenuzado, tostado un par de minutos → jugo de las bolsas + 2 L de agua hirviendo, sin sal ni vino → **1 h a presión alta (2ª raya, 21:47–22:50)** → despresurización natural, abierta sin problema → colado. **❄️ En el congelador ✅ (22 dic).** Nº de bolsas por apuntar.
+- ✅ **Tanda 3 hecha (lun 21):** 1 cebolla pequeña picada, 1 zanahoria pequeña y 2 ajos dorados en grasa de pollo → pollo desmenuzado, tostado un par de minutos → jugo de las bolsas + 2 L de agua hirviendo, sin sal ni vino → **1 h a presión alta (2ª raya, 21:47–22:50)** → despresurización natural, abierta sin problema → colado. **❄️ En el congelador ✅ (22 dic): 2 bolsas de 1 L muy llenas.** Total Chris Young: **6 bolsas, ~6 L**; para el 31 hacen falta ~3,75 L → sobra margen.
 
 - ⚠️ **No olvidar (21 dic): el juguito que viene en las bolsas del pollo asado va a la olla con los 2 L de agua hirviendo** (muchísimo sabor; en una tanda anterior se olvidó). Lleva sal: seguir sin añadir más.
 - ⭐ **Pollo asado: comprarlo en Mercadona, no en Lidl.** El caldito que trae el de Mercadona tiene muchísimo más sabor (probados los dos, 21 dic).
