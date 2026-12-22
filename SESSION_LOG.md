@@ -429,7 +429,7 @@ Registro de sesiones de trabajo con Claude.
 
 **Pendiente inmediato**
 - [ ] Caldo tanda 3: desgrasar → bolsas etiquetadas → ❄️ → contar.
-- [ ] Salsa de tomate de los gnocchi ×2, sin nata → ❄️ (hoy o mié 23).
+- [ ] Salsa de tomate de los gnocchi ×2, sin nata → ❄️ **esta noche (mar 22) sin falta**.
 - [ ] Mar 22: **18:30 salmonetes** (Ayala) → ❄️ el mismo día, 1 lomo aparte para la prueba · **costilla Duroc** → roner ~19:30, 65 °C, 18 h.
 - [ ] Mercadona (hoy o mié 23): sal, nata y el resto de `compras/compras.md`. Al volver, foto del tique para `plan/gastos.md`.
 - [ ] Mié 23: costilla fuera ~13:30 → hielo → ❄️ · cebolla encurtida · inventario del congelador.
@@ -438,3 +438,4 @@ Registro de sesiones de trabajo con Claude.
 ## 2026-12-22 (mar, mañana)
 - **09:32 · Repaso chat ↔ repo:** todo lo del lun 21 estaba subido. Añadido a la segunda compra: **jalapeños** (no se compraron), **1 yogur griego más** si el de Covirán es pequeño, espátula grande (opcional). Sin saber aún: qué se compró en Típicos/Black Pepper Co (Tabasco verde, totopos, sésamo tostado, chipotle, furikake ×2, sésamo umeboshi).
 - **09:39 · Confirmado por el anfitrión:** nata del relleno = *consumir preferentemente* → relleno bien, tema cerrado · relleno del canelón: **2 bolsas llenas en el congelador** · **Típicos Market y Black Pepper Co: no dio tiempo el lun 21** → hoy o mié 23.
+- **09:41 · Cocina que queda antes de irse (dicho por el anfitrión):** salsa de los gnocchi → **esta noche sin falta**, para que lleve al menos 25 h de congelador · costilla (roner + ❄️) · salmonetes (limpiar + ❄️).

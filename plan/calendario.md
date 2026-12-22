@@ -102,7 +102,7 @@
 
 ### Mar 22 · Oficina por la mañana + tarde · 🚇 Mercado de Ayala
 - [ ] **De anoche:** desgrasar el caldo tanda 3 → bolsas etiquetadas → ❄️ (contar) · ✅ relleno del canelón: 2 bolsas en el congelador, nata OK
-- [ ] **Salsa de tomate de los gnocchi** ×2, sin nata → ❄️ (hoy o el mié 23)
+- [ ] **Salsa de tomate de los gnocchi** ×2, sin nata → ❄️ **esta noche sin falta** (decidido el 22 dic: que lleve al menos ~25 h de congelador antes de irse el jue 24)
 - [ ] **Segunda compra en Mercadona** (hoy o el mié 23): ver `compras/compras.md`
 - [ ] **Típicos Market + Black Pepper Co** (no dio tiempo el lun 21): hoy o el mié 23 → lista en `compras/compras.md`
 - [ ] **18:30 · recoger los salmonetes encargados** (después de trabajar) ✅ encargo hecho el 18
