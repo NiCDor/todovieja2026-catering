@@ -136,14 +136,29 @@
 
 > ⚠️ **Nevera:** del 28 al 31 hay mucho líquido (crema ~7 L + caldo ~7 L). Vaciar la nevera antes del 24 y, si no cabe, sacar a una nevera portátil con acumuladores lo que lo permite (bebidas, encurtidos, huevos sin pasteurizar, quesos curados). Ver `../seguridad.md`.
 
+### 🔎 Repaso del menú (22 dic, 21:07) · lo que se escapaba
+**Sin resolver**
+- [ ] **Tarta de queso de Toti:** no hay ficha, ni ingredientes en la compra, ni quién la hace. Sus huevos no están en la cuenta de ~30
+- [ ] **Crema:** contar bolsas y tarros en el congelador (2 tandas del 19, menos lo que se comió ese día). Nunca se apuntó cuántos litros hay
+- [ ] **Soplete** para la prueba del 28: pedir el del cuñado en Guadalajara (24–27) o comprar uno
+- [ ] **Panic:** confirmar que está reservado el pan del 31 (semillas rebanado + 2 bastones) y que abren ese día
+- [ ] **Cárnico:** no consta la llamada del encargo
+
+**Compras que no tenían día → lun 28:** Hermanos Ortiz (aceitunas, piparras), Bienvenuti (pan pergamino), anchoas y pan rallado (sal de anchoa: no estaban en ninguna lista), dashi o kombu + katsuobushi (nikiri), segunda compra de Mercadona. Ver `compras/compras.md`.
+
+**Reparto propuesto, por confirmar** (el 30 va cargadísimo y las fichas no coinciden con este calendario)
+- **Lun 28:** relleno del canelón a la nevera por la mañana · vinagretas · sal de anchoa · nikiri
+- **Mar 29:** canelones montados en las cucharitas (la ficha ya decía 29) · jugo del saam y deshuesar · rabo, caldo y crema a la nevera por la noche (el rabo, no el 27: serían 4 días descongelado)
+- **Mié 30:** huevos, tortilla, ensaladilla, salsa de los gnocchi, mac n cheese, estación y tarta · **parmentier, fuera** salvo que se vea que hacen falta las carrilleras
+
 ### Dom 27 · Tarde (desde las ~17:00)
 - [ ] Pasar a la nevera: **rabo** y **relleno del canelón** (se usan el 30–31)
 - [ ] **Afilar los cuchillos** (el cebollero y alguno pequeño de reserva)
 - [ ] Repasar la compra del 28 y el 29
 
 ### Lun 28 · Mañana y tarde
-- [ ] Mañana · **compra**: Frutería San Miguel (crema: calabaza, zanahoria, puerro, ajo) + **Lidl o Mercadona** (boquerones, lácteos, quesos, caldo comprado para la crema, lo que falte de secos)
-- [ ] Crema de calabaza (fecha por decidir: la del 18 no se hizo)
+- [ ] Mañana · **compra**: **Hermanos Ortiz** (aceitunas, piparras) + **Bienvenuti in Italia** (pan pergamino) + **Mercadona** (boquerones, lácteos, quesos, anchoas, pan rallado y lo que falte de secos) → lista del lun 28 en `compras/compras.md`
+- [x] ~~Crema de calabaza~~ ✅ hecha el sáb 19 (2 tandas) y congelada
 - [ ] **Nikiri y sushi-zu** (aguantan semanas)
 - [ ] **Práctica de nigiri** en la comida (150 g de arroz, formado de 13 g, con pescado barato o atún congelado apto para crudo) · 🧪 **prueba del nigiri de salmonete** (primera vez): la **bolsa de 4 tiras** (**a la nevera el mismo 28 a primera hora**) · **sin arroz**: solo el lomo, cortes en la piel + soplete · **soplete listo**
 - [ ] **Encargar en Panic el pan de semillas rebanado y el pan de molde de la recena** para recoger el 30 (el de molde solo lo hay miércoles y viernes)
@@ -153,18 +168,18 @@
 ### Mar 29 · Mañana y tarde
 - [ ] **Covirán**: crackers de maíz (tortilla)
 - [ ] Mañana · **compra fresca**: Frutería San Miguel (patatas Kennebec para la tortilla, patatas y zanahoria de la ensaladilla, cogollos, **~30 huevos** (cambio del 21 dic: se compran aquí, no el lun 21), **tomates Raf**, **salmón ahumado**, limones, hierbas) + **Mercadona (pollo asado en 4 trozos para el coronation**; cambio del 21 dic, ya no Cárnico)
-- [ ] Resto de la crema (si quedó alguna tanda)
 - [ ] **Coronation**: desmenuzar el pollo asado de Mercadona (ya no se asa en casa) + base de curry reducida → nevera
 - [ ] **Gildas** (100) → táper en nevera, en capas con papel
 - [ ] **Sal de anchoa** → táper seco, fuera de la nevera
 - [ ] **Las dos vinagretas** del cogollo → nevera
-- [ ] **Saam**: bolsas al roner (~60 °C) → sacar el jugo → clarificar y reducir → nevera · deshuesar la costilla · mayonesa de chipotle
+- [ ] **Saam**: bolsas al roner (~60 °C) → sacar el jugo → clarificar y reducir → nevera · deshuesar la costilla · mayonesa de chipotle **con mayonesa comercial** (ya hay; los huevos no están pasteurizados hasta el 30)
+- [ ] Noche: pasar a la nevera la **crema de calabaza** (dentro de un recipiente)
 - [ ] Noche: pasar a la nevera el **aceite de albahaca** (el salmonete, mejor el 30 a las 9:00) (⚠️ está en el congelador desde el 21 dic, en bote de cristal: **no olvidar sacarlo**)
 
 ### Mié 30 · Mañana y tarde · la víspera
 **Mañana**
 - [ ] 9:00 · Pasar los **langostinos** y **3 bolsas de 6 de salmonete** a la nevera (24 h; se sirven crudos, así que no antes). El salmonete, sobre rejilla y papel
-- [ ] 9:00 · **Huevos pasteurizados en el roner**: 57 °C, 75 min, con cáscara → agua con hielo → nevera (tortilla ~12 + mayonesa de la ensaladilla)
+- [ ] 9:00 · **Huevos pasteurizados en el roner**: 57 °C, 75 min, con cáscara → agua con hielo → nevera (**~18**: tortilla 9 + 5 yemas del tartar + 2 de la mayonesa de la ensaladilla + margen)
 - [ ] Mientras: **patata de la tortilla** (pelador, AOVE a 180 °C, casi sin dorar) → táper con su aceite → nevera
 - [ ] **Ensaladilla** con mayonesa de huevo pasteurizado → nevera · **freír las cortezas de trigo** → bolsas
 - [ ] **Salsa de los gnocchi** ×1 (40 gnocchi): hacerla hoy entera hasta triturar, **sin nata** → nevera; el 31 se calienta y se añade la nata. Con lo aprendido en Guadalajara (cambio del 22 dic: ya no se congela)

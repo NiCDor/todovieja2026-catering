@@ -2,9 +2,9 @@
 
 | Planificación | |
 |---|---|
-| Estado | ✅ Receta del anfitrión |
+| Estado | ❄️ **Hecha el sáb 19 (2 tandas) y congelada** · falta contar bolsas y tarros |
 | Uso | Copita, como el caldo (~20 cl por persona) |
-| Cuándo | ⚠️ **Fecha por decidir**: el vie 18 la calabaza salió pocha (blanda por dentro) y se tiró. Hay que comprar otra. Se congela |
+| Cuándo | ✅ Hecha el **sáb 19** · a la nevera la **noche del 29** · calentar el 31 |
 | ¿Congela? | **Sí** (decisión del 18): bolsas planas al congelador. El 30, a la nevera para descongelar |
 | Cantidad 35 pax | ~7 L a 20 cl por persona → varias tandas de olla exprés |
 | Delegable | Servir: sí |

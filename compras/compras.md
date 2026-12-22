@@ -76,10 +76,13 @@
 ## Mié 23
 - [ ] Cebolla roja ×2 y vinagre de manzana (encurtido del saam) → **adelantado al Mercadona del lun 21** (se hace estos días)
 
-## Lun 28 · Frutería San Miguel · crema
-- [ ] Calabaza (½ mediana por tanda), zanahorias (2–3 por tanda), puerro, ajo
-- [ ] Caldo de pollo comprado (tipo Aneto) para la crema
-- [ ] Hay que decidir el número de tandas: a 20 cl por persona salen ~7 L
+## Lun 28 · compra (rehecha el 22 dic)
+> La crema ya está hecha: no hace falta calabaza. El mié 23 no se va a Mercadona, así que **la «segunda compra en Mercadona» de más abajo pasa a este día**.
+- [ ] **Hermanos Ortiz:** aceitunas rellenas de anchoa (~6 botes) y ~100 piparras (+ las del tartar)
+- [ ] **Bienvenuti in Italia:** pan pergamino (~40 trozos)
+- [ ] **Mercadona:** lista de la «segunda compra» + boquerones en vinagre + **anchoas y pan rallado** (sal de anchoa; no estaban en ninguna lista)
+- [ ] **Nikiri:** dashi (o kombu) y katsuobushi · wasabi bueno, si se quiere
+- [ ] **Tarta de queso de Toti y bizcocho de Clara:** ingredientes por apuntar
 
 ## Mar 29 · Compra fresca
 **Covirán** (10 min)
