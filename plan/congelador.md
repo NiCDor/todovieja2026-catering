@@ -11,10 +11,12 @@
 6. **Etiqueta cada bolsa** con plato, cantidad y fecha, **antes de llenarla** (vacía y seca: luego no se escribe bien; el anfitrión pide que se le recuerde siempre). Rotulador permanente **sobre cinta de carrocero** (directo en la bolsa se borra con la escarcha: pasó el 20 dic con los caldos).
 
 ## 🎛️ Panel del Haier (22 dic)
+- ✅ **Puesto el mar 22 a las ~15:40:** congelador a −20 °C y Super Freeze encendido (visto en foto; Eco y Holiday apagados). Se apagará solo hacia las **17:40 del jue 24** y seguirá a −20 °C.
+- **Modelo: Haier HDPW7620ANPK** (2D 60 Series 7 Pro, No Frost, Wi-Fi).
 - **Orden:** 1) ZONE hasta Freezer → **−20 °C** · 2) Super Freeze. Al revés no deja cambiar la temperatura.
 - **Super Freeze (recomendado el mar 22):** congela más rápido lo fresco y evita que se caliente lo ya congelado. Se apaga solo a las **50 h** y vuelve a la temperatura fijada; también se apaga pulsando otra vez. No es imprescindible: con −18/−20 °C y 5 días completos el salmonete cumple.
 - **Eco apagado:** con Eco fija 5 °C en la nevera y −18 °C en el congelador, y no deja cambiarlos.
-- Fuente: manual de la serie HTW5618/HDPW5620, que tiene los mismos botones y en el mismo orden (modelo exacto sin confirmar: mirar la pegatina de dentro).
+- Fuente: manual de la serie HTW5618/HDPW5620, que tiene los mismos botones y en el mismo orden (del HDPW7620ANPK no se pudo abrir el manual).
 - ⛔ **Holiday, no**, aunque sean vacaciones: sube la nevera a 17 °C y estropea lo que haya dentro.
 - Tiene Wi-Fi: con la app hOn quizá se pueda mirar la temperatura desde Guadalajara.
 
