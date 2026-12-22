@@ -48,20 +48,49 @@ Arroz, nikiri y estación → [`sushi-base.md`](sushi-base.md).
 
 - **Lo que sobre de 14** (~8 lomos si han venido 22): a la plancha, hoy o mañana mié 23; o congelado aparte, para cocinar.
 
-## Día 22 · al congelador hoy
-1. **Escribir las bolsas antes de llenarlas** (cinta de carrocero + rotulador):
-   - `SALMONETE NIGIRI 31 · 24 tiras · 22-dic`
-   - `SALMONETE PRÁCTICA 28 · 4 tiras · 22-dic`
-   - `SALMONETE PLANCHA (cocinar) · 22-dic`
-2. Sacar de la bandeja, repasar escamas y **secar muy bien** con papel.
-3. Corte a lo largo (arriba).
-4. Envasar en plano, al vacío o con film muy ceñido, **las tiras sin solaparse** → ❄️, en una sola capa y en lo más frío, con la congelación rápida puesta si la tiene.
-5. **Apuntar la hora:** los 5 días cuentan desde que entra en el congelador.
+## Día 22 · al congelador hoy (plan definitivo, 15:24)
+**Decisión: hoy solo un corte, a lo largo.** Quita las espinas y adelanta lo pesado. El corte a medida y el grosor se dejan para el 31: cuanto más pequeña es la pieza, más jugo pierde y más se seca al congelar, y la prueba del 28 dirá qué grosor gusta.
+
+**Preparar antes de sacar el pescado**
+- Congelación rápida puesta (si la tiene). Congelador de **3 estrellas (\*\*\*)** y ≤ −18 °C.
+- **Escribir 4 bolsas de vacío** (cinta de carrocero + rotulador), antes de llenarlas:
+  - `SALMONETE NIGIRI 31 · 8 tiras · 22-dic` × 3
+  - `SALMONETE PRUEBA 28 · 4 tiras · 22-dic`
+- Bandeja con papel de horno, tabla limpia, cuchillo recién afilado, papel de cocina, pinzas, báscula. Manos limpias y frías.
+- El pescado va **antes** que la costilla: tabla y cuchillo limpios.
+
+**Pasos** (sacar de la nevera de 4 en 4 lomos)
+1. **Contar** los lomos y **pesar 3**: uno grande, uno mediano y uno pequeño. Medir el grosor en lo más gordo.
+2. **Limpiar en seco:** papel de cocina a toques, por los dos lados. **Sin remojo ni chorro.** Solo si hay escamas, sangre o bilis: 5 segundos en un bol de agua muy fría con sal (30 g por litro) y secar al momento.
+3. **Espinas:** yema del dedo por el centro del lomo, de la cabeza a la cola; pinchan sobre todo en la mitad de la cabeza. Un corte a cada lado de esa línea y fuera la tirita. Repasar con el dedo la tira de la tripa; si queda alguna, pinzas, tirando hacia la cabeza.
+4. Tiras a la bandeja, **piel hacia abajo, sin tocarse**, tapadas con film → **congelador 45–60 min**, hasta que estén firmes. Así la envasadora no las aplasta ni les saca jugo.
+5. **Al vacío**, 8 tiras por bolsa en una capa → congelador, en plano y en lo más frío. **Apuntar la hora.**
+- Varias bolsas y no una: si una pierde el vacío, no se pierde todo.
+- Sobrantes de 14 lomos: a la plancha hoy o mañana, o en bolsa aparte `SALMONETE PLANCHA (cocinar) · 22-dic`.
+
+### Peso por nigiri
+**13 g de pescado (12–14) + 13 g de arroz.** Al quitar las espinas se va ~10 %.
+| Lomo entero | Qué sale |
+|---|---|
+| < 45 g | 2–3 piezas |
+| 50–65 g | 4 piezas, sin rebajar |
+| 65–85 g | 4 piezas, rebajando un poco por la carne |
+
+Para 40 nigiris hacen falta ~520 g ya limpios.
+
+### Grosor
+- Una pieza de 8 × 2 cm y 13 g tiene **~8 mm de grosor**: ese es el objetivo (7–8 mm).
+- **No rebajar hoy.** El 31, con la tira muy fría: piel hacia abajo, cuchillo plano, quitar la carne que sobre por arriba. La piel queda entera.
+- El 28 se prueban **tres grosores** (6, 8 y 10 mm) y se elige.
+
+### Que no se estropee
+- **Mientras estamos fuera (24–27):** vaso con agua congelada y una moneda encima, en ese cajón. Si a la vuelta la moneda está hundida en el hielo, hubo un corte de luz largo y **no se come crudo**.
+- Compras que ayudan (opcionales): pinzas de pescado y termómetro de congelador.
 
 > **Ninguna prueba en crudo hoy**, ni siquiera soasada: sin los 5 días de congelador, este pescado solo se come bien hecho.
 
 ## Día 30
-**9:00** · pasar a la nevera (con los langostinos) **sobre rejilla y papel absorbente**, tapado. No la noche del 29: es un pescado delicado y las tiras son finas.
+**9:00** · **abrir las bolsas de vacío** y pasar las tiras a la nevera (con los langostinos) **sobre rejilla y papel absorbente**, tapadas. No la noche del 29: es un pescado delicado y las tiras son finas.
 
 ## Día 31
 1. Por la mañana: secar de nuevo y cortar cada tira en 2 (ver arriba) → nevera, tapadas, con la piel hacia arriba.
@@ -75,7 +104,7 @@ Arroz, nikiri y estación → [`sushi-base.md`](sushi-base.md).
 ## 🧪 Prueba (21 dic: primera vez → hay que probarlo)
 - **Cuándo:** lun 28, en la práctica de nigiri. Se apartan **2 lomos (4 tiras)** del lote del mar 22, envasados aparte. **Sacarlos el 28 por la mañana**, no la noche del 27 (así pasan de sobra los 5 días): son tiras finas, 3–5 h en nevera; si a mediodía siguen duras, bolsa cerrada en agua fría.
 - **Formato (21 dic): sin arroz**, solo el lomo en la tabla para ver cómo funciona el sopleteado.
-- **Qué probar:** el corte en 2 y el grosor (¿hay que rebajar por debajo?) · profundidad de los cortes en la piel (muy superficiales: el lomo es fino y se parte) · cortes **antes de montar, en la tabla** · cuánto soplete (piel ampollada y dorada, carne cruda debajo) · acabado: nikiri vs. sal en escamas vs. gotas de lima.
+- **Qué probar:** el corte en 2 y **tres grosores: 6, 8 y 10 mm** · profundidad de los cortes en la piel (muy superficiales: el lomo es fino y se parte) · cortes **antes de montar, en la tabla** · cuánto soplete (piel ampollada y dorada, carne cruda debajo) · acabado: nikiri vs. sal en escamas vs. gotas de lima.
 - **Necesita el soplete** listo para el 28.
 - Notas del 21 dic: el salmonete crudo **no es recio**: carne fina y delicada, sabor casi a marisco. En Japón (*himeji*) se ve en barras de nivel, casi siempre con la piel soasada (cruda, la piel queda gomosa). Montaje: **piel hacia arriba**, soplete justo antes de servir.
 

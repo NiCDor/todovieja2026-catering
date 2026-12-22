@@ -107,7 +107,7 @@
 - [ ] **Típicos Market + Black Pepper Co** (no dio tiempo el lun 21): hoy o el mié 23 → lista en `compras/compras.md`
 - [x] **Salmonetes recogidos** ✅ (lomos enormes: 4 piezas por lomo)
 - [x] **Costilla Duroc** ✅ (840 g, no 1,5 kg: bocados de ~12 g)
-- [ ] **Salmonete** (~40 min): escribir las bolsas → secar → **cortar 14 lomos a lo largo**, quitando la línea de espinas → tiras en plano → ❄️ **hoy** · 2 lomos (4 tiras) en bolsa aparte para el 28 · el resto, plancha hoy o mañana. Detalle en [la ficha](../recetas/nigiri-salmonete.md)
+- [ ] **Salmonete** (~40 min): escribir las bolsas → secar → **cortar 14 lomos a lo largo**, quitando la línea de espinas → tiras en bandeja 45–60 min al congelador → al vacío (3 bolsas de 8) → ❄️ **hoy** · 2 lomos (4 tiras) en bolsa aparte para el 28 · el resto, plancha hoy o mañana. Detalle en [la ficha](../recetas/nigiri-salmonete.md)
 - [ ] **Lo primero · costilla al roner** (como tarde a las 19:30), 65 °C, 18 h → si entra a las 17:30, sale el mié a las 11:30
 
 ### Mié 23 · Teletrabajo · ópera a las 19:00
@@ -115,6 +115,7 @@
 - [ ] Paseo de las 13:00: recoger en Cárnico las carnes del canelón si no se compraron el 18 (o comprarlas el vie y tenerlas en nevera)
 - [ ] **18 h después de meterla (11:30–13:30) · costilla fuera del roner** → agua con hielo en la bolsa → ❄️ sin abrir
 - [x] ~~Relleno del canelón~~ (sáb 19) · **cebolla roja encurtida** para el saam (10 min, aguanta 2–3 semanas)
+- [ ] **Vaso con hielo y una moneda encima** en el cajón del salmonete (avisa si hubo un corte de luz entre el 24 y el 27)
 - [ ] Inventario rápido del congelador y nevera casi vacía antes de irte
 
 ### 🎒 Para llevar a Guadalajara (jue 24) · añadido el 18 dic

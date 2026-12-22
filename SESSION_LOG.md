@@ -445,6 +445,7 @@ Registro de sesiones de trabajo con Claude.
 - **Salmonetes enormes** (preocupa el tamaño; el anfitrión quiere **cuerpo + piel** en cada pieza). Medidos con la moneda de la foto: ~15–17 × 4–4,5 cm. **Propuesta:** cortar a lo largo quitando la línea de espinas (hoy) y cada tira por la mitad (el 31) → 4 piezas de ~8 × 2 cm por lomo, todas con piel. Bastan 10 lomos + 2 de margen + 2 de práctica. Ficha `recetas/nigiri-salmonete.md` rehecha.
 - **Cambio:** el salmonete sale del congelador el **30 a las 9:00** (el calendario decía la noche del 29; ficha y congelador ya decían el 30). El de la práctica, el **28 por la mañana**, no la noche del 27, para cumplir los 5 días completos.
 - **Costilla: 840 g en vez de 1,5 kg** → bocados de ~12 g, sin margen. Entra al roner en cuanto se pueda.
+- **15:24 · Salmonete, plan definitivo:** el anfitrión quiere manipularlo lo menos posible, congelar cuanto antes y no correr riesgos; le preocupa el grosor. → Hoy solo el corte a lo largo (fuera espinas), limpieza en seco, 45–60 min en bandeja y al vacío (3 bolsas de 8 tiras + 1 de 4 para la prueba). Corte a medida el 31. Objetivo: 13 g y 7–8 mm por pieza; el 28 se prueban 6, 8 y 10 mm.
 
 **Pendiente**
 - [x] Los lomos llevan piel (confirmado, 15:19)
