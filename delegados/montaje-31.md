@@ -1,5 +1,7 @@
 # 🧩 Montaje de los platos · jueves 31
 
+🖨️ **Hoja gráfica para la pared (3 A4: mañana, comida, cena):** [`plan/imprimibles/Todovieja-jueves-31.pdf`](../plan/imprimibles/Todovieja-jueves-31.pdf) · [versión editable](https://claude.ai/artifact/PCBo3Ky7HTRv3dMGgX4rkn). Si las horas no coinciden, manda la hoja gráfica.
+
 Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de cocina, el más intensivo, codo con codo con A · **2** = ayudante de servicio (saca los platos, repone, lava y calienta). Nombres: 1 = ________ · 2 = ________
 
 **Reglas**
@@ -18,8 +20,9 @@ Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de co
 | 12:05 | A | **Tartar:** picar muy fino cebolla roja y pepinillo agridulce (5 min) → escurrir → táper cerrado, nevera |
 | 12:15 | A | Salmonete: secar, cortar en diagonal (tira gruesa en 3, fina en 2), cortes superficiales en la piel → nevera, piel arriba. Wagyu: 8 piezas por filete → nevera |
 | 12:30 | 1 | Langostinos: pelar dejando la cola, quitar el intestino → nevera, sobre hielo |
-| 12:45 | A | Patata de la tortilla al horno, tapada, 150 °C → huevo → reposo → cuajar → reposo → cortar 3 × 4 |
-| 13:00 | A | Arroz: 2 tandas de 250 g seguidas → aliñar → paño húmedo, en la encimera |
+| 12:45 | 1 | Patata de la tortilla al horno, tapada, 150 °C |
+| 13:15 | A | Tortillas: patata al huevo → reposo → cuajar → reposo → cortar 3 × 4 a las 13:40 |
+| 12:05 → 13:30 | A | Arroz, 2 tandas de 250 g: lavar y escurrir 12:05 · remojo 12:20 y 12:45 · olla 12:45 y 13:05 · aliñar 13:05 y 13:30 → paño húmedo, en la encimera (adelantado: empezando a las 13:00, la 2ª tanda chocaba con las croquetas) |
 | 13:20 | 1 | Cortar el pan de semillas en ~40 porciones y tostarlo desde las 13:30: 180–200 °C, 5–8 min → enfriar |
 | 13:40 | 2 | Caldo a hervir · gildas y lomo ibérico fuera de la nevera |
 | 13:50 | 2 | Mac n cheese fuera de la nevera |

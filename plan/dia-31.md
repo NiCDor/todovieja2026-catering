@@ -1,5 +1,7 @@
 # Día 31 · estructura y minuto a minuto (BORRADOR)
 
+🖨️ **Hoja gráfica para la pared** (yo / delegar / sale) → [`imprimibles/Todovieja-jueves-31.pdf`](imprimibles/Todovieja-jueves-31.pdf). **Manda sobre las horas de este borrador.**
+
 🧩 **Cómo se monta cada plato, quién y a qué hora** → [`delegados/montaje-31.md`](../delegados/montaje-31.md)
 
 ## Horarios fijos
@@ -62,9 +64,9 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 - [ ] **Wagyu**: cortar las láminas al tamaño de cada nigiri → nevera
 - [ ] _**Rabo**: calentar a las 16:00 hasta que hierva (no desde la mañana: se reseca)_
 - [ ] **Caldo**: calentar hasta que hierva + toque de jerez → fuego mínimo
-- [ ] 12:45 · **Tortillas**: templar la patata en el horno (tapada, ~150 °C) → al huevo pasteurizado → reposo de 5–10 min → cuajar (1 padrenuestro por lado) → reposo → cortar en 12 cuadrados
+- [ ] 12:45 · **Tortillas**: templar la patata en el horno (tapada, ~150 °C); a las 13:15 → al huevo pasteurizado → reposo de 5–10 min → cuajar (1 padrenuestro por lado) → reposo → cortar en 12 cuadrados
 - [ ] 13:30 · **Salar el lomo alto** → nevera
-- [ ] 13:00 · **Arroz de sushi** (2 tandas de 250 g seguidas): lavar, remojo, olla → abrir en caliente → aliñar → paño húmedo en la encimera. Se usa a las 15:50, con ~2 h de reposo
+- [ ] **12:05–13:30** · **Arroz de sushi** (2 tandas de 250 g seguidas; olla a las 12:45 y a las 13:05): lavar, remojo, olla → abrir en caliente → aliñar → paño húmedo en la encimera. Se usa a las 15:50, con ~2 h de reposo
 - [ ] ~13:30 · **Cortar (5 min) y tostar el pan del coronation**: 180–200 °C, ~5–8 min, y enfriar. El horno queda libre entre la patata de la tortilla y el mac n cheese
 - [ ] 13:50 · Sacar el mac n cheese de la nevera
 - [ ] _Cortar los tomates en cuartos (al momento de servir) · sacar las gildas 20 min antes_

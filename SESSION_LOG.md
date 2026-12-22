@@ -491,6 +491,7 @@ Registro de sesiones de trabajo con Claude.
 - **21:25 · Lunes 28: Lidl en lugar de Mercadona** (quesos del mac n cheese, Dijon, pepinillo y el resto). Lista única en `compras/compras.md`. **Repaso de flecos** pedido por el anfitrión: hielo, cosas de cocina… → lista en el dom 27 del calendario. Avisos nuevos: aceite para freír, límite de potencia de la luz, menaje de los niños, y bebidas y uvas sin apuntar.
 - **21:26 · Piparras: mañana (mié 23)** en Hermanos Ortiz, que está en el trayecto, junto al Mercado de Vallehermoso; luego Típicos y Black Pepper Co. Propuesto: coger de paso las aceitunas y el pan pergamino, y así el lunes queda solo Lidl. Compras y calendario cambiados.
 - **21:28 · Bebidas, copas y uvas: se encarga Clara**, van aparte de este plan.
+- **21:31 · Plan gráfico del jueves** (pedido por el anfitrión): 3 hojas A4 para la pared, con casillas, columnas «lo hago yo», «delegar» (sin nombres) y «sale» (26 platos numerados). PDF en `plan/imprimibles/Todovieja-jueves-31.pdf` y versión editable en https://claude.ai/artifact/PCBo3Ky7HTRv3dMGgX4rkn. Cambio de horas: el arroz empieza a las 12:05 y no a las 13:00, porque la 2ª tanda chocaba con las croquetas.
 
 **Pendiente**
 - [x] Los lomos llevan piel (confirmado, 15:19)
