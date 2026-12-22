@@ -487,6 +487,7 @@ Registro de sesiones de trabajo con Claude.
 - **21:23 · Tartar, cambio:** cebolla y encurtidos **se pican el jueves 31, pronto** (5 min), y se dejan listos en la nevera; ya no el 30. Calendario, día 31, hoja de montaje y ficha cambiados.
 - **21:24 · Tartar, más simple:** solo **cebolla roja y pepinillo agridulce**; fuera alcaparras y piparras. El pepinillo se compra **mañana (mié 23) en el paseo**. Piparras en total: ~140. Ficha, montaje, día 31 y compras cambiados.
 - **21:24 · Mostaza de Dijon:** el tartar la lleva y hay que comprarla → mañana, con el pepinillo.
+- **21:24 · Tartar, ingredientes cerrados:** carne, cebolla roja, pepinillo agridulce, Dijon, Perrins (hay), Tabasco (hay) y yema de huevo. Ficha y compras cambiados.
 
 **Pendiente**
 - [x] Los lomos llevan piel (confirmado, 15:19)

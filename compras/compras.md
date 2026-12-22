@@ -105,7 +105,7 @@
 - [ ] **Recena** (5 sándwiches): emmental en lonchas ~200 g (10 lonchas) y pavo en lonchas ~150 g (10–15 lonchas)
 - [ ] Quesos del mac n cheese (cheddar maduro, mozzarella baja humedad) y Emmental del canelón
 - [ ] Yogur griego (**2, comprados en Mercadona el 21**, si la fecha llega al 31), mermelada de melocotón 🟢 (coronation; **sin almendra**)
-- [ ] Tartar: ~~pepinillos~~ (mié 23), ~~alcaparras~~, Dijon, Worcestershire, Tabasco (+ **Tabasco verde de jalapeño**)
+- [ ] Tartar: ~~pepinillos~~ (mié 23), ~~alcaparras~~, Dijon (mié 23) · 🟢 Perrins y Tabasco: ya hay (+ **Tabasco verde de jalapeño**, en Típicos)
 - [ ] Mostaza a la antigua, miel, vinagre de manzana (vinagretas del cogollo)
 
 **Cárnico**
@@ -211,7 +211,7 @@
 - **Yogur griego: 1 más** si el de Covirán es pequeño (solo hay 1; hacen falta ~200 g)
 - (Opcional) espátula de silicona grande, de una pieza: la grande se rajó en el horno el 21
 - **Nata para montar: faltan ~800 ml** (hay 2 × 600 ml = 1,2 L; hacen falta ~2 L: bechamel 750 ml, salsa de gnocchi 300–400 ml, mac n cheese)
-- Tartar: Dijon y pepinillo agridulce, si no se compraron el mié 23 (sin alcaparras) · Worcestershire: hay una antigua en casa → olerla; solo comprar si huele rara o está turbia
+- Tartar: Dijon y pepinillo agridulce, si no se compraron el mié 23 (sin alcaparras) · 🟢 Perrins: ya hay en casa (es antigua: olerla antes)
 - Coronation: curry suave, pimentón picante (**sin almendra**)
 - Mac n cheese: pasta corta rugosa, cheddar curado en pieza, mozzarella baja humedad, panko, pimentón ahumado
 - Canelón: emmental rallado · Recena: emmental en lonchas y pavo (solo si caducan después del 31)
