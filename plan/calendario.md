@@ -140,7 +140,7 @@
 **Sin resolver**
 - [x] **Tarta de queso de Toti:** **la hace Clara, con su receta** (22 dic, 21:09)
 - [ ] Pedir a Clara la lista de ingredientes de la tarta y del bizcocho antes de la compra del lun 28 (con los huevos: no están en la cuenta de ~30) y repartir el horno del 30
-- [ ] **Crema:** contar bolsas y tarros en el congelador (2 tandas del 19, menos lo que se comió ese día). Nunca se apuntó cuántos litros hay
+- [x] **Crema:** hay poca, pero **no se hace más**: un chupito por persona en la cena, y a cenar serán menos de 40 (22 dic, 21:10). Con ~2 L llega
 - [ ] **Soplete** para la prueba del 28: pedir el del cuñado en Guadalajara (24–27) o comprar uno
 - [ ] **Panic:** confirmar que está reservado el pan del 31 (semillas rebanado + 2 bastones) y que abren ese día
 - [ ] **Cárnico:** no consta la llamada del encargo

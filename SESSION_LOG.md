@@ -470,6 +470,7 @@ Registro de sesiones de trabajo con Claude.
 - **21:08 · Descongelar el caldo:** al anfitrión le preocupa que se rompan las bolsas → **en la nevera y dentro de un bol**, no metiendo la bolsa en agua. Pasa al **mar 29 a las 10:00** (antes, noche del 28). **Recordárselo ese día.** Calendario, congelador y ficha cambiados.
 - **21:09 · Vista de pájaro del 27 al 31** en `plan/calendario.md` (por confirmar). Horas: dom desde las 18:00, 2 h; lun–mié enteros, al mediodía va el paseador con Laika. Objetivo: el jueves, lo mínimo.
 - **21:09 · Tarta de queso de Toti: la hace Clara y la receta la controla ella.** Falta su lista de ingredientes para la compra del 28.
+- **21:10 · Crema de calabaza: no se hace más.** Hay poca, pero va en **chupito**, como mucho uno por persona, para quien se quede a cenar (cree que serán menos de 40). Ficha, README, congelador, calendario y día 31 cambiados.
 
 **Pendiente**
 - [x] Los lomos llevan piel (confirmado, 15:19)

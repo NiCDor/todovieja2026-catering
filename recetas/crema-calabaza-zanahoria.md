@@ -2,11 +2,11 @@
 
 | Planificación | |
 |---|---|
-| Estado | ❄️ **Hecha el sáb 19 (2 tandas) y congelada** · falta contar bolsas y tarros |
-| Uso | Copita, como el caldo (~20 cl por persona) |
+| Estado | ❄️ **Hecha el sáb 19 (2 tandas) y congelada** · **no se hace más** (22 dic) |
+| Uso | **Un chupito por persona, en la cena** (22 dic; antes, copita de ~20 cl) |
 | Cuándo | ✅ Hecha el **sáb 19** · a la nevera la **noche del 29** · calentar el 31 |
 | ¿Congela? | **Sí** (decisión del 18): bolsas planas al congelador. El 30, a la nevera para descongelar |
-| Cantidad 35 pax | ~7 L a 20 cl por persona → varias tandas de olla exprés |
+| Cantidad | 1 chupito (~5 cl) para quien se quede a cenar, menos de 40 → **con ~2 L basta** |
 | Delegable | Servir: sí |
 
 ## Ingredientes (por tanda)

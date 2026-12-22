@@ -36,7 +36,7 @@
 | Orden | Platos | Por qué |
 |---|---|---|
 | 1 | **Cogollo** con vinagreta de manzana y mostaza | Abreapetito: la gente llega sin hambre |
-| 2 | **Crema de calabaza** en copita | Caliente y suave, lo bebible de la cena |
+| 2 | **Crema de calabaza** en chupito | Caliente y suave, lo bebible de la cena |
 | 3 | **Gnocchi** | Cremoso y amable |
 | 4 | **Lomo alto + patatas fritas**, juntos | Carne con patatas: se sirven a la vez y el horno y la freidora van en paralelo |
 | 5 | **Saam de costilla** | Lo más intenso (chipotle y glaseado) y la cebolla encurtida limpia: cierra lo salado |
@@ -94,7 +94,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 | Orden | Anfitrión | Ayudantes |
 |---|---|---|
 | 1 | | _Cogollo con vinagreta de manzana y mostaza_ |
-| 2 | | _Crema en copitas_ |
+| 2 | | _Crema en chupitos_ |
 | 3 | **Gnocchi**: cocer congelados en tandas → a la salsa | _A las cucharitas_ |
 | 4 | **Lomo alto**: sellar 30 s por lado → reposo 5 min → cortar fino · **patatas fritas** (3 min 30 s, congeladas) → a fuentes | _Plato caliente y servir al momento_ |
 | 5 | **Saam** | _Montar en hoja de cogollo con mayonesa de chipotle y cebolla encurtida_ |
