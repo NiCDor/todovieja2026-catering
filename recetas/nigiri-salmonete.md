@@ -14,7 +14,9 @@ Arroz, nikiri y estación → [`sushi-base.md`](sushi-base.md).
 - **Comprados ✅** en el Mercado de la Paz (Ayala): 3,380 kg en el tique, 131,79 €.
 - Medidos a ojo con la moneda de 1 € de la foto: **~15–17 cm de largo × ~4–4,5 cm de ancho**. Es el doble de lo que pide un nigiri a lo largo **y** a lo ancho → de cada lomo salen **4 piezas**, no 2.
 - Peso estimado por lomo: ~70 g (supone ~11 peces y que el tique es el peso del pescado entero). **Por confirmar: contar los lomos y pesar uno.**
-- En la foto solo se ve la cara de la carne: **comprobar que todos llevan piel y que está bien desescamada**.
+- **Con piel ✅** (confirmado por el anfitrión, 22 dic, 15:19).
+- En la foto de la piel: clara, plateada, con restos amarillos y rojizos, y parece desescamada. **Pasar el dedo de la cola a la cabeza**; si raspa, quitar las escamas con el dorso del cuchillo, suave, que la piel es fina.
+- Hay una **franja amarillo verdosa en el borde de la tripa** de ese lomo: puede ser el color del pez o una mancha de bilis (amarga). Si está en la carne o huele amargo, recortarla.
 - En la bandeja hay un resto oscuro con un hilillo (esquina derecha, no está sobre el pescado): tirarlo con la bandeja y repasar los lomos con papel.
 
 ## 🔪 El corte: siempre cuerpo + piel

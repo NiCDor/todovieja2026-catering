@@ -447,7 +447,8 @@ Registro de sesiones de trabajo con Claude.
 - **Costilla: 840 g en vez de 1,5 kg** → bocados de ~12 g, sin margen. Entra al roner en cuanto se pueda.
 
 **Pendiente**
-- [ ] Contar los lomos, pesar uno y comprobar que todos llevan piel → ajustar la ficha.
+- [x] Los lomos llevan piel (confirmado, 15:19)
+- [ ] Contar los lomos y pesar uno → ajustar la ficha.
 - [ ] ¿Qué se hace con los lomos que sobren de 14? (plancha hoy o mañana, o congelar para cocinar)
 - [ ] Apuntar la hora de entrada del salmonete en el congelador y la de la costilla en el roner.
 - [ ] Saam, los documentos no coinciden: la ficha saca y reduce el jugo el **30**, el calendario el **29**.
