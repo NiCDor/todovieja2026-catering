@@ -162,7 +162,7 @@
 **Para que el jueves sea de verdad ligero (propuesto, por decidir)**
 - [x] ~~Quitar el nigiri de wagyu~~ → **se queda: es la estrella, imprescindible** (22 dic, 21:16; el trabajo extra le da igual). Encargo de Cárnico, igual: 5 filetes
 - [x] ~~Que otra persona recoja en Cárnico~~ → **va él**, con Laika, sin madrugar. Preguntar el horario del 31 en la llamada
-- [ ] **Poner nombre a los 1–2 ayudantes** y hacer una hoja de montaje por plato (`delegados/` está vacío)
+- [ ] **Poner nombre a los 1–2 ayudantes** (la hoja de montaje ya está: `delegados/montaje-31.md`)
 
 - El rabo sale el 29 y no el 27: serían 4 días descongelado.
 - **Parmentier, fuera**, salvo que se vea que hacen falta las carrilleras.

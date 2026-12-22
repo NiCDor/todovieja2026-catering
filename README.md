@@ -6,7 +6,7 @@ Comida/cena de Nochevieja para 30–40 personas (base de cálculo: **35**).
 
 🍽️ **Orden de servicio de la comida y la cena** → [`plan/dia-31.md`](plan/dia-31.md)
 
-📅 Calendario → [`plan/calendario.md`](plan/calendario.md) · ❄️ Congelador → [`plan/congelador.md`](plan/congelador.md) · 🛒 Compras → [`compras/compras.md`](compras/compras.md) · 🕛 Día 31 → [`plan/dia-31.md`](plan/dia-31.md) · 🧯 Seguridad → [`seguridad.md`](seguridad.md) · 🚨 Incidencias → [`incidencias/`](incidencias/olla-expres-bloqueada.md)
+📅 Calendario → [`plan/calendario.md`](plan/calendario.md) · ❄️ Congelador → [`plan/congelador.md`](plan/congelador.md) · 🛒 Compras → [`compras/compras.md`](compras/compras.md) · 🕛 Día 31 → [`plan/dia-31.md`](plan/dia-31.md) · 🧩 Montaje de los platos → [`delegados/montaje-31.md`](delegados/montaje-31.md) · 🧯 Seguridad → [`seguridad.md`](seguridad.md) · 🚨 Incidencias → [`incidencias/`](incidencias/olla-expres-bloqueada.md)
 
 ## Menú y estado
 

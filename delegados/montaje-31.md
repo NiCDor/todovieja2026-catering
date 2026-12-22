@@ -1,0 +1,114 @@
+# 🧩 Montaje de los platos · jueves 31
+
+Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de montaje · **2** = ayudante de bandejas (saca, repone, lava y calienta). Nombres: 1 = ________ · 2 = ________
+
+**Reglas**
+- Todo se come **de pie y con la mano**. Un bocado por persona.
+- Lo que lleva base (pan, cracker, totopo, corteza) se monta **en el último momento**: si espera, se ablanda.
+- Fríos: bandejas pequeñas y reponer desde la nevera. **2 h fuera como máximo; crudos (langostino, tartar), 1 h.** Lo que se pase, a la basura.
+- Manos lavadas. Cucharas y pinzas distintas para lo crudo y lo cocinado.
+- Bandeja vacía → a la cocina → lavar → siguiente plato (hay 5–6).
+
+## Antes de las 14:00
+| Hora | Quién | Qué |
+|---|---|---|
+| ~12:00 | A | Vuelta de Cárnico: todo a la nevera. Salar el lomo alto si no se hizo la víspera |
+| 12:15 | A | Salmonete: secar, cortar en diagonal (tira gruesa en 3, fina en 2), cortes superficiales en la piel → nevera, piel arriba. Wagyu: 8 piezas por filete → nevera |
+| 12:30 | 1 | Langostinos: pelar dejando la cola, quitar el intestino → nevera, sobre hielo |
+| 12:45 | A | Patata de la tortilla al horno, tapada, 150 °C → huevo → reposo → cuajar → reposo → cortar 3 × 4 |
+| 13:00 | A | Arroz: 2 tandas de 250 g seguidas → aliñar → paño húmedo, en la encimera |
+| 13:30 | 1 | Tostar el pan del coronation: 180–200 °C, 5–8 min → enfriar |
+| 13:40 | 2 | Caldo a hervir · gildas y lomo ibérico fuera de la nevera |
+| 13:50 | 2 | Mac n cheese fuera de la nevera |
+
+## Comida
+### 14:00 · Caldo · A y 2 · ~25 copitas
+Hervir → fuera del fuego → fino (~4 cl por ½ L, probar) → copitas con jarra o termo. **Un termo aparte sin fino.** Los niños no toman.
+
+### 14:00 · Gildas · 2 · ~100
+Del táper a la bandeja. Ya están montadas.
+
+### 14:00 · Lomo ibérico de Esther y Javi · 2 · 1–2 lonchas por persona
+Ya cortado → bandeja. Decir de quién es.
+
+### 14:15 · Tortilla · 1 · 36 cuadrados
+Cracker de maíz → cuadrado de tortilla encima. Los niños, los primeros.
+
+### 14:15 · Croquetas · A fríe, 2 saca · 48
+Aceite a 170–180 °C, tandas pequeñas → papel → bandeja. **Este aceite se tira.**
+
+### 14:20 → 15:00 · Mac n cheese · A y 2 · ~10 niños
+Panko, mantequilla y parmesano por encima → horno 190–200 °C, 25–30 min (tapado los 15 primeros) → fuera a las 14:55 → cortar → **platos** a las 15:00 en punto.
+
+### 14:35 · Ensaladilla · 1 · 35
+Corteza de trigo → cucharada pequeña → **sal de anchoa** por encima.
+
+### 14:35 · Coronation · 1 · 35–40
+Tosta fría → cucharada (~20 g) → almendra tostada → cebollino → piparra _(por confirmar)_.
+
+### 15:15 · Tomate · 1 · ~36
+Cortar en 4 al momento → aceite de albahaca → sal en escamas → **un palillo en cada cuarto**.
+
+### 15:30 · Langostino crudo · 1 · ~35
+Bandeja fría, sobre hielo → hilo de aceite → ralladura de limón (**sin zumo**) → sal en escamas. Se coge por la cola.
+
+### 15:35 · Cracker de nori con salmón · 1 · 40
+Cracker → trozo de salmón ahumado → furikake.
+
+### 15:10 → 15:50 · Nigiris, los dos a la vez · solo A · 40 + 40
+1. Bolear 80 bolitas de 13 g; taparlas con paño húmedo.
+2. **Salmonete:** punto de wasabi → pescado con la **piel arriba** → soplete en la piel → pincelada de nikiri.
+3. **Wagyu:** lámina encima → soplete 2–3 s (o sartén a tope, ~20 s por un lado, antes de montar) → **sal en escamas**. Siempre marcado, nunca crudo.
+4. Montar en las bandejas de metal, con una tabla debajo para el soplete.
+
+### 16:15 · Cogollo de miso y naranja · 1 · 36 cuartos
+Empapar 5 min en la vinagreta (agitar antes) → bandeja → comté en lascas → sésamo umeboshi.
+
+### 16:15 · Steak tartar · A aliña, 1 monta · 35
+Carne + encurtidos + sal, pimienta y aceite → yemas pasteurizadas con el aliño → remover hasta que brille → probar. Pan pergamino → ~30 g → escamas de sal. En 2 tandas.
+
+### 16:30 · Nacho con rabo · 2 calienta desde las 16:00, 1 monta · 35
+Rabo a hervir → totopo → cucharada → rodaja de jalapeño. **Sacar cada bandeja al minuto.**
+
+### 16:20 → 16:50 · Canelón · A y 2 · 35–40
+Ya están en sus cucharitas → emmental y parmesano → horno 180 °C, tapado al principio, ~15 min o más (centro > 75 °C) → grill → **3–4 min de reposo**: las cucharas queman.
+
+### 17:30 · Bizcocho de chocolate de Clara · 2
+
+## Descanso de A: 18:00–20:30
+**1 y 2:** recoger · **lavar y secar las ~40 cucharitas** (son las de los gnocchi) · sacar la basura · preparar bandejas de la cena.
+**20:45 · 2:** crema y salsa de los gnocchi al fuego (la nata de la salsa, al calentarla). **21:00 · A:** lomo al horno, 120 °C, con sonda, de la nevera al horno.
+
+## Cena · ~30 personas
+### 22:00 · Cogollo de manzana y mostaza · 1 · ~30 cuartos
+Vinagreta (agitar antes) → parmesano en lascas.
+
+### 22:05 · Crema de calabaza · 2 · ~30 chupitos
+Batir si se ha separado → hervir → jarra → chupitos de ~5 cl.
+
+### 22:15 · Gnocchi · A cuece, 1 emplata · 40
+Del congelador al agua con sal, hervor suave → flotan → 20–30 s → a la salsa → **uno por cucharita** → parmesano y pimienta.
+
+### 22:30 · Lomo alto con patatas · A corta y fríe, 2 saca
+1. Lomo a 40 °C dentro → sellar 30 s por lado a fuego máximo → reposo 5 min → **cortar muy fino** → plato caliente.
+2. A la vez, patatas **congeladas** a aceite limpio a 200 °C, 3 min 30 s, bolsa a bolsa → sal → fuente. **1** corta los bastones de pan.
+
+### 22:50 · Saam de costilla · 1 y 2 · 35
+Costilla en bocados, glaseada con su reducción y bien caliente (horno que deja libre el lomo; soplete para caramelizar). Hoja de cogollo **seca** → costilla → punto de mayonesa de chipotle → cebolla encurtida **escurrida**.
+
+### 23:10 · Tarta de queso de Toti (la hace Clara) · 2
+**Terminada a las 23:30.** Uvas.
+
+## Recena · 1 de enero, 2:00
+Mantequilla fuera a la 1:30. Pan, pavo, emmental, pan → mantequilla por fuera → sartén → cortar en 4. 5 sándwiches.
+
+---
+
+## ❗ Lo que falta por concretar
+- [ ] **Nombres de los dos ayudantes.** Con uno solo, la franja de 14:15 a 15:35 no sale en hora
+- [ ] **Alergias o intolerancias** de los invitados (gluten, marisco, huevo, frutos secos…). Nunca se han preguntado
+- [ ] **Copitas:** ¿hay ~25 para el caldo y ~30 vasos de chupito para la crema?
+- [ ] **Sal en escamas y limones:** la sal no estaba en ninguna lista (langostino, tomate, wagyu, tartar)
+- [ ] **Piparra en el coronation:** por confirmar; si va, comprar ~10–15 más (en rodajas)
+- [ ] **Soplete** con gas, probado el 28
+- [ ] **Hielo** para el langostino el 31

@@ -1,5 +1,7 @@
 # Día 31 · estructura y minuto a minuto (BORRADOR)
 
+🧩 **Cómo se monta cada plato, quién y a qué hora** → [`delegados/montaje-31.md`](../delegados/montaje-31.md)
+
 ## Horarios fijos
 | Hora | Qué |
 |---|---|
@@ -57,7 +59,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 - [ ] **Langostinos**: pelar → nevera sobre hielo (se sirven crudos: lo más tarde posible)
 - [ ] **Salmonete**: secar, cortar en diagonal: **tira gruesa en 3, tira fina en 2** (12–15 g por pieza; ajustar según la prueba del 28), incisiones en la piel → nevera, piel hacia arriba
 - [ ] **Wagyu**: cortar las láminas al tamaño de cada nigiri → nevera
-- [ ] **Rabo**: regenerar en el fuego → en caliente hasta el servicio
+- [ ] _**Rabo**: calentar a las 16:00 hasta que hierva (no desde la mañana: se reseca)_
 - [ ] **Caldo**: calentar hasta que hierva + toque de jerez → fuego mínimo
 - [ ] 12:45 · **Tortillas**: templar la patata en el horno (tapada, ~150 °C) → al huevo pasteurizado → reposo de 5–10 min → cuajar (1 padrenuestro por lado) → reposo → cortar en 12 cuadrados
 - [ ] 13:30 · **Salar el lomo alto** → nevera
@@ -76,8 +78,8 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 | ~14:35 | | _Ensaladilla sobre corteza + sal de anchoa · coronation sobre el pan de semillas tostado, con piparra_ |
 | 14:55 | **Mac n cheese fuera** → reposo | |
 | **15:00** | | _Mac n cheese de los niños, en platos_ |
-| 15:15 | | _Tomate con aceite de albahaca y sal, un palillo por cuarto_ |
 | **~15:10** | **Nigiris: empezar a bolear** (~80 piezas, 45–50 min; solo él) | |
+| 15:15 | | _Tomate con aceite de albahaca y sal, un palillo por cuarto_ |
 | 15:30 | (sigue con los nigiris) | _Langostino crudo con limón, AOVE y Maldon · crackers de nori al momento_ |
 | 15:50 | **Nigiris, de golpe**: pescado y wagyu encima, soplete, nikiri | |
 | 16:15 | **Steak tartar**: aliñar la carne ya cortada, justo antes de servir (antes estaba a las 15:30 y chocaba con los nigiris) | _Cogollo de miso y naranja (aliñar al momento)_ |

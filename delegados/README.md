@@ -2,6 +2,8 @@
 
 Uno o dos ayudantes como máximo, sobre todo para **emplatar**. La cocina no admite más gente.
 
+🧩 **Hoja de montaje de todos los platos: [`montaje-31.md`](montaje-31.md)** (22 dic)
+
 ## Cómo usar esta carpeta
 - Una hoja por plato que se delega: **qué menaje, cuántas piezas por bandeja, cómo se monta (foto de referencia) y de dónde sale** (nevera, horno o fuego).
 - Se imprimen y se pegan en la nevera o la pared el día 31.
