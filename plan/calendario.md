@@ -148,7 +148,7 @@
 
 **Reparto propuesto, por confirmar** (el 30 va cargadísimo y las fichas no coinciden con este calendario)
 - **Lun 28:** relleno del canelón a la nevera por la mañana · vinagretas · sal de anchoa · nikiri
-- **Mar 29:** canelones montados en las cucharitas (la ficha ya decía 29) · jugo del saam y deshuesar · rabo, caldo y crema a la nevera por la noche (el rabo, no el 27: serían 4 días descongelado)
+- **Mar 29:** canelones montados en las cucharitas (la ficha ya decía 29) · jugo del saam y deshuesar · rabo y crema a la nevera por la noche (el caldo, a las 10:00) (el rabo, no el 27: serían 4 días descongelado)
 - **Mié 30:** huevos, tortilla, ensaladilla, salsa de los gnocchi, mac n cheese, estación y tarta · **parmentier, fuera** salvo que se vea que hacen falta las carrilleras
 
 ### Dom 27 · Tarde (desde las ~17:00)
@@ -163,9 +163,10 @@
 - [ ] **Práctica de nigiri** en la comida (150 g de arroz, formado de 13 g, con pescado barato o atún congelado apto para crudo) · 🧪 **prueba del nigiri de salmonete** (primera vez): la **bolsa de 4 tiras** (**a la nevera el mismo 28 a primera hora**) · **sin arroz**: solo el lomo, cortes en la piel + soplete · **soplete listo**
 - [ ] **Encargar en Panic el pan de semillas rebanado y el pan de molde de la recena** para recoger el 30 (el de molde solo lo hay miércoles y viernes)
 - [ ] Llamar a Cárnico: confirmar los encargos (**todo se recoge el 31 por la mañana**: croquetas, **lomo alto y wagyu fileteado** y **el tartar cortado a cuchillo para el 31 a primera hora** (preguntar a qué hora abren el 31; se recoge en el paseo de Laika)
-- [ ] Noche: pasar a la nevera **el caldo** y la **costilla del saam** (sin abrir la bolsa)
+- [ ] Noche: pasar a la nevera la **costilla del saam** (sin abrir la bolsa)
 
 ### Mar 29 · Mañana y tarde
+- [ ] ⚠️ **10:00 · Caldo a la nevera, cada bolsa dentro de un bol o táper.** **Nunca metiendo la bolsa en agua**: van muy llenas y se pueden romper (preocupa al anfitrión: recordárselo). Lento, en nevera, hasta el 31
 - [ ] **Covirán**: crackers de maíz (tortilla)
 - [ ] Mañana · **compra fresca**: Frutería San Miguel (patatas Kennebec para la tortilla, patatas y zanahoria de la ensaladilla, cogollos, **~30 huevos** (cambio del 21 dic: se compran aquí, no el lun 21), **tomates Raf**, **salmón ahumado**, limones, hierbas) + **Mercadona (pollo asado en 4 trozos para el coronation**; cambio del 21 dic, ya no Cárnico)
 - [ ] **Coronation**: desmenuzar el pollo asado de Mercadona (ya no se asa en casa) + base de curry reducida → nevera
