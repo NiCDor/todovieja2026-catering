@@ -11,8 +11,10 @@
 6. **Etiqueta cada bolsa** con plato, cantidad y fecha, **antes de llenarla** (vacía y seca: luego no se escribe bien; el anfitrión pide que se le recuerde siempre). Rotulador permanente **sobre cinta de carrocero** (directo en la bolsa se borra con la escarcha: pasó el 20 dic con los caldos).
 
 ## 🎛️ Panel del Haier (22 dic)
-- **Super Freeze: ponerlo el mar 22**, antes de meter el salmonete, y dejarlo puesto también para la salsa (22) y la costilla (23). En manuales de Haier parecidos se apaga solo a las 50–56 h (modelo exacto sin confirmar) → comprobarlo el jue 24 antes de salir.
-- Temperatura del congelador: tocar ZONE hasta que ponga Freezer → **−20 °C** fijo.
+- **Orden:** 1) ZONE hasta Freezer → **−20 °C** · 2) Super Freeze. Al revés no deja cambiar la temperatura.
+- **Super Freeze (recomendado el mar 22):** congela más rápido lo fresco y evita que se caliente lo ya congelado. Se apaga solo a las **50 h** y vuelve a la temperatura fijada; también se apaga pulsando otra vez. No es imprescindible: con −18/−20 °C y 5 días completos el salmonete cumple.
+- **Eco apagado:** con Eco fija 5 °C en la nevera y −18 °C en el congelador, y no deja cambiarlos.
+- Fuente: manual de la serie HTW5618/HDPW5620, que tiene los mismos botones y en el mismo orden (modelo exacto sin confirmar: mirar la pegatina de dentro).
 - ⛔ **Holiday, no**, aunque sean vacaciones: sube la nevera a 17 °C y estropea lo que haya dentro.
 - Tiene Wi-Fi: con la app hOn quizá se pueda mirar la temperatura desde Guadalajara.
 
