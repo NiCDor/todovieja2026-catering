@@ -493,6 +493,7 @@ Registro de sesiones de trabajo con Claude.
 - **21:28 · Bebidas, copas y uvas: se encarga Clara**, van aparte de este plan.
 - **21:31 · Plan gráfico del jueves** (pedido por el anfitrión): 3 hojas A4 para la pared, con casillas, columnas «lo hago yo», «delegar» (sin nombres) y «sale» (26 platos numerados). PDF en `plan/imprimibles/Todovieja-jueves-31.pdf` y versión editable en https://claude.ai/artifact/PCBo3Ky7HTRv3dMGgX4rkn. Cambio de horas: el arroz empieza a las 12:05 y no a las 13:00, porque la 2ª tanda chocaba con las croquetas.
 - **22:24 · Cebolla encurtida en marcha** (foto): tarro de cristal lleno de cebolla roja en tiras; falta el líquido (ficha del saam). En la foto quedan cebollas rojas en la malla → pueden servir para el tartar del 31.
+- **22:46 · Cebolla encurtida ✅** en la nevera (líquido templado). **Costilla ✅ en el roner** desde las ~22:45 → sale el mié 23 a las **~16:45**. Ficha, calendario y compras cambiados.
 
 **Pendiente**
 - [x] Los lomos llevan piel (confirmado, 15:19)

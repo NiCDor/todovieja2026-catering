@@ -103,21 +103,21 @@
 ### Mar 22 · Oficina por la mañana + tarde · 🚇 Mercado de Ayala
 - [x] **De anoche:** caldo tanda 3 ❄️ ✅ (confirmado el 22 dic, 21:01: todo el caldo está en el congelador): **2 bolsas de 1 L muy llenas** · ✅ relleno del canelón: 2 bolsas en el congelador, nata OK
 - [x] ~~**Salsa de tomate de los gnocchi**~~ → ni hoy ni mañana (decidido el 22 dic, 21:00): **se hace en Guadalajara**, y la del 31, a la vuelta (mié 30)
-- [ ] **Cebolla roja encurtida** del saam: esta noche (10 min)
+- [x] **Cebolla roja encurtida** del saam ✅ hecha y en la nevera (22 dic, 22:46)
 - [ ] **Segunda compra en Mercadona** (hoy o el mié 23): ver `compras/compras.md`
 - [x] ~~Típicos Market + Black Pepper Co~~ → **mié 23**
 - [x] **Salmonetes recogidos** ✅ (lomos enormes: 4 piezas por lomo)
 - [x] **Costilla Duroc** ✅ (840 g, no 1,5 kg: bocados de ~12 g)
 - [x] **Salmonete** ✅ cortado en tiras y al vacío: 5 bolsas de 6 + 2 de 5 + 1 de 4 (44 tiras). Falta apuntar la hora de la última. Detalle en [la ficha](../recetas/nigiri-salmonete.md)
-- [ ] **Costilla: salmuera de 2 h** (puesta a las ~20:15 ✅) → fuera ~22:15 → secar, sin más sal → vacío → **roner ~22:30**, 65 °C, 18 h → sale el mié a las ~16:30
+- [x] **Costilla:** salmuera desde las ~20:15 ✅ → **en el roner desde las ~22:45** ✅ (65 °C, 18 h) → sale el mié a las ~16:45
 
 ### Mié 23 · Teletrabajo · ópera a las 19:00 · después, Guadalajara
 > ⚠️ **Todo lo de esta lista, cerrado antes de salir a la ópera.** La nevera portátil, preparada; los gnocchi salen del congelador en el último momento.
 - [x] ~~Mañana: **canelón** → rustido~~ → adelantado al **sáb 19**
 - [ ] **Mañana · crema de calabaza, ½ L más** (tiene todos los ingredientes) → enfriar en **agua fría del grifo**, cambiándola (sale muy fría; no hace falta hielo) → 1 tarro, o 2 si hay fuerzas (¾, etiquetados antes de llenarlos; la calabaza ya está en casa) → ❄️ antes de irse
 - [ ] **Compra: Hermanos Ortiz** (piparras; de paso, aceitunas) **→ Típicos Market** (con los **crackers de nori**, ya no en Mostenses) **+ Black Pepper Co** (especias) **+ Frutería San Miguel** (salmón ahumado para Guadalajara) → lista en `compras/compras.md`. Al volver, foto del tique
-- [ ] **~16:30 (18 h después de meterla) · costilla fuera del roner**, con hielo preparado → agua con hielo en la bolsa → ❄️ sin abrir
-- [x] ~~Relleno del canelón~~ (sáb 19) · **cebolla roja encurtida** para el saam (10 min, aguanta 2–3 semanas)
+- [ ] **~16:45 (18 h después de meterla) · costilla fuera del roner**, con hielo preparado → agua con hielo en la bolsa → ❄️ sin abrir
+- [x] ~~Relleno del canelón~~ · ~~cebolla roja encurtida~~ (hecha el 22)
 - [ ] **Antes de irse:** congelador a −20 °C y botón **Holiday apagado** (pone la nevera a 17 °C)
 - [ ] **Vaso con hielo y una moneda encima** en el cajón del salmonete (avisa si hubo un corte de luz entre el 24 y el 27)
 - [ ] Inventario rápido del congelador y nevera casi vacía antes de irte

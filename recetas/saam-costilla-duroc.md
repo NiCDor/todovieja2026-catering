@@ -15,7 +15,7 @@
 
 ## 🕒 Horario real (22–23 dic)
 - 🧂 **Salmuera de 2 h en agua fría, siempre** (costumbre del anfitrión, dicho el 22 dic, 20:32). Su proporción de sal: **por apuntar**. Referencia si hace falta: 60 g de sal por litro (~1,5 L y 90 g para esta tira), que la cubra entera, **en la nevera**.
-- **Horario:** salmuera puesta a las ~20:15 (22 dic) → fuera ~22:15 → roner ~22:15–22:30 → **sale el mié 23 a las ~16:30** → agua con hielo 30–45 min → ❄️ hacia las 17:15, antes de la ópera (19:00). Si entra más tarde, todo se corre igual.
+- **Horario:** salmuera puesta a las ~20:15 (22 dic) → **en el roner desde las ~22:45** ✅ → **sale el mié 23 a las ~16:45** → agua con hielo 30–45 min → ❄️ hacia las 17:30, antes de la ópera (19:00). Si entra más tarde, todo se corre igual.
 - Sacarla de su envase, cortarla en 2 trozos, salmuera, **secar muy bien, sin añadir más sal**, y envasar en **bolsas de vacío propias** (la de la tienda no dice que sirva para cocinar). Escribir antes: `COSTILLA SAAM · 22-dic`.
 - **Pesar la carne limpia al deshuesar** y apuntarlo aquí: es la referencia que faltaba.
 - Si se quiere más margen: otra tira igual antes del 23, o repartir a 12 g sin repetir (por defecto).
@@ -55,6 +55,7 @@ Decidido el 16 dic: **cebolla roja encurtida**, la clásica.
 | Opcional: pimienta en grano, laurel | — |
 
 - Calentar el vinagre, el agua, el azúcar y la sal hasta que se disuelvan → verter **templado** sobre la cebolla en un tarro de cristal → enfriar → nevera.
+- ✅ **Hecha el 22 dic (22:46)**, con el líquido **templado**, porque al anfitrión le gusta más morada y con más mordida. En la nevera.
 - Lista en unas horas, y en nevera **aguanta 2–3 semanas** → se puede hacer **antes del 23** y dejarla hecha.
 - Escurrir bien al montar (que no moje la hoja).
 
