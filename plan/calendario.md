@@ -102,7 +102,7 @@
 
 ### Mar 22 · Oficina por la mañana + tarde · 🚇 Mercado de Ayala
 - [ ] **De anoche:** desgrasar el caldo tanda 3 → bolsas etiquetadas → ❄️ (contar) · ✅ relleno del canelón: 2 bolsas en el congelador, nata OK
-- [ ] ~~**Salsa de tomate de los gnocchi** esta noche~~ → **hoy no** (22 dic, 20:59: cansado). Propuesta en el mié 23, por confirmar
+- [x] ~~**Salsa de tomate de los gnocchi**~~ → ni hoy ni mañana (decidido el 22 dic, 21:00): **se hace en Guadalajara**, y la del 31, a la vuelta (mié 30)
 - [ ] **Cebolla roja encurtida** del saam: esta noche (10 min)
 - [ ] **Segunda compra en Mercadona** (hoy o el mié 23): ver `compras/compras.md`
 - [ ] **Típicos Market + Black Pepper Co** (no dio tiempo el lun 21): hoy o el mié 23 → lista en `compras/compras.md`
@@ -114,7 +114,6 @@
 ### Mié 23 · Teletrabajo · ópera a las 19:00
 - [x] ~~Mañana: **canelón** → rustido~~ → adelantado al **sáb 19**
 - [ ] Paseo de las 13:00: recoger en Cárnico las carnes del canelón si no se compraron el 18 (o comprarlas el vie y tenerlas en nevera)
-- [ ] **Salsa de tomate de los gnocchi (propuesta, por confirmar):** por la mañana, ×2 sin nata, de una vez → **mitad en tarro a la nevera, para Guadalajara** (no hace falta congelarla: se usa el 24 y el 25; la nata se añade allí) + **mitad en bolsa plana a ❄️ para el 31**. Alternativa: hacer mañana solo la de Guadalajara y la del 31, el mié 30
 - [ ] **Caldo tanda 3** (cocido el lun 21): si sigue en la nevera, desgrasar → bolsas etiquetadas → ❄️ **antes de irse**, sin falta
 - [ ] **~16:45 (18 h después de meterla) · costilla fuera del roner**, con hielo preparado → agua con hielo en la bolsa → ❄️ sin abrir
 - [x] ~~Relleno del canelón~~ (sáb 19) · **cebolla roja encurtida** para el saam (10 min, aguanta 2–3 semanas)
@@ -124,6 +123,7 @@
 
 ### 🎒 Para llevar a Guadalajara (jue 24) · añadido el 18 dic
 - [ ] **Gnocchi: 40 para la familia** (20 Nochebuena + 20 Navidad; los otros 40 se quedan para el 31) de la tanda del lun 21 → nevera portátil con acumuladores, que no se descongelen por el camino
+- [ ] **Salsa de los gnocchi: se hace allí**, en la cocina de la suegra (receta ×1 para 40 gnocchi; sirve de prueba para la del 31). Llevar o comprar allí: 1 cebolla pequeña, 1 diente de ajo, 2 cdas de tomate concentrado (hay en casa: mirar cuánto queda), 60–80 ml de vino blanco, 150–200 ml de nata para montar 35 %, parmesano. Preguntar si hay **batidora**. Apuntar cómo sale
 - [ ] **Crackers de nori** (tienda china junto al Mercado de los Mostenses) y **furikake** (Black Pepper Co): comprar **extra** para hacer en Guadalajara el plato de cracker de alga con salmón y furikake (se lo han pedido). **Límite: antes del mié 23.** Mejor el **lun 21 por la tarde** (el mar 22 la tarde va con Ayala y los salmonetes), junto con los de Todovieja. El salmón ahumado, allí
 
 ## 24–27 · Fuera
@@ -167,7 +167,7 @@
 - [ ] 9:00 · **Huevos pasteurizados en el roner**: 57 °C, 75 min, con cáscara → agua con hielo → nevera (tortilla ~12 + mayonesa de la ensaladilla)
 - [ ] Mientras: **patata de la tortilla** (pelador, AOVE a 180 °C, casi sin dorar) → táper con su aceite → nevera
 - [ ] **Ensaladilla** con mayonesa de huevo pasteurizado → nevera · **freír las cortezas de trigo** → bolsas
-- [ ] **Salsa de los gnocchi** (congelada el sáb 19, sin nata): ya en la nevera desde la noche del 29 → añadir la nata y terminarla → nevera (el 31 solo se calienta)
+- [ ] **Salsa de los gnocchi** ×1 (40 gnocchi): hacerla hoy entera hasta triturar, **sin nata** → nevera; el 31 se calienta y se añade la nata. Con lo aprendido en Guadalajara (cambio del 22 dic: ya no se congela)
 - [ ] **Coronation**: mezclar la salsa con el pollo → nevera
 - [ ] **Parmentier de las carrilleras** (~1 kg de patata) → nevera con film pegado al puré · carrilleras: pasarlas a la nevera la noche del 29 (solo si se prevé que hagan falta)
 

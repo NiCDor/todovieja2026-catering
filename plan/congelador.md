@@ -37,7 +37,7 @@
 | Crema calabaza (4 L) | 3–4 bolsas planas | 4,5 L | ¿? | 30 (a nevera) |
 | Patatas fritas (triple cocción) | ❄️ **5 bolsas de ~236 g** (~1,2 kg; 2 kg en crudo) | ~2,5 L | 18 ✅ | **No**: se fríen congeladas |
 | Gnocchi (**80**: 40 Todovieja + 20 Nochebuena + 20 Navidad) | 2 bolsas zip de 40 | 1 L | **21 ✅** | **No**: se cuecen congelados |
-| Salsa de tomate de los gnocchi (sin nata) | 1 bolsa plana | ~0,5 L | 19 | 29 noche (nevera) |
+| ~~Salsa de tomate de los gnocchi~~ | **no se congela** (22 dic): se hace el 30 | — | — | — |
 | Relleno canelón (media receta) | **2 bolsas llenas** | menos de lo previsto (2,5 L) | **21 noche ✅** | 28 noche |
 | Costilla del saam (al vacío, 840 g) | bolsas de vacío planas | ~1 L | 23 | 29 (nevera) |
 | Salmonete ✅: 8 bolsas al vacío, 44 tiras (5 de 6, 2 de 5, 1 de 4) | bolsas planas, una capa | ~2–2,5 L | 22 | **30 a las 9:00: 3 bolsas de 6** (nevera) · 28 por la mañana: la de 4 (prueba) |

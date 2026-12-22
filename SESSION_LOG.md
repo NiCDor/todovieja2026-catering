@@ -461,6 +461,8 @@ Registro de sesiones de trabajo con Claude.
 - **20:59 · Plan de esta noche (dicho por el anfitrión, cansado):** sí, **costilla** (baja temperatura) y **cebolla encurtida**; **la salsa de los gnocchi, hoy no**. Duda si hacerla mañana: dice que **se va a Guadalajara mañana (mié 23) por la noche** y que no daría tiempo a congelarla.
   - Propuesta (por confirmar): mañana por la mañana ×2 sin nata; la mitad de Guadalajara va en la nevera, sin congelar, y la otra mitad ❄️ para el 31. Calendario y ficha cambiados.
   - ⚠️ El calendario decía salida el **jue 24** y ópera el mié 23 a las 19:00 → confirmar cuándo se va.
+- **21:00 · Decidido por el anfitrión:** la **salsa de los gnocchi se hace en Guadalajara** (cocina de la suegra, tiene unas horas) y sirve de **prueba**; la del 31, a la vuelta. Antes de irse solo quedan de cocina **la costilla y la cebolla encurtida**; el resto, a la vuelta de Guadalajara y Salamanca. Ficha, calendario y congelador cambiados.
+  - Excepción avisada: el **caldo tanda 3** (cocido el lun 21) no puede esperar en la nevera hasta el 27 → congelarlo antes de irse.
 
 **Pendiente**
 - [x] Los lomos llevan piel (confirmado, 15:19)
@@ -470,5 +472,5 @@ Registro de sesiones de trabajo con Claude.
 - [ ] Confirmar si la costilla entró en el roner esta noche o se deja para otro día (cerrada en su envase caduca el 31).
 - [ ] Apuntar cuánta sal por litro usa en la salmuera.
 - [ ] **Etiquetas:** comprobar el mié 23 que se leen las del salmonete (rotulador directo en la bolsa) y las de las bolsas zip nuevas.
-- [ ] Salsa de tomate de los gnocchi: no se hace el 22; ver la propuesta de las 20:59.
+- [ ] Salsa de tomate de los gnocchi: en Guadalajara (prueba) y el mié 30 (la del 31).
 - [ ] Saam, los documentos no coinciden: la ficha saca y reduce el jugo el **30**, el calendario el **29**.
