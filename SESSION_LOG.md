@@ -468,6 +468,8 @@ Registro de sesiones de trabajo con Claude.
 - **21:05 · Compra del mié 23, ruta corta:** **Típicos Market** (lo que quedaba + los **crackers de nori**, que ya no se compran en Mostenses) y las **especias** (Black Pepper Co). También **salmón en la Frutería San Miguel** (se entiende que el ahumado de Guadalajara). Compras, calendario y ficha cambiados.
 - **21:07 · Repaso del menú contra el plan** (pedido por el anfitrión). Mañana no cocina, solo compra; el resto del trabajo, dom 27–mié 30, y las compras, lun–mié. **Corregido:** la crema figuraba como pendiente y está hecha y congelada; el roner del 30 no contaba las 5 yemas del tartar; la mayonesa de chipotle del 29 va con mayonesa comercial. **Sin resolver:** tarta de queso (sin ficha ni ingredientes), litros de crema, soplete, reservas de Panic y Cárnico. **Propuesto, por confirmar:** pasar trabajo del 30 al 28 y 29. Todo en `plan/calendario.md`, "Repaso del menú".
 - **21:08 · Descongelar el caldo:** al anfitrión le preocupa que se rompan las bolsas → **en la nevera y dentro de un bol**, no metiendo la bolsa en agua. Pasa al **mar 29 a las 10:00** (antes, noche del 28). **Recordárselo ese día.** Calendario, congelador y ficha cambiados.
+- **21:09 · Vista de pájaro del 27 al 31** en `plan/calendario.md` (por confirmar). Horas: dom desde las 18:00, 2 h; lun–mié enteros, al mediodía va el paseador con Laika. Objetivo: el jueves, lo mínimo.
+- **21:09 · Tarta de queso de Toti: la hace Clara y la receta la controla ella.** Falta su lista de ingredientes para la compra del 28.
 
 **Pendiente**
 - [x] Los lomos llevan piel (confirmado, 15:19)

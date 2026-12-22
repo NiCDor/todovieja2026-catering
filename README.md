@@ -40,7 +40,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | 22 | [Cracker de nori con salmón](recetas/cracker-nori-salmon.md) | Salmón el 29 · montar al momento el 31 | No | 40 crackers (4 paquetes de 10) + 2 paquetes de salmón ahumado | ✅ |
 | 20 | 🌙 [Lomo alto](recetas/lomo-alto.md) | 31 (sellado inverso, horno a 120 °C) | No | 2–3 piezas de ~0,5 kg | ✅ |
 | P1 | **Bizcocho de chocolate de Clara** (postre de la comida) | Lo hace Clara **el 30** (horno compartido con la tarta de queso de Toti) | — | 35 porciones | ✅ delegado |
-| P2 | 🌙 **Tarta de queso de Toti** (postre de la cena) | Noche del 30 (el 31 por la mañana el horno está ocupado) | — | 35 porciones | ✅ |
+| P2 | 🌙 **Tarta de queso de Toti** (postre de la cena) | **La hace Clara, con su receta** · noche del 30 (el 31 por la mañana el horno está ocupado) | — | 35 porciones | ✅ |
 | P3 | **Chuches** (todo el día) | Comprar con los secos | — | Boles a mano | 🔲 comprar |
 | N | 🌙 [Recena: sándwich de pavo y emmental](recetas/recena.md) | Pan de Panic el **30** · cocinar el 1, **2:00–3:00** | No | 20 personas: 1 molde → 5 sándwiches en 4 = 20 trozos | ✅ |
 | R | [Carrilleras (reserva)](recetas/carrilleras.md) | **sáb 19** (con el rabo) | ✅ Sí | 1,5 kg de ternera (plato aparte) | ✅ |

@@ -19,7 +19,7 @@
 - Mezclar la carne con la salsa → enfriar rápido → bolsas planas → ❄️.
 
 ## Montaje (día 31)
-- Rabo: descongelado en nevera desde el 28 por la noche → calentar hasta que hierva.
+- Rabo: descongelado en nevera desde el 29 por la noche → calentar hasta que hierva.
 - **Totopo + una cucharada de rabo caliente + rodaja de jalapeño.** Montar justo antes de sacar cada bandeja: al minuto el totopo empieza a ablandarse.
 - Totopos grandes y gruesos (que aguanten el peso). 2 bolsas: hay de sobra.
 - Jalapeños en rodajas de bote (Mercadona).

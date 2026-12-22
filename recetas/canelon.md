@@ -59,8 +59,8 @@ Leche entera 750 ml · nata 750 ml · harina 32 g · mantequilla 50 g · sal 15 
 4. Amasar con el jugo colado del asado y la nata → probar de sal.
 5. **Enfriar rápido** (bandeja extendida en nevera) → **mangas planas de ~1 kg** → ❄️ (~2,5 L de congelador).
 
-### Dom 28 noche
-Pasar las mangas a la nevera.
+### Dom 27 tarde
+Pasar las 2 bolsas a la nevera.
 
 ### Mar 29 · Montaje
 1. Placas: cocer, cortar en agua con hielo y sal, y extender sobre un trapo tapado.

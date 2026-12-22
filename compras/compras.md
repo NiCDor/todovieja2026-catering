@@ -82,7 +82,7 @@
 - [ ] **Bienvenuti in Italia:** pan pergamino (~40 trozos)
 - [ ] **Mercadona:** lista de la «segunda compra» + boquerones en vinagre + **anchoas y pan rallado** (sal de anchoa; no estaban en ninguna lista)
 - [ ] **Nikiri:** dashi (o kombu) y katsuobushi · wasabi bueno, si se quiere
-- [ ] **Tarta de queso de Toti y bizcocho de Clara:** ingredientes por apuntar
+- [ ] **Tarta de queso de Toti y bizcocho de chocolate (los dos los hace Clara, con sus recetas):** pedirle la lista de ingredientes
 
 ## Mar 29 · Compra fresca
 **Covirán** (10 min)

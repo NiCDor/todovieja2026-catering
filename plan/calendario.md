@@ -17,7 +17,7 @@
 | Mar 22 | **Mañana en la oficina** · tarde libre desde las 17:00–18:00 hasta las 20:00 |
 | Mié 23 | Teletrabajo · tarde corta: **ópera desde las ~19:00** · **después de la ópera, salida a Guadalajara** (confirmado el 22 dic) |
 | Jue 24 – dom 27 | ❌ Guadalajara o Salamanca. El dom 27 por la mañana se deja a Clara en un ensayo |
-| Dom 27 | Tarde libre desde las ~17:00 (ya de vacaciones) |
+| Dom 27 | Tarde libre desde las ~18:00, 2 h hasta el paseo de Laika (ya de vacaciones) |
 | Lun 28 – mié 30 | **Mañanas y tardes enteras** |
 | Jue 31 | Día D → [`dia-31.md`](dia-31.md) |
 
@@ -138,7 +138,8 @@
 
 ### 🔎 Repaso del menú (22 dic, 21:07) · lo que se escapaba
 **Sin resolver**
-- [ ] **Tarta de queso de Toti:** no hay ficha, ni ingredientes en la compra, ni quién la hace. Sus huevos no están en la cuenta de ~30
+- [x] **Tarta de queso de Toti:** **la hace Clara, con su receta** (22 dic, 21:09)
+- [ ] Pedir a Clara la lista de ingredientes de la tarta y del bizcocho antes de la compra del lun 28 (con los huevos: no están en la cuenta de ~30) y repartir el horno del 30
 - [ ] **Crema:** contar bolsas y tarros en el congelador (2 tandas del 19, menos lo que se comió ese día). Nunca se apuntó cuántos litros hay
 - [ ] **Soplete** para la prueba del 28: pedir el del cuñado en Guadalajara (24–27) o comprar uno
 - [ ] **Panic:** confirmar que está reservado el pan del 31 (semillas rebanado + 2 bastones) y que abren ese día
@@ -146,13 +147,23 @@
 
 **Compras que no tenían día → lun 28:** Hermanos Ortiz (aceitunas, piparras), Bienvenuti (pan pergamino), anchoas y pan rallado (sal de anchoa: no estaban en ninguna lista), dashi o kombu + katsuobushi (nikiri), segunda compra de Mercadona. Ver `compras/compras.md`.
 
-**Reparto propuesto, por confirmar** (el 30 va cargadísimo y las fichas no coinciden con este calendario)
-- **Lun 28:** relleno del canelón a la nevera por la mañana · vinagretas · sal de anchoa · nikiri
-- **Mar 29:** canelones montados en las cucharitas (la ficha ya decía 29) · jugo del saam y deshuesar · rabo y crema a la nevera por la noche (el caldo, a las 10:00) (el rabo, no el 27: serían 4 días descongelado)
-- **Mié 30:** huevos, tortilla, ensaladilla, salsa de los gnocchi, mac n cheese, estación y tarta · **parmentier, fuera** salvo que se vea que hacen falta las carrilleras
+### 🦅 Vista de pájaro · 27 al 31 (diseñada el 22 dic, 21:09; por confirmar)
+**Si algo no coincide con las listas de abajo, manda esta.** Horas del anfitrión: dom desde las **18:00** (2 h, hasta el paseo de Laika); lun, mar y mié, enteros (al mediodía, paseador). **Objetivo: el jueves, trabajar lo menos posible.**
 
-### Dom 27 · Tarde (desde las ~17:00)
-- [ ] Pasar a la nevera: **rabo** y **relleno del canelón** (se usan el 30–31)
+| Día | Idea | Tareas |
+|---|---|---|
+| **Dom 27** (18–20 h) | Arrancar | Mirar el congelador (moneda en el hielo) · afilar cuchillos · repasar la compra · **relleno del canelón a la nevera** |
+| **Lun 28** | Comprar y probar | **9:00** bolsa de prueba del salmonete a la nevera · compra: Hermanos Ortiz, Bienvenuti, Mercadona · confirmar Cárnico y Panic · nikiri, 2 vinagretas, sal de anchoa · prueba del salmonete con soplete y práctica de nigiri · noche: **costilla a la nevera** |
+| **Mar 29** | Montar | **10:00 caldo a la nevera, en boles** · compra fresca: San Miguel, Mercadona (pollo asado), Covirán · coronation (pollo + base) · gildas · jugo de la costilla, deshuesar y mayonesa de chipotle · **canelones montados** · noche: **rabo, crema y aceite de albahaca a la nevera** |
+| **Mié 30** | La víspera | **9:00** salmonete y langostinos a la nevera, huevos al roner · patata de la tortilla y cortezas (mismo aceite) · ensaladilla · salsa de los gnocchi · mezclar coronation · mac n cheese · cogollos, encurtidos del tartar, salmón cortado · Panic · estación y herramientas · **Clara:** bizcocho y tarta de queso (horno) |
+| **Jue 31** | Lo mínimo | Recoger en Cárnico y Panic · tortillas · arroz y nigiris · croquetas · tartar · lomo alto con patatas · lo demás: calentar, hornear y montar |
+
+- El rabo sale el 29 y no el 27: serían 4 días descongelado.
+- **Parmentier, fuera**, salvo que se vea que hacen falta las carrilleras.
+- **Congelar:** no queda nada más por congelar después de la costilla del mié 23.
+
+### Dom 27 · Tarde (desde las ~18:00)
+- [ ] Pasar a la nevera: **relleno del canelón** (se monta el 29) · el **rabo**, la noche del 29
 - [ ] **Afilar los cuchillos** (el cebollero y alguno pequeño de reserva)
 - [ ] Repasar la compra del 28 y el 29
 
@@ -196,7 +207,7 @@
 - [ ] Lavar y secar los **cogollos** y cortarlos en cuartos → nevera con papel húmedo
 - [ ] **Preparar la estación del 31**: copitas, cucharitas, palillos, bandejas, tabla del lomo, termo del caldo. Dejar cada bandeja con una nota de qué va en ella
 - [ ] **Chequeo de herramientas y utensilios del 31**: repasar receta por receta lo que hace falta (olla exprés, roner, termómetro, soplete, báscula, pelador, cebollero afilado, mangas, espátula del arroz, bol del tezu, cucharones, **abanico (pedírselo a Clara)**, papel, film, guantes…) y dejarlo a mano y localizado
-- [ ] **Tarta de queso de Toti: esta noche** (el 31 por la mañana el horno está ocupado)
+- [ ] **Tarta de queso de Toti (la hace Clara): esta noche** (el 31 por la mañana el horno está ocupado)
 - [ ] **Bizcocho de chocolate de Clara** (lo hace ella hoy; turnarse el horno con la tarta de queso)
 - [ ] Repasar `dia-31.md` con los ayudantes
 
