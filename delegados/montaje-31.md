@@ -1,6 +1,6 @@
 # 🧩 Montaje de los platos · jueves 31
 
-Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de montaje · **2** = ayudante de bandejas (saca, repone, lava y calienta). Nombres: 1 = ________ · 2 = ________
+Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de cocina, el más intensivo, codo con codo con A · **2** = ayudante de servicio (saca los platos, repone, lava y calienta). Nombres: 1 = ________ · 2 = ________
 
 **Reglas**
 - Todo se come **de pie y con la mano**. Un bocado por persona.
@@ -12,12 +12,12 @@ Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de mo
 ## Antes de las 14:00
 | Hora | Quién | Qué |
 |---|---|---|
-| ~12:00 | A | Vuelta de Cárnico: todo a la nevera. Salar el lomo alto si no se hizo la víspera |
+| ~12:00 | A | Vuelta de Cárnico y Panic: la carne, a la nevera. Salar el lomo alto si no se hizo la víspera |
 | 12:15 | A | Salmonete: secar, cortar en diagonal (tira gruesa en 3, fina en 2), cortes superficiales en la piel → nevera, piel arriba. Wagyu: 8 piezas por filete → nevera |
 | 12:30 | 1 | Langostinos: pelar dejando la cola, quitar el intestino → nevera, sobre hielo |
 | 12:45 | A | Patata de la tortilla al horno, tapada, 150 °C → huevo → reposo → cuajar → reposo → cortar 3 × 4 |
 | 13:00 | A | Arroz: 2 tandas de 250 g seguidas → aliñar → paño húmedo, en la encimera |
-| 13:30 | 1 | Tostar el pan del coronation: 180–200 °C, 5–8 min → enfriar |
+| 13:20 | 1 | Cortar el pan de semillas en ~40 porciones y tostarlo desde las 13:30: 180–200 °C, 5–8 min → enfriar |
 | 13:40 | 2 | Caldo a hervir · gildas y lomo ibérico fuera de la nevera |
 | 13:50 | 2 | Mac n cheese fuera de la nevera |
 
@@ -105,7 +105,7 @@ Mantequilla fuera a la 1:30. Pan, pavo, emmental, pan → mantequilla por fuera 
 ---
 
 ## ❗ Lo que falta por concretar
-- [ ] **Nombres de los dos ayudantes.** Con uno solo, la franja de 14:15 a 15:35 no sale en hora
+- [ ] **Nombres de los dos ayudantes:** se deciden en los días previos, cuando se sepa quién viene. Serán dos
 - [ ] **Alergias o intolerancias** de los invitados (gluten, marisco, huevo, frutos secos…). Nunca se han preguntado
 - [ ] **Copitas:** ¿hay ~25 para el caldo y ~30 vasos de chupito para la crema?
 - [ ] **Sal en escamas y limones:** la sal no estaba en ninguna lista (langostino, tomate, wagyu, tartar)

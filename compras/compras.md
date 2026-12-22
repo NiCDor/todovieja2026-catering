@@ -112,7 +112,7 @@
 - [ ] Pollo del coronation → **Mercadona, el 29: pollo ya asado, en 4 trozos, 1 pollo entero** (cambio del 21 dic: ya no de Cárnico; si se llegó a encargar allí, anularlo)
 
 ## Mié 30 · Recoger (tarde)
-- [ ] **Panic**: **pan de semillas** (se corta ese día para el coronation; confirmar que la reserva es para el 30) + **pan de molde para la recena** (el 30 es miércoles: hay) · si se puede, también los 2 bastones
+- [ ] **Panic**: **pan de molde para la recena** (el 30 es miércoles: hay). El **pan de semillas y los 2 bastones, el 31**
 
 **Cárnico**
 - [ ] ~~Croquetas~~ → se recogen el 31 con lomo alto, wagyu y tartar

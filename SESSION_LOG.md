@@ -480,6 +480,7 @@ Registro de sesiones de trabajo con Claude.
 - **21:17 · Montajes complicados del 31** (preguntado): nigiris, saam, tartar y lomo con patatas. Detectado un choque: el aliño del tartar (15:30) caía en pleno montaje de los nigiris → pasa a las 16:15. Día 31 cambiado.
 - **21:17 · Hoja de montaje del jueves** creada en `delegados/montaje-31.md`: plato a plato, con hora, quién y pasos. El reparto entre ayudantes 1 y 2 y algunas horas de la cena son propuesta. Al final, lo que falta: ayudantes, alergias, copitas, sal en escamas, soplete y hielo.
 - **21:18 · Coronation, corregido por el anfitrión:** se hace **exactamente la receta de Diego Doal**. Montaje: tosta de pan, coronation y **piparra encima, nada más** (ni almendra ni cebollino). Ficha, hoja de montaje y compras cambiados; ~150 piparras en total.
+- **21:21 · Pan del coronation: se queda como estaba, se recoge el 31** en Panic y se corta (5 min) y tuesta ese día; así no se pone duro. **Ayudantes: serán dos**, uno más intensivo en la cocina con él y otro dedicado a servir; los nombres, en los días previos. Corrige lo apuntado a las 21:16.
 
 **Pendiente**
 - [x] Los lomos llevan piel (confirmado, 15:19)
