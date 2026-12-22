@@ -53,8 +53,8 @@ Arroz, nikiri y estación → [`sushi-base.md`](sushi-base.md).
 
 **Preparar antes de sacar el pescado**
 - Congelación rápida puesta (si la tiene). Congelador de **3 estrellas (\*\*\*)** y ≤ −18 °C.
-- **Escribir 4 bolsas de vacío** (cinta de carrocero + rotulador), antes de llenarlas:
-  - `SALMONETE NIGIRI 31 · 8 tiras · 22-dic` × 3
+- **Escribir 5 bolsas de vacío** (cinta de carrocero + rotulador), antes de llenarlas:
+  - `SALMONETE NIGIRI 31 · 6 tiras · 22-dic` × 4 (8 no caben en una capa)
   - `SALMONETE PRUEBA 28 · 4 tiras · 22-dic`
 - Bandeja con papel de horno, tabla limpia, cuchillo recién afilado, papel de cocina, pinzas, báscula. Manos limpias y frías.
 - El pescado va **antes** que la costilla: tabla y cuchillo limpios.
@@ -64,7 +64,7 @@ Arroz, nikiri y estación → [`sushi-base.md`](sushi-base.md).
 2. **Limpiar en seco:** papel de cocina a toques, por los dos lados. **Sin remojo ni chorro.** Solo si hay escamas, sangre o bilis: 5 segundos en un bol de agua muy fría con sal (30 g por litro) y secar al momento.
 3. **Espinas:** yema del dedo por el centro del lomo, de la cabeza a la cola; pinchan sobre todo en la mitad de la cabeza. Un corte a cada lado de esa línea y fuera la tirita. Repasar con el dedo la tira de la tripa; si queda alguna, pinzas, tirando hacia la cabeza.
 4. Tiras a la bandeja, **piel hacia abajo, sin tocarse**, tapadas con film → **congelador 45–60 min**, hasta que estén firmes. Así la envasadora no las aplasta ni les saca jugo.
-5. **Al vacío**, 8 tiras por bolsa en una capa → congelador, en plano y en lo más frío. **Apuntar la hora.**
+5. **Al vacío**, 6 tiras por bolsa en una capa (pueden tocarse por los bordes, no montarse) → congelador, en plano y en lo más frío. **Apuntar la hora.**
 - Varias bolsas y no una: si una pierde el vacío, no se pierde todo.
 - Sobrantes de 14 lomos: a la plancha hoy o mañana, o en bolsa aparte `SALMONETE PLANCHA (cocinar) · 22-dic`.
 
@@ -73,7 +73,8 @@ Arroz, nikiri y estación → [`sushi-base.md`](sushi-base.md).
 - **Las dos tiras no se cortan igual el 31:**
   - **Gruesa → 3 piezas** de ~13–15 g, con diagonal marcada (unos 7–8 cm de punta a punta). En 2 saldrían de 20 g: demasiado bocado, o habría que tirar carne.
   - **Fina → 2 piezas** de ~12 g.
-- → **5 nigiris por lomo.** Una bolsa de 8 tiras (4 lomos) = ~20 nigiris. Con 2 bolsas salen los 40; la tercera es margen.
+- → **5 nigiris por lomo.** Una bolsa de 6 tiras (3 gruesas + 3 finas) = ~15 nigiris. Con 3 bolsas salen ~45; la cuarta es margen.
+- Ancho de las tiras más estrechas: ~2,3 cm (una moneda de 1 €) → cubren de sobra el arroz.
 - El 28, probar con una tira gruesa el corte en 3 y con la otra el corte en 2 rebajado, y elegir.
 
 ### Peso por nigiri

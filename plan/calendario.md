@@ -107,7 +107,7 @@
 - [ ] **Típicos Market + Black Pepper Co** (no dio tiempo el lun 21): hoy o el mié 23 → lista en `compras/compras.md`
 - [x] **Salmonetes recogidos** ✅ (lomos enormes: 4 piezas por lomo)
 - [x] **Costilla Duroc** ✅ (840 g, no 1,5 kg: bocados de ~12 g)
-- [ ] **Salmonete** (~40 min): escribir las bolsas → secar → **cortar 14 lomos a lo largo**, quitando la línea de espinas → tiras en bandeja 45–60 min al congelador → al vacío (3 bolsas de 8) → ❄️ **hoy** · 2 lomos (4 tiras) en bolsa aparte para el 28 · el resto, plancha hoy o mañana. Detalle en [la ficha](../recetas/nigiri-salmonete.md)
+- [ ] **Salmonete** (~40 min): escribir las bolsas → secar → **cortar 14 lomos a lo largo**, quitando la línea de espinas → tiras en bandeja 45–60 min al congelador → al vacío (4 bolsas de 6) → ❄️ **hoy** · 2 lomos (4 tiras) en bolsa aparte para el 28 · el resto, plancha hoy o mañana. Detalle en [la ficha](../recetas/nigiri-salmonete.md)
 - [ ] **Lo primero · costilla al roner** (como tarde a las 19:30), 65 °C, 18 h → si entra a las 17:30, sale el mié a las 11:30
 
 ### Mié 23 · Teletrabajo · ópera a las 19:00
