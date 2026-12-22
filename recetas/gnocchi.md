@@ -15,6 +15,8 @@
 
 > 🍅 **Salsa (18 dic): se hace el sáb 19 y se congela SIN la nata** (la nata congelada puede cortarse). Salsa ×2 para ~80 gnocchi. El 30: a la nevera ya descongelada, se calienta, se añade la nata (~300–400 ml) y se termina.
 
+> 🔄 **Salsa (22 dic, 20:59): sigue sin hacer.** Propuesta, por confirmar: mié 23 por la mañana, ×2 sin nata; mitad en la nevera para Guadalajara (24 y 25, sin congelar) y mitad ❄️ para el 31. Si no, la del 31 se hace el 30.
+
 > 🧮 **Tanda del sáb 19 (18 dic): receta ×1,6 → ~80 gnocchi.** Puré asado ~535 g (~215 g calabaza-zanahoria + ~320 g patata) → en crudo **~350 g de calabaza+zanahoria y ~450 g de patata harinosa**; harina ~155–160 g (+ extra para la encimera); **2 yemas** pequeñas (o 1 grande); parmesano de casa, sal y nuez moscada al gusto.
 
 > ⚖️ **Cantidad definitiva (16 dic): 1 gnocchi por persona**, servido en cucharita con su salsa → 35 + margen = ~50 uds → **la receta base tal cual (×1)**: 335 g de puré, 95–100 g de harina, 1 yema; salsa ×1 (o ×1,5 para ir holgado). La tabla de abajo (×3,3) queda solo como referencia.

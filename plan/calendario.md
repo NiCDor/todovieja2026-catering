@@ -102,7 +102,8 @@
 
 ### Mar 22 · Oficina por la mañana + tarde · 🚇 Mercado de Ayala
 - [ ] **De anoche:** desgrasar el caldo tanda 3 → bolsas etiquetadas → ❄️ (contar) · ✅ relleno del canelón: 2 bolsas en el congelador, nata OK
-- [ ] **Salsa de tomate de los gnocchi** ×2, sin nata → ❄️ **esta noche sin falta** (decidido el 22 dic: que lleve al menos ~25 h de congelador antes de irse el jue 24)
+- [ ] ~~**Salsa de tomate de los gnocchi** esta noche~~ → **hoy no** (22 dic, 20:59: cansado). Propuesta en el mié 23, por confirmar
+- [ ] **Cebolla roja encurtida** del saam: esta noche (10 min)
 - [ ] **Segunda compra en Mercadona** (hoy o el mié 23): ver `compras/compras.md`
 - [ ] **Típicos Market + Black Pepper Co** (no dio tiempo el lun 21): hoy o el mié 23 → lista en `compras/compras.md`
 - [x] **Salmonetes recogidos** ✅ (lomos enormes: 4 piezas por lomo)
@@ -113,6 +114,8 @@
 ### Mié 23 · Teletrabajo · ópera a las 19:00
 - [x] ~~Mañana: **canelón** → rustido~~ → adelantado al **sáb 19**
 - [ ] Paseo de las 13:00: recoger en Cárnico las carnes del canelón si no se compraron el 18 (o comprarlas el vie y tenerlas en nevera)
+- [ ] **Salsa de tomate de los gnocchi (propuesta, por confirmar):** por la mañana, ×2 sin nata, de una vez → **mitad en tarro a la nevera, para Guadalajara** (no hace falta congelarla: se usa el 24 y el 25; la nata se añade allí) + **mitad en bolsa plana a ❄️ para el 31**. Alternativa: hacer mañana solo la de Guadalajara y la del 31, el mié 30
+- [ ] **Caldo tanda 3** (cocido el lun 21): si sigue en la nevera, desgrasar → bolsas etiquetadas → ❄️ **antes de irse**, sin falta
 - [ ] **~16:45 (18 h después de meterla) · costilla fuera del roner**, con hielo preparado → agua con hielo en la bolsa → ❄️ sin abrir
 - [x] ~~Relleno del canelón~~ (sáb 19) · **cebolla roja encurtida** para el saam (10 min, aguanta 2–3 semanas)
 - [ ] **Antes de irse:** congelador a −20 °C y botón **Holiday apagado** (pone la nevera a 17 °C)
