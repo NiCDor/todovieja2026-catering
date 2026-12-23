@@ -509,3 +509,4 @@ Registro de sesiones de trabajo con Claude.
 ## 2026-12-23
 - **10:00 · Cárnico: encargo hecho ✅** (lo dice el anfitrión): **croquetas, picaña del tartar, wagyu y filetes de lomo alto**. No ha dicho cantidades nuevas, así que valen las del 20 dic: 4 bandejas, 1 kg cortada a cuchillo, 5 filetes muy finos y 3 filetes muy gordos. Se recoge todo el **31 por la mañana**. Falta saber: a qué hora abren el 31. Compras, calendario y fichas cambiados.
 - **10:04 · Croquetas: 5 bandejas de 10 = 50** (las bandejas son de 10, no de 12). Corrige las 4 bandejas de la entrada anterior. Compras, día 31, montaje, ficha y README cambiados.
+- **13:58 · Mercadona (tique, 4,85 €):** 2 envases de jalapeños, sal fina, hielo de 2 kg (para la costilla de las 16:45) y bolsa. Total de gastos: **351,68 €**. **Yogur griego: ya lo tenía comprado** (dicho por el anfitrión); con 1 pollo hacen falta ~80 g. Compras y gastos cambiados.

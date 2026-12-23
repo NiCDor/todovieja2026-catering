@@ -65,7 +65,7 @@
 - [ ] **AOVE arbequina** (suave) para el aceite de albahaca: la hojiblanca es más amarga y picante
 - [ ] Bonito del norte, bote grande (~350 ml), para la ensaladilla
 - [ ] **Cortezas de trigo («palomas»)**: no hay en Madrid → **las compra la madre del anfitrión en Salamanca y se las da el 25 dic**. ⚠️ Recordárselo a la madre
-- [ ] Jalapeños en rodajas (nachos)
+- [x] Jalapeños (nachos) 🟢 2 envases, Mercadona 23 dic
 - [ ] Vino blanco y tinto para cocinar
 - [ ] Soplete si no se ha pedido (ver abajo)
 
@@ -87,9 +87,9 @@
   - [ ] **Cogollo:** comté ~200 g · mostaza a la antigua · miel
   - [ ] **Sal de anchoa:** anchoas en aceite · pan rallado
   - [ ] **Gildas:** boquerones en vinagre, ~50 filetes (los de siempre son de Mercadona → mar 29)
-  - [ ] **Nacho:** jalapeños en rodajas, si no los hubo en Típicos
+  - [x] ~~**Nacho:** jalapeños~~ 🟢 2 envases, Mercadona 23 dic
   - [ ] **Lácteos:** nata para montar 35 %, ~600 ml (hay ~1,1 L, menos la que vaya a Guadalajara) · mantequilla para la recena, si no queda
-  - [ ] **Despensa:** sal fina, girasol (mayonesa y vinagreta), harina si falta, vino blanco, fino (1 botella)
+  - [ ] **Despensa:** ~~sal fina~~ (🟢 23 dic), girasol (mayonesa y vinagreta), harina si falta, vino blanco, fino (1 botella)
   - [ ] **Aceite para freír:** mirar cuánto queda. El 31 hacen falta **dos aceites**: uno para croquetas (se tira) y otro limpio para las patatas, más el de la tortilla y las cortezas el 30 → ~4–5 L en total (estimado), colando y reutilizando
   - [ ] **Material:** servilletas (muchas), palillos cortos (~150), papel de horno, papel de cocina, film, aluminio, bolsas de basura, chuches
 - [ ] **Nikiri:** dashi (o kombu) y katsuobushi · wasabi bueno, si se quiere
@@ -115,7 +115,7 @@
 - [ ] Lácteos: leche entera ~2,5 L, nata, mantequilla (mac n cheese y bechamel) + **recena: 1 pastilla de mantequilla de 250 g**
 - [ ] **Recena** (5 sándwiches): emmental en lonchas ~200 g (10 lonchas) y pavo en lonchas ~150 g (10–15 lonchas)
 - [ ] Quesos del mac n cheese (cheddar maduro, mozzarella baja humedad) y Emmental del canelón
-- [ ] Yogur griego (**2, comprados en Mercadona el 21**, si la fecha llega al 31), mermelada de melocotón 🟢 (coronation; **sin almendra**)
+- [ ] Yogur griego 🟢 (ya comprado; con 1 basta para 1 pollo: ~80 g, ver ficha), mermelada de melocotón 🟢 (coronation; **sin almendra**)
 - [ ] Tartar: ~~alcaparras~~, Dijon y pepinillo (Lidl, lun 28) · 🟢 Perrins y Tabasco: ya hay (+ **Tabasco verde de jalapeño**, en Típicos)
 - [ ] Mostaza a la antigua, miel, vinagre de manzana (vinagretas del cogollo)
 
@@ -212,16 +212,16 @@
 **🚶 Mié 23 · ruta: Hermanos Ortiz → (Bienvenuti) → Típicos Market → Black Pepper Co → Frutería San Miguel** (el orden lo dio el anfitrión el 22 dic, 21:26):
 - [ ] **Hermanos Ortiz:** **~140 piparras** (100 gildas + ~40 coronation), cubiertas de su líquido, nevera · _propuesto, ya que está allí:_ aceitunas rellenas de anchoa, ~6 botes (pesan)
 - [ ] _Propuesto:_ **Bienvenuti in Italia** (Blasco de Garay, 26), entre Ortiz y Típicos: pan pergamino, ~40 trozos (aguanta)
-- [ ] **Típicos:** totopos grandes y gruesos (2 bolsas) · aceite de sésamo tostado · Tabasco verde de jalapeño · **crackers de nori: 5 paquetes de 10** (4 Todovieja + 1 Guadalajara) · mirar si hay jalapeños en rodajas y crackers de maíz (~40)
+- [ ] **Típicos:** totopos grandes y gruesos (2 bolsas) · aceite de sésamo tostado · Tabasco verde de jalapeño · **crackers de nori: 5 paquetes de 10** (4 Todovieja + 1 Guadalajara) · ~~jalapeños~~ (🟢 Mercadona, 23 dic) · mirar si hay crackers de maíz (~40)
 - ~~Pepinillo agridulce y mostaza de Dijon~~ → **Lidl, lun 28**
-- [ ] **Hielo** (1–2 bolsas), en la misma ruta, camino de Típicos: para enfriar la costilla a las 16:45
+- [x] **Hielo** 🟢 1 bolsa de 2 kg (Mercadona, 23 dic): para enfriar la costilla a las 16:45
 - [ ] **Black Pepper Co (especias):** furikake ×2 (uno para Guadalajara) · sésamo umeboshi · chipotle en adobo · mirar curry suave, pimentón picante y pimentón ahumado (estaban en la lista de Mercadona)
 - 🟢 Calabaza para la crema del mié 23: **ya hay una en casa**, y el resto de ingredientes también (confirmado)
 - [ ] **Frutería San Miguel: salmón ahumado** (dicho el 22 dic, 21:05): el de **Guadalajara**. El de Todovieja (2 paquetes) sigue para el 29, salvo que la fecha pase del 31
 
 **Segunda compra en Mercadona** → ❌ **sustituida por la lista de LIDL del lun 28** (arriba); queda como referencia:
-- **Jalapeños en rodajas** (no se compraron el 21: ni Mercadona ni Covirán)
-- **Yogur griego: 1 más** si el de Covirán es pequeño (solo hay 1; hacen falta ~200 g)
+- ~~**Jalapeños en rodajas**~~ 🟢 comprados el 23 dic
+- ~~**Yogur griego: 1 más**~~ → no hace falta: con 1 pollo son ~80 g y ya hay
 - (Opcional) espátula de silicona grande, de una pieza: la grande se rajó en el horno el 21
 - **Nata para montar: faltan ~800 ml** (hay 2 × 600 ml = 1,2 L; hacen falta ~2 L: bechamel 750 ml, salsa de gnocchi 300–400 ml, mac n cheese)
 - Tartar: Dijon y pepinillo agridulce, si no se compraron el mié 23 (sin alcaparras) · 🟢 Perrins: ya hay en casa (es antigua: olerla antes)
