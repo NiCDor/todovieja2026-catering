@@ -27,7 +27,7 @@
 - [ ] Rabo de toro **1 kg** (para guisar el sáb 19) → **encargado; se recoge el vie 18 por la noche**
 - [x] **Encargar** → ✅ **encargado (apuntado el 23 dic)**. Cantidades, las del encargo definitivo del 20 dic: 4 cosas, todo se recoge el 31 por la mañana:
   - **Wagyu: 5 filetes, lo más finos posible** (como el de la prueba: ~130 g → 8 nigiris cada uno → ~40 nigiris)
-  - **Croquetas: 4 bandejas** de 12 (por si acaso)
+  - **Croquetas: 5 bandejas** de 10 = 50 (23 dic; antes 4 de 12)
   - **Steak tartar: 1 kg de picaña de ternera, cortada a cuchillo** → a primera hora, en el paseo de Laika
   - **Lomo alto: 3 filetes muy gordos** (de la finca o el lomo alto que más le guste allí)
   - Carnes del canelón (pollo, morcillo y cabecera de lomo, ver ficha) → el **vie 18** o el **mié 23**

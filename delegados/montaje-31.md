@@ -40,7 +40,7 @@ Ya cortado → bandeja. Decir de quién es.
 ### 14:15 · Tortilla · 1 · 36 cuadrados
 Cracker de maíz → cuadrado de tortilla encima. Los niños, los primeros.
 
-### 14:15 · Croquetas · A fríe, 2 saca · 48
+### 14:15 · Croquetas · A fríe, 2 saca · 50
 Aceite a 170–180 °C, tandas pequeñas → papel → bandeja. **Este aceite se tira.**
 
 ### 14:20 → 15:00 · Mac n cheese · A y 2 · ~10 niños
