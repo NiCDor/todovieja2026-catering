@@ -220,7 +220,7 @@
 - [x] **Hielo** 🟢 1 bolsa de 2 kg (Mercadona, 23 dic): para enfriar la costilla a las 16:45
 - [ ] **Black Pepper Co (especias):** furikake ×2 (uno para Guadalajara) · sésamo umeboshi · chipotle en adobo · mirar curry suave, pimentón picante y pimentón ahumado (estaban en la lista de Mercadona)
 - 🟢 Calabaza para la crema del mié 23: **ya hay una en casa**, y el resto de ingredientes también (confirmado)
-- [ ] **Frutería San Miguel: salmón ahumado** (dicho el 22 dic, 21:05): el de **Guadalajara**. El de Todovieja (2 paquetes) sigue para el 29, salvo que la fecha pase del 31
+- [ ] **Frutería San Miguel: salmón ahumado** (dicho el 22 dic, 21:05): el de **Guadalajara**. Es un **regalo: no va a los gastos** de Todovieja (23 dic). El de Todovieja (2 paquetes) sigue para el 29, salvo que la fecha pase del 31
 
 **Segunda compra en Mercadona** → ❌ **sustituida por la lista de LIDL del lun 28** (arriba); queda como referencia:
 - ~~**Jalapeños en rodajas**~~ 🟢 comprados el 23 dic

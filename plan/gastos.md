@@ -3,6 +3,7 @@
 **Para qué:** saber cuánto pedir a cada invitado. Idea inicial: **20–30 € la comida + 20–30 € la cena + algo más por las copas** (precio final por decidir).
 
 **Regla:** después de cada compra, foto del tique → se apunta aquí.
+- **No se apunta:** el salmón ahumado de Guadalajara (23 dic, San Miguel); es un regalo.
 - Los **huesos del caldo** se apuntan **por dos** (cubren la tanda que ya se gastó antes de empezar el registro).
 
 | Fecha | Tienda | Qué | Importe | Nota |

@@ -130,7 +130,7 @@
 - [ ] **Gnocchi: 40** (20 Nochebuena + 20 Navidad; los otros 40 se quedan para el 31)
 
 **De la nevera → nevera portátil**
-- [ ] **Salmón ahumado** (se compra hoy en San Miguel)
+- [ ] **Salmón ahumado** (se compra hoy en San Miguel; regalo, no va a los gastos)
 - [ ] **Parmesano** (para la salsa de los gnocchi)
 
 **En una bolsa**
