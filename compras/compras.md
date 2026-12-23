@@ -211,7 +211,7 @@
 
 **🚶 Mié 23 · 17:30, con Laika · ruta: Hermanos Ortiz → (Bienvenuti) → Típicos Market → Black Pepper Co → Frutería San Miguel** (el orden lo dio el anfitrión el 22 dic, 21:26):
 - [ ] **Hermanos Ortiz:** **~140 piparras** (100 gildas + ~40 coronation), cubiertas de su líquido, nevera · **aceitunas rellenas de anchoa, ~6 botes** (confirmado el 23 dic; pesan)
-- [ ] **Mostenses (~14:00): crackers de nori, 5 paquetes de 10** (4 Todovieja + 1 Guadalajara) · falta el tique
+- [ ] **Mostenses (~14:00): crackers de nori, ~60** (6 paquetes si son de 10: ~50 Todovieja + 10 Guadalajara) · falta el tique
 - [ ] _Propuesto:_ **Bienvenuti in Italia** (Blasco de Garay, 26), entre Ortiz y Típicos: pan pergamino, ~40 trozos (aguanta)
 - [ ] **Típicos:** totopos grandes y gruesos (2 bolsas) · aceite de sésamo tostado · Tabasco verde de jalapeño · ~~crackers de nori~~ (→ Mostenses, a mediodía) · ~~jalapeños~~ (🟢 Mercadona, 23 dic) · mirar si hay crackers de maíz (~40)
 - ~~Pepinillo agridulce y mostaza de Dijon~~ → **Lidl, lun 28**
