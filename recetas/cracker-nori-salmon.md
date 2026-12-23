@@ -11,7 +11,7 @@
 Plato muy fácil: todo comprado.
 
 ## Ingredientes
-- **Crackers de alga nori**, individuales: 4 paquetes de 10 (Típicos Market; si no hay, tienda china junto al Mercado de los Mostenses)
+- **Crackers de alga nori**, individuales: 4 paquetes de 10 (tienda china junto al Mercado de los Mostenses, mié 23; si no hay, Típicos Market)
 - **Salmón ahumado:** 2 paquetes (Frutería San Miguel), a la nevera, comprado el 29
 - **Furikake** (Black Pepper Co, c/ Meléndez Valdés)
 

@@ -9,7 +9,7 @@
 | **Hermanos Ortiz** (encurtidos, c/ Fernando el Católico, junto al Mercado de Vallehermoso) | Aceitunas rellenas de anchoa y piparras dulces |
 | **Típicos Market** (c/ Galileo) | Totopos, aceite de sésamo tostado, **crackers de alga nori** (desde el 22 dic) (+ lo que surja) |
 | **Black Pepper Co** (c/ Meléndez Valdés, junto a Típicos Market) | Furikake, sésamo umeboshi |
-| **Tienda china junto al Mercado de los Mostenses** | Solo de reserva: crackers de alga nori, si no hay en Típicos |
+| **Tienda china junto al Mercado de los Mostenses** | Crackers de alga nori (mié 23) |
 | **Frutería San Miguel** (Conde Duque) | **Todo lo fresco**: verdura, patatas, huevos, cogollos, limones, hierbas |
 | **Lidl / Mercadona** | Botes y secos: bonito (Lidl, el que mejor queda; Mercadona también vale), boquerones en vinagre (Mercadona), **aceite de freír** (queda poco) y AOVE, quesos (el comté de aquí: el de la quesería de Conde Duque es demasiado caro para un plato con tantos ingredientes) |
 | **Bienvenuti in Italia · Mercato Italiano** (c/ Blasco de Garay, 26) | Pan pergamino (tartar). Aguanta: comprar ya en la ruta del vie 18 |
@@ -49,7 +49,7 @@
 - [ ] **Chipotle en adobo** (mayonesa del saam) → también aquí, en Black Pepper Co
 - [ ] **Sésamo umeboshi**
 
-**Crackers de nori** → ~~tienda china de Mostenses~~ **en Típicos Market, el mié 23** (cambio del 22 dic: ruta más corta)
+**Crackers de nori** → **tienda china de Mostenses, mié 23 a mediodía** (cambio del 23 dic: estaba al lado; ya no en Típicos)
 - [ ] **Crackers de nori individuales: 4 paquetes de 10**
 
 ✅ **Encargado el 18 dic** · recogida mar 22 a las **18:30**, después de trabajar. ~~Por teléfono: encargar el **salmonete en lomos con piel: 11 salmonetes grandes de ~200–250 g (~2,5 kg), lomos con piel y sin espinas** (4 nigiris por salmonete) en la pescadería del Mercado de Ayala para el mar 22.~~
@@ -209,10 +209,11 @@
 ## 🛒 21 dic (tarde) · Lo que queda tras Mercadona
 **Covirán (19:06):** 🟢 Tabasco normal comprado · ❌ crackers de maíz: no hay (preguntar cuándo los traen; margen hasta el 29) · **Tabasco verde (jalapeño): no hay → Típicos Market** · yogur griego ×2 (solo si caduca después del 31) · Tabasco normal y verde (no había en Mercadona) · **jalapeños en rodajas** (se olvidaron en Mercadona) · placas de canelón (~45) · crackers de maíz (~40, si hay) · nata si hay buena opción.
 
-**🚶 Mié 23 · ruta: Hermanos Ortiz → (Bienvenuti) → Típicos Market → Black Pepper Co → Frutería San Miguel** (el orden lo dio el anfitrión el 22 dic, 21:26):
-- [ ] **Hermanos Ortiz:** **~140 piparras** (100 gildas + ~40 coronation), cubiertas de su líquido, nevera · _propuesto, ya que está allí:_ aceitunas rellenas de anchoa, ~6 botes (pesan)
+**🚶 Mié 23 · 17:30, con Laika · ruta: Hermanos Ortiz → (Bienvenuti) → Típicos Market → Black Pepper Co → Frutería San Miguel** (el orden lo dio el anfitrión el 22 dic, 21:26):
+- [ ] **Hermanos Ortiz:** **~140 piparras** (100 gildas + ~40 coronation), cubiertas de su líquido, nevera · **aceitunas rellenas de anchoa, ~6 botes** (confirmado el 23 dic; pesan)
+- [ ] **Mostenses (~14:00): crackers de nori, 5 paquetes de 10** (4 Todovieja + 1 Guadalajara) · falta el tique
 - [ ] _Propuesto:_ **Bienvenuti in Italia** (Blasco de Garay, 26), entre Ortiz y Típicos: pan pergamino, ~40 trozos (aguanta)
-- [ ] **Típicos:** totopos grandes y gruesos (2 bolsas) · aceite de sésamo tostado · Tabasco verde de jalapeño · **crackers de nori: 5 paquetes de 10** (4 Todovieja + 1 Guadalajara) · ~~jalapeños~~ (🟢 Mercadona, 23 dic) · mirar si hay crackers de maíz (~40)
+- [ ] **Típicos:** totopos grandes y gruesos (2 bolsas) · aceite de sésamo tostado · Tabasco verde de jalapeño · ~~crackers de nori~~ (→ Mostenses, a mediodía) · ~~jalapeños~~ (🟢 Mercadona, 23 dic) · mirar si hay crackers de maíz (~40)
 - ~~Pepinillo agridulce y mostaza de Dijon~~ → **Lidl, lun 28**
 - [x] **Hielo** 🟢 1 bolsa de 2 kg (Mercadona, 23 dic): para enfriar la costilla a las 16:45
 - [ ] **Black Pepper Co (especias):** furikake ×2 (uno para Guadalajara) · sésamo umeboshi · chipotle en adobo · mirar curry suave, pimentón picante y pimentón ahumado (estaban en la lista de Mercadona)
