@@ -17,5 +17,6 @@
 | 21 dic | Pescadería José Ramón (Mercado de la Paz, c/ Ayala 28, puestos 4–8) | Salmonetes para nigiri, 3,380 kg a 38,99 €/kg | 131,79 € | Tique del 21 a las 13:51, sin nombre de producto (se deduce que son los salmonetes) |
 | 22 dic | Las Viandas de Julián (Mercado de la Paz, c/ Ayala 28) | Costilla de cerdo Duroc, 0,840 kg a 14,90 €/kg | 12,52 € | |
 | 23 dic | Mercadona | Jalapeños picantes ×2 (2 × 1,65) 3,30 · sal fina 0,45 · hielo en cubitos 2 kg 0,95 · bolsa 0,15 | 4,85 € | |
+| 23 dic | Tienda china (Pza. de los Mostenses, 13) | Algas nori en paquetitos, 3 packs de 3 × 7 g (3 × 2,25) 6,75 · jengibre para sushi 360 g 2,25 | 9,00 € | Incluye las algas de Guadalajara |
 
-**Total:** 351,68 €
+**Total:** 360,68 €
