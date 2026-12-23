@@ -516,3 +516,4 @@ Registro de sesiones de trabajo con Claude.
 - **14:04 · Crackers de nori: ~60 en total** (antes 50), dicho por el anfitrión; mira en la tienda si los paquetes son de 10. Compras y calendario cambiados.
 - **14:25 · Mostenses (tique, 9,00 €):** algas nori, 3 packs de 3 paquetitos de 7 g (9 en total), y jengibre para sushi de 360 g. Total de gastos: **360,68 €**. Falta saber cuántas láminas trae cada paquetito. Compras, gastos y calendario cambiados.
 - **14:26 · Algas nori:** 10 por paquetito, según la tienda → 9 × 10 = **~90**. Con 1 paquetito para Guadalajara quedan ~80 para el 31. Ficha, compras y calendario cambiados.
+- **17:48 · Crema de calabaza, tanda 3 hecha** (dicho por el anfitrión): un poco más generosa que las otras; ya triturada y enfriándose. Falta pasarla al tarro y congelarla antes de irse. Ficha, README, congelador y calendario cambiados.

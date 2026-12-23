@@ -2,11 +2,11 @@
 
 | Planificación | |
 |---|---|
-| Estado | ❄️ **2 tarros grandes de aceitunas, ~1 L** (19 dic) · 🔲 **falta ½ L más: mié 23 por la mañana → 1 tarro más, o 2 si se ve con fuerzas** (con la calabaza que hay en casa, que si no se estropea) |
+| Estado | ❄️ **2 tarros grandes de aceitunas, ~1 L** (19 dic) · ✅ **tanda 3 hecha el mié 23**, un poco más generosa que las otras: triturada y enfriándose a las 17:48 · 🔲 **falta pasarla al tarro (o tarros) y congelarla** |
 | Uso | **Un chupito por persona, en la cena** (22 dic; antes, copita de ~20 cl) |
-| Cuándo | ✅ Hecha el **sáb 19** · a la nevera el **mar 29 a las 10:00**, con el caldo (los tarros tardan más que una bolsa plana) · calentar el 31 |
+| Cuándo | ✅ Hecha el **sáb 19** (tandas 1 y 2) y el **mié 23** (tanda 3) · a la nevera el **mar 29 a las 10:00**, con el caldo (los tarros tardan más que una bolsa plana) · calentar el 31 |
 | ¿Congela? | **Sí** (decisión del 18): bolsas planas al congelador. El 30, a la nevera para descongelar |
-| Cantidad | ~30 personas a cenar × chupito de ~5 cl = **~1,5 L** → ~1 L que hay + ½ L del mié 23. **No se alarga con caldo** (descartado por el anfitrión) |
+| Cantidad | ~30 personas a cenar × chupito de ~5 cl = **~1,5 L** → ~1 L congelado + la tanda 3 del mié 23 (algo más de ½ L, sin medir). **No se alarga con caldo** (descartado por el anfitrión) |
 | Delegable | Servir: sí |
 
 ## Ingredientes (por tanda)
