@@ -15,7 +15,7 @@
 | Dom 20 | ✅ **En casa** (confirmado el 17: Clara tiene ensayo y no está) |
 | Lun 21 | Teletrabajo · tarde libre desde las 17:00–18:00 hasta las 20:00 |
 | Mar 22 | **Mañana en la oficina** · tarde libre desde las 17:00–18:00 hasta las 20:00 |
-| Mié 23 | Teletrabajo · tarde corta: **ópera desde las ~19:00** · **después de la ópera, salida a Guadalajara** (confirmado el 22 dic) |
+| Mié 23 | Teletrabajo · tarde corta: **ópera a las 19:30** · **después de la ópera, salida a Guadalajara** (confirmado el 22 dic) |
 | Jue 24 – dom 27 | ❌ Guadalajara o Salamanca. El dom 27 por la mañana se deja a Clara en un ensayo |
 | Dom 27 | Tarde libre desde las ~18:00, 2 h hasta el paseo de Laika (ya de vacaciones) |
 | Lun 28 – mié 30 | **Mañanas y tardes enteras** |

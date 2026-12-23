@@ -106,7 +106,7 @@
       ]
     },
     {
-      "id": "23", "dia": "Mié 23", "franja": "Teletrabajo · ópera a las 19:00", "carga": 3, "fase": "congelador",
+      "id": "23", "dia": "Mié 23", "franja": "Teletrabajo · ópera a las 19:30", "carga": 3, "fase": "congelador",
       "resumen": "Canelón, costilla al congelador y cebolla encurtida",
       "bloques": [
         {"nombre": "Mañana", "tareas": [
