@@ -115,7 +115,7 @@
 > ⚠️ **Todo lo de esta lista, cerrado antes de salir a la ópera.** La nevera portátil, preparada; los gnocchi salen del congelador en el último momento.
 - [x] ~~Mañana: **canelón** → rustido~~ → adelantado al **sáb 19**
 - [ ] **Mañana · crema de calabaza, ½ L más** (tiene todos los ingredientes) → enfriar en **agua fría del grifo**, cambiándola (sale muy fría; no hace falta hielo) → 1 tarro, o 2 si hay fuerzas (¾, etiquetados antes de llenarlos; la calabaza ya está en casa) → ❄️ antes de irse
-- [x] **Crackers de nori** 🟢 comprados en Mostenses (14:08): 3 packs de 3 paquetitos = **9 paquetitos de 7 g**. Falta contar cuántas láminas trae cada uno (objetivo: ~60 en total)
+- [x] **Crackers de nori** 🟢 comprados en Mostenses (14:08): 3 packs de 3 paquetitos = **9 paquetitos de 10 = ~90** (según la tienda): 1 paquetito para Guadalajara, el resto para el 31
 - [ ] **17:30, al salir de trabajar, con Laika · Compra: Hermanos Ortiz** (**piparras y aceitunas**) **→ Típicos Market** (ya sin los crackers de nori) **→ Black Pepper Co** (especias) **→ Frutería San Miguel** (salmón ahumado para Guadalajara) → lista en `compras/compras.md`. Al volver, fotos de los tiques. Ópera a las 19:30: sale de casa a las 17:30 y calcula ~1 h de paseo y compras
 - [ ] **~16:45 (18 h después de meterla) · costilla fuera del roner**, antes del paseo → baño con el hielo que hay (1 bolsa de 2 kg; no cabe más en el congelador) y **agua fría del grifo**, que sale muy fría → ❄️ sin abrir
 - [x] ~~Relleno del canelón~~ · ~~cebolla roja encurtida~~ (hecha el 22)
