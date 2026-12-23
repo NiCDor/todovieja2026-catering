@@ -27,7 +27,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | 7 | [Steak tartar](recetas/steak-tartar.md) | **31**, última hora | No | 35 montaditos → ~1,05 kg de carne limpia (×4,2) | ✅ |
 | 8 | [Nacho con rabo](recetas/nacho-con-rabo.md) | Rabo **sáb 19** (con las carrilleras) | ✅ Rabo sí | 35 nachos → **1 kg de rabo de toro en crudo** (dato probado por el anfitrión) | ✅ |
 | 9 | [Croqueta](recetas/croqueta.md) | **Fresca, encargada** en Cárnico (23 dic) · se recoge y se fríe el 31 | No | 35 (5 bandejas de 10) | ✅ encargada |
-| 10 | 🌙 [Crema calabaza y zanahoria](recetas/crema-calabaza-zanahoria.md) | **19 dic ✅** + tanda 3 el **23 dic ✅** | **Sí** (sin nata) | **1 chupito** × ~30 personas en la cena → ~1,5 L (cubierto con la tanda 3) | ❄️ 2 tarros · falta congelar la tanda 3 |
+| 10 | 🌙 [Crema calabaza y zanahoria](recetas/crema-calabaza-zanahoria.md) | **19 dic ✅** + tanda 3 el **23 dic ✅** | **Sí** (sin nata) | **1 chupito** × ~30 personas en la cena → ~1,5 L (cubierto con la tanda 3) | ❄️ |
 | 11 | [Nigiri de salmonete](recetas/nigiri-salmonete.md) · [base sushi](recetas/sushi-base.md) | Cortar en tiras y congelar **el 22** · nevera el 30 · montaje 31 | Pescado sí (obligatorio) | 40 uds → **3 bolsas de 6 tiras** (hay 8 bolsas, 44 tiras) | ✅ técnica |
 | 12 | [Nigiri de Wagyu](recetas/nigiri-wagyu.md) | Fileteado en Cárnico, recoger el 31 por la mañana (con el tartar) · montaje 31 | No | ~40 uds (**½ kg limpio**, japonés de importación, láminas ~10 g) · shari 13 g | ✅ técnica |
 | 13 | [Cogollo](recetas/cogollo.md) · comida (miso y naranja) **+ 🌙 cena** (manzana y mostaza) | Lavado y vinagretas el 30, aliño al momento | No | 35 cuartos en cada servicio → ~9 + ~9 cogollos (+ hojas del saam) | ✅ |

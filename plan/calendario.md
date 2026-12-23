@@ -115,11 +115,11 @@
 > ⚠️ **Todo lo de esta lista, cerrado antes de salir a la ópera.** La nevera portátil, preparada; los gnocchi salen del congelador en el último momento.
 - [x] ~~Mañana: **canelón** → rustido~~ → adelantado al **sáb 19**
 - [x] **Crema de calabaza, tanda 3** ✅ hecha, un poco más generosa que las otras; triturada y enfriándose (17:48)
-- [ ] **Crema, lo que falta:** enfriar en **agua fría del grifo**, cambiándola (sale muy fría; no hace falta hielo) → 1 tarro, o 2 si hay fuerzas (¾, etiquetados antes de llenarlos; la calabaza ya está en casa) → ❄️ antes de irse
+- [x] **Crema, tanda 3: en el congelador** ✅ («ya está todo dentro», 23:01; falta saber si 1 o 2 tarros) · ~~enfriar~~ en **agua fría del grifo**, cambiándola (sale muy fría; no hace falta hielo) → 1 tarro, o 2 si hay fuerzas (¾, etiquetados antes de llenarlos; la calabaza ya está en casa) → ❄️ antes de irse
 - [x] **Crackers de nori** 🟢 comprados en Mostenses (14:08): 3 packs de 3 paquetitos = **9 paquetitos de 10 = ~90** (según la tienda): 1 paquetito para Guadalajara, el resto para el 31
 - [ ] **17:30, al salir de trabajar, con Laika · Compra: Hermanos Ortiz** (**piparras y aceitunas**) **→ Típicos Market** (ya sin los crackers de nori) **→ Black Pepper Co** (especias) **→ Frutería San Miguel** (salmón ahumado para Guadalajara) → lista en `compras/compras.md`. Al volver, fotos de los tiques. Ópera a las 19:30: sale de casa a las 17:30 y calcula ~1 h de paseo y compras
 - [x] **Costilla fuera del roner** ✅ y en la nevera (dicho a las 17:49)
-- [ ] ⚠️ **Costilla: de la nevera al congelador antes de salir a la ópera**, sin abrir la bolsa y en plano. Si no pasó por agua con hielo → antes, baño con el hielo que hay (1 bolsa de 2 kg; no cabe más en el congelador) y **agua fría del grifo**, que sale muy fría → ❄️ sin abrir
+- [x] **Costilla: en el congelador** ✅ («ya está todo dentro», 23:01) · ~~de la nevera al congelador antes de salir~~, sin abrir la bolsa y en plano. Si no pasó por agua con hielo → antes, baño con el hielo que hay (1 bolsa de 2 kg; no cabe más en el congelador) y **agua fría del grifo**, que sale muy fría → ❄️ sin abrir
 - [x] ~~Relleno del canelón~~ · ~~cebolla roja encurtida~~ (hecha el 22)
 - [ ] **Antes de irse:** congelador a −20 °C y botón **Holiday apagado** (pone la nevera a 17 °C)
 - [ ] **Vaso con hielo y una moneda encima** en el cajón del salmonete (avisa si hubo un corte de luz entre el 24 y el 27)
@@ -130,7 +130,7 @@
 - [ ] **Gnocchi: 40** (20 Nochebuena + 20 Navidad; los otros 40 se quedan para el 31)
 
 **De la nevera → nevera portátil**
-- [ ] **Salmón ahumado** (se compra hoy en San Miguel; regalo, no va a los gastos)
+- [x] ~~**Salmón ahumado**~~ → **lo compra la suegra** (23 dic)
 - [ ] **Parmesano** (para la salsa de los gnocchi)
 
 **En una bolsa**

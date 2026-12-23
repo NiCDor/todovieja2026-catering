@@ -11,7 +11,7 @@
 6. **Etiqueta cada bolsa** con plato, cantidad y fecha, **antes de llenarla** (vacía y seca: luego no se escribe bien; el anfitrión pide que se le recuerde siempre). Rotulador permanente **sobre cinta de carrocero** (directo en la bolsa se borra con la escarcha: pasó el 20 dic con los caldos). **22 dic, 20:56:** la cinta de carrocero **se despega** en el congelador → el anfitrión prueba con las **bolsas zip nuevas y el rotulador nuevo**, que pinta mejor. Ver el mié 23 cómo han aguantado.
 
 ## 🎛️ Panel del Haier (22 dic)
-- ✅ **Puesto el mar 22 a las ~15:40:** congelador a −20 °C y Super Freeze encendido (visto en foto; Eco y Holiday apagados). Se apagará solo hacia las **17:40 del jue 24** y seguirá a −20 °C.
+- ✅ **Puesto el mar 22 a las ~15:40:** congelador a −20 °C y Super Freeze encendido (visto en foto; Eco y Holiday apagados). Se apagará solo hacia las **17:40 del jue 24** y seguirá a −20 °C. **23 dic, 23:01:** hace ruido y el anfitrión se va 4 días; recomendado **dejarlo puesto**, que se apaga solo.
 - **Modelo: Haier HDPW7620ANPK** (2D 60 Series 7 Pro, No Frost, Wi-Fi).
 - **Orden:** 1) ZONE hasta Freezer → **−20 °C** · 2) Super Freeze. Al revés no deja cambiar la temperatura.
 - **Super Freeze (recomendado el mar 22):** congela más rápido lo fresco y evita que se caliente lo ya congelado. Se apaga solo a las **50 h** y vuelve a la temperatura fijada; también se apaga pulsando otra vez. No es imprescindible: con −18/−20 °C y 5 días completos el salmonete cumple.
@@ -34,12 +34,12 @@
 | Huesos crudos de la tanda 2 (temporal) | bolsas | ~4 L | 16 | 17 (nevera) → se liberan el 18 |
 | Rabo deshuesado + jugo (1 kg en crudo) | 1 bolsa plana | 1 L | 18 | 29 noche |
 | Carrilleras de ternera (reserva) | 2 bolsas | 2 L | 18 | 30 (solo si se prevé que hagan falta) |
-| Crema calabaza (**chupitos**) | **2 tarros grandes de aceitunas** + tanda 3 (1 o 2 tarros) | ~1,5 L o algo más | 19 ✅ · 23 (hecha, enfriándose; falta meterla) | **29 a las 10:00** (nevera) |
+| Crema calabaza (**chupitos**) | **2 tarros grandes de aceitunas** + tanda 3 (1 o 2 tarros) | ~1,5 L o algo más | 19 ✅ · 23 ✅ (falta saber si 1 o 2 tarros) | **29 a las 10:00** (nevera) |
 | Patatas fritas (triple cocción) | ❄️ **5 bolsas de ~236 g** (~1,2 kg; 2 kg en crudo) | ~2,5 L | 18 ✅ | **No**: se fríen congeladas |
 | Gnocchi (**80**: 40 Todovieja + 20 Nochebuena + 20 Navidad) | 2 bolsas zip de 40 | 1 L | **21 ✅** | **No**: se cuecen congelados |
 | ~~Salsa de tomate de los gnocchi~~ | **no se congela** (22 dic): se hace el 30 | — | — | — |
 | Relleno canelón (media receta) | **2 bolsas llenas** | menos de lo previsto (2,5 L) | **21 noche ✅** | 27 tarde |
-| Costilla del saam (al vacío, 840 g) | bolsas de vacío planas | ~1 L | 23 (en la nevera a las 17:49; falta meterla) | 29 (nevera) |
+| Costilla del saam (al vacío, 840 g) | bolsas de vacío planas | ~1 L | 23 ✅ | 29 (nevera) |
 | Salmonete ✅: 8 bolsas al vacío, 44 tiras (5 de 6, 2 de 5, 1 de 4) | bolsas planas, una capa | ~2–2,5 L | 22 | **30 a las 9:00: 3 bolsas de 6** (nevera) · 28 por la mañana: la de 4 (prueba) |
 | Langostinos crudos (~35, ya en el congelador) | caja | ~1,5 L | ya está | 30 (nevera, 24 h) |
 | **Aceite de albahaca** (~250 g, filtrado) | bote de cristal, de pie, lleno casi a ras | ~0,3 L | 21 ✅ | **29 noche (nevera)** → tomate del 31 |

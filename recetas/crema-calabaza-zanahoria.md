@@ -2,7 +2,7 @@
 
 | Planificación | |
 |---|---|
-| Estado | ❄️ **2 tarros grandes de aceitunas, ~1 L** (19 dic) · ✅ **tanda 3 hecha el mié 23**, un poco más generosa que las otras: triturada y enfriándose a las 17:48 · 🔲 **falta pasarla al tarro (o tarros) y congelarla** |
+| Estado | ❄️ **2 tarros grandes de aceitunas, ~1 L** (19 dic) · ✅ **tanda 3 hecha el mié 23**, un poco más generosa que las otras: ❄️ en el congelador esa noche (falta saber si 1 o 2 tarros) |
 | Uso | **Un chupito por persona, en la cena** (22 dic; antes, copita de ~20 cl) |
 | Cuándo | ✅ Hecha el **sáb 19** (tandas 1 y 2) y el **mié 23** (tanda 3) · a la nevera el **mar 29 a las 10:00**, con el caldo (los tarros tardan más que una bolsa plana) · calentar el 31 |
 | ¿Congela? | **Sí** (decisión del 18): bolsas planas al congelador. El 30, a la nevera para descongelar |
