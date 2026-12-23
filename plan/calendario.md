@@ -111,12 +111,12 @@
 - [x] **Salmonete** ✅ cortado en tiras y al vacío: 5 bolsas de 6 + 2 de 5 + 1 de 4 (44 tiras). Falta apuntar la hora de la última. Detalle en [la ficha](../recetas/nigiri-salmonete.md)
 - [x] **Costilla:** salmuera desde las ~20:15 ✅ → **en el roner desde las ~22:45** ✅ (65 °C, 18 h) → sale el mié a las ~16:45
 
-### Mié 23 · Teletrabajo · ópera a las 19:00 · después, Guadalajara
+### Mié 23 · Teletrabajo · ópera a las 19:30 · después, Guadalajara
 > ⚠️ **Todo lo de esta lista, cerrado antes de salir a la ópera.** La nevera portátil, preparada; los gnocchi salen del congelador en el último momento.
 - [x] ~~Mañana: **canelón** → rustido~~ → adelantado al **sáb 19**
 - [ ] **Mañana · crema de calabaza, ½ L más** (tiene todos los ingredientes) → enfriar en **agua fría del grifo**, cambiándola (sale muy fría; no hace falta hielo) → 1 tarro, o 2 si hay fuerzas (¾, etiquetados antes de llenarlos; la calabaza ya está en casa) → ❄️ antes de irse
 - [ ] **~14:00 · Crackers de nori en la tienda china de Mostenses** (está al lado): 5 paquetes de 10 (4 Todovieja + 1 Guadalajara). Falta el tique
-- [ ] **17:30, al salir de trabajar, con Laika · Compra: Hermanos Ortiz** (**piparras y aceitunas**) **→ Típicos Market** (ya sin los crackers de nori) **→ Black Pepper Co** (especias) **→ Frutería San Miguel** (salmón ahumado para Guadalajara) → lista en `compras/compras.md`. Al volver, fotos de los tiques. ⚠️ Ópera a las 19:00
+- [ ] **17:30, al salir de trabajar, con Laika · Compra: Hermanos Ortiz** (**piparras y aceitunas**) **→ Típicos Market** (ya sin los crackers de nori) **→ Black Pepper Co** (especias) **→ Frutería San Miguel** (salmón ahumado para Guadalajara) → lista en `compras/compras.md`. Al volver, fotos de los tiques. Ópera a las 19:30: sale de casa a las 17:30 y calcula ~1 h de paseo y compras
 - [ ] **~16:45 (18 h después de meterla) · costilla fuera del roner**, antes del paseo → baño con el hielo que hay (1 bolsa de 2 kg; no cabe más en el congelador) y **agua fría del grifo**, que sale muy fría → ❄️ sin abrir
 - [x] ~~Relleno del canelón~~ · ~~cebolla roja encurtida~~ (hecha el 22)
 - [ ] **Antes de irse:** congelador a −20 °C y botón **Holiday apagado** (pone la nevera a 17 °C)

@@ -512,3 +512,4 @@ Registro de sesiones de trabajo con Claude.
 - **13:58 · Mercadona (tique, 4,85 €):** 2 envases de jalapeños, sal fina, hielo de 2 kg (para la costilla de las 16:45) y bolsa. Total de gastos: **351,68 €**. **Yogur griego: ya lo tenía comprado** (dicho por el anfitrión); con 1 pollo hacen falta ~80 g. Compras y gastos cambiados.
 - **14:01 · Plan de hoy (dicho por el anfitrión):** ahora, **crackers de nori en Mostenses** (está al lado; ya no en Típicos), y manda el tique. **17:30, al salir de trabajar, con Laika:** Hermanos Ortiz (piparras y **aceitunas**), Típicos y Black Pepper Co. Compras, calendario y ficha cambiados.
 - **14:01 · Costilla (16:45):** se enfría con la bolsa de hielo de 2 kg y agua fría del grifo; no le cabe más hielo en el congelador. Calendario cambiado.
+- **14:02 · Ópera a las 19:30** (no a las 19:00). Sale de casa a las 17:30 y calcula ~1 h para el paseo de Laika y todas las compras. Calendario cambiado.
