@@ -191,7 +191,7 @@
 - Mié 30: **2 moldes de pan integral** (recena) — reserva ya cambiada del 23 al 30
 - Jue 31: **pan de semillas entero rebanado** (coronation) + **2 bastones/pistolas** tipo baguette (carne de la cena) — reservar por teléfono el vie 18
 
-**Soplete:** tiene uno de butano recargable (regalo, de 2007, sin usar). Necesita **bote de gas butano de mecheros** (estanco/ferretería). Opciones: probarlo, comprar uno nuevo (~20–30 €) o pedir el del cuñado en Guadalajara. Si se practica nigiri con soplete antes del 31, hace falta antes.
+**Soplete:** tiene uno de butano recargable (regalo, de 2007, sin usar). Necesita **bote de gas butano de mecheros** (estanco/ferretería). Opciones: probarlo, comprar uno nuevo (~20–30 €) o pedir el del cuñado en Guadalajara. Si se practica nigiri con soplete antes del 31, hace falta antes. **23 dic:** se lleva el suyo a Guadalajara y lo gestiona allí.
 
 ## 🎒 Extra para Guadalajara (añadido el 18 dic)
 - [ ] Crackers de nori (Típicos Market, mié 23): un paquete más, aparte de los de Todovieja

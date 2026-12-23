@@ -125,10 +125,24 @@
 - [ ] **Vaso con hielo y una moneda encima** en el cajón del salmonete (avisa si hubo un corte de luz entre el 24 y el 27)
 - [ ] Inventario rápido del congelador y nevera casi vacía antes de irte
 
-### 🎒 Para llevar a Guadalajara (mié 23, después de la ópera) · añadido el 18 dic
-- [ ] **Gnocchi: 40 para la familia** (20 Nochebuena + 20 Navidad; los otros 40 se quedan para el 31) de la tanda del lun 21 → nevera portátil con acumuladores, que no se descongelen por el camino
-- [ ] **Salsa de los gnocchi: se hace allí**, en la cocina de la suegra (receta ×1 para 40 gnocchi; sirve de prueba para la del 31). Llevar o comprar allí: 1 cebolla pequeña, 1 diente de ajo, 2 cdas de tomate concentrado (hay en casa: mirar cuánto queda), 60–80 ml de vino blanco, 150–200 ml de nata para montar 35 %, parmesano. Preguntar si hay **batidora**. Apuntar cómo sale
-- [ ] **Crackers de nori** (1 paquete, Típicos Market), **furikake** (Black Pepper Co) y **salmón ahumado**, comprados el mié 23 → para el plato de cracker de alga con salmón que le han pedido
+### 🎒 Para llevar a Guadalajara (mié 23, después de la ópera) · checklist del 23 dic, 17:52
+**Del congelador, en el último momento → nevera portátil con acumuladores**
+- [ ] **Gnocchi: 40** (20 Nochebuena + 20 Navidad; los otros 40 se quedan para el 31)
+
+**De la nevera → nevera portátil**
+- [ ] **Salmón ahumado** (se compra hoy en San Miguel)
+- [ ] **Parmesano** (para la salsa de los gnocchi)
+
+**En una bolsa**
+- [ ] **Algas nori:** 1 paquetito de 10
+- [ ] **Furikake** (se compra hoy en Black Pepper Co)
+- [ ] **Tomate concentrado:** 2 cdas, mirar cuánto queda
+- [ ] **Soplete:** se lo lleva y lo gestiona allí (carga de gas o el del cuñado). ⚠️ **Tiene que volver:** hace falta el lun 28
+- [ ] _Opcional:_ **cucharillas**. ⚠️ Si van, contarlas y que vuelvan: hay ~40 y el 31 hacen falta todas
+
+**Resto de la salsa de los gnocchi** (receta ×1; se hace en la cocina de la suegra y sirve de prueba para la del 31) · llevar o conseguir allí:
+- [ ] 1 cebolla pequeña · 1 diente de ajo · 60–80 ml de vino blanco · 150–200 ml de nata para montar 35 % (hay en casa)
+- [ ] Preguntar si hay **batidora** · apuntar cómo sale
 
 ## 24–27 · Fuera
 - Nada. Antes de salir, comprobar que el congelador cierra bien y está a −18 °C.
@@ -145,7 +159,7 @@
 - [x] **Tarta de queso de Toti:** **la hace Clara, con su receta** (22 dic, 21:09)
 - [ ] Pedir a Clara la lista de ingredientes de la tarta y del bizcocho antes de la compra del lun 28 (con los huevos: no están en la cuenta de ~30) y repartir el horno del 30
 - [x] **Crema:** hay 2 tarros, ~1 L; chupito en la cena para ~30 personas → **½ L más el mié 23 por la mañana**, 1 tarro
-- [ ] **Soplete** para la prueba del 28: pedir el del cuñado en Guadalajara (24–27) o comprar uno
+- [ ] **Soplete** para la prueba del 28: se lleva el suyo a Guadalajara y lo gestiona allí (24–27); que vuelva a Madrid
 - [ ] **Panic:** el pan de semillas y los 2 bastones se recogen **el 31**, como estaba (decidido el 22 dic, 21:21: recién hecho no se pone duro). El molde de la recena, el 30. Confirmar la reserva y que abren el 31
 - [x] **Cárnico:** ✅ **encargado** (23 dic): croquetas, picaña del tartar, wagyu y filetes de lomo alto. Se recoge el 31 por la mañana
 
