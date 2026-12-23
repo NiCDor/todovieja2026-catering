@@ -35,7 +35,7 @@
 
 **Hermanos Ortiz**
 - [ ] Aceitunas rellenas de anchoa: **~6 botes** de ~350 g (200 para 100 gildas + 1 bote para la ensaladilla). Revisar cuántas trae cada bote
-- [ ] **Piparras dulces: ~100** (y unas pocas más para el tartar)
+- [x] **Piparras dulces** 🟢 6 uds. de 3,50 € (23 dic) · contar en casa que haya ~140
 
 **Bienvenuti in Italia** (Blasco de Garay, 26, cerca de Hermanos Ortiz)
 - [ ] **Pan pergamino** (~40 trozos) para el tartar
@@ -210,7 +210,8 @@
 **Covirán (19:06):** 🟢 Tabasco normal comprado · ❌ crackers de maíz: no hay (preguntar cuándo los traen; margen hasta el 29) · **Tabasco verde (jalapeño): no hay → Típicos Market** · yogur griego ×2 (solo si caduca después del 31) · Tabasco normal y verde (no había en Mercadona) · **jalapeños en rodajas** (se olvidaron en Mercadona) · placas de canelón (~45) · crackers de maíz (~40, si hay) · nata si hay buena opción.
 
 **🚶 Mié 23 · 17:30, con Laika · ruta: Hermanos Ortiz → (Bienvenuti) → Típicos Market → Black Pepper Co → Frutería San Miguel** (el orden lo dio el anfitrión el 22 dic, 21:26):
-- [ ] **Hermanos Ortiz:** **~140 piparras** (100 gildas + ~40 coronation), cubiertas de su líquido, nevera · **aceitunas rellenas de anchoa, ~6 botes** (confirmado el 23 dic; pesan)
+- [x] **Hermanos Ortiz: piparras** 🟢 6 uds. (necesarias ~140: 100 gildas + ~40 coronation; contarlas en casa), cubiertas de su líquido, nevera
+- [ ] **Hermanos Ortiz: aceitunas rellenas de anchoa, ~6 botes** (pesan) · ⚠️ no salen en el tique del 23 dic (hay 3 € de «varios»): por confirmar; si faltan, el lun 28
 - [x] **Mostenses: crackers de nori** 🟢 9 paquetitos de 10 = ~90 (según la tienda; 1 paquetito para Guadalajara) + **jengibre para sushi** 360 g 🟢
 - [ ] _Propuesto:_ **Bienvenuti in Italia** (Blasco de Garay, 26), entre Ortiz y Típicos: pan pergamino, ~40 trozos (aguanta)
 - [ ] **Típicos:** totopos grandes y gruesos (2 bolsas) · aceite de sésamo tostado · Tabasco verde de jalapeño · ~~crackers de nori~~ (→ Mostenses, a mediodía) · ~~jalapeños~~ (🟢 Mercadona, 23 dic) · mirar si hay crackers de maíz (~40)
