@@ -163,7 +163,7 @@
 - [ ] **Panic:** el pan de semillas y los 2 bastones se recogen **el 31**, como estaba (decidido el 22 dic, 21:21: recién hecho no se pone duro). El molde de la recena, el 30. Confirmar la reserva y que abren el 31
 - [x] **Cárnico:** ✅ **encargado** (23 dic): croquetas, picaña del tartar, wagyu y filetes de lomo alto. Se recoge el 31 por la mañana
 
-**Compras que no tenían día → lun 28:** Hermanos Ortiz (aceitunas, piparras), Bienvenuti (pan pergamino), anchoas y pan rallado (sal de anchoa: no estaban en ninguna lista), dashi o kombu + katsuobushi (nikiri), y el resto, en **Lidl**. Ver `compras/compras.md`.
+**Compras que no tenían día → lun 28:** aceitunas rellenas de anchoa (~4 botes más; las piparras ya están), Bienvenuti (pan pergamino), anchoas y pan rallado (sal de anchoa: no estaban en ninguna lista), dashi o kombu + katsuobushi (nikiri), y el resto, en **Lidl**. Ver `compras/compras.md`.
 
 ### 🦅 Vista de pájaro · 27 al 31 (diseñada el 22 dic, 21:09; por confirmar)
 **Si algo no coincide con las listas de abajo, manda esta.** Horas del anfitrión: dom desde las **18:00** (2 h, hasta el paseo de Laika); lun, mar y mié, enteros (al mediodía, paseador). **Objetivo: el jueves, lo mínimo de lo mínimo: descansar, sin agobio y sin llegar cansado a las uvas.**

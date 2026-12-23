@@ -34,7 +34,7 @@
   - ~~Pollo del coronation~~ → **pollo ya asado en 4 trozos, en Mercadona, el 29** (cambio del 21 dic)
 
 **Hermanos Ortiz**
-- [ ] Aceitunas rellenas de anchoa: **~6 botes** de ~350 g (200 para 100 gildas + 1 bote para la ensaladilla). Revisar cuántas trae cada bote
+- [ ] Aceitunas rellenas de anchoa: **~6 botes** de ~350 g (200 para 100 gildas + 1 bote para la ensaladilla) · 🟢 2 comprados el 23 dic → **faltan ~4** (lun 28). Contar cuántas trae cada bote
 - [x] **Piparras dulces** 🟢 6 uds. de 3,50 € (23 dic) · contar en casa que haya ~140
 
 **Bienvenuti in Italia** (Blasco de Garay, 26, cerca de Hermanos Ortiz)
@@ -78,7 +78,8 @@
 
 ## Lun 28 · compra (rehecha el 22 dic)
 > **22 dic, 21:25: el lunes se va al LIDL, no a Mercadona.** Esta lista sustituye a la «segunda compra en Mercadona» de más abajo. Lo que no haya en Lidl → Mercadona, el mar 29 (se va igualmente, por el pollo asado).
-- ~~Hermanos Ortiz~~ → **mié 23** (piparras, y de paso las aceitunas; ver abajo). Lo que no se compre ese día, el lunes
+- [ ] **Aceitunas rellenas de anchoa: ~4 botes más** (hay 2 del 23 dic; hacen falta ~6: 200 aceitunas para las gildas + 1 bote para la ensaladilla). Antes de ir, mirar cuántas trae cada bote y ajustar
+- ~~Hermanos Ortiz: piparras~~ 🟢 compradas el 23 dic
 - [ ] **Bienvenuti in Italia:** pan pergamino (~40 trozos), **si no se compró el mié 23** (pilla de camino)
 - [ ] **LIDL**
   - [ ] **Mac n cheese:** ~450 g de cheddar curado (o gouda / gruyère) en pieza · ~190 g de mozzarella de baja humedad · cuña de parmesano ~250 g · ~700 g de pasta corta rugosa · panko
@@ -211,7 +212,7 @@
 
 **🚶 Mié 23 · 17:30, con Laika · ruta: Hermanos Ortiz → (Bienvenuti) → Típicos Market → Black Pepper Co → Frutería San Miguel** (el orden lo dio el anfitrión el 22 dic, 21:26):
 - [x] **Hermanos Ortiz: piparras** 🟢 6 uds. (necesarias ~140: 100 gildas + ~40 coronation; contarlas en casa), cubiertas de su líquido, nevera
-- [ ] **Hermanos Ortiz: aceitunas rellenas de anchoa, ~6 botes** (pesan) · ⚠️ no salen en el tique del 23 dic (hay 3 € de «varios»): por confirmar; si faltan, el lun 28
+- [x] **Hermanos Ortiz: aceitunas rellenas de anchoa** 🟢 2 botes · faltan ~4 → **lun 28**
 - [x] **Mostenses: crackers de nori** 🟢 9 paquetitos de 10 = ~90 (según la tienda; 1 paquetito para Guadalajara) + **jengibre para sushi** 360 g 🟢
 - [ ] _Propuesto:_ **Bienvenuti in Italia** (Blasco de Garay, 26), entre Ortiz y Típicos: pan pergamino, ~40 trozos (aguanta)
 - [ ] **Típicos:** totopos grandes y gruesos (2 bolsas) · aceite de sésamo tostado · Tabasco verde de jalapeño · ~~crackers de nori~~ (→ Mostenses, a mediodía) · ~~jalapeños~~ (🟢 Mercadona, 23 dic) · mirar si hay crackers de maíz (~40)
