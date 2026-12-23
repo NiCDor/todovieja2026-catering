@@ -3,7 +3,7 @@
 | Planificación | |
 |---|---|
 | Estado | ✅ Decidido: **se compran hechas** en **Cárnico (c/ Eloy Gonzalo, Madrid)**, la carnicería habitual |
-| Cuándo | **Comprar el 29–30** (frescas) → nevera → freír al momento el 31 |
+| Cuándo | **Recoger en Cárnico el 31 por la mañana** (encargadas el 23 dic) → nevera → freír al momento |
 | ¿Congela? | No: **vienen frescas** y no ocupan congelador |
 | Cantidad 35 pax | ✅ **4 bandejas de 12** (encargo del 20 dic, por si acaso) · 1 por persona · **fritura en una tanda en la comida; ese aceite se tira** |
 | Delegable | No (freír lo hace el anfitrión) |
@@ -11,7 +11,7 @@
 ## Pendiente de confirmar en Cárnico
 - [ ] ¿Cuántas croquetas trae cada bandeja? (se cree que 12)
 - [x] Son **frescas**
-- [ ] ¿Hay que encargarlas para Nochevieja?
+- [x] ¿Hay que encargarlas para Nochevieja? → ✅ **Encargadas** (23 dic), se recogen el 31 por la mañana
 - [ ] ¿De qué sabores las tienen?
 
 ## Cuándo comprarlas

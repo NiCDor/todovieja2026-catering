@@ -13,7 +13,7 @@
 
 **Fuente:** [receta original](fuentes/steak-tartar-diegodoal.md) ([vídeo, receta nº 5](https://youtu.be/QCg-7yvhjSc))
 
-> ✅ **Encargo del 20 dic: 1 kg de picaña de ternera cortada a cuchillo** (Cárnico, recoger el 31 a primera hora). **5 yemas pasteurizadas** (huevos del lun 21, roner el 30).
+> ✅ **Encargado (23 dic): 1 kg de picaña de ternera cortada a cuchillo** (Cárnico, recoger el 31 a primera hora). **5 yemas pasteurizadas** (huevos del lun 21, roner el 30).
 
 > ⚖️ **Reescalado a 35 bocados (16 dic):** la tabla está calculada para ×5. Para 35 montaditos de ~30 g, usar **×4,2 → ~1,05 kg de carne limpia (~1,2 kg en bruto), 4 yemas** y el resto en proporción.
 

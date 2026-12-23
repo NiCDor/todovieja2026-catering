@@ -25,7 +25,7 @@
 ## Vie 18 · Ruta de siempre (paseo de las 13:00)
 **Cárnico**
 - [ ] Rabo de toro **1 kg** (para guisar el sáb 19) → **encargado; se recoge el vie 18 por la noche**
-- [ ] **Encargar** → ⚠️ **pendiente (20 dic): llamar a Cárnico**. **Encargo definitivo (20 dic), 4 cosas, todo se recoge el 31 por la mañana:**
+- [x] **Encargar** → ✅ **encargado (apuntado el 23 dic)**. Cantidades, las del encargo definitivo del 20 dic: 4 cosas, todo se recoge el 31 por la mañana:
   - **Wagyu: 5 filetes, lo más finos posible** (como el de la prueba: ~130 g → 8 nigiris cada uno → ~40 nigiris)
   - **Croquetas: 4 bandejas** de 12 (por si acaso)
   - **Steak tartar: 1 kg de picaña de ternera, cortada a cuchillo** → a primera hora, en el paseo de Laika

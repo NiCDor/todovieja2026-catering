@@ -144,7 +144,7 @@
 - [x] **Crema:** hay 2 tarros, ~1 L; chupito en la cena para ~30 personas → **½ L más el mié 23 por la mañana**, 1 tarro
 - [ ] **Soplete** para la prueba del 28: pedir el del cuñado en Guadalajara (24–27) o comprar uno
 - [ ] **Panic:** el pan de semillas y los 2 bastones se recogen **el 31**, como estaba (decidido el 22 dic, 21:21: recién hecho no se pone duro). El molde de la recena, el 30. Confirmar la reserva y que abren el 31
-- [ ] **Cárnico:** no consta la llamada del encargo
+- [x] **Cárnico:** ✅ **encargado** (23 dic): croquetas, picaña del tartar, wagyu y filetes de lomo alto. Se recoge el 31 por la mañana
 
 **Compras que no tenían día → lun 28:** Hermanos Ortiz (aceitunas, piparras), Bienvenuti (pan pergamino), anchoas y pan rallado (sal de anchoa: no estaban en ninguna lista), dashi o kombu + katsuobushi (nikiri), y el resto, en **Lidl**. Ver `compras/compras.md`.
 
@@ -187,7 +187,7 @@
 - [ ] **Nikiri y sushi-zu** (aguantan semanas)
 - [ ] **Práctica de nigiri** en la comida (150 g de arroz, formado de 13 g, con pescado barato o atún congelado apto para crudo) · 🧪 **prueba del nigiri de salmonete** (primera vez): la **bolsa de 4 tiras** (**a la nevera el mismo 28 a primera hora**) · **sin arroz**: solo el lomo, cortes en la piel + soplete · **soplete listo**
 - [ ] **Panic:** confirmar el molde de la recena (se recoge el 30) y el pan de semillas + 2 bastones (se recogen el 31)
-- [ ] Llamar a Cárnico: confirmar los encargos (**todo se recoge el 31 por la mañana**: croquetas, **lomo alto y wagyu fileteado** y **el tartar cortado a cuchillo para el 31 a primera hora** (preguntar a qué hora abren el 31; se recoge en el paseo de Laika)
+- [ ] Cárnico: ✅ **ya encargado (23 dic)**; solo falta saber a qué hora abren el 31 y, si se quiere, reconfirmar (**todo se recoge el 31 por la mañana**: croquetas, **lomo alto y wagyu fileteado** y **el tartar cortado a cuchillo para el 31 a primera hora** (preguntar a qué hora abren el 31; se recoge en el paseo de Laika)
 - [ ] Noche: pasar a la nevera la **costilla del saam** (sin abrir la bolsa)
 
 ### Mar 29 · Mañana y tarde

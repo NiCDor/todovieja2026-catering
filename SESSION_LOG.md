@@ -505,3 +505,6 @@ Registro de sesiones de trabajo con Claude.
 - [ ] **Etiquetas:** comprobar el mié 23 que se leen las del salmonete (rotulador directo en la bolsa) y las de las bolsas zip nuevas.
 - [ ] Salsa de tomate de los gnocchi: en Guadalajara (prueba) y el mié 30 (la del 31).
 - [ ] Saam, los documentos no coinciden: la ficha saca y reduce el jugo el **30**, el calendario el **29**.
+
+## 2026-12-23
+- **10:00 · Cárnico: encargo hecho ✅** (lo dice el anfitrión): **croquetas, picaña del tartar, wagyu y filetes de lomo alto**. No ha dicho cantidades nuevas, así que valen las del 20 dic: 4 bandejas, 1 kg cortada a cuchillo, 5 filetes muy finos y 3 filetes muy gordos. Se recoge todo el **31 por la mañana**. Falta saber: a qué hora abren el 31. Compras, calendario y fichas cambiados.

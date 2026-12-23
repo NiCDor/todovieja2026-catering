@@ -5,7 +5,7 @@
 | Estado | ✅ Receta del anfitrión (sellado inverso) |
 | Cuándo | Recoger en Cárnico **el 31 por la mañana** (paseo de Laika, con el wagyu y el tartar; decidido el 18 dic) · salar **el 31** · horno en la **cena** |
 | ¿Congela? | No |
-| Cantidad 35 pax | ✅ **Encargo del 20 dic: 3 filetes muy gordos** de lomo alto (de la finca o el que más guste en Cárnico) · antes: 2–3 piezas de ~0,5 kg |
+| Cantidad 35 pax | ✅ **Encargado (23 dic): 3 filetes muy gordos** de lomo alto (de la finca o el que más guste en Cárnico) · antes: 2–3 piezas de ~0,5 kg |
 | Delegable | Cortar: no; emplatar: sí |
 
 ## Ingredientes
