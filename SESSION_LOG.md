@@ -523,3 +523,6 @@ Registro de sesiones de trabajo con Claude.
 - **18:02 · Aceitunas:** los 3 € de «varios» eran **2 botes de aceitunas**. Hacen falta ~6 → **~4 más, en la compra del lun 28**. Compras, gastos y calendario cambiados.
 - **18:28 · Salmón de Guadalajara:** es un regalo, **no se apunta en los gastos** (dicho por el anfitrión). El de Todovieja (2 paquetes) sigue para el mar 29. Compras, calendario y gastos cambiados.
 - **23:01 · Congelador:** «ya está todo dentro» (costilla y crema, por tanto, congeladas; falta saber cuántos tarros). La nevera sigue haciendo ruido: recomendado no quitar el Super Freeze, se apaga solo el jue 24 hacia las 17:40. **Salmón de Guadalajara:** lo compra la suegra. Pendiente: tiques de Típicos y Black Pepper Co.
+
+## 2026-12-26
+- **14:30 · Cárnicas Mulas, Salamanca (tique, 35,24 €):** lomo reserva, 0,705 kg a 49,99 €/kg. Total de gastos: **419,92 €**. [ ] Por confirmar: si se suma al lomo ibérico de Esther y Javi en el picoteo o va aparte (ficha y menú sin cambiar).

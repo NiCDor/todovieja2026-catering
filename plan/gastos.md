@@ -20,5 +20,6 @@
 | 23 dic | Mercadona | Jalapeños picantes ×2 (2 × 1,65) 3,30 · sal fina 0,45 · hielo en cubitos 2 kg 0,95 · bolsa 0,15 | 4,85 € | |
 | 23 dic | Tienda china (Pza. de los Mostenses, 13) | Algas nori en paquetitos, 3 packs de 3 × 7 g (3 × 2,25) 6,75 · jengibre para sushi 360 g 2,25 | 9,00 € | Incluye las algas de Guadalajara |
 | 23 dic | Hermanos Ortiz (c/ Fernando el Católico) | Piparra dulce, 6 uds. (6 × 3,50) 21,00 · aceitunas, 2 botes 3,00 | 24,00 € | Las aceitunas salen como «varios» |
+| 26 dic | Cárnicas Mulas (Avda. Mirat 15, Salamanca) | Lomo reserva, 0,705 kg a 49,99 €/kg | 35,24 € | Aparte del lomo ibérico regalado (0 €) |
 
-**Total:** 384,68 €
+**Total:** 419,92 €
