@@ -15,7 +15,7 @@
 - [ ] Por confirmar: si se mantienen los 5 sándwiches o se hacen menos.
 
 ## Ingredientes
-- **Pan de molde de Panic: 1 molde** (hacen falta 10 rebanadas) · miércoles o viernes → recoger el **30** con el pan de semillas
+- **Pan de molde de Panic: 1 molde** (hacen falta 10 rebanadas) · miércoles o viernes → recoger el **30** (el de semillas, el 31)
 - **Queso emmental en lonchas: ~10 lonchas (~200 g)**, 2 por sándwich
 - **Pavo en lonchas: ~10–15 lonchas (~150 g)**, 2–3 por sándwich
 - **Mantequilla: ~100 g** (mucha: las dos caras de fuera bien untadas) → comprar una pastilla de 250 g

@@ -56,8 +56,8 @@
 Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión; en _cursiva_, lo que pueden hacer los ayudantes.**
 
 ### Mañana (9:00–13:45)
-- [ ] 9:00 · Repaso: sacar a la vista la lista de bandejas del 30
-- [ ] **Paseo de Laika → Cárnico y Panic** (pan de semillas y 2 bastones) (va el anfitrión, sin madrugar; de vuelta en casa hacia las 12:00): recoger la carne del tartar (picaña de ternera) cortada a cuchillo, **el wagyu (5 filetes muy finos), el lomo alto (3 filetes muy gordos) y las croquetas (5 bandejas de 10)** → directa a la nevera, en lo más frío
+- [ ] Al volver del paseo · Repaso: sacar a la vista la lista de bandejas del 30
+- [ ] **Paseo de Laika → 9:00 Cárnico → Panic a la vuelta** (pan de semillas y 2 bastones) (va el anfitrión; hora confirmada el 27 dic. Llevar bolsa isotérmica con acumulador: la carne del tartar pasa por Panic antes de llegar a casa): recoger la carne del tartar (picaña de ternera) cortada a cuchillo, **el wagyu (5 filetes muy finos), el lomo alto (3 filetes muy gordos) y las croquetas (5 bandejas de 10)** → directa a la nevera, en lo más frío
 - [ ] **Tartar**: al volver de Cárnico, picar cebolla roja y pepinillo agridulce (5 min) → escurrir → táper en la nevera
 - [ ] **Langostinos**: pelar → nevera sobre hielo (se sirven crudos: lo más tarde posible)
 - [ ] **Salmonete**: secar, cortar en diagonal: **tira gruesa en 3, tira fina en 2** (12–15 g por pieza; ajustar según la prueba del 28), incisiones en la piel → nevera, piel hacia arriba

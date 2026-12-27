@@ -141,14 +141,12 @@
     },
     {
       "id": "28", "dia": "Lun 28", "franja": "Día entero", "carga": 3, "fase": "fresco",
-      "resumen": "Crema de calabaza, nikiri y llamadas de encargos",
+      "resumen": "Compra, nikiri y práctica de nigiri",
       "bloques": [
         {"nombre": "Mañana", "tareas": [
           ["13:30", "Práctica de nigiri en la comida: 150 g de arroz, formado de 13 g", "cocina"],
           ["09:00", "Compra: Frutería San Miguel (calabaza, zanahoria, puerro, ajo) + Lidl o Mercadona (boquerones, lácteos, quesos, caldo para la crema, secos + recena: emmental, pavo y mucha mantequilla)", "compra"],
-          ["10:30", "Crema de calabaza en tandas, olla exprés → enfriar rápido → nevera", "cocina"],
-          ["12:00", "Llamar a Cárnico: encargos del 30, pollo del 29 y tartar cortado a cuchillo para el 31 a primera hora (¿a qué hora abren?)", "compra"],
-          ["12:30", "Encargar en Panic el pan de semillas rebanado y el pan de molde de la recena (solo miércoles y viernes), para recoger el 30", "compra"]
+          ["10:30", "Crema de calabaza en tandas, olla exprés → enfriar rápido → nevera", "cocina"]
         ]},
         {"nombre": "Tarde", "tareas": [
           ["17:00", "Nikiri y sushi-zu (aguantan semanas)", "cocina"],
@@ -190,7 +188,7 @@
           ["12:30", "Coronation: mezclar la salsa con el pollo → nevera", "monta"]
         ]},
         {"nombre": "Tarde", "tareas": [
-          ["17:00", "Recoger en Cárnico: lomo alto, croquetas, wagyu fileteado · pan de Panic (semillas + molde de la recena)", "compra"],
+          ["17:00", "Panic: recoger el pan de molde de la recena", "compra"],
           ["17:45", "Canelones: placas + bechamel → cada uno en su cucharita, en la bandeja del horno → film → nevera", "monta"],
           ["18:45", "Mac and cheese: montar en la bandeja → nevera", "monta"],
           ["19:15", "Cortar el salmón ahumado → nevera, tapado", "monta"],
@@ -209,8 +207,8 @@
   ],
   "dia31": {
     "manana": [
-      ["09:00", "Repaso: sacar a la vista la lista de bandejas del 30", ""],
-      ["09:15", "Paseo de Laika → Cárnico: carne del tartar cortada a cuchillo → nevera, en lo más frío", ""],
+      ["09:00", "Paseo de Laika → Cárnico a las 9:00 (tartar, wagyu, lomo alto y croquetas) → Panic a la vuelta (pan de semillas y 2 bastones) → la carne a la nevera, en lo más frío", ""],
+      ["10:00", "Repaso: sacar a la vista la lista de bandejas del 30", ""],
       ["10:00", "Langostinos: pelar → nevera sobre hielo", ""],
       ["10:45", "Wagyu: cortar las láminas al tamaño de cada nigiri → nevera", ""],
       ["11:15", "Rabo: regenerar en el fuego → en caliente hasta el servicio", ""],

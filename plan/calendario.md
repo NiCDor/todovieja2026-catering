@@ -160,8 +160,8 @@
 - [ ] Pedir a Clara la lista de ingredientes de la tarta y del bizcocho antes de la compra del lun 28 (con los huevos: no están en la cuenta de ~30) y repartir el horno del 30
 - [x] **Crema:** hay 2 tarros, ~1 L; chupito en la cena para ~30 personas → **½ L más el mié 23 por la mañana**, 1 tarro
 - [ ] **Soplete** para la prueba del 28: se lleva el suyo a Guadalajara y lo gestiona allí (24–27); que vuelva a Madrid
-- [ ] **Panic:** el pan de semillas y los 2 bastones se recogen **el 31**, como estaba (decidido el 22 dic, 21:21: recién hecho no se pone duro). El molde de la recena, el 30. Confirmar la reserva y que abren el 31
-- [x] **Cárnico:** ✅ **encargado** (23 dic): croquetas, picaña del tartar, wagyu y filetes de lomo alto. Se recoge el 31 por la mañana
+- [x] **Panic:** ✅ **confirmado (27 dic)** · el pan de semillas y los 2 bastones se recogen **el 31**, como estaba (decidido el 22 dic, 21:21: recién hecho no se pone duro). El 31, a la vuelta de Cárnico. El molde de la recena, el 30
+- [x] **Cárnico:** ✅ **encargado** (23 dic): croquetas, picaña del tartar, wagyu y filetes de lomo alto. **Confirmado (27 dic): se recoge todo el 31 a primera hora, a las 9:00**, en el paseo de Laika
 
 **Compras que no tenían día → lun 28:** aceitunas rellenas de anchoa (~4 botes más; las piparras ya están), Bienvenuti (pan pergamino), anchoas y pan rallado (sal de anchoa: no estaban en ninguna lista), dashi o kombu + katsuobushi (nikiri), y el resto, en **Lidl**. Ver `compras/compras.md`.
 
@@ -171,14 +171,14 @@
 | Día | Idea | Tareas |
 |---|---|---|
 | **Dom 27** (18–20 h) | Arrancar | Mirar el congelador (moneda en el hielo) · afilar cuchillos · repasar la compra |
-| **Lun 28** | Comprar y probar | **9:00** bolsa de prueba del salmonete a la nevera · compra: **Lidl** (y lo que falte de Hermanos Ortiz o Bienvenuti) · confirmar Cárnico y Panic · nikiri, sal de anchoa, **salsa de los gnocchi sin nata** · prueba del salmonete con soplete y práctica de nigiri · **chequeo de herramientas** (lo que falte se compra el 29) · noche: **costilla a la nevera** |
+| **Lun 28** | Comprar y probar | **9:00** bolsa de prueba del salmonete a la nevera · compra: **Lidl** (y lo que falte de Hermanos Ortiz o Bienvenuti) · nikiri, sal de anchoa, **salsa de los gnocchi sin nata** · prueba del salmonete con soplete y práctica de nigiri · **chequeo de herramientas** (lo que falte se compra el 29) · noche: **costilla a la nevera** |
 | **Mar 29** | Montar | **10:00 caldo (en boles), crema y relleno del canelón a la nevera** · compra fresca: San Miguel, Mercadona (pollo asado, boquerones y lo que no hubiera en Lidl), Covirán · coronation (pollo + base) · gildas · jugo de la costilla, deshuesar y mayonesa de chipotle · noche: **rabo y aceite de albahaca a la nevera** |
-| **Mié 30** | La víspera (acabar pronto y dormir) | **9:00** salmonete y langostinos a la nevera, huevos al roner · patata de la tortilla y cortezas (mismo aceite) · ensaladilla · **las 2 vinagretas** · **canelones montados (tarde)** · mezclar coronation · mac n cheese · cogollos, salmón cortado, **lomo ibérico cortado y al vacío** · recoger Panic (molde) y, si Cárnico puede, **croquetas y lomo alto; salar el lomo esa noche** · bandejas preparadas con su nota · **Clara:** bizcocho y tarta de queso (horno) |
-| **Jue 31** | Lo mínimo | **Mañana:** Cárnico y Panic con Laika, sin madrugar · **picar cebolla roja y pepinillo del tartar** (5 min) · cortar (5 min) y tostar el pan del coronation · cortar el salmonete, pelar langostinos, tortillas y arroz · **Comida:** croquetas, tartar, nigiris · **18:00–20:30, descanso** (los ayudantes recogen, lavan cucharitas y calientan) · **Cena:** gnocchi, lomo alto con patatas y saam |
+| **Mié 30** | La víspera (acabar pronto y dormir) | **9:00** salmonete y langostinos a la nevera, huevos al roner · patata de la tortilla y cortezas (mismo aceite) · ensaladilla · **las 2 vinagretas** · **canelones montados (tarde)** · mezclar coronation · mac n cheese · cogollos, salmón cortado, **lomo ibérico cortado y al vacío** · recoger Panic (molde) · bandejas preparadas con su nota · **Clara:** bizcocho y tarta de queso (horno) |
+| **Jue 31** | Lo mínimo | **Mañana:** paseo de Laika → **9:00 Cárnico** → Panic a la vuelta · salar el lomo alto al llegar · **picar cebolla roja y pepinillo del tartar** (5 min) · cortar (5 min) y tostar el pan del coronation · cortar el salmonete, pelar langostinos, tortillas y arroz · **Comida:** croquetas, tartar, nigiris · **18:00–20:30, descanso** (los ayudantes recogen, lavan cucharitas y calientan) · **Cena:** gnocchi, lomo alto con patatas y saam |
 
 **Para que el jueves sea de verdad ligero (propuesto, por decidir)**
 - [x] ~~Quitar el nigiri de wagyu~~ → **se queda: es la estrella, imprescindible** (22 dic, 21:16; el trabajo extra le da igual). Encargo de Cárnico, igual: 5 filetes
-- [x] ~~Que otra persona recoja en Cárnico~~ → **va él**, con Laika, sin madrugar. Preguntar el horario del 31 en la llamada
+- [x] ~~Que otra persona recoja en Cárnico~~ → **va él**, con Laika, a las **9:00** (confirmado el 27 dic), y Panic a la vuelta
 - [x] **Ayudantes: serán dos** (22 dic, 21:21): uno más intensivo, en la cocina con él, y otro dedicado a servir. Los nombres, en los días previos, cuando sepa quién viene. Hoja de montaje: `delegados/montaje-31.md`
 
 - El rabo sale el 29 y no el 27: serían 4 días descongelado.
@@ -203,8 +203,8 @@
 - [x] ~~Crema de calabaza~~ ✅ hecha el sáb 19 (2 tandas) y congelada
 - [ ] **Nikiri y sushi-zu** (aguantan semanas)
 - [ ] **Práctica de nigiri** en la comida (150 g de arroz, formado de 13 g, con pescado barato o atún congelado apto para crudo) · 🧪 **prueba del nigiri de salmonete** (primera vez): la **bolsa de 4 tiras** (**a la nevera el mismo 28 a primera hora**) · **sin arroz**: solo el lomo, cortes en la piel + soplete · **soplete listo**
-- [ ] **Panic:** confirmar el molde de la recena (se recoge el 30) y el pan de semillas + 2 bastones (se recogen el 31)
-- [ ] Cárnico: ✅ **ya encargado (23 dic)**; solo falta saber a qué hora abren el 31 y, si se quiere, reconfirmar (**todo se recoge el 31 por la mañana**: croquetas, **lomo alto y wagyu fileteado** y **el tartar cortado a cuchillo para el 31 a primera hora** (preguntar a qué hora abren el 31; se recoge en el paseo de Laika)
+- [x] **Panic:** ✅ confirmado (27 dic): el molde de la recena (se recoge el 30) y el pan de semillas + 2 bastones (se recogen el 31)
+- [x] Cárnico: ✅ **encargado (23 dic) y confirmado (27 dic): el 31 a las 9:00 se recoge todo**: croquetas, **lomo alto y wagyu fileteado** y **el tartar cortado a cuchillo**, en el paseo de Laika
 - [ ] Noche: pasar a la nevera la **costilla del saam** (sin abrir la bolsa)
 
 ### Mar 29 · Mañana y tarde

@@ -5,7 +5,7 @@
 | Estado | ✅ Receta elegida |
 | Servicio | Comida, a partir de las 15:00 (al momento) |
 | Cuándo | Encargar en Cárnico **cortada a cuchillo** · **recoger el 31 a primera hora**, en el paseo de Laika · picado de cebolla y encurtidos **el 31 por la mañana** · aliñar **el 31, en la última hora** |
-| Encargo (16 dic) | Llamar a Cárnico: *"carne para tartar cortada a cuchillo, ~1,05 kg limpia, para recoger el 31 a primera hora"* (preguntar a qué hora abren ese día). **No cortada el 30**: picada, la carne cruda tiene mucha superficie expuesta y no debe pasar una noche así para servirla cruda a 35 personas. Plan B si nadie puede ir el 31: recoger el 30 la **pieza entera** y cortarla tú el 31 (~20–30 min) |
+| Encargo (16 dic) | Llamar a Cárnico: *"carne para tartar cortada a cuchillo, ~1,05 kg limpia, para recoger el 31 a primera hora"* (confirmado el 27 dic: a las 9:00). **No cortada el 30**: picada, la carne cruda tiene mucha superficie expuesta y no debe pasar una noche así para servirla cruda a 35 personas. Plan B si nadie puede ir el 31: recoger el 30 la **pieza entera** y cortarla tú el 31 (~20–30 min) |
 | Carne (18 dic) | **Picaña de ternera (no de vaca), ~1 kg**: es la que compra siempre, con muy buen resultado. Pedirla limpia, sin la capa de grasa |
 | ¿Congela? | No |
 | Cantidad 35 pax | **~1,25 kg de carne limpia (receta ×5)** → ~35–40 montaditos de ~30 g |
