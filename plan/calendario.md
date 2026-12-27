@@ -186,8 +186,9 @@
 - **Congelar:** después del mié 23 (costilla y tarro de crema) no queda nada más.
 
 ### Dom 27 · Tarde (desde las ~18:00)
+> 🔄 **19:02 · Hoy, solo los hornazos** (decidido por el anfitrión). Soplete, cuchillos y repaso de casa → **lun 28**, el repaso antes de salir a comprar.
 - Del congelador, hoy no sale nada: el **relleno del canelón** va a la nevera el **mar 29 a las 10:00** (se monta el 30) y el **rabo**, la noche del 29
-- [ ] **Hornazos al congelador** (hacer hueco): en trozos, bolsas etiquetadas antes de llenarlas
+- [ ] **Hornazos al congelador** (hacer hueco): en cuartos, mitades o enteros, con film; bolsas etiquetadas antes de llenarlas
 - [x] **Congelador a −20 °C** al volver, Super Freeze ya apagado ✅. **La moneda no se puso** → comprobar a ojo: bolsas de caldo y crema con la misma forma, sin jugo congelado en las del salmonete
 - [ ] **Soplete:** cargarlo y ver si suelta gas (tiene el tubo de carga). Si no da tiempo (están sus padres), el lun 28 antes de la prueba del salmonete
 - [ ] **Afilar los cuchillos** (el cebollero y alguno pequeño de reserva)
@@ -202,6 +203,8 @@
 - [ ] Repasar la compra del 28 y el 29
 
 ### Lun 28 · Mañana y tarde
+- [ ] ⏰ **Antes del Lidl: hablar con Clara** y que diga los ingredientes de la tarta de queso y del bizcocho (recordárselo al anfitrión si no lo ha hecho)
+- [ ] **Antes del Lidl: repaso de casa** (lista del dom 27) · **soplete** cargado antes de la prueba del salmonete · afilar cuchillos
 - [ ] Mañana · **compra**: **Lidl** (quesos del mac n cheese, Dijon, pepinillo y el resto) → lista del lun 28 en `compras/compras.md`
 - [x] ~~Crema de calabaza~~ ✅ hecha el sáb 19 (2 tandas) y congelada
 - [ ] **Nikiri y sushi-zu** (aguantan semanas)

@@ -11,7 +11,7 @@
 
 ## Hornazo (comprado el 26 dic)
 - **2 hornazos de Salamanca** (La Tahona de la Abuela Leonor), 2,250 kg en total. Salen en la recena, cortados en trozos para comer con la mano.
-- [ ] **Se congelan el dom 27** (decidido por el anfitrión; hasta entonces, en la nevera). Propuesto: cortados en trozos, con papel de horno entre medias, en bolsas etiquetadas **antes de llenarlas** (`HORNAZO · 27-dic`). Si hoy no caben: el mar 29 a las 10:00, cuando salen el caldo y la crema.
+- [ ] **Se congelan el dom 27** (decidido por el anfitrión; hasta entonces, en la nevera). Propuesto: en cuartos o mitades (no en porciones individuales, que se secan), o enteros si caben, bien envueltos en film y en bolsas etiquetadas **antes de llenarlas** (`HORNAZO · 27-dic`). Si hoy no caben: el mar 29 a las 10:00, cuando salen el caldo y la crema.
 - [ ] **Descongelar (propuesto):** a la nevera el **mié 30 por la noche** · en la recena, golpe de horno hasta que estén bien calientes por dentro.
 - [ ] Por confirmar: si se mantienen los 5 sándwiches o se hacen menos.
 

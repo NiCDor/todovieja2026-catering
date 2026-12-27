@@ -43,7 +43,7 @@
 | Salmonete ✅: 8 bolsas al vacío, 44 tiras (5 de 6, 2 de 5, 1 de 4) | bolsas planas, una capa | ~2–2,5 L | 22 | **30 a las 9:00: 3 bolsas de 6** (nevera) · 28 por la mañana: la de 4 (prueba) |
 | Langostinos crudos (~35, ya en el congelador) | caja | ~1,5 L | ya está | 30 (nevera, 24 h) |
 | **Aceite de albahaca** (~250 g, filtrado) | bote de cristal, de pie, lleno casi a ras | ~0,3 L | 21 ✅ | **29 noche (nevera)** → tomate del 31 |
-| **Hornazos** (2, 2,250 kg) | en trozos, en bolsas | ~4–5 L (estimado) | **27** (pendiente de confirmar) | **30 noche** (nevera) → recena |
+| **Hornazos** (2, 2,250 kg) | en cuartos, mitades o enteros; film y bolsa | ~4–5 L (estimado) | **27** (pendiente de confirmar) | **30 noche** (nevera) → recena |
 | **Total** | | **~36 L netos ≈ 50 L con huecos** | | |
 
 ✅ Cabe con disciplina de bolsa plana. ❌ No cabría con tápers ni con platos montados.
