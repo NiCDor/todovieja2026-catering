@@ -80,7 +80,6 @@
 > **22 dic, 21:25: el lunes se va al LIDL, no a Mercadona.** Esta lista sustituye a la «segunda compra en Mercadona» de más abajo. Lo que no haya en Lidl → Mercadona, el mar 29 (se va igualmente, por el pollo asado).
 - [x] **Aceitunas rellenas de anchoa** 🟢 **5 botes**: 2 del 23 dic + 3 comprados en Salamanca (dicho el 27 dic; falta el tique). Ya no se va a Hermanos Ortiz. Contarlas: hacen falta 200 para las gildas + 1 bote para la ensaladilla; si no llegan, 1 bote más en Mercadona
 > **27 dic: Lidl y Mercadona, los dos el lun 28.** Lo que no haya en uno, en el otro. Para el mar 29 solo queda el pollo asado (fresco), además de San Miguel y Covirán.
-- [ ] **Patata y zanahoria de la ensaladilla** (se cuecen el lun 28; cantidades en la lista del 29): Mercadona, Lidl o San Miguel
 - [ ] **Mercadona: boquerones en vinagre**, ~50 filetes (4–5 tarrinas): las gildas se hacen el lunes
 - ~~Hermanos Ortiz: piparras~~ 🟢 compradas el 23 dic
 - [ ] **Bienvenuti in Italia:** **pan pergamino (~40 trozos): se compra el lun 28** (confirmado el 27 dic)
@@ -107,7 +106,7 @@
 
 **Frutería San Miguel**
 - [ ] Patatas: **tortilla ~2 kg** (480 g sin pelar por tortilla de 3 huevos × 3 = ~1,45 kg + margen) (Kennebec; si no hay, **Spunta**) · ~~fritas: Agria~~ ✅ **comprada el vie 18** (2 kg) · **parmentier de las carrilleras: ~1 kg de Agria** · **ensaladilla**: 3 medianas o 2 grandes por tanda (ver ficha para 35)
-- ~~Zanahoria y patata de la ensaladilla~~ → lun 28
+- [ ] Zanahoria (ensaladilla)
 - [ ] **Huevos: ~30 (2½ docenas) en Frutería San Miguel, el 28 o el 29** (cambio del 21 dic, 18:06: ya no el lun 21). Antes del roner del **mar 29** (~10:30). Cuenta: tortilla 9 · yemas del steak tartar 5 · ensaladilla 2 tandas (6 duros + 2 para la mayonesa) · mayonesa de chipotle 1 → ~23 + margen. **Se pasteurizan el 29 en el roner** los de tortilla, yemas y mayonesas (los duros no hace falta)
 - [ ] **Tomate tipo Raf de invierno, pequeño: ~10–11** (fuera de la nevera)
 - [ ] **Salmón ahumado: 2 paquetes** (crackers de nori) → nevera
