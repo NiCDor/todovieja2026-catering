@@ -187,6 +187,9 @@
 
 ### Dom 27 · Tarde (desde las ~18:00)
 - Del congelador, hoy no sale nada: el **relleno del canelón** va a la nevera el **mar 29 a las 10:00** (se monta el 30) y el **rabo**, la noche del 29
+- [ ] **Hornazos al congelador** (hacer hueco): en trozos, bolsas etiquetadas antes de llenarlas
+- [x] **Congelador a −20 °C** al volver, Super Freeze ya apagado ✅. **La moneda no se puso** → comprobar a ojo: bolsas de caldo y crema con la misma forma, sin jugo congelado en las del salmonete
+- [ ] **Soplete:** cargarlo y ver si suelta gas (tiene el tubo de carga). Si no da tiempo (están sus padres), el lun 28 antes de la prueba del salmonete
 - [ ] **Afilar los cuchillos** (el cebollero y alguno pequeño de reserva)
 - [ ] **Repaso de flecos, juntos** (pedido por el anfitrión el 22 dic), antes de comprar el lunes. Mirar en casa y tachar:
   - **Comida:** aceite de freír que queda, sal fina y en escamas, harina, girasol, nata, mantequilla, especias
@@ -237,6 +240,7 @@
 - [ ] **Cortar el salmón ahumado** en trozos → nevera, tapado
 - [ ] **Tartar**: preparar el aliño seco (Dijon, Worcestershire, Tabasco). El picado, el **jueves por la mañana** (decidido el 22 dic, 21:23)
 - [ ] Lavar y secar los **cogollos** y cortarlos en cuartos → nevera con papel húmedo
+- [ ] Noche: **hornazos a la nevera** (recena)
 - [ ] **Preparar la estación del 31**: copitas, cucharitas, palillos, bandejas, tabla del lomo, termo del caldo. Dejar cada bandeja con una nota de qué va en ella
 - [ ] **Chequeo de herramientas y utensilios del 31**: repasar receta por receta lo que hace falta (olla exprés, roner, termómetro, soplete, báscula, pelador, cebollero afilado, mangas, espátula del arroz, bol del tezu, cucharones, **abanico (pedírselo a Clara)**, papel, film, guantes…) y dejarlo a mano y localizado
 - [ ] **Tarta de queso de Toti (la hace Clara): esta noche** (el 31 por la mañana el horno está ocupado)
