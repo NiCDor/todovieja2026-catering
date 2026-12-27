@@ -141,51 +141,52 @@
     },
     {
       "id": "28", "dia": "Lun 28", "franja": "Día entero", "carga": 3, "fase": "fresco",
-      "resumen": "Compra, nikiri y práctica de nigiri",
+      "resumen": "Compra, gildas, nikiri y práctica de nigiri",
       "bloques": [
         {"nombre": "Mañana", "tareas": [
           ["13:30", "Práctica de nigiri en la comida: 150 g de arroz, formado de 13 g", "cocina"],
-          ["09:00", "Compra: Frutería San Miguel (calabaza, zanahoria, puerro, ajo) + Lidl o Mercadona (boquerones, lácteos, quesos, caldo para la crema, secos + recena: emmental, pavo y mucha mantequilla)", "compra"],
-          ["10:30", "Crema de calabaza en tandas, olla exprés → enfriar rápido → nevera", "cocina"]
+          ["09:00", "Compra: Lidl (lácteos, quesos, secos, recena, hielo) + Mercadona (boquerones). Antes: ingredientes de Clara y repaso de casa", "compra"],
+          ["12:30", "Soplete: cargado y probado antes de la prueba del salmonete", "otro"]
         ]},
         {"nombre": "Tarde", "tareas": [
           ["17:00", "Nikiri y sushi-zu (aguantan semanas)", "cocina"],
-          ["18:00", "Más tandas de crema si hace falta", "cocina"],
-          ["20:00", "Pasar a la nevera: caldo + costilla del saam (sin abrir la bolsa)", "nevera"]
+          ["17:15", "Gildas (100) → táper con un poco de su jugo → nevera (boquerones de Mercadona, comprados hoy)", "monta"],
+          ["17:30", "Sal de anchoa → táper seco, fuera de la nevera", "cocina"],
+          ["20:00", "Pasar a la nevera: costilla del saam (sin abrir la bolsa)", "nevera"]
         ]}
       ]
     },
     {
       "id": "29", "dia": "Mar 29", "franja": "Día entero", "carga": 4, "fase": "fresco",
-      "resumen": "Compra fresca, coronation, gildas, vinagretas y saam",
+      "resumen": "Compra fresca, huevos, ensaladilla, coronation y saam",
       "bloques": [
         {"nombre": "Mañana", "tareas": [
-          ["09:00", "Compra fresca: Frutería San Miguel (patata Kennebec, patata y zanahoria de la ensaladilla, huevos, cogollos, tomates Raf, salmón ahumado, limones, hierbas) + Cárnico (pollo del coronation) + Covirán (crackers de maíz)", "compra"],
-          ["10:00", "Relleno del canelón a la nevera (2 bolsas; se monta el 30 por la tarde)", "nevera"],
-          ["10:30", "Coronation: asar el pollo + base de curry reducida → nevera", "cocina"],
-          ["11:00", "Resto de la crema, si quedó alguna tanda", "cocina"],
-          ["12:00", "Gildas (100) → táper en capas con papel → nevera", "monta"]
+          ["09:00", "Compra fresca: Frutería San Miguel (patatas, zanahoria, huevos, cogollos, tomates Raf, salmón ahumado, limones, hierbas) + Mercadona (pollo asado) + Covirán (crackers de maíz)", "compra"],
+          ["10:00", "A la nevera: caldo (cada bolsa en un bol), crema y relleno del canelón", "nevera"],
+          ["10:30", "Huevos al roner: 57 °C, 75 min, con cáscara → agua con hielo → nevera", "cocina"],
+          ["10:45", "Ensaladilla: cocer patata, zanahoria y huevos duros → enfriar rápido", "cocina"],
+          ["11:15", "Coronation: desmenuzar el pollo + base de curry reducida → enfriar", "cocina"]
         ]},
         {"nombre": "Tarde", "tareas": [
-          ["17:00", "Sal de anchoa → táper seco, fuera de la nevera", "cocina"],
-          ["17:30", "Las dos vinagretas del cogollo → nevera", "cocina"],
-          ["18:00", "Saam: bolsas al roner (~60 °C) → sacar el jugo → clarificar y reducir → nevera · deshuesar la costilla · mayonesa de chipotle", "cocina"],
+          ["17:00", "Ensaladilla: mayonesa de huevo pasteurizado y mezclar, todo frío → nevera", "monta"],
+          ["17:20", "Coronation: mezclar con la base ya fría → nevera", "monta"],
+          ["17:30", "Saam: bolsas al roner (~60 °C) → sacar el jugo → clarificar y reducir → nevera · deshuesar la costilla · mayonesa de chipotle", "cocina"],
+          ["18:30", "Las dos vinagretas del cogollo → nevera", "cocina"],
+          ["19:00", "Estación del 31: copitas, cucharitas, palillos, bandejas con su nota, tabla del lomo, termo del caldo", "otro"],
+          ["19:30", "Chequeo de herramientas y utensilios del 31, receta por receta", "otro"],
           ["20:00", "Pasar a la nevera: rabo y aceite de albahaca", "nevera"]
         ]}
       ]
     },
     {
       "id": "30", "dia": "Mié 30", "franja": "La víspera · día entero", "carga": 5, "fase": "fresco",
-      "resumen": "La víspera: tortilla, ensaladilla, canelones, mac and cheese y la estación del 31",
+      "resumen": "La víspera: patata de la tortilla, canelones y mac and cheese",
       "bloques": [
         {"nombre": "Mañana", "tareas": [
           ["09:00", "Langostinos y 3 bolsas de 6 de salmonete a la nevera (24 h; se sirven crudos, no antes)", "nevera"],
-          ["09:00", "Huevos pasteurizados en el roner: 57 °C, 75 min, con cáscara → agua con hielo → nevera", "cocina"],
           ["09:15", "Patata de la tortilla: pelador, AOVE a 180 °C, casi sin dorar → táper con su aceite → nevera", "cocina"],
-          ["10:30", "Ensaladilla con mayonesa de huevo pasteurizado → nevera", "cocina"],
           ["11:15", "Freír las cortezas de trigo → bolsas", "cocina"],
-          ["12:00", "Salsa de los gnocchi, terminada → nevera", "cocina"],
-          ["12:30", "Coronation: mezclar la salsa con el pollo → nevera", "monta"]
+          ["12:00", "Salsa de los gnocchi, terminada → nevera", "cocina"]
         ]},
         {"nombre": "Tarde", "tareas": [
           ["17:00", "Panic: recoger el pan de molde de la recena", "compra"],
@@ -193,9 +194,7 @@
           ["18:45", "Mac and cheese: montar en la bandeja → nevera", "monta"],
           ["19:15", "Cortar el salmón ahumado → nevera, tapado", "monta"],
           ["19:30", "Tartar: picar los encurtidos y preparar el aliño seco", "cocina"],
-          ["19:45", "Cogollos: lavar, secar, cortar en cuartos → nevera con papel húmedo", "monta"],
-          ["20:15", "Estación del 31: copitas, cucharitas, palillos, bandejas, tabla del lomo, termo del caldo. Una nota en cada bandeja", "otro"],
-          ["20:30", "Chequeo de herramientas y utensilios del 31, receta por receta: todo a mano y localizado", "otro"]
+          ["19:45", "Cogollos: lavar, secar, cortar en cuartos → nevera con papel húmedo", "monta"]
         ]},
         {"nombre": "Noche", "tareas": [
           ["—", "Tarta de queso de Toti (el 31 por la mañana el horno está ocupado)", "cocina"],

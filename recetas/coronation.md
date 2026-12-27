@@ -4,7 +4,7 @@
 |---|---|
 | Estado | ✅ Receta elegida |
 | Servicio | Comida, primeros fríos (14:00–15:00) |
-| Cuándo | Pollo ya asado (Mercadona) comprado y desmenuzado el **29** · base de curry el **29** · mezcla el **30** (mejor de un día para otro) · montaje el 31 |
+| Cuándo | Pollo ya asado (Mercadona) comprado y desmenuzado el **29** · base de curry el **29** · mezcla también el **29**, con mayonesa de bote (decidido el 27 dic) · montaje el 31 |
 | ¿Congela? | No |
 | Cantidad 35 pax | **Receta ×4** → ~1,6 kg de pollo asado desmenuzado (~2,5 kg de muslos y contramuslos en crudo) → ~40 montaditos |
 | Delegable | **Montaje sí** |
@@ -39,5 +39,5 @@
 ## Elaboración
 1. **29 de diciembre:** pollo asado de Mercadona (en 4 trozos) → quitar piel y huesos → desmenuzar → nevera.
 2. **29 de diciembre:** pochar la cebolla → concentrado + curry + pimentón 1 min → vino blanco → caldo → **reducir hasta que quede una pasta densa** → **enfriar del todo** (si se mezcla caliente con la mayonesa, se corta).
-3. **30 de diciembre:** mayonesa + yogur + mermelada + Dijon + la pasta de curry fría → pollo → probar de sal (y unas gotas de limón si hace falta) → nevera tapado.
+3. **29 de diciembre, con la base ya fría:** mayonesa + yogur + mermelada + Dijon + la pasta de curry fría → pollo → probar de sal (y unas gotas de limón si hace falta) → nevera tapado.
 4. **31 de diciembre:** cortar el pan de semillas en ~40 porciones (5 min) → **golpe de horno** a las ~13:30, en cuanto sale la patata de la tortilla y antes del mac n cheese (180–200 °C, ~5–8 min, vigilando) → **dejar enfriar del todo** → montar **justo antes** de sacarlas (si no, se reblandecen) → **piparra encima y nada más** → en tandas desde la nevera (regla de 2 h).

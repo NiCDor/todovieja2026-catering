@@ -3,7 +3,7 @@
 | Planificación | |
 |---|---|
 | Estado | ✅ Receta del anfitrión (falta reescalar a 35) |
-| Cuándo | 30 |
+| Cuándo | **29** (decidido el 27 dic; antes el 30), con huevos pasteurizados ese mismo día |
 | ¿Congela? | No |
 | Cantidad 35 pax | ~3 kg |
 | Delegable | Emplatar: sí |
@@ -29,7 +29,7 @@ Corteza de trigo (tipo Bocabit) comprada seca y en tamaño bocado. Se fríe en A
 1. Cocer patata y zanahoria; enfriar rápido.
 2. Mayonesa con el aceite del bonito + girasol, el huevo y el vinagre.
 3. Mezclar patata, zanahoria, huevo duro, aceitunas picadas y el bonito bien integrado con la mayonesa.
-4. **Reposo de un día para otro** en nevera (se hace el 30).
+4. **Reposo de un día para otro** en nevera (se hace el 29). Son dos días de nevera: siempre tapada y a ≤ 4 °C.
 
 ## Día 31
 Freír las cortezas **el 30**: escurrir y **enfriar del todo sobre papel** antes de guardarlas (tibias sueltan vapor y se ablandan) → bolsa zip bien cerrada o táper hermético, fuera de la nevera. Si alguna se ablanda, 3–4 min de horno. Al servir: cucharada de ensaladilla sobre cada corteza + sal de anchoa por encima. Montar justo antes para que la corteza no se ablande.

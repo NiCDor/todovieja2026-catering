@@ -13,7 +13,7 @@
 
 **Fuente:** [receta original](fuentes/steak-tartar-diegodoal.md) ([vídeo, receta nº 5](https://youtu.be/QCg-7yvhjSc))
 
-> ✅ **Encargado (23 dic): 1 kg de picaña de ternera cortada a cuchillo** (Cárnico, recoger el 31 a primera hora). **5 yemas pasteurizadas** (huevos del lun 21, roner el 30).
+> ✅ **Encargado (23 dic): 1 kg de picaña de ternera cortada a cuchillo** (Cárnico, recoger el 31 a primera hora). **5 yemas pasteurizadas** (roner el 29).
 
 > ⚖️ **Reescalado a 35 bocados (16 dic):** la tabla está calculada para ×5. Para 35 montaditos de ~30 g, usar **×4,2 → ~1,05 kg de carne limpia (~1,2 kg en bruto), 4 yemas** y el resto en proporción.
 
@@ -34,7 +34,7 @@
 ## Elaboración
 1. **30 de diciembre:** mezclar el aliño seco (Dijon + Worcestershire + Tabasco) en un frasco.
 1b. **31 de diciembre, por la mañana, pronto (~12:05, al volver de Cárnico; 5 min):** picar muy fino la **cebolla roja** y el **pepinillo agridulce** → escurrir → táper cerrado, nevera, hasta las 16:15 (decidido el 22 dic: se pica el jueves, no la víspera).
-2. **31 de diciembre, 1 h antes:** la carne ya cortada por Cárnico (o, en el plan B, la pieza 15–20 min en el congelador y cortada a cuchillo) → bol metálico frío **sobre hielo**. **Yemas: de los huevos pasteurizados en el roner el 30** (4 yemas).
+2. **31 de diciembre, 1 h antes:** la carne ya cortada por Cárnico (o, en el plan B, la pieza 15–20 min en el congelador y cortada a cuchillo) → bol metálico frío **sobre hielo**. **Yemas: de los huevos pasteurizados en el roner el 29** (4 yemas).
 3. **Justo antes de servir:** carne + encurtidos + sal + pimienta + AOVE → yemas mezcladas con el aliño → mezclar con energía unos segundos hasta que brille → probar y rectificar.
 4. Montar sobre las bases y servir al momento. Acabado: escamas de sal y pimienta.
 5. **Aliñar por tandas** (por ejemplo, 2 tandas): el ácido de los encurtidos y de la Worcestershire "cocina" la carne y le cambia el color.

@@ -78,7 +78,8 @@
 
 ## Lun 28 · compra (rehecha el 22 dic)
 > **22 dic, 21:25: el lunes se va al LIDL, no a Mercadona.** Esta lista sustituye a la «segunda compra en Mercadona» de más abajo. Lo que no haya en Lidl → Mercadona, el mar 29 (se va igualmente, por el pollo asado).
-- [ ] **Aceitunas rellenas de anchoa: ~4 botes más** (hay 2 del 23 dic; hacen falta ~6: 200 aceitunas para las gildas + 1 bote para la ensaladilla). Antes de ir, mirar cuántas trae cada bote y ajustar
+- [x] **Aceitunas rellenas de anchoa** 🟢 **5 botes**: 2 del 23 dic + 3 comprados en Salamanca (dicho el 27 dic; falta el tique). Ya no se va a Hermanos Ortiz. Contarlas: hacen falta 200 para las gildas + 1 bote para la ensaladilla; si no llegan, 1 bote más en Mercadona
+- [ ] **Mercadona: boquerones en vinagre**, ~50 filetes (4–5 tarrinas): las gildas se hacen el lunes
 - ~~Hermanos Ortiz: piparras~~ 🟢 compradas el 23 dic
 - [ ] **Bienvenuti in Italia:** pan pergamino (~40 trozos), **si no se compró el mié 23** (pilla de camino)
 - [ ] **LIDL**
@@ -87,7 +88,7 @@
   - [ ] **Canelón y recena:** emmental rallado · emmental en lonchas ~200 g · pavo en lonchas ~150 g
   - [ ] **Cogollo:** comté ~200 g · mostaza a la antigua · miel
   - [ ] **Sal de anchoa:** anchoas en aceite · pan rallado
-  - [ ] **Gildas:** boquerones en vinagre, ~50 filetes (los de siempre son de Mercadona → mar 29)
+  - [ ] **Gildas:** boquerones en vinagre, ~50 filetes → **Mercadona, el mismo lun 28**
   - [x] ~~**Nacho:** jalapeños~~ 🟢 2 envases, Mercadona 23 dic
   - [ ] **Lácteos:** nata para montar 35 %, ~600 ml (hay ~1,1 L, menos la que vaya a Guadalajara) · mantequilla para la recena, si no queda
   - [ ] **Despensa:** ~~sal fina~~ (🟢 23 dic), girasol (mayonesa y vinagreta), harina si falta, vino blanco, fino (1 botella)
@@ -95,7 +96,7 @@
   - [ ] **Material:** servilletas (muchas), palillos cortos (~150), papel de horno, papel de cocina, film, aluminio, bolsas de basura, chuches
 - [ ] **Nikiri:** dashi (o kombu) y katsuobushi · wasabi bueno, si se quiere
 - [ ] **Sal en escamas** (langostino, tomate, wagyu, tartar; no estaba en ninguna lista)
-- [ ] **Hielo:** 1 bolsa para el 30 (enfriar los huevos del roner) y 2 para el 31 (langostino, tartar). En Lidl el lunes, si cabe en el congelador; si no, en Covirán
+- [ ] **Hielo:** 1 bolsa para el **mar 29** (enfriar los huevos del roner) y 2 para el 31 (langostino, tartar). En Lidl el lunes, si cabe en el congelador; si no, en Covirán
 - [ ] **Tarta de queso de Toti y bizcocho de chocolate (los dos los hace Clara, con sus recetas):** pedirle la lista de ingredientes
 
 ## Mar 29 · Compra fresca
@@ -105,13 +106,13 @@
 **Frutería San Miguel**
 - [ ] Patatas: **tortilla ~2 kg** (480 g sin pelar por tortilla de 3 huevos × 3 = ~1,45 kg + margen) (Kennebec; si no hay, **Spunta**) · ~~fritas: Agria~~ ✅ **comprada el vie 18** (2 kg) · **parmentier de las carrilleras: ~1 kg de Agria** · **ensaladilla**: 3 medianas o 2 grandes por tanda (ver ficha para 35)
 - [ ] Zanahoria (ensaladilla)
-- [ ] **Huevos: ~30 (2½ docenas) en Frutería San Miguel, el 28 o el 29** (cambio del 21 dic, 18:06: ya no el lun 21). Antes del roner del mié 30 a las 9:00. Cuenta: tortilla 9 · yemas del steak tartar 5 · ensaladilla 2 tandas (6 duros + 2 para la mayonesa) · mayonesa de chipotle 1 → ~23 + margen. **Se pasteurizan el 30 en el roner** los de tortilla, yemas y mayonesas (los duros no hace falta)
+- [ ] **Huevos: ~30 (2½ docenas) en Frutería San Miguel, el 28 o el 29** (cambio del 21 dic, 18:06: ya no el lun 21). Antes del roner del **mar 29** (~10:30). Cuenta: tortilla 9 · yemas del steak tartar 5 · ensaladilla 2 tandas (6 duros + 2 para la mayonesa) · mayonesa de chipotle 1 → ~23 + margen. **Se pasteurizan el 29 en el roner** los de tortilla, yemas y mayonesas (los duros no hace falta)
 - [ ] **Tomate tipo Raf de invierno, pequeño: ~10–11** (fuera de la nevera)
 - [ ] **Salmón ahumado: 2 paquetes** (crackers de nori) → nevera
 - [ ] Cogollos (~3 bandejas de 6), naranjas, limones, hierbas, cebolla, **1–2 cebollas rojas (tartar; las de casa se gastan en el encurtido)**, ajo, chalota
 
 **Lidl / Mercadona**
-- [ ] Boquerones en vinagre: ~50 filetes (4–5 tarrinas) para las gildas
+- ~~Boquerones de las gildas~~ → lun 28
 - [ ] Comté (~200 g) para el cogollo · **parmesano NO: hay mucho en casa y se quiere gastar**
 - [ ] Lácteos: leche entera ~2,5 L, nata, mantequilla (mac n cheese y bechamel) + **recena: 1 pastilla de mantequilla de 250 g**
 - [ ] **Recena** (5 sándwiches): emmental en lonchas ~200 g (10 lonchas) y pavo en lonchas ~150 g (10–15 lonchas)

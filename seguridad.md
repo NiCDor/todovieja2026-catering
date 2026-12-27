@@ -28,7 +28,7 @@
 
 ## Mayonesas (ensaladilla, coronation)
 - Mayonesa casera con huevo pasteurizado, o comercial. Con huevo crudo, solo si se hace y se consume el mismo día, siempre en frío.
-- Montar la ensaladilla el 30 con todos los ingredientes **ya fríos** (patata cocida enfriada rápido), guardar ≤ 4 °C y sacar en tandas.
+- Montar la ensaladilla el 29 (con huevo pasteurizado; no antes) con todos los ingredientes **ya fríos** (patata cocida enfriada rápido), guardar tapada a ≤ 4 °C y sacar en tandas.
 
 ## Arroz de sushi
 - Arroz avinagrado (pH bajo): aguanta unas horas a temperatura ambiente el día 31, pero se hace **el mismo día**, nunca la víspera. Un arroz que se queda en nevera endurece y es un riesgo.

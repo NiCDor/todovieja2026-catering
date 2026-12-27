@@ -4,7 +4,7 @@
 |---|---|
 | Estado | ✅ Decidido: **un cogollo en la comida y otro en la cena**, con vinagretas distintas |
 | Papel | Comida: la verdura del mediodía. Cena: **abreapetito**, de los primeros platos |
-| Cuándo | Lavar y secar **el 30** · vinagretas **el 30** · el 31, **empapar ~5 min en la vinagreta** justo antes de sacar |
+| Cuándo | Lavar y secar **el 30** · vinagretas **el 29** · el 31, **empapar ~5 min en la vinagreta** justo antes de sacar |
 | ¿Congela? | No |
 | Cantidad 35 pax | Comida: **~9 cogollos** (36 cuartos, 1 por persona) · Cena: **~6–7** (menos hambre) · + **~40 hojas** para el saam → comprar **~3 bandejas de 6** |
 | Delegable | **Sí**: montar y aliñar |
@@ -51,4 +51,4 @@ Proporción de partida (~180 ml, para 4 cogollos):
 - **Queso por encima: parmesano en lascas** ✅ (decidido el 16: da igual que repita con los gnocchi, y hay mucho en casa).
 
 ## Conservación
-Las dos vinagretas se hacen el 30 y se guardan en frascos en la nevera (aguantan sin problema). Agitar antes de usar; si la de miso se espesa, aflojarla con un poco de zumo.
+Las dos vinagretas se hacen el 29 (decidido el 27 dic) y se guardan en frascos en la nevera (aguantan sin problema). Agitar antes de usar; si la de miso se espesa, aflojarla con un poco de zumo.

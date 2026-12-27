@@ -3,7 +3,7 @@
 | Planificación | |
 |---|---|
 | Estado | ✅ Receta del anfitrión (su plato estrella) · logística nueva por probar |
-| Cuándo | Huevos pasteurizados y patata frita **el 30** · cuajar **el 31** · se sirve en la **comida** |
+| Cuándo | Huevos pasteurizados **el 29** (decidido el 27 dic) y patata frita **el 30** · cuajar **el 31** · se sirve en la **comida** |
 | ¿Congela? | No |
 | Cantidad 35 pax | **3 tortillas pequeñas × 12 trozos = 36 bocados** |
 | Delegable | Cortar y emplatar: sí |
@@ -33,7 +33,7 @@ Para 3 tortillas: **~1,45 kg de patata sin pelar y 9 huevos** (+ margen: comprar
 
 ## Logística nueva (16 dic) · todo adelantado el 30
 El problema de otros años: freír, cuajar y servir todo en el momento.
-- **30 · huevos pasteurizados:** en el roner, **con cáscara, a 57 °C durante 75 min** → agua con hielo → nevera. Huevos sin grietas y bien cubiertos de agua. **No pasar de 58 °C**: a 57 °C la clara se queda un poco lechosa pero líquida y se bate igual.
+- **29 · huevos pasteurizados:** en el roner, **con cáscara, a 57 °C durante 75 min** → agua con hielo → nevera. Huevos sin grietas y bien cubiertos de agua. **No pasar de 58 °C**: a 57 °C la clara se queda un poco lechosa pero líquida y se bate igual.
 - **30 · patata frita:** como siempre, pero en lugar de ir al huevo se guarda **con su propio aceite** (escurrida solo un poco), en táper hermético o bolsa sin aire → nevera. Esa capa de aceite evita que se reseque.
 - **31 · templar la patata en el horno** (más limpio que volver a freír, y es mucha patata): extendida en bandeja, **tapada con papel de aluminio, a ~150 °C**, hasta que esté caliente.
 - **31 · al huevo pasteurizado** → reposo de 5–10 min → cuajar → reposo → cortar.
@@ -49,4 +49,4 @@ El problema de otros años: freír, cuajar y servir todo en el momento.
 - **5 min de reposo** antes de cortar.
 - Cortar **de una vez, hacia abajo**, sin ir y venir. Limpiar el filo con un trapo húmedo y caliente entre corte y corte.
 - Cuadrados en tortilla redonda: los del borde salen irregulares, con más corteza. Le parece bien.
-- Huevos: comprarlos en San Miguel el **29** (se pasteurizan el 30 a las 9:00), con margen por si se rompe alguno.
+- Huevos: comprarlos en San Miguel el **29** (se pasteurizan ese mismo día), con margen por si se rompe alguno.

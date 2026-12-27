@@ -3,10 +3,10 @@
 | Planificación | |
 |---|---|
 | Estado | ✅ Receta del anfitrión |
-| Cuándo | Encurtidos el **vie 18** (ruta Cárnico → Hermanos Ortiz → Típicos Market) · boquerones el **29** · montar el **30** |
+| Cuándo | Encurtidos el **vie 18** (ruta Cárnico → Hermanos Ortiz → Típicos Market) · boquerones (Mercadona) y montaje, el **lun 28** (decidido el 27 dic) |
 | ¿Congela? | No |
 | Cantidad 35 pax | **~100 uds** (son poco trabajo y se pueden repetir) |
-| Delegable | Sí (montaje el 30 si te sobra una mano) |
+| Delegable | Sí (montaje el 28 si te sobra una mano) |
 
 Solo un tipo: **gilda de boquerón**.
 
@@ -25,5 +25,5 @@ Solo un tipo: **gilda de boquerón**.
 **Dónde:** aceitunas y piparras en **Hermanos Ortiz** (encurtidos, c/ Fernando el Católico, cerca del Mercado de Vallehermoso). Boquerones en **Mercadona**.
 
 ## Elaboración y día 31
-- Montar el 30 y guardar en táper en la nevera, en capas separadas por papel.
+- Montar el 28 y guardar en táper en la nevera **con un poco de su jugo** (el líquido de las piparras y las aceitunas; dicho por el anfitrión, 27 dic). Escurrir antes de servir.
 - Sacar ~20 min antes de servir: frías pierden aroma.
