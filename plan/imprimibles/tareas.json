@@ -145,7 +145,7 @@
       "bloques": [
         {"nombre": "Mañana", "tareas": [
           ["13:30", "Práctica de nigiri en la comida: 150 g de arroz, formado de 13 g", "cocina"],
-          ["09:00", "Compra: Lidl (lácteos, quesos, secos, recena, hielo) + Mercadona (boquerones). Antes: ingredientes de Clara y repaso de casa", "compra"],
+          ["09:00", "Compra: Lidl (lácteos, quesos, secos, recena, hielo) + Mercadona (boquerones y lo pendiente). Antes: ingredientes de Clara y repaso de casa", "compra"],
           ["12:30", "Soplete: cargado y probado antes de la prueba del salmonete", "otro"]
         ]},
         {"nombre": "Tarde", "tareas": [
@@ -164,11 +164,10 @@
           ["09:00", "Compra fresca: Frutería San Miguel (patatas, zanahoria, huevos, cogollos, tomates Raf, salmón ahumado, limones, hierbas) + Mercadona (pollo asado) + Covirán (crackers de maíz)", "compra"],
           ["10:00", "A la nevera: caldo (cada bolsa en un bol), crema y relleno del canelón", "nevera"],
           ["10:30", "Huevos al roner: 57 °C, 75 min, con cáscara → agua con hielo → nevera", "cocina"],
-          ["10:45", "Ensaladilla: cocer patata, zanahoria y huevos duros → enfriar rápido", "cocina"],
+          ["10:45", "Ensaladilla: cocer patata, zanahoria y huevos duros → enfriar rápido → nevera", "cocina"],
           ["11:15", "Coronation: desmenuzar el pollo + base de curry reducida → enfriar", "cocina"]
         ]},
         {"nombre": "Tarde", "tareas": [
-          ["17:00", "Ensaladilla: mayonesa de huevo pasteurizado y mezclar, todo frío → nevera", "monta"],
           ["17:20", "Coronation: mezclar con la base ya fría → nevera", "monta"],
           ["17:30", "Saam: bolsas al roner (~60 °C) → sacar el jugo → clarificar y reducir → nevera · deshuesar la costilla · mayonesa de chipotle", "cocina"],
           ["18:30", "Las dos vinagretas del cogollo → nevera", "cocina"],
@@ -185,6 +184,7 @@
         {"nombre": "Mañana", "tareas": [
           ["09:00", "Langostinos y 3 bolsas de 6 de salmonete a la nevera (24 h; se sirven crudos, no antes)", "nevera"],
           ["09:15", "Patata de la tortilla: pelador, AOVE a 180 °C, casi sin dorar → táper con su aceite → nevera", "cocina"],
+          ["10:30", "Ensaladilla: mayonesa de huevo pasteurizado y mezclar, todo frío → nevera", "monta"],
           ["11:15", "Freír las cortezas de trigo → bolsas", "cocina"],
           ["12:00", "Salsa de los gnocchi, terminada → nevera", "cocina"]
         ]},

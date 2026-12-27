@@ -172,8 +172,8 @@
 |---|---|---|
 | **Dom 27** (18–20 h) | Arrancar | Mirar el congelador (moneda en el hielo) · afilar cuchillos · repasar la compra |
 | **Lun 28** | Comprar y probar | **9:00** bolsa de prueba del salmonete a la nevera · compra: **Lidl** + **Mercadona (boquerones)** (y Bienvenuti, si falta el pan pergamino) · **gildas en su jugo** · nikiri, sal de anchoa · prueba del salmonete con soplete y práctica de nigiri · noche: **costilla a la nevera** |
-| **Mar 29** | Montar | **10:00 caldo (en boles), crema y relleno del canelón a la nevera** · compra fresca: San Miguel, Mercadona (pollo asado y lo que no hubiera en Lidl), Covirán · **huevos al roner** · **coronation entero** · **ensaladilla** · **las 2 vinagretas** · jugo de la costilla, deshuesar y mayonesa de chipotle · **estación del 31 (bandejas con su nota) y chequeo de herramientas** · noche: **rabo y aceite de albahaca a la nevera** |
-| **Mié 30** | La víspera (acabar pronto y dormir) | **9:00** salmonete y langostinos a la nevera · patata de la tortilla y cortezas (mismo aceite) · salsa de los gnocchi sin nata · **canelones montados (tarde)** · mac n cheese · cogollos, salmón cortado, **lomo ibérico cortado y al vacío** · recoger Panic (molde) · **Clara:** bizcocho y tarta de queso (horno) |
+| **Mar 29** | Montar | **10:00 caldo (en boles), crema y relleno del canelón a la nevera** · compra fresca: San Miguel, Mercadona (pollo asado y lo que no hubiera en Lidl), Covirán · **huevos al roner** · **coronation entero** · **cocer la patata, la zanahoria y los huevos de la ensaladilla** · **las 2 vinagretas** · jugo de la costilla, deshuesar y mayonesa de chipotle · **estación del 31 (bandejas con su nota) y chequeo de herramientas** · noche: **rabo y aceite de albahaca a la nevera** |
+| **Mié 30** | La víspera (acabar pronto y dormir) | **9:00** salmonete y langostinos a la nevera · patata de la tortilla y cortezas (mismo aceite) · **mezclar la ensaladilla** · salsa de los gnocchi sin nata · **canelones montados (tarde)** · mac n cheese · cogollos, salmón cortado, **lomo ibérico cortado y al vacío** · recoger Panic (molde) · **Clara:** bizcocho y tarta de queso (horno) |
 | **Jue 31** | Lo mínimo | **Mañana:** paseo de Laika → **9:00 Cárnico** → Panic a la vuelta · salar el lomo alto al llegar · **picar cebolla roja y pepinillo del tartar** (5 min) · cortar (5 min) y tostar el pan del coronation · cortar el salmonete, pelar langostinos, tortillas y arroz · **Comida:** croquetas, tartar, nigiris · **18:00–20:30, descanso** (los ayudantes recogen, lavan cucharitas y calientan) · **Cena:** gnocchi, lomo alto con patatas y saam |
 
 **Para que el jueves sea de verdad ligero (propuesto, por decidir)**
@@ -207,7 +207,7 @@
 - [ ] **Antes del Lidl: repaso de casa** (lista del dom 27) · **soplete** cargado antes de la prueba del salmonete · afilar cuchillos
 - [ ] Mañana · **compra**: **Lidl** (quesos del mac n cheese, Dijon, pepinillo y el resto) → lista del lun 28 en `compras/compras.md`
 - [x] ~~Crema de calabaza~~ ✅ hecha el sáb 19 (2 tandas) y congelada
-- [ ] **Mercadona: boquerones** (~50 filetes) para las gildas. **A Hermanos Ortiz ya no se va** (27 dic)
+- [ ] **Mercadona:** todo lo pendiente, mañana (dicho por el anfitrión, 27 dic), con los **boquerones** (~50 filetes) para las gildas. Al 29 solo le queda el pollo asado. **A Hermanos Ortiz ya no se va** (27 dic)
 - [ ] **Gildas** (100) → táper en nevera, **con un poco de su jugo** (pasan al 28; dicho por el anfitrión)
 - [ ] **Nikiri y sushi-zu** (aguantan semanas)
 - [ ] **Sal de anchoa** → táper seco, fuera de la nevera
@@ -224,7 +224,7 @@
 - [ ] Mañana · **compra fresca**: Frutería San Miguel (patatas Kennebec para la tortilla, patatas y zanahoria de la ensaladilla, cogollos, **~30 huevos** (cambio del 21 dic: se compran aquí, no el lun 21), **tomates Raf**, **salmón ahumado**, limones, hierbas) + **Mercadona (pollo asado en 4 trozos para el coronation**; cambio del 21 dic, ya no Cárnico)
 - [ ] **Coronation**: desmenuzar el pollo asado de Mercadona (ya no se asa en casa) + base de curry reducida → nevera
 - [ ] **Al volver de la compra (~10:30)** · **Huevos pasteurizados en el roner**: 57 °C, 75 min, con cáscara → agua con hielo → nevera (**~18**: tortilla 9 + 5 yemas del tartar + 2 de la mayonesa de la ensaladilla + margen). **Primero los huevos y por la tarde la costilla**: mismo roner
-- [ ] **Ensaladilla** (pasa del 30 al 29): cocer patata, zanahoria y huevos duros por la mañana y enfriar rápido → por la tarde, todo frío, mezclar con la mayonesa de huevo pasteurizado → táper tapado, **≤ 4 °C**
+- [ ] **Ensaladilla, 1ª parte:** cocer patata, zanahoria y huevos duros → enfriar rápido → nevera, tapado (se mezcla el mié 30)
 - [ ] **Coronation**: con la base ya fría, mezclarla con mayonesa de bote, yogur y el pollo (pasa del 30 al 29) → nevera
 - [ ] **Saam**: bolsas al roner (~60 °C) → sacar el jugo → clarificar y reducir → nevera · deshuesar la costilla · mayonesa de chipotle **con mayonesa comercial** (ya hay)
 - [ ] **Las dos vinagretas** del cogollo → frascos, nevera (pasan del 30 al 29, 27 dic)
@@ -236,6 +236,7 @@
 **Mañana**
 - [ ] 9:00 · Pasar los **langostinos** y **3 bolsas de 6 de salmonete** a la nevera (24 h; se sirven crudos, así que no antes). El salmonete, sobre rejilla y papel
 - [ ] Mientras: **patata de la tortilla** (pelador, AOVE a 180 °C, casi sin dorar) → táper con su aceite → nevera
+- [ ] **Ensaladilla, 2ª parte (10 min):** mayonesa de huevo pasteurizado y mezclar, todo frío → táper tapado, ≤ 4 °C
 - [ ] **Freír las cortezas de trigo** → **enfriar del todo** sobre papel → bolsa zip bien cerrada o táper hermético
 - [ ] **Salsa de los gnocchi** ×1 (40 gnocchi): hacerla hoy entera hasta triturar, **sin nata** → nevera; el 31 se calienta y se añade la nata. Con lo aprendido en Guadalajara (cambio del 22 dic: ya no se congela)
 - [ ] **Parmentier de las carrilleras** (~1 kg de patata) → nevera con film pegado al puré · carrilleras: pasarlas a la nevera la noche del 29 (solo si se prevé que hagan falta)
