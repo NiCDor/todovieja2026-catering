@@ -171,8 +171,8 @@
 | Día | Idea | Tareas |
 |---|---|---|
 | **Dom 27** (18–20 h) | Arrancar | Mirar el congelador (moneda en el hielo) · afilar cuchillos · repasar la compra |
-| **Lun 28** | Comprar y probar | **9:00** bolsa de prueba del salmonete a la nevera · compra: **Lidl** + **Mercadona (boquerones)** + **Bienvenuti (pan pergamino)** · **gildas en su jugo** · nikiri, sal de anchoa · prueba del salmonete con soplete y práctica de nigiri · noche: **costilla a la nevera** |
-| **Mar 29** | Montar | **10:00 caldo (en boles), crema y relleno del canelón a la nevera** · compra fresca: San Miguel, Mercadona (pollo asado y lo que no hubiera en Lidl), Covirán · **huevos al roner** · **coronation entero** · **cocer la patata, la zanahoria y los huevos de la ensaladilla** · **las 2 vinagretas** · jugo de la costilla, deshuesar y mayonesa de chipotle · **estación del 31 (bandejas con su nota) y chequeo de herramientas** · noche: **rabo y aceite de albahaca a la nevera** |
+| **Lun 28** | Comprar y probar | **9:00** bolsa de prueba del salmonete a la nevera · compra: **Lidl** + **Mercadona (boquerones)** + **Bienvenuti (pan pergamino)** · **gildas en su jugo** · nikiri, sal de anchoa · prueba del salmonete con soplete y práctica de nigiri · **cocer la patata y la zanahoria de la ensaladilla** · noche: **costilla a la nevera** |
+| **Mar 29** | Montar | **10:00 caldo (en boles), crema y relleno del canelón a la nevera** · compra fresca: San Miguel, Mercadona (pollo asado y lo que no hubiera en Lidl), Covirán · **huevos al roner** · **coronation entero** · huevos duros de la ensaladilla · **las 2 vinagretas** · jugo de la costilla, deshuesar y mayonesa de chipotle · **estación del 31 (bandejas con su nota) y chequeo de herramientas** · noche: **rabo y aceite de albahaca a la nevera** |
 | **Mié 30** | La víspera (acabar pronto y dormir) | **9:00** salmonete y langostinos a la nevera · patata de la tortilla y cortezas (mismo aceite) · **mezclar la ensaladilla** · salsa de los gnocchi sin nata · **canelones montados (tarde)** · mac n cheese · cogollos, salmón cortado, **lomo ibérico cortado y al vacío** · recoger Panic (molde) · **Clara:** bizcocho y tarta de queso (horno) |
 | **Jue 31** | Lo mínimo | **Mañana:** paseo de Laika → **9:00 Cárnico** → Panic a la vuelta · salar el lomo alto al llegar · **picar cebolla roja y pepinillo del tartar** (5 min) · cortar (5 min) y tostar el pan del coronation · cortar el salmonete, pelar langostinos, tortillas y arroz · **Comida:** croquetas, tartar, nigiris · **18:00–20:30, descanso** (los ayudantes recogen, lavan cucharitas y calientan) · **Cena:** gnocchi, lomo alto con patatas y saam |
 
@@ -215,6 +215,7 @@
 - [ ] **Práctica de nigiri** en la comida (150 g de arroz, formado de 13 g, con pescado barato o atún congelado apto para crudo) · 🧪 **prueba del nigiri de salmonete** (primera vez): la **bolsa de 4 tiras** (**a la nevera el mismo 28 a primera hora**) · **sin arroz**: solo el lomo, cortes en la piel + soplete · **soplete listo**
 - [x] **Panic:** ✅ confirmado (27 dic): el molde de la recena (se recoge el 30) y el pan de semillas + 2 bastones (se recogen el 31)
 - [x] Cárnico: ✅ **encargado (23 dic) y confirmado (27 dic): el 31 a las 9:00 se recoge todo**: croquetas, **lomo alto y wagyu fileteado** y **el tartar cortado a cuchillo**, en el paseo de Laika
+- [ ] **Última hora de la tarde · Ensaladilla, 1ª parte:** cocer la patata y la zanahoria → enfriar rápido (< 2 h) → nevera, tapado (decidido el 27 dic). Comprarlas mañana
 - [ ] Noche: pasar a la nevera la **costilla del saam** (sin abrir la bolsa)
 
 ### Mar 29 · Mañana y tarde
@@ -222,10 +223,10 @@
 - [ ] **10:00 · Todos los tarros (3 o 4) de crema de calabaza a la nevera.** Son de cristal: nada de agua caliente
 - [ ] **10:00 · Relleno del canelón a la nevera** (2 bolsas): se monta el mié 30 por la tarde (decidido el 27 dic)
 - [ ] **Covirán**: crackers de maíz (tortilla)
-- [ ] Mañana · **compra fresca**: Frutería San Miguel (patatas Kennebec para la tortilla, patatas y zanahoria de la ensaladilla, cogollos, **~30 huevos** (cambio del 21 dic: se compran aquí, no el lun 21), **tomates Raf**, **salmón ahumado**, limones, hierbas) + **Mercadona (pollo asado en 4 trozos para el coronation**; cambio del 21 dic, ya no Cárnico)
+- [ ] Mañana · **compra fresca**: Frutería San Miguel (patatas Kennebec para la tortilla, cogollos, **~30 huevos** (cambio del 21 dic: se compran aquí, no el lun 21), **tomates Raf**, **salmón ahumado**, limones, hierbas) + **Mercadona (pollo asado en 4 trozos para el coronation**; cambio del 21 dic, ya no Cárnico)
 - [ ] **Coronation**: desmenuzar el pollo asado de Mercadona (ya no se asa en casa) + base de curry reducida → nevera
 - [ ] **Al volver de la compra (~10:30)** · **Huevos pasteurizados en el roner**: 57 °C, 75 min, con cáscara → agua con hielo → nevera (**~18**: tortilla 9 + 5 yemas del tartar + 2 de la mayonesa de la ensaladilla + margen). **Primero los huevos y por la tarde la costilla**: mismo roner
-- [ ] **Ensaladilla, 1ª parte:** cocer patata, zanahoria y huevos duros → enfriar rápido → nevera, tapado (se mezcla el mié 30)
+- [ ] **Huevos duros de la ensaladilla** (6) → enfriar → nevera (patata y zanahoria, cocidas el lun 28; se mezcla el mié 30)
 - [ ] **Coronation**: con la base ya fría, mezclarla con mayonesa de bote, yogur y el pollo (pasa del 30 al 29) → nevera
 - [ ] **Saam**: bolsas al roner (~60 °C) → sacar el jugo → clarificar y reducir → nevera · deshuesar la costilla · mayonesa de chipotle **con mayonesa comercial** (ya hay)
 - [ ] **Las dos vinagretas** del cogollo → frascos, nevera (pasan del 30 al 29, 27 dic)

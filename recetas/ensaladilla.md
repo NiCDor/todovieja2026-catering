@@ -3,7 +3,7 @@
 | Planificación | |
 |---|---|
 | Estado | ✅ Receta del anfitrión (falta reescalar a 35) |
-| Cuándo | **29**: cocer patata, zanahoria y huevos duros · **30 por la mañana**: mayonesa (huevo pasteurizado el 29) y mezclar (27 dic) |
+| Cuándo | **28, última hora de la tarde**: cocer patata y zanahoria → nevera · **29**: huevos duros · **30 por la mañana**: mayonesa (huevo pasteurizado el 29) y mezclar (27 dic) |
 | ¿Congela? | No |
 | Cantidad 35 pax | ~3 kg |
 | Delegable | Emplatar: sí |

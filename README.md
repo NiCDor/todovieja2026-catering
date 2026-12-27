@@ -22,7 +22,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | 2 | [Caldo](recetas/caldo.md) | 16–17 y 18 (2 tandas + Chris Young; no más) | ✅ Sí | **~5–6 L** (copitas de ~15 cl, a elegir entre dos caldos) | ❄️ hecho |
 | 3 | [Mac n cheese](recetas/mac-n-cheese.md) 👧 **solo niños** | 30 · horno 14:20 del 31 → niños comen a las 15:00 | No | Bandeja para ~10 niños, en platos → ~700 g de pasta seca | ✅ |
 | 4 | [Langostino crudo](recetas/langostino.md) | Ya comprado · nevera el 30 · montar el 31 | Ya congelado | 35 uds | ✅ 🟢 |
-| 5 | [Ensaladilla](recetas/ensaladilla.md) | Cocer 29, mezclar 30 | No | 35 bocados sobre corteza de trigo, con sal de anchoa | ✅ |
+| 5 | [Ensaladilla](recetas/ensaladilla.md) | Cocer 28, mezclar 30 | No | 35 bocados sobre corteza de trigo, con sal de anchoa | ✅ |
 | 6 | [Coronation chicken](recetas/coronation.md) | Entero el 29 | No | 35 bocados sobre pan de semillas de Panic (1 pollo asado, salsa ×1,6) | ✅ |
 | 7 | [Steak tartar](recetas/steak-tartar.md) | **31**, última hora | No | 35 montaditos → ~1,05 kg de carne limpia (×4,2) | ✅ |
 | 8 | [Nacho con rabo](recetas/nacho-con-rabo.md) | Rabo **sáb 19** (con las carrilleras) | ✅ Rabo sí | 35 nachos → **1 kg de rabo de toro en crudo** (dato probado por el anfitrión) | ✅ |

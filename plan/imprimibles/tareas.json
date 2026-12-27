@@ -145,13 +145,14 @@
       "bloques": [
         {"nombre": "Mañana", "tareas": [
           ["13:30", "Práctica de nigiri en la comida: 150 g de arroz, formado de 13 g", "cocina"],
-          ["09:00", "Compra: Lidl (lácteos, quesos, secos, recena, hielo) + Mercadona (boquerones y lo pendiente) + Bienvenuti (pan pergamino). Antes: ingredientes de Clara y repaso de casa", "compra"],
+          ["09:00", "Compra: Lidl (lácteos, quesos, secos, recena, hielo) + Mercadona (boquerones, patata y zanahoria de la ensaladilla y lo pendiente) + Bienvenuti (pan pergamino). Antes: ingredientes de Clara y repaso de casa", "compra"],
           ["12:30", "Soplete: cargado y probado antes de la prueba del salmonete", "otro"]
         ]},
         {"nombre": "Tarde", "tareas": [
           ["17:00", "Nikiri y sushi-zu (aguantan semanas)", "cocina"],
           ["17:15", "Gildas (100) → táper con un poco de su jugo → nevera (boquerones de Mercadona, comprados hoy)", "monta"],
           ["17:30", "Sal de anchoa → táper seco, fuera de la nevera", "cocina"],
+          ["18:30", "Ensaladilla: cocer patata y zanahoria → enfriar rápido → nevera", "cocina"],
           ["20:00", "Pasar a la nevera: costilla del saam (sin abrir la bolsa)", "nevera"]
         ]}
       ]
@@ -161,10 +162,10 @@
       "resumen": "Compra fresca, huevos, ensaladilla, coronation y saam",
       "bloques": [
         {"nombre": "Mañana", "tareas": [
-          ["09:00", "Compra fresca: Frutería San Miguel (patatas, zanahoria, huevos, cogollos, tomates Raf, salmón ahumado, limones, hierbas) + Mercadona (pollo asado) + Covirán (crackers de maíz)", "compra"],
+          ["09:00", "Compra fresca: Frutería San Miguel (patata de la tortilla, huevos, cogollos, tomates Raf, salmón ahumado, limones, hierbas) + Mercadona (pollo asado) + Covirán (crackers de maíz)", "compra"],
           ["10:00", "A la nevera: caldo (cada bolsa en un bol), crema y relleno del canelón", "nevera"],
           ["10:30", "Huevos al roner: 57 °C, 75 min, con cáscara → agua con hielo → nevera", "cocina"],
-          ["10:45", "Ensaladilla: cocer patata, zanahoria y huevos duros → enfriar rápido → nevera", "cocina"],
+          ["10:45", "Huevos duros de la ensaladilla (6) → enfriar → nevera", "cocina"],
           ["11:15", "Coronation: desmenuzar el pollo + base de curry reducida → enfriar", "cocina"]
         ]},
         {"nombre": "Tarde", "tareas": [
