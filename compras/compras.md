@@ -79,7 +79,8 @@
 ## Lun 28 · compra (rehecha el 22 dic)
 > **22 dic, 21:25: el lunes se va al LIDL, no a Mercadona.** Esta lista sustituye a la «segunda compra en Mercadona» de más abajo. Lo que no haya en Lidl → Mercadona, el mar 29 (se va igualmente, por el pollo asado).
 - [x] **Aceitunas rellenas de anchoa** 🟢 **5 botes**: 2 del 23 dic + 3 comprados en Salamanca (dicho el 27 dic; falta el tique). Ya no se va a Hermanos Ortiz. Contarlas: hacen falta 200 para las gildas + 1 bote para la ensaladilla; si no llegan, 1 bote más en Mercadona
-> **27 dic: Lidl y Mercadona, los dos el lun 28.** Lo que no haya en uno, en el otro. Para el mar 29 solo queda el pollo asado (fresco), además de San Miguel y Covirán.
+> **27 dic: Lidl y Mercadona, los dos el lun 28.** Lo que no haya en uno, en el otro. Para el mar 29 solo quedan San Miguel y Covirán.
+- [ ] **Mercadona: pollo asado en 4 trozos**, 1 entero, al vacío (coronation)
 - [ ] **Mercadona: boquerones en vinagre**, ~50 filetes (4–5 tarrinas): las gildas se hacen el lunes
 - ~~Hermanos Ortiz: piparras~~ 🟢 compradas el 23 dic
 - [ ] **Bienvenuti in Italia:** **pan pergamino (~40 trozos): se compra el lun 28** (confirmado el 27 dic)
@@ -123,7 +124,7 @@
 - [ ] Mostaza a la antigua, miel, vinagre de manzana (vinagretas del cogollo)
 
 **Cárnico**
-- [ ] Pollo del coronation → **Mercadona, el 29: pollo ya asado, en 4 trozos, 1 pollo entero** (cambio del 21 dic: ya no de Cárnico; si se llegó a encargar allí, anularlo)
+- [ ] Pollo del coronation → **Mercadona, el lun 28: pollo ya asado, en 4 trozos, 1 pollo entero** (cambio del 21 dic: ya no de Cárnico; si se llegó a encargar allí, anularlo)
 
 ## Mié 30 · Recoger (tarde)
 - [ ] **Panic**: **pan de molde para la recena** (el 30 es miércoles: hay). El **pan de semillas y los 2 bastones, el 31**

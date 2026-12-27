@@ -4,7 +4,7 @@
 |---|---|
 | Estado | ✅ Receta elegida |
 | Servicio | Comida, primeros fríos (14:00–15:00) |
-| Cuándo | Pollo ya asado (Mercadona) comprado y desmenuzado el **29** · base de curry el **29** · mezcla también el **29**, con mayonesa de bote (decidido el 27 dic) · montaje el 31 |
+| Cuándo | Pollo ya asado (Mercadona) comprado el **28** y desmenuzado el **29** · base de curry el **29** · mezcla también el **29**, con mayonesa de bote (decidido el 27 dic) · montaje el 31 |
 | ¿Congela? | No |
 | Cantidad 35 pax | **Receta ×4** → ~1,6 kg de pollo asado desmenuzado (~2,5 kg de muslos y contramuslos en crudo) → ~40 montaditos |
 | Delegable | **Montaje sí** |
@@ -13,7 +13,7 @@
 
 > ⚖️ **Reescalado a 35 bocados (16 dic):** la tabla está calculada para ×4. Para 35 tartaletas, usar **×3,5 → ~1,4 kg de pollo asado (~2,2 kg en crudo)** y el resto en proporción.
 
-> 🛒 **Pollo: de Mercadona** (21 dic: "es el mejor"; ya no de Cárnico). Se compra el **29**. **Pollo ya asado, el que viene en 4 trozos** → no hay que asar nada. **1 pollo entero** (decidido por el anfitrión el 21 dic). Ya lleva sal: probar antes de añadir más.
+> 🛒 **Pollo: de Mercadona** (21 dic: "es el mejor"; ya no de Cárnico). Se compra el **28** (27 dic; viene al vacío). **Pollo ya asado, el que viene en 4 trozos** → no hay que asar nada. **1 pollo entero** (decidido por el anfitrión el 21 dic). Ya lleva sal: probar antes de añadir más.
 
 > ✅ **22 dic: la receta de Diego Doal se hace tal cual** (con mermelada de melocotón). Montaje: **tosta de pan → coronation → piparra. Nada más.** No añadir ni proponer otros toppings.
 
