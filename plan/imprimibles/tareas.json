@@ -145,7 +145,7 @@
       "bloques": [
         {"nombre": "Mañana", "tareas": [
           ["13:30", "Práctica de nigiri en la comida: 150 g de arroz, formado de 13 g", "cocina"],
-          ["09:00", "Compra: Lidl (lácteos, quesos, secos, recena, hielo) + Mercadona (boquerones y lo pendiente). Antes: ingredientes de Clara y repaso de casa", "compra"],
+          ["09:00", "Compra: Lidl (lácteos, quesos, secos, recena, hielo) + Mercadona (boquerones y lo pendiente) + Bienvenuti (pan pergamino). Antes: ingredientes de Clara y repaso de casa", "compra"],
           ["12:30", "Soplete: cargado y probado antes de la prueba del salmonete", "otro"]
         ]},
         {"nombre": "Tarde", "tareas": [

@@ -171,7 +171,7 @@
 | Día | Idea | Tareas |
 |---|---|---|
 | **Dom 27** (18–20 h) | Arrancar | Mirar el congelador (moneda en el hielo) · afilar cuchillos · repasar la compra |
-| **Lun 28** | Comprar y probar | **9:00** bolsa de prueba del salmonete a la nevera · compra: **Lidl** + **Mercadona (boquerones)** (y Bienvenuti, si falta el pan pergamino) · **gildas en su jugo** · nikiri, sal de anchoa · prueba del salmonete con soplete y práctica de nigiri · noche: **costilla a la nevera** |
+| **Lun 28** | Comprar y probar | **9:00** bolsa de prueba del salmonete a la nevera · compra: **Lidl** + **Mercadona (boquerones)** + **Bienvenuti (pan pergamino)** · **gildas en su jugo** · nikiri, sal de anchoa · prueba del salmonete con soplete y práctica de nigiri · noche: **costilla a la nevera** |
 | **Mar 29** | Montar | **10:00 caldo (en boles), crema y relleno del canelón a la nevera** · compra fresca: San Miguel, Mercadona (pollo asado y lo que no hubiera en Lidl), Covirán · **huevos al roner** · **coronation entero** · **cocer la patata, la zanahoria y los huevos de la ensaladilla** · **las 2 vinagretas** · jugo de la costilla, deshuesar y mayonesa de chipotle · **estación del 31 (bandejas con su nota) y chequeo de herramientas** · noche: **rabo y aceite de albahaca a la nevera** |
 | **Mié 30** | La víspera (acabar pronto y dormir) | **9:00** salmonete y langostinos a la nevera · patata de la tortilla y cortezas (mismo aceite) · **mezclar la ensaladilla** · salsa de los gnocchi sin nata · **canelones montados (tarde)** · mac n cheese · cogollos, salmón cortado, **lomo ibérico cortado y al vacío** · recoger Panic (molde) · **Clara:** bizcocho y tarta de queso (horno) |
 | **Jue 31** | Lo mínimo | **Mañana:** paseo de Laika → **9:00 Cárnico** → Panic a la vuelta · salar el lomo alto al llegar · **picar cebolla roja y pepinillo del tartar** (5 min) · cortar (5 min) y tostar el pan del coronation · cortar el salmonete, pelar langostinos, tortillas y arroz · **Comida:** croquetas, tartar, nigiris · **18:00–20:30, descanso** (los ayudantes recogen, lavan cucharitas y calientan) · **Cena:** gnocchi, lomo alto con patatas y saam |
@@ -207,6 +207,7 @@
 - [ ] **Antes del Lidl: repaso de casa** (lista del dom 27) · **soplete** cargado antes de la prueba del salmonete · afilar cuchillos
 - [ ] Mañana · **compra**: **Lidl** (quesos del mac n cheese, Dijon, pepinillo y el resto) → lista del lun 28 en `compras/compras.md`
 - [x] ~~Crema de calabaza~~ ✅ hecha el sáb 19 (2 tandas) y congelada
+- [ ] **Bienvenuti in Italia** (Blasco de Garay, 26): pan pergamino, ~40 trozos
 - [ ] **Mercadona:** todo lo pendiente, mañana (dicho por el anfitrión, 27 dic), con los **boquerones** (~50 filetes) para las gildas. Al 29 solo le queda el pollo asado. **A Hermanos Ortiz ya no se va** (27 dic)
 - [ ] **Gildas** (100) → táper en nevera, **con un poco de su jugo** (pasan al 28; dicho por el anfitrión)
 - [ ] **Nikiri y sushi-zu** (aguantan semanas)

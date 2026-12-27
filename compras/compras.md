@@ -82,7 +82,7 @@
 > **27 dic: Lidl y Mercadona, los dos el lun 28.** Lo que no haya en uno, en el otro. Para el mar 29 solo queda el pollo asado (fresco), además de San Miguel y Covirán.
 - [ ] **Mercadona: boquerones en vinagre**, ~50 filetes (4–5 tarrinas): las gildas se hacen el lunes
 - ~~Hermanos Ortiz: piparras~~ 🟢 compradas el 23 dic
-- [ ] **Bienvenuti in Italia:** pan pergamino (~40 trozos), **si no se compró el mié 23** (pilla de camino)
+- [ ] **Bienvenuti in Italia:** **pan pergamino (~40 trozos): se compra el lun 28** (confirmado el 27 dic)
 - [ ] **LIDL**
   - [ ] **Mac n cheese:** ~450 g de cheddar curado (o gouda / gruyère) en pieza · ~190 g de mozzarella de baja humedad · cuña de parmesano ~250 g · ~700 g de pasta corta rugosa · panko
   - [ ] **Tartar:** mostaza de Dijon (también coronation y mac n cheese) · pepinillo agridulce
