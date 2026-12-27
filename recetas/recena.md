@@ -1,4 +1,4 @@
-# Recena · sándwich de pavo y emmental
+# Recena · sándwich de pavo y emmental + hornazo
 
 | Planificación | |
 |---|---|
@@ -8,6 +8,11 @@
 | Cantidad | **~20 personas** → **5 sándwiches cortados en 4 = 20 trozos** (1 por persona) |
 | Servicio | **Recena**, de madrugada |
 | Delegable | Montar los sándwiches: sí |
+
+## Hornazo (comprado el 26 dic)
+- **2 hornazos de Salamanca** (La Tahona de la Abuela Leonor), 2,250 kg en total. Salen en la recena, cortados en trozos para comer con la mano.
+- [ ] **Conservación por decidir:** del 26 dic al 1 de enero pasan casi 6 días. Ver si lleva fecha de caducidad o preguntar en la tienda (923 27 01 94), y si no aguanta, congelarlo.
+- [ ] Por confirmar: si se mantienen los 5 sándwiches o se hacen menos.
 
 ## Ingredientes
 - **Pan de molde de Panic: 1 molde** (hacen falta 10 rebanadas) · miércoles o viernes → recoger el **30** con el pan de semillas

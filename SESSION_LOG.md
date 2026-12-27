@@ -526,3 +526,6 @@ Registro de sesiones de trabajo con Claude.
 
 ## 2026-12-26
 - **14:30 · Cárnicas Mulas, Salamanca (tique, 35,24 €):** lomo reserva, 0,705 kg a 49,99 €/kg. Total de gastos: **419,92 €**. [ ] Por confirmar: si se suma al lomo ibérico de Esther y Javi en el picoteo o va aparte (ficha y menú sin cambiar).
+
+## 2026-12-27
+- **09:43 · Hornazos (tique del 26 dic, 49,50 €):** 2 hornazos de La Tahona de la Abuela Leonor, Salamanca, 2,250 kg a 22,00 €/kg. Salen en la **recena** (dicho por el anfitrión). Total de gastos: **469,42 €**. Gastos, ficha de la recena, día 31, montaje y README cambiados; hojas imprimibles sin cambiar. [ ] Por decidir: cómo conservarlos hasta el 1 de enero y si se mantienen los 5 sándwiches.

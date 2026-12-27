@@ -106,7 +106,7 @@ Costilla en bocados, glaseada con su reducción y bien caliente (horno que deja 
 **Terminada a las 23:30.** Uvas.
 
 ## Recena · 1 de enero, 2:00
-Mantequilla fuera a la 1:30. Pan, pavo, emmental, pan → mantequilla por fuera → sartén → cortar en 4. 5 sándwiches.
+Mantequilla fuera a la 1:30. Pan, pavo, emmental, pan → mantequilla por fuera → sartén → cortar en 4. 5 sándwiches. Además, los **2 hornazos** en trozos.
 
 ---
 
