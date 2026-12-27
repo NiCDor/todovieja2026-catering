@@ -170,10 +170,10 @@
 
 | Día | Idea | Tareas |
 |---|---|---|
-| **Dom 27** (18–20 h) | Arrancar | Mirar el congelador (moneda en el hielo) · afilar cuchillos · repasar la compra · **relleno del canelón a la nevera** |
+| **Dom 27** (18–20 h) | Arrancar | Mirar el congelador (moneda en el hielo) · afilar cuchillos · repasar la compra |
 | **Lun 28** | Comprar y probar | **9:00** bolsa de prueba del salmonete a la nevera · compra: **Lidl** (y lo que falte de Hermanos Ortiz o Bienvenuti) · confirmar Cárnico y Panic · nikiri, sal de anchoa, **salsa de los gnocchi sin nata** · prueba del salmonete con soplete y práctica de nigiri · **chequeo de herramientas** (lo que falte se compra el 29) · noche: **costilla a la nevera** |
-| **Mar 29** | Montar | **10:00 caldo (en boles) y crema a la nevera** · compra fresca: San Miguel, Mercadona (pollo asado, boquerones y lo que no hubiera en Lidl), Covirán · coronation (pollo + base) · gildas · jugo de la costilla, deshuesar y mayonesa de chipotle · **canelones montados** · noche: **rabo y aceite de albahaca a la nevera** |
-| **Mié 30** | La víspera (acabar pronto y dormir) | **9:00** salmonete y langostinos a la nevera, huevos al roner · patata de la tortilla y cortezas (mismo aceite) · ensaladilla · **las 2 vinagretas** · mezclar coronation · mac n cheese · cogollos, salmón cortado, **lomo ibérico cortado y al vacío** · recoger Panic (molde) y, si Cárnico puede, **croquetas y lomo alto; salar el lomo esa noche** · bandejas preparadas con su nota · **Clara:** bizcocho y tarta de queso (horno) |
+| **Mar 29** | Montar | **10:00 caldo (en boles), crema y relleno del canelón a la nevera** · compra fresca: San Miguel, Mercadona (pollo asado, boquerones y lo que no hubiera en Lidl), Covirán · coronation (pollo + base) · gildas · jugo de la costilla, deshuesar y mayonesa de chipotle · noche: **rabo y aceite de albahaca a la nevera** |
+| **Mié 30** | La víspera (acabar pronto y dormir) | **9:00** salmonete y langostinos a la nevera, huevos al roner · patata de la tortilla y cortezas (mismo aceite) · ensaladilla · **las 2 vinagretas** · **canelones montados (tarde)** · mezclar coronation · mac n cheese · cogollos, salmón cortado, **lomo ibérico cortado y al vacío** · recoger Panic (molde) y, si Cárnico puede, **croquetas y lomo alto; salar el lomo esa noche** · bandejas preparadas con su nota · **Clara:** bizcocho y tarta de queso (horno) |
 | **Jue 31** | Lo mínimo | **Mañana:** Cárnico y Panic con Laika, sin madrugar · **picar cebolla roja y pepinillo del tartar** (5 min) · cortar (5 min) y tostar el pan del coronation · cortar el salmonete, pelar langostinos, tortillas y arroz · **Comida:** croquetas, tartar, nigiris · **18:00–20:30, descanso** (los ayudantes recogen, lavan cucharitas y calientan) · **Cena:** gnocchi, lomo alto con patatas y saam |
 
 **Para que el jueves sea de verdad ligero (propuesto, por decidir)**
@@ -186,7 +186,7 @@
 - **Congelar:** después del mié 23 (costilla y tarro de crema) no queda nada más.
 
 ### Dom 27 · Tarde (desde las ~18:00)
-- [ ] Pasar a la nevera: **relleno del canelón** (se monta el 29) · el **rabo**, la noche del 29
+- Del congelador, hoy no sale nada: el **relleno del canelón** va a la nevera el **mar 29 a las 10:00** (se monta el 30) y el **rabo**, la noche del 29
 - [ ] **Afilar los cuchillos** (el cebollero y alguno pequeño de reserva)
 - [ ] **Repaso de flecos, juntos** (pedido por el anfitrión el 22 dic), antes de comprar el lunes. Mirar en casa y tachar:
   - **Comida:** aceite de freír que queda, sal fina y en escamas, harina, girasol, nata, mantequilla, especias
@@ -210,6 +210,7 @@
 ### Mar 29 · Mañana y tarde
 - [ ] ⚠️ **10:00 · Caldo a la nevera, cada bolsa dentro de un bol o táper.** **Nunca metiendo la bolsa en agua**: van muy llenas y se pueden romper (preocupa al anfitrión: recordárselo). Lento, en nevera, hasta el 31
 - [ ] **10:00 · Todos los tarros (3 o 4) de crema de calabaza a la nevera.** Son de cristal: nada de agua caliente
+- [ ] **10:00 · Relleno del canelón a la nevera** (2 bolsas): se monta el mié 30 por la tarde (decidido el 27 dic)
 - [ ] **Covirán**: crackers de maíz (tortilla)
 - [ ] Mañana · **compra fresca**: Frutería San Miguel (patatas Kennebec para la tortilla, patatas y zanahoria de la ensaladilla, cogollos, **~30 huevos** (cambio del 21 dic: se compran aquí, no el lun 21), **tomates Raf**, **salmón ahumado**, limones, hierbas) + **Mercadona (pollo asado en 4 trozos para el coronation**; cambio del 21 dic, ya no Cárnico)
 - [ ] **Coronation**: desmenuzar el pollo asado de Mercadona (ya no se asa en casa) + base de curry reducida → nevera
@@ -231,7 +232,7 @@
 
 **Tarde**
 - [ ] ~~Croquetas en Cárnico~~ (se recogen el 31 con el resto, decidido el 18 dic) · **pan de molde de Panic** (recena; el de semillas y los bastones, el 31)
-- [ ] **Canelones**: placas + bechamel → **cada canelón en su cucharita**, en la bandeja del horno → film → nevera
+- [ ] **Canelones** (se montan hoy y no el 29: así la placa no se ablanda ni la bechamel se espesa tanto): placas + bechamel → **cada canelón en su cucharita**, en la bandeja del horno → film → nevera
 - [ ] **Mac n cheese**: montar en la bandeja → nevera
 - [ ] **Cortar el salmón ahumado** en trozos → nevera, tapado
 - [ ] **Tartar**: preparar el aliño seco (Dijon, Worcestershire, Tabasco). El picado, el **jueves por la mañana** (decidido el 22 dic, 21:23)

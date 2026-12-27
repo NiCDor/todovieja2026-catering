@@ -3,8 +3,8 @@
 | Planificación | |
 |---|---|
 | Estado | ✅ **Relleno hecho la noche del lun 21** · ❄️ **2 bolsas llenas en el congelador** (confirmado el 22 dic) · falta bechamel, montaje y horno |
-| Cuándo | Rustido + relleno: **lun 21 por la noche** (carnes del Mercadona del mismo día) · ~~sáb 19 por la tarde~~ (decidido el 18 dic; carnes compradas esa mañana) · bechamel y montaje: **mar 29** · horno: **31** |
-| ¿Congela? | El relleno sí (en mangas planas). La bechamel no: se hace el 29 |
+| Cuándo | Rustido + relleno: **lun 21 por la noche** (carnes del Mercadona del mismo día) · ~~sáb 19 por la tarde~~ (decidido el 18 dic; carnes compradas esa mañana) · relleno a la nevera: **mar 29, 10:00** · bechamel y montaje: **mié 30 por la tarde** (decidido el 27 dic) · horno: **31** |
+| ¿Congela? | El relleno sí (en mangas planas). La bechamel no: se hace el 30 |
 | Cantidad 35 pax | **~40 canelones → ~60 % de la receta original** |
 | Delegable | Emplatar: sí |
 
@@ -43,7 +43,7 @@
 | Brandy + Jerez dulce | un chorrito de cada | igual |
 | Miga de pan en leche + nata | un poco | ~80 g de miga + ~100 ml de nata |
 
-### Bechamel (el 29; la receta original sirve tal cual para ~40)
+### Bechamel (el 30; la receta original sirve tal cual para ~40)
 Leche entera 750 ml · nata 750 ml · harina 32 g · mantequilla 50 g · sal 15 g · pimienta blanca · un toque de Jerez seco.
 > Es una bechamel **muy fluida** (poca harina): cubre y gratina, no hace de pegamento. Se cuela.
 
@@ -59,10 +59,11 @@ Leche entera 750 ml · nata 750 ml · harina 32 g · mantequilla 50 g · sal 15 
 4. Amasar con el jugo colado del asado y la nata → probar de sal.
 5. **Enfriar rápido** (bandeja extendida en nevera) → **mangas planas de ~1 kg** → ❄️ (~2,5 L de congelador).
 
-### Dom 27 tarde
+### Mar 29, 10:00
 Pasar las 2 bolsas a la nevera.
 
-### Mar 29 · Montaje
+### Mié 30 por la tarde · Montaje
+> Cuanto más tarde, mejor: ya montado con la bechamel, en la nevera la placa se ablanda y la bechamel se espesa. Una noche aguanta bien.
 1. Placas: cocer, cortar en agua con hielo y sal, y extender sobre un trapo tapado.
 2. Bechamel.
 3. Rellenar con la manga (rápido y regular). **Cada canelón mini, montado ya en su cucharita** (las ~40 de casa), con su bechamel por encima → cucharas en la bandeja del horno → film → nevera. Y te olvidas hasta el 31.

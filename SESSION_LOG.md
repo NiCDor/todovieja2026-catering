@@ -425,7 +425,7 @@ Registro de sesiones de trabajo con Claude.
 - [x] Relleno del canelón en el congelador: **2 bolsas llenas** (22 dic)
 - [x] Nata del relleno: *consumir preferentemente* → relleno bien, tema cerrado (22 dic)
 - [ ] ¿Cuántas cebollas rojas quedan para el encurtido?
-- [ ] ¿Se montan los canelones el **29** (ficha, README) o el **30** (calendario)? De eso depende sacar el relleno la noche del 27 o la del 28. **Los documentos no coinciden.**
+- [x] (Resuelto el 27 dic: se montan el **30**) ¿Se montan los canelones el **29** (ficha, README) o el **30** (calendario)? De eso depende sacar el relleno la noche del 27 o la del 28. **Los documentos no coinciden.**
 
 **Pendiente inmediato**
 - [x] Caldo tanda 3: en el congelador (22 dic): 2 bolsas de 1 L muy llenas.
@@ -529,3 +529,4 @@ Registro de sesiones de trabajo con Claude.
 
 ## 2026-12-27
 - **09:43 · Hornazos (tique del 26 dic, 49,50 €):** 2 hornazos de La Tahona de la Abuela Leonor, Salamanca, 2,250 kg a 22,00 €/kg. Salen en la **recena** (dicho por el anfitrión). Total de gastos: **469,42 €**. Gastos, ficha de la recena, día 31, montaje y README cambiados; hojas imprimibles sin cambiar. [ ] Por decidir: cómo conservarlos hasta el 1 de enero y si se mantienen los 5 sándwiches.
+- **18:55 · Canelón, decidido por el anfitrión:** se monta con la bechamel el **mié 30 por la tarde** (no el 29) y el relleno pasa a la nevera el **mar 29 a las 10:00** (no el 27). Hoy no sale nada del congelador. Calendario, congelador, ficha, README y hojas (JSON y HTML) cambiados; en las hojas, el rabo pasa también del 27 a la noche del 29, como ya decía el calendario. El PDF de las hojas diarias no se ha regenerado.

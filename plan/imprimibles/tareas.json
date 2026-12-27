@@ -131,10 +131,9 @@
     },
     {
       "id": "27", "dia": "Dom 27", "franja": "Tarde, desde las 17:00", "carga": 1, "fase": "fresco",
-      "resumen": "Descongelar rabo y relleno; afilar cuchillos",
+      "resumen": "Afilar cuchillos y repasar la compra",
       "bloques": [
         {"nombre": "Tarde", "tareas": [
-          ["17:00", "Pasar a la nevera: rabo y relleno del canelón", "nevera"],
           ["17:30", "Afilar los cuchillos (el cebollero y alguno pequeño)", "otro"],
           ["18:30", "Repasar la compra del 28 y del 29", "otro"]
         ]}
@@ -164,6 +163,7 @@
       "bloques": [
         {"nombre": "Mañana", "tareas": [
           ["09:00", "Compra fresca: Frutería San Miguel (patata Kennebec, patata y zanahoria de la ensaladilla, huevos, cogollos, tomates Raf, salmón ahumado, limones, hierbas) + Cárnico (pollo del coronation) + Covirán (crackers de maíz)", "compra"],
+          ["10:00", "Relleno del canelón a la nevera (2 bolsas; se monta el 30 por la tarde)", "nevera"],
           ["10:30", "Coronation: asar el pollo + base de curry reducida → nevera", "cocina"],
           ["11:00", "Resto de la crema, si quedó alguna tanda", "cocina"],
           ["12:00", "Gildas (100) → táper en capas con papel → nevera", "monta"]
@@ -172,7 +172,7 @@
           ["17:00", "Sal de anchoa → táper seco, fuera de la nevera", "cocina"],
           ["17:30", "Las dos vinagretas del cogollo → nevera", "cocina"],
           ["18:00", "Saam: bolsas al roner (~60 °C) → sacar el jugo → clarificar y reducir → nevera · deshuesar la costilla · mayonesa de chipotle", "cocina"],
-          ["20:00", "Pasar a la nevera: aceite de albahaca", "nevera"]
+          ["20:00", "Pasar a la nevera: rabo y aceite de albahaca", "nevera"]
         ]}
       ]
     },
