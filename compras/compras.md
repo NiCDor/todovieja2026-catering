@@ -81,6 +81,8 @@
 - [x] **Aceitunas rellenas de anchoa** 🟢 **5 botes**: 2 del 23 dic + 3 comprados en Salamanca (dicho el 27 dic; falta el tique). Ya no se va a Hermanos Ortiz. Contarlas: hacen falta 200 para las gildas + 1 bote para la ensaladilla; si no llegan, 1 bote más en Mercadona
 > **27 dic: Lidl y Mercadona, los dos el lun 28.** Lo que no haya en uno, en el otro. Para el mar 29 solo quedan San Miguel y Covirán.
 - [ ] **Mercadona: pollo asado en 4 trozos**, 1 entero, al vacío (coronation)
+- [ ] **Mercadona: nata para montar 35 %** (dicho por el anfitrión, 28 dic: va corto). Hacen falta ~950 ml: bechamel 750 + salsa de los gnocchi 150–200. El mac n cheese no lleva. **1 brick de 600 ml si en casa queda otro cerrado; 2 si no queda.** El abierto el 21 ya no vale
+- [ ] **Mercadona: aceite de sésamo tostado** (falta; vinagreta de miso del mar 29, 1–2 cdtas). Si no hay, Típicos
 - [ ] **Mercadona: boquerones en vinagre**, ~50 filetes (4–5 tarrinas): las gildas se hacen el lunes
 - ~~Hermanos Ortiz: piparras~~ 🟢 compradas el 23 dic
 - [ ] **Bienvenuti in Italia:** **pan pergamino (~40 trozos): se compra el lun 28** (confirmado el 27 dic)
@@ -92,7 +94,7 @@
   - [ ] **Sal de anchoa:** anchoas en aceite · pan rallado
   - [ ] **Gildas:** boquerones en vinagre, ~50 filetes → **Mercadona, el mismo lun 28**
   - [x] ~~**Nacho:** jalapeños~~ 🟢 2 envases, Mercadona 23 dic
-  - [ ] **Lácteos:** nata para montar 35 %, ~600 ml (hay ~1,1 L, menos la que vaya a Guadalajara) · mantequilla para la recena, si no queda
+  - [ ] **Lácteos:** ~~nata~~ (→ Mercadona) · mantequilla para la recena, si no queda
   - [ ] **Despensa:** ~~sal fina~~ (🟢 23 dic), girasol (mayonesa y vinagreta), harina si falta, vino blanco, fino (1 botella)
   - [ ] **Aceite para freír:** mirar cuánto queda. El 31 hacen falta **dos aceites**: uno para croquetas (se tira) y otro limpio para las patatas, más el de la tortilla y las cortezas el 30 → ~4–5 L en total (estimado), colando y reutilizando
   - [ ] **Material:** servilletas (muchas), palillos cortos (~150), papel de horno, papel de cocina, film, aluminio, bolsas de basura, chuches
