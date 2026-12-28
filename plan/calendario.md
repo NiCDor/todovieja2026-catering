@@ -213,7 +213,7 @@
 - [ ] **Gildas** (100) → táper en nevera, **con un poco de su jugo** (pasan al 28; dicho por el anfitrión)
 - [ ] **Nikiri y sushi-zu** (aguantan semanas)
 - [ ] **Sal de anchoa** → táper seco, fuera de la nevera
-- [ ] 🌙 **Prueba del salmonete y práctica de nigiri: en la cena** (dicho por el anfitrión, 28 dic). El arroz, aliñado **2 h 45 antes de cenar**, como la 1ª tanda del 31 (aliñada 13:05, servida 15:50). Cena 21:00–21:30 (dicho por el anfitrión): lavar 17:30 · remojo 17:45 · olla 18:10 · aliñar 18:30 · bolear 20:35 · cortar y soplete 21:05
+- [ ] 🌙 **Prueba del salmonete y práctica de nigiri: en la cena** (dicho por el anfitrión, 28 dic). El arroz, aliñado **2 h 45 antes de cenar**, como la 1ª tanda del 31 (aliñada 13:05, servida 15:50). Cena 21:00–21:30 (dicho por el anfitrión): en Mercadona a las 17:24, se retrasa: lavar ~18:15 · remojo 18:30 · olla 18:55 · aliñar 19:15 · bolear 20:40 · cenar 21:30–21:35 → ~2 h 20 de reposo, como la 2ª tanda del 31
 - [ ] **Práctica de nigiri** (**250 g de arroz: una tanda exacta del 31**, 28 dic; agua 250 g · vinagre de ume 44 g · sal 6 g · azúcar 6 g, formado de 13 g, con pescado barato o atún congelado apto para crudo) · 🧪 **prueba del nigiri de salmonete** (primera vez): la **bolsa de 4 tiras** (**a la nevera el mismo 28 a primera hora**) · **sin arroz**: solo el lomo, cortes en la piel + soplete · **soplete listo**
 - [x] **Panic:** ✅ confirmado (27 dic): el molde de la recena (se recoge el 30) y el pan de semillas + 2 bastones (se recogen el 31)
 - [x] Cárnico: ✅ **encargado (23 dic) y confirmado (27 dic): el 31 a las 9:00 se recoge todo**: croquetas, **lomo alto y wagyu fileteado** y **el tartar cortado a cuchillo**, en el paseo de Laika

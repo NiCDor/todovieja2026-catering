@@ -590,3 +590,4 @@ Registro de sesiones de trabajo con Claude.
 - **16:11 · Cena de la prueba: 21:00–21:30** (dicho por el anfitrión). Horario del arroz calculado para las 21:15: remojo 17:45, aliñado 18:30 → 2 h 45 de reposo, como la 1ª tanda del 31. Calendario cambiado.
 - **16:13 · Prueba de hoy con 250 g de arroz** (dicho por el anfitrión): una tanda exacta del 31, para practicar cantidades. El resto, con algo de salmón o en bolas con furikake. Mismo horario.
 - **16:20 · Anchoas en aceite: en Mercadona** (dicho por el anfitrión), para la sal de anchoa. [ ] Confirmar si ya están compradas.
+- **17:24 · En Mercadona ahora:** el arroz de la prueba se retrasa 45 min (aliñar 19:15, cenar ~21:30): ~2 h 20 de reposo, como la 2ª tanda del 31.
