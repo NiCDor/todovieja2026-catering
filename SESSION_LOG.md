@@ -573,3 +573,4 @@ Registro de sesiones de trabajo con Claude.
   - [ ] Olla exprés: goma y válvula, tras el bloqueo del 20 · tortilla sobre cracker de maíz, sin probar
 - **12:26 · En casa faltan aceite de sésamo tostado y nata** (dicho por el anfitrión); los compra hoy en Mercadona. No ha nombrado nada más de la lista de dudas, así que se entiende que el resto está (por confirmar: leche, mantequilla). Compras cambiadas.
 - **12:26 · Aceite de sésamo tostado: en Típicos Market**, hoy, que pasa por allí (dicho por el anfitrión; en Mercadona no hay). Propuesto: mirar allí los crackers de maíz.
+- **12:28 · Dicho por el anfitrión:** 1 mantequilla más, en Mercadona. Ruta de ahora: Típicos (aceite de sésamo) → gasolinera → Covirán (tostas de maíz) → casa hacia las 13:00, y entonces el salmonete de la prueba a la nevera. [ ] Leche entera: por confirmar si quedan ~2 L.
