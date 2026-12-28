@@ -588,3 +588,4 @@ Registro de sesiones de trabajo con Claude.
 - **16:07 · Salmón ahumado comprado ✅** (dicho por el anfitrión): 50 €, da para las 40 tostas. Total de gastos: **565,23 €**. Sale de la compra del mar 29 (en la hoja impresa, tacharlo a boli). [ ] Tienda y tique · [ ] mirar que la fecha pase del 31.
 - **16:10 · Mercadona (dicho por el anfitrión):** compradas cervezas sin gluten para Clara y sal Maldon. [ ] Falta el tique para los gastos y saber qué más se compró allí.
 - **16:11 · Cena de la prueba: 21:00–21:30** (dicho por el anfitrión). Horario del arroz calculado para las 21:15: remojo 17:45, aliñado 18:30 → 2 h 45 de reposo, como la 1ª tanda del 31. Calendario cambiado.
+- **16:13 · Prueba de hoy con 250 g de arroz** (dicho por el anfitrión): una tanda exacta del 31, para practicar cantidades. El resto, con algo de salmón o en bolas con furikake. Mismo horario.
