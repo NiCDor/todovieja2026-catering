@@ -257,6 +257,29 @@
 - [ ] **Bizcocho de chocolate de Clara** (lo hace ella hoy; turnarse el horno con la tarta de queso)
 - [ ] Repasar `dia-31.md` con los ayudantes
 
+#### ✅ Checklist del mié 30 (pedido por el anfitrión, 28 dic)
+**16:45 · Antes de salir a Panic: compra y descongelación** (lo que falte se compra en esa misma salida)
+
+_¿Se está descongelando en la nevera?_ Tocar cada cosa: si algo sigue como una piedra, a la balda menos fría de la nevera, nunca a la encimera.
+- [ ] Caldo (en boles) · [ ] crema (tarros) · [ ] relleno del canelón (**tiene que estar blando: se monta hoy**) · [ ] rabo · [ ] aceite de albahaca · [ ] langostinos · [ ] 3 bolsas de salmonete
+
+_Sigue en el congelador:_
+- [ ] Gnocchi · [ ] patatas fritas · [ ] hornazos (salen a las 20:00)
+
+_¿Está comprado?_
+- [ ] **Bases:** crackers de maíz (40) · crackers de nori (40) · totopos · pan pergamino · cortezas de trigo
+- [ ] **Fresco:** cogollos · tomates (10–11) · limones · cebolla roja · salmón ahumado · huevos con P (9 de la tortilla y 5 del tartar)
+- [ ] **Lácteos:** nata (salsa de los gnocchi: 150–200 ml, y bechamel: 750 ml) · leche · mantequilla (bechamel, mac n cheese y recena) · comté · parmesano · emmental rallado y en lonchas · pavo
+- [ ] **Toques:** panko · sal en escamas · furikake · sésamo umeboshi · jalapeños · piparras (~40) · wasabi · pepinillo · Dijon · Perrins · Tabasco · fino
+- [ ] **Aceite:** AOVE, y para freír dos aceites (croquetas y patatas)
+- [ ] **Material:** hielo (2 bolsas) · palillos · servilletas · papel de cocina y de horno · film · aluminio · bolsas de basura · chuches · gas del soplete
+
+**20:00 · Al acabar: ¿está todo hecho y en la nevera?**
+- [ ] Gildas · [ ] patata de la tortilla con su aceite · [ ] ensaladilla · [ ] coronation · [ ] mac n cheese · [ ] canelones · [ ] **salmón cortado** · [ ] salsa de los gnocchi · [ ] costilla deshuesada y su salsa · [ ] mayonesa de chipotle · [ ] 2 vinagretas · [ ] cebolla encurtida · [ ] nikiri · [ ] aliño del tartar
+- [ ] Fuera de la nevera: sal de anchoa · cortezas fritas · tomates
+- [ ] Postres de Clara: hechos, o en marcha
+- _El 31 se recoge:_ Cárnico (croquetas, tartar, wagyu, lomo alto) y Panic (pan de semillas y 2 barras). No tienen que estar en casa.
+
 ### Jue 31 · Servicio
 → ver [`dia-31.md`](dia-31.md)
 
