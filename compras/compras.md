@@ -101,7 +101,8 @@
   - [ ] **Despensa:** ~~sal fina~~ (🟢 23 dic), harina si falta, ~~vino blanco, fino, AOVE y mayonesa de bote~~ (hay en casa, 28 dic)
   - [ ] **Aceite para freír:** mirar cuánto queda. El 31 hacen falta **dos aceites**: uno para croquetas (se tira) y otro limpio para las patatas, más el de la tortilla y las cortezas el 30 → ~4–5 L en total (estimado), colando y reutilizando
   - [ ] **Material · lo compra Clara** (28 dic): servilletas (muchas), palillos cortos (~150), papel de horno, papel de cocina, film, aluminio, bolsas de basura, chuches
-- [ ] **Nikiri:** dashi (o kombu) y katsuobushi · wasabi bueno, si se quiere
+- ~~**Nikiri:** dashi y katsuobushi~~ (ya no se hace, 28 dic) · [ ] wasabi bueno, si se quiere
+- [ ] **Mar 29 · ferretería: soplete de cartucho + 2 cartuchos** (el pequeño se apaga pronto; queda de reserva)
 - [x] **Sal en escamas** 🟢 Maldon, Mercadona (28 dic) (langostino, tomate, wagyu, tartar; no estaba en ninguna lista)
 - [ ] **Hielo:** 1 bolsa para el **mar 29** (enfriar los huevos del roner) y 2 para el 31 (langostino, tartar). En Lidl el lunes, si cabe en el congelador; si no, en Covirán
 - [ ] **Tarta de queso de Toti y bizcocho de chocolate (los dos los hace Clara, con sus recetas):** pedirle la lista de ingredientes

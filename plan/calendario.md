@@ -212,7 +212,7 @@
 - [ ] ⏰ **Mercadona (recordárselo):** todo lo pendiente, mañana (dicho por el anfitrión, 27 dic), con los **boquerones** (~50 filetes) para las gildas. También el **pollo asado** del coronation (al vacío: cerrado en la nevera hasta usarlo; mirar la fecha). **A Hermanos Ortiz ya no se va** (27 dic)
 - [ ] **Gildas** (100) → táper en nevera, **con un poco de su jugo** (pasan al 28; dicho por el anfitrión)
 - [ ] ⏭️ **Gildas:** esta noche si da tiempo; si no, el **mar 29 a las 12:45** (28 dic)
-- [ ] **Nikiri y sushi-zu** (aguantan semanas)
+- ~~**Nikiri**~~: ya no se hace; el salmonete lleva soja blanca y ponzu (28 dic)
 - [ ] **Sal de anchoa** → táper seco, fuera de la nevera
 - [ ] 🌙 **Prueba del salmonete y práctica de nigiri: en la cena** (dicho por el anfitrión, 28 dic). El arroz, aliñado **2 h 45 antes de cenar**, como la 1ª tanda del 31 (aliñada 13:05, servida 15:50). Cena 21:00–21:30 (dicho por el anfitrión): en Mercadona a las 17:24, se retrasa: remojo 18:00 · olla 18:25 · aliñar 18:45 · bolear 20:50 · cenar 21:30 → 2 h 45 de reposo, como la 1ª tanda del 31
 - [ ] **Práctica de nigiri** (**250 g de arroz: una tanda exacta del 31**, 28 dic; agua 250 g · vinagre de ume 44 g · sal 6 g · azúcar 6 g, formado de 13 g, con pescado barato o atún congelado apto para crudo) · 🧪 **prueba del nigiri de salmonete** (primera vez): la **bolsa de 4 tiras** (**a la nevera el mismo 28 a primera hora**) · **sin arroz**: solo el lomo, cortes en la piel + soplete · **soplete listo**
@@ -225,6 +225,7 @@
 - [ ] ⚠️ **10:00 · Caldo a la nevera, cada bolsa dentro de un bol o táper.** **Nunca metiendo la bolsa en agua**: van muy llenas y se pueden romper (preocupa al anfitrión: recordárselo). Lento, en nevera, hasta el 31
 - [ ] **10:00 · Todos los tarros (3 o 4) de crema de calabaza a la nevera.** Son de cristal: nada de agua caliente
 - [ ] **10:00 · Relleno del canelón a la nevera** (2 bolsas): se monta el mié 30 por la tarde (decidido el 27 dic)
+- [ ] **Ferretería**: soplete de cartucho y 2 cartuchos
 - [ ] **Covirán**: hielo, 1 bolsa (las tostas de la tortilla las compra Clara)
 - [ ] Mañana · **compra fresca**: Frutería San Miguel (patatas Kennebec para la tortilla, patatas y zanahoria de la ensaladilla, cogollos, **~30 huevos** (cambio del 21 dic: se compran aquí, no el lun 21), **tomates Raf**, **salmón ahumado**, limones, hierbas) (el pollo asado se compra el lun 28)
 - [ ] **Coronation**: desmenuzar el pollo asado de Mercadona (ya no se asa en casa) + base de curry reducida → nevera
@@ -250,6 +251,7 @@
 - [ ] ~~Croquetas en Cárnico~~ (se recogen el 31 con el resto, decidido el 18 dic) · **pan de molde de Panic** (recena; el de semillas y los bastones, el 31)
 - [ ] **Canelones** (se montan hoy y no el 29: así la placa no se ablanda ni la bechamel se espesa tanto): placas + bechamel → **cada canelón en su cucharita**, en la bandeja del horno → film → nevera
 - [ ] **Mac n cheese**: montar en la bandeja → nevera
+- [ ] **12:15 · Ponzu espeso** para el salmonete → manga pequeña → nevera
 - [ ] **Abrir y cortar el salmón ahumado** (~19:30, no antes) → film pegado al salmón, bien cerrado → lo más frío de la nevera (≤ 4 °C)
 - [ ] **Tartar**: preparar el aliño seco (Dijon, Worcestershire, Tabasco). El picado, el **jueves por la mañana** (decidido el 22 dic, 21:23)
 - [ ] **Hielo: 2 bolsas** para el 31 (langostino y tartar)
@@ -276,7 +278,7 @@ _¿Está comprado?_
 - [ ] **Material:** hielo (2 bolsas) · palillos · servilletas · papel de cocina y de horno · film · aluminio · bolsas de basura · chuches · gas del soplete
 
 **20:00 · Al acabar: ¿está todo hecho y en la nevera?**
-- [ ] Gildas · [ ] patata de la tortilla con su aceite · [ ] ensaladilla · [ ] coronation · [ ] mac n cheese · [ ] canelones · [ ] **salmón cortado** · [ ] salsa de los gnocchi · [ ] costilla deshuesada y su salsa · [ ] mayonesa de chipotle · [ ] 2 vinagretas · [ ] cebolla encurtida · [ ] nikiri · [ ] aliño del tartar
+- [ ] Gildas · [ ] patata de la tortilla con su aceite · [ ] ensaladilla · [ ] coronation · [ ] mac n cheese · [ ] canelones · [ ] **salmón cortado** · [ ] salsa de los gnocchi · [ ] costilla deshuesada y su salsa · [ ] mayonesa de chipotle · [ ] 2 vinagretas · [ ] cebolla encurtida · [ ] ponzu en manga · [ ] aliño del tartar
 - [ ] Fuera de la nevera: sal de anchoa · cortezas fritas · tomates
 - [ ] Postres de Clara: hechos, o en marcha
 - _El 31 se recoge:_ Cárnico (croquetas, tartar, wagyu, lomo alto) y Panic (pan de semillas y 2 barras). No tienen que estar en casa.
