@@ -12,7 +12,7 @@ Plato muy fácil: todo comprado.
 
 ## Ingredientes
 - **Crackers de alga nori**, individuales: 🟢 comprados el mié 23 en Mostenses: 9 paquetitos de 10 (~90); 1 es para Guadalajara
-- **Salmón ahumado:** 2 paquetes (Frutería San Miguel), a la nevera, comprado el 29
+- **Salmón ahumado:** 🟢 comprado el lun 28 (50 €), da para las 40. A la nevera, sin abrir hasta el mié 30
 - **Furikake** (Black Pepper Co, c/ Meléndez Valdés)
 
 ## Montaje (día 31)

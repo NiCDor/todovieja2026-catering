@@ -25,5 +25,6 @@
 | 28 dic | Benvenuti Italia (c/ Blasco de Garay, 26) | Pan pergamino ×2 (2 × 4,99) 9,98 · pasta Rummo riccioli 500 g ×2 (2 × 3,29) 6,58 | 16,56 € | Tartar y mac n cheese |
 | 28 dic | Típicos Market (c/ Galileo, 33) | Aceite virgen de sésamo La Tourangelle 250 ml 9,85 · Tabasco verde 5,45 | 15,30 € | 2 tiques |
 | 28 dic | Workcenter (San Bernardo) | Impresión de las 9 hojas del plan | 13,95 € | Foto del datáfono, sin desglose |
+| 28 dic | Tienda sin apuntar | Salmón ahumado para los 40 crackers de nori | 50,00 € | Dicho por el anfitrión, sin tique |
 
-**Total:** 515,23 €
+**Total:** 565,23 €
