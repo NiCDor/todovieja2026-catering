@@ -553,3 +553,4 @@ Registro de sesiones de trabajo con Claude.
 
 ## 2026-12-28
 - **11:43 · Dicho por el anfitrión:** hornazos congelados ✅ y todo lo que había que congelar, hecho; del resto del lunes, nada todavía. **Coronation: entero el mar 29** (resuelve la duda del 27 dic; el plan ya lo tenía así). **Soplete y cuchillos: hoy por la tarde.** Calendario, congelador y ficha de la recena cambiados.
+- **11:44 · Prueba del salmonete, para cenar hoy** (dicho por el anfitrión), con arroz reposado lo mismo que el 31. Cálculo: el 31 la 1ª tanda se aliña a las 13:05 y la 2ª a las 13:30, y se sirven a las 15:50 → 2 h 45 y 2 h 20. Hoy se prueba el caso más largo, 2 h 45. Calendario cambiado; hojas imprimibles, sin cambiar. [ ] Falta la hora de la cena (supuesta: 21:00).
