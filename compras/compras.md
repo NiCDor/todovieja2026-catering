@@ -82,7 +82,7 @@
 > **27 dic: Lidl y Mercadona, los dos el lun 28.** Lo que no haya en uno, en el otro. Para el mar 29 solo quedan San Miguel y Covirán.
 - [ ] **Mercadona: pollo asado en 4 trozos**, 1 entero, al vacío (coronation)
 - [ ] **Mercadona: nata para montar 35 %** (dicho por el anfitrión, 28 dic: va corto). Hacen falta ~950 ml: bechamel 750 + salsa de los gnocchi 150–200. El mac n cheese no lleva. **1 brick de 600 ml si en casa queda otro cerrado; 2 si no queda.** El abierto el 21 ya no vale
-- [ ] **Mercadona: aceite de sésamo tostado** (falta; vinagreta de miso del mar 29, 1–2 cdtas). Si no hay, Típicos
+- [ ] **Típicos Market (hoy, lun 28): aceite de sésamo tostado** (falta; vinagreta de miso del mar 29) · de paso, mirar **crackers de maíz** (~40, para la tortilla)
 - [ ] **Mercadona: boquerones en vinagre**, ~50 filetes (4–5 tarrinas): las gildas se hacen el lunes
 - ~~Hermanos Ortiz: piparras~~ 🟢 compradas el 23 dic
 - [ ] **Bienvenuti in Italia:** **pan pergamino (~40 trozos): se compra el lun 28** (confirmado el 27 dic)

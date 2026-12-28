@@ -572,3 +572,4 @@ Registro de sesiones de trabajo con Claude.
   - [ ] **Por decidir:** lomo reserva de Cárnicas Mulas (705 g): dónde sale · 5 sándwiches además de los hornazos · carrilleras · ayudantes · alergias · quién compra y prepara los cócteles de bienvenida
   - [ ] Olla exprés: goma y válvula, tras el bloqueo del 20 · tortilla sobre cracker de maíz, sin probar
 - **12:26 · En casa faltan aceite de sésamo tostado y nata** (dicho por el anfitrión); los compra hoy en Mercadona. No ha nombrado nada más de la lista de dudas, así que se entiende que el resto está (por confirmar: leche, mantequilla). Compras cambiadas.
+- **12:26 · Aceite de sésamo tostado: en Típicos Market**, hoy, que pasa por allí (dicho por el anfitrión; en Mercadona no hay). Propuesto: mirar allí los crackers de maíz.
