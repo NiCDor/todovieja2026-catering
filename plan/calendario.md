@@ -211,6 +211,7 @@
 - [x] **Bienvenuti in Italia** (Blasco de Garay, 26): pan pergamino ✅ y pasta del mac n cheese ✅
 - [ ] ⏰ **Mercadona (recordárselo):** todo lo pendiente, mañana (dicho por el anfitrión, 27 dic), con los **boquerones** (~50 filetes) para las gildas. También el **pollo asado** del coronation (al vacío: cerrado en la nevera hasta usarlo; mirar la fecha). **A Hermanos Ortiz ya no se va** (27 dic)
 - [ ] **Gildas** (100) → táper en nevera, **con un poco de su jugo** (pasan al 28; dicho por el anfitrión)
+- [ ] ⏭️ **Gildas:** esta noche si da tiempo; si no, el **mar 29 a las 12:45** (28 dic)
 - [ ] **Nikiri y sushi-zu** (aguantan semanas)
 - [ ] **Sal de anchoa** → táper seco, fuera de la nevera
 - [ ] 🌙 **Prueba del salmonete y práctica de nigiri: en la cena** (dicho por el anfitrión, 28 dic). El arroz, aliñado **2 h 45 antes de cenar**, como la 1ª tanda del 31 (aliñada 13:05, servida 15:50). Cena 21:00–21:30 (dicho por el anfitrión): en Mercadona a las 17:24, se retrasa: remojo 18:00 · olla 18:25 · aliñar 18:45 · bolear 20:50 · cenar 21:30 → 2 h 45 de reposo, como la 1ª tanda del 31
