@@ -1,5 +1,7 @@
 # Tortilla
 
+> 🔄 **28 dic: la base son tostas sin gluten de Mercadona** (~40, las compra Clara). En Covirán ya no venden las de maíz. Donde ponga «cracker de maíz», es esta tosta. Montar en el último momento.
+
 | Planificación | |
 |---|---|
 | Estado | ✅ Receta del anfitrión (su plato estrella) · logística nueva por probar |

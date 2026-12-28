@@ -83,7 +83,7 @@
 - [x] 🟢 **Mercadona: pollo asado en 4 trozos**, 1 entero, al vacío (coronation)
 - [x] 🟢 (3 bricks) **Mercadona: nata para montar 35 %** (dicho por el anfitrión, 28 dic: va corto). Hacen falta ~1,35 L: bechamel 750 + gnocchi 150–200 + mac n cheese 400. **2 bricks de 600 ml si en casa queda otro cerrado; 3 si no queda.** El abierto el 21 ya no vale
 - [x] **Típicos Market:** 🟢 aceite de sésamo tostado virgen, La Tourangelle 250 ml · 🟢 Tabasco verde (28 dic)
-- [ ] **Covirán (hoy, lun 28): tostas de maíz**, ~40 (el 21 no había)
+- [ ] **Base de la tortilla: tostas sin gluten de Mercadona**, ~40, **las compra Clara** (28 dic; en Covirán ya no hay las de maíz)
 - [x] 🟢 **Lidl (28 dic): mantequilla, 1 pastilla · girasol**
 - [x] 🟢 (6 envases) **Lidl (28 dic): boquerones en vinagre**, ~50 filetes (4–5 tarrinas): las gildas se hacen el lunes
 - ~~Hermanos Ortiz: piparras~~ 🟢 compradas el 23 dic
@@ -108,7 +108,7 @@
 
 ## Mar 29 · Compra fresca
 **Covirán** (10 min)
-- [ ] **Crackers de maíz** para ~36 cuadrados de tortilla
+- ~~Crackers de maíz~~ → tostas sin gluten de Mercadona, las compra Clara
 
 **Frutería San Miguel**
 - [ ] Patatas: **tortilla ~2 kg** (480 g sin pelar por tortilla de 3 huevos × 3 = ~1,45 kg + margen) (Kennebec; si no hay, **Spunta**) · ~~fritas: Agria~~ ✅ **comprada el vie 18** (2 kg) · **parmentier de las carrilleras: ~1 kg de Agria** · **ensaladilla**: 3 medianas o 2 grandes por tanda (ver ficha para 35)
