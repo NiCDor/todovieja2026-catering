@@ -24,5 +24,6 @@
 | 26 dic | La Tahona de la Abuela Leonor (P.º Canalejas 78-82, Salamanca) | 2 hornazos, 2,250 kg en total a 22,00 €/kg | 49,50 € | Para la recena |
 | 28 dic | Benvenuti Italia (c/ Blasco de Garay, 26) | Pan pergamino ×2 (2 × 4,99) 9,98 · pasta Rummo riccioli 500 g ×2 (2 × 3,29) 6,58 | 16,56 € | Tartar y mac n cheese |
 | 28 dic | Típicos Market (c/ Galileo, 33) | Aceite virgen de sésamo La Tourangelle 250 ml 9,85 · Tabasco verde 5,45 | 15,30 € | 2 tiques |
+| 28 dic | Workcenter (San Bernardo) | Impresión de las 9 hojas del plan | 13,95 € | Foto del datáfono, sin desglose |
 
-**Total:** 501,28 €
+**Total:** 515,23 €
