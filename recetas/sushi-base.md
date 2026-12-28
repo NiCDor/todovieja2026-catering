@@ -81,6 +81,9 @@ Receta base (~200 ml), suficiente para los 80 nigiris:
 > Aguanta 1–2 semanas y mejora a las 24 h → **hacer el 30** (o el 22 antes de irte, si sobra tiempo).
 
 ## Estación de trabajo (día 31)
+> 🧪 **28 dic, práctica:** el anfitrión tuvo que aplastar bastante las bolas para que no se desmoronaran; buen resultado, pero irregulares. En la bandeja de acero **se pegan un poco**. Propuesto, sin probar:
+> - **Formado:** bola sobre el primer tramo de los dedos (pegado a la palma), dedos juntos; 2–3 presiones firmes con índice y corazón, girando media vuelta. Plan B: film.
+> - **Bandeja:** pasarle un paño húmedo con tezu justo antes de poner los nigiris. **Nada de papel debajo mientras se usa el soplete.**
 - Cuchillo largo **muy afilado** (yanagiba o de chef fino). Afilarlo el 30.
 - Paño húmedo para limpiar la hoja tras cada corte.
 - **Tezu:** cuenco con agua fría y un chorrito de vinagre de arroz para las manos.
