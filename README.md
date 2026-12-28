@@ -55,7 +55,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 - [x] Postres (16 dic): comida → **bizcocho de chocolate de Clara** · cena → **tarta de queso de Toti** (así se llama en casa)
 - [ ] Sushi: **13 g de shari por nigiri → 500 g de arroz en seco (2 tandas de 250 g)** · prueba el lun 21 · wagyu: japonés de importación, ½ kg limpio (falta pieza, grado y precio).
 - [ ] Ideas sin decidir en [`ideas/`](ideas/) (huevos rellenos, spanakopita…).
-- [ ] Alergias o intolerancias entre los invitados.
+- [x] Alergias o intolerancias: **no hay** (confirmado por el anfitrión, 28 dic).
 - [x] **Formato de pie, plato a plato (16 dic):** sin cubiertos, todo con la mano.
   - Sobre una base que se come: **ensaladilla** → corteza de trigo frita · **coronation** → pan de semillas de Panic · **tortilla** → cracker de maíz (Covirán) · **salmón** → cracker de nori · **nacho** → totopo · **tartar** → pan pergamino (Bienvenuti in Italia, Blasco de Garay 26)
   - En cucharita (las mismas ~40): **canelón** (comida) → se lavan → **gnocchi** (cena)
