@@ -17,10 +17,10 @@ Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de co
 | Hora | Quién | Qué |
 |---|---|---|
 | 9:00 | A | Paseo de Laika: Cárnico a las 9:00, Panic a la vuelta. Al llegar, la carne a la nevera y salar el lomo alto |
-| 12:00 | A | **Lomo ibérico:** cortar muy fino, quitar la tripa → bandeja tapada con film |
+| 11:30 | A | **Langostinos:** quitar la cabeza, pelar dejando la cola, quitar la tripa → nevera, sobre hielo. **No se delega** |
 | 12:05 | A | **Tartar:** picar muy fino cebolla roja y pepinillo agridulce (5 min) → escurrir → táper cerrado, nevera |
 | 12:15 | A | Salmonete: secar, cortar en diagonal (tira gruesa en 3, fina en 2), cortes superficiales en la piel → nevera, piel arriba. Wagyu: 8 piezas por filete → nevera |
-| 12:30 | 1 | Langostinos: pelar dejando la cola, quitar el intestino → nevera, sobre hielo |
+| 12:05 | 1 | **Lomo ibérico:** quitar la tripa y cortar **muy fino, casi transparente** (que A enseñe una loncha de muestra) → bandeja tapada con film |
 | 12:45 | 1 | Patata de la tortilla al horno, tapada, 150 °C |
 | 13:15 | A | Tortillas: patata al huevo → reposo → cuajar → reposo → cortar 3 × 4 a las 13:40 |
 | 12:05 → 13:30 | A | Arroz, 2 tandas de 250 g: lavar y escurrir 12:05 · remojo 12:20 y 12:45 · olla 12:45 y 13:05 · aliñar 13:05 y 13:30 → paño húmedo, en la encimera (adelantado: empezando a las 13:00, la 2ª tanda chocaba con las croquetas) |
@@ -52,6 +52,9 @@ Corteza de trigo → cucharada pequeña → **sal de anchoa** por encima.
 
 ### 14:35 · Coronation · 1 · 35–40
 Tosta fría → cucharada de coronation (~20 g) → **piparra. Nada más.**
+
+### 15:00 · Abrir y cortar el salmón ahumado · A · 40 trozos
+Cerrado al vacío hasta ahora. Cortar → nevera, tapado, hasta las 15:35.
 
 ### 15:15 · Tomate · 1 · ~36
 Cortar en 4 al momento → aceite de albahaca → sal en escamas → **un palillo en cada cuarto**.

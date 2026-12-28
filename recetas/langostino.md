@@ -9,7 +9,7 @@
 | Servicio | Comida, de los primeros fríos. No todo el mundo lo comerá: con ~1 por persona basta |
 | Cuándo | Pasar a la nevera **el 30** · pelar y montar **el 31** justo antes de servir |
 | ¿Congela? | Ya está congelado |
-| Delegable | Emplatar sí, pelar no (o solo alguien de confianza) |
+| Delegable | Emplatar sí. **Limpiarlos no: lo hace el anfitrión** (28 dic), sin cabeza ni tripa, con la cola |
 
 ## Aliño
 - **Ralladura muy fina de limón**, solo la corteza (la lima no: lo verde sobre la gamba no queda bien). Sin zumo: el ácido "cuece" la carne y la vuelve opaca.

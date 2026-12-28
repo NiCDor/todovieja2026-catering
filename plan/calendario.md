@@ -173,8 +173,8 @@
 | **Dom 27** (18–20 h) | Arrancar | Mirar el congelador (moneda en el hielo) · afilar cuchillos · repasar la compra |
 | **Lun 28** | Comprar y probar | **9:00** bolsa de prueba del salmonete a la nevera · compra: **Lidl** + **Mercadona (boquerones, pollo asado y lo pendiente)** + **Bienvenuti (pan pergamino)** · **gildas en su jugo** · nikiri, sal de anchoa · prueba del salmonete con soplete y práctica de nigiri · noche: **costilla a la nevera** |
 | **Mar 29** | Montar | **10:00 caldo (en boles), crema y relleno del canelón a la nevera** · compra fresca: San Miguel, Covirán · **huevos al roner** · **coronation entero** · **cocer la patata, la zanahoria y los huevos de la ensaladilla** · **las 2 vinagretas** · jugo de la costilla, deshuesar y mayonesa de chipotle · **estación del 31 (bandejas con su nota) y chequeo de herramientas** · noche: **rabo y aceite de albahaca a la nevera** |
-| **Mié 30** | La víspera (acabar pronto y dormir) | **9:00** salmonete y langostinos a la nevera · patata de la tortilla y cortezas (mismo aceite) · **mezclar la ensaladilla** · salsa de los gnocchi sin nata · **canelones montados (tarde)** · mac n cheese · cogollos, salmón cortado · recoger Panic (molde) · **Clara:** bizcocho y tarta de queso (horno) |
-| **Jue 31** | Lo mínimo | **Mañana:** paseo de Laika → **9:00 Cárnico** → Panic a la vuelta · salar el lomo alto al llegar · **cortar el lomo ibérico** · **picar cebolla roja y pepinillo del tartar** (5 min) · cortar (5 min) y tostar el pan del coronation · cortar el salmonete, pelar langostinos, tortillas y arroz · **Comida:** croquetas, tartar, nigiris · **18:00–20:30, descanso** (los ayudantes recogen, lavan cucharitas y calientan) · **Cena:** gnocchi, lomo alto con patatas y saam |
+| **Mié 30** | La víspera (acabar pronto y dormir) | **9:00** salmonete y langostinos a la nevera · patata de la tortilla y cortezas (mismo aceite) · **mezclar la ensaladilla** · salsa de los gnocchi sin nata · **canelones montados (tarde)** · mac n cheese · cogollos · recoger Panic (molde) · **Clara:** bizcocho y tarta de queso (horno) |
+| **Jue 31** | Lo mínimo | **Mañana:** paseo de Laika → **9:00 Cárnico** → Panic a la vuelta · salar el lomo alto al llegar · **limpiar los langostinos** · (delegado: cortar el lomo ibérico) · **picar cebolla roja y pepinillo del tartar** (5 min) · cortar (5 min) y tostar el pan del coronation · cortar el salmonete, pelar langostinos, tortillas y arroz · **Comida:** croquetas, tartar, nigiris · **18:00–20:30, descanso** (los ayudantes recogen, lavan cucharitas y calientan) · **Cena:** gnocchi, lomo alto con patatas y saam |
 
 **Para que el jueves sea de verdad ligero (propuesto, por decidir)**
 - [x] ~~Quitar el nigiri de wagyu~~ → **se queda: es la estrella, imprescindible** (22 dic, 21:16; el trabajo extra le da igual). Encargo de Cárnico, igual: 5 filetes
@@ -249,7 +249,6 @@
 - [ ] ~~Croquetas en Cárnico~~ (se recogen el 31 con el resto, decidido el 18 dic) · **pan de molde de Panic** (recena; el de semillas y los bastones, el 31)
 - [ ] **Canelones** (se montan hoy y no el 29: así la placa no se ablanda ni la bechamel se espesa tanto): placas + bechamel → **cada canelón en su cucharita**, en la bandeja del horno → film → nevera
 - [ ] **Mac n cheese**: montar en la bandeja → nevera
-- [ ] **Cortar el salmón ahumado** en trozos → nevera, tapado
 - [ ] **Tartar**: preparar el aliño seco (Dijon, Worcestershire, Tabasco). El picado, el **jueves por la mañana** (decidido el 22 dic, 21:23)
 - [ ] (Por la mañana, 12:15) Lavar y secar los **cogollos**, apartar **40 hojas para el saam** y cortar el resto en cuartos → nevera con papel húmedo
 - [ ] **Hielo: 2 bolsas** para el 31 (langostino y tartar)

@@ -9,7 +9,7 @@
 | ¿Congela? | No hace falta: guardar en lugar fresco o en nevera, envuelto en un paño o papel |
 | Cantidad 35 pax | 1–2 lonchas finas por persona (~35–70) · se puede repetir, como las gildas |
 | Bloque | Comida · **1 · Bienvenida y picoteo** (con el caldo y las gildas) |
-| Delegable | Lo corta el anfitrión; montarlo, un ayudante |
+| Delegable | Sí, cortarlo y montarlo: un ayudante (28 dic). **Muy fino**: la gente lo corta gordo → enseñar una loncha de muestra. Si el anfitrión va bien de tiempo, lo corta él |
 
 ## Servicio
 - Cortar **muy fino**, al bies, y quitar la tripa.

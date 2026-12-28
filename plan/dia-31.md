@@ -59,7 +59,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 - [ ] Al volver del paseo · Repaso: sacar a la vista la lista de bandejas del 30
 - [ ] **Paseo de Laika → 9:00 Cárnico → Panic a la vuelta** (pan de semillas y 2 bastones) (va el anfitrión; hora confirmada el 27 dic. Llevar bolsa isotérmica con acumulador: la carne del tartar pasa por Panic antes de llegar a casa): recoger la carne del tartar (picaña de ternera) cortada a cuchillo, **el wagyu (5 filetes muy finos), el lomo alto (3 filetes muy gordos) y las croquetas (5 bandejas de 10)** → directa a la nevera, en lo más frío
 - [ ] **Tartar**: al volver de Cárnico, picar cebolla roja y pepinillo agridulce (5 min) → escurrir → táper en la nevera
-- [ ] **Langostinos**: pelar → nevera sobre hielo (se sirven crudos: lo más tarde posible)
+- [ ] **Langostinos** (~11:30, **los limpia el anfitrión, no se delegan**): sin cabeza ni tripa, con la cola → nevera sobre hielo
 - [ ] **Salmonete**: secar, cortar en diagonal: **tira gruesa en 3, tira fina en 2** (12–15 g por pieza; ajustar según la prueba del 28), incisiones en la piel → nevera, piel hacia arriba
 - [ ] **Wagyu**: cortar las láminas al tamaño de cada nigiri → nevera
 - [ ] _**Rabo**: calentar a las 16:00 hasta que hierva (no desde la mañana: se reseca)_
@@ -80,7 +80,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 | 14:20 | **Mac n cheese al horno** (25–30 min) | |
 | ~14:35 | | _Ensaladilla sobre corteza + sal de anchoa · coronation sobre el pan de semillas tostado, con piparra_ |
 | 14:55 | **Mac n cheese fuera** → reposo | |
-| **15:00** | | _Mac n cheese de los niños, en platos_ |
+| **15:00** | **Abrir y cortar el salmón ahumado** (40 trozos) → nevera, tapado, hasta las 15:30 | _Mac n cheese de los niños, en platos_ |
 | **~15:10** | **Nigiris: empezar a bolear** (~80 piezas, 45–50 min; solo él) | |
 | 15:15 | | _Tomate con aceite de albahaca y sal, un palillo por cuarto_ |
 | 15:30 | (sigue con los nigiris) | _Langostino crudo con limón, AOVE y Maldon · crackers de nori al momento_ |
