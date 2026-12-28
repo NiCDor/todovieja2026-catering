@@ -208,7 +208,7 @@
 - [ ] **Tarde: soplete** cargado (antes de la prueba del salmonete) y **afilar cuchillos** (dicho por el anfitrión, 28 dic)
 - [ ] Mañana · **compra**: **Lidl** (quesos del mac n cheese, Dijon, pepinillo y el resto) → lista del lun 28 en `compras/compras.md`
 - [x] ~~Crema de calabaza~~ ✅ hecha el sáb 19 (2 tandas) y congelada
-- [ ] **Bienvenuti in Italia** (Blasco de Garay, 26): pan pergamino, ~40 trozos
+- [x] **Bienvenuti in Italia** (Blasco de Garay, 26): pan pergamino ✅ y pasta del mac n cheese ✅
 - [ ] ⏰ **Mercadona (recordárselo):** todo lo pendiente, mañana (dicho por el anfitrión, 27 dic), con los **boquerones** (~50 filetes) para las gildas. También el **pollo asado** del coronation (al vacío: cerrado en la nevera hasta usarlo; mirar la fecha). **A Hermanos Ortiz ya no se va** (27 dic)
 - [ ] **Gildas** (100) → táper en nevera, **con un poco de su jugo** (pasan al 28; dicho por el anfitrión)
 - [ ] **Nikiri y sushi-zu** (aguantan semanas)

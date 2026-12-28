@@ -87,7 +87,7 @@
 - [ ] **Mercadona: mantequilla, 1 pastilla más** (dicho por el anfitrión, 28 dic)
 - [ ] **Mercadona: boquerones en vinagre**, ~50 filetes (4–5 tarrinas): las gildas se hacen el lunes
 - ~~Hermanos Ortiz: piparras~~ 🟢 compradas el 23 dic
-- [ ] **Bienvenuti in Italia:** **pan pergamino (~40 trozos): se compra el lun 28** (confirmado el 27 dic)
+- [x] **Bienvenuti in Italia:** 🟢 **pan pergamino, 2 paquetes** (28 dic; contar que salgan ~40 trozos) · 🟢 **riccioli Rummo, 2 × 500 g** (mac n cheese)
 - [ ] **LIDL**
   - [ ] **Mac n cheese:** **550 g** de cheddar curado (o gouda / gruyère) en pieza · **225 g** de mozzarella de baja humedad · cuña de parmesano ~250 g · panko · ~~pasta~~ (→ Bienvenuti, 2 × 500 g)
   - [ ] **Tartar:** mostaza de Dijon (también coronation y mac n cheese) · pepinillo agridulce

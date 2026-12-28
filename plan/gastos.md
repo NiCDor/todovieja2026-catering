@@ -22,5 +22,6 @@
 | 23 dic | Hermanos Ortiz (c/ Fernando el Católico) | Piparra dulce, 6 uds. (6 × 3,50) 21,00 · aceitunas, 2 botes 3,00 | 24,00 € | Las aceitunas salen como «varios» |
 | 26 dic | Cárnicas Mulas (Avda. Mirat 15, Salamanca) | Lomo reserva, 0,705 kg a 49,99 €/kg | 35,24 € | Aparte del lomo ibérico regalado (0 €) |
 | 26 dic | La Tahona de la Abuela Leonor (P.º Canalejas 78-82, Salamanca) | 2 hornazos, 2,250 kg en total a 22,00 €/kg | 49,50 € | Para la recena |
+| 28 dic | Benvenuti Italia (c/ Blasco de Garay, 26) | Pan pergamino ×2 (2 × 4,99) 9,98 · pasta Rummo riccioli 500 g ×2 (2 × 3,29) 6,58 | 16,56 € | Tartar y mac n cheese |
 
-**Total:** 469,42 €
+**Total:** 485,98 €
