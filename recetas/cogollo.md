@@ -4,7 +4,7 @@
 |---|---|
 | Estado | ✅ Decidido: **un cogollo en la comida y otro en la cena**, con vinagretas distintas |
 | Papel | Comida: la verdura del mediodía. Cena: **abreapetito**, de los primeros platos |
-| Cuándo | Lavar y secar **el 30** · vinagretas **el 29** · el 31, **empapar ~5 min en la vinagreta** justo antes de sacar |
+| Cuándo | **Se compran ya lavados y se cortan el 31, en el último momento** (28 dic; mirar que el paquete diga «lavado») · vinagretas **el 29** · el 31, **empapar ~5 min en la vinagreta** justo antes de sacar |
 | ¿Congela? | No |
 | Cantidad 35 pax | Comida: **~9 cogollos** (36 cuartos, 1 por persona) · Cena: **~6–7** (menos hambre) · + **~40 hojas** para el saam → comprar **~3 bandejas de 6** |
 | Delegable | **Sí**: montar y aliñar |

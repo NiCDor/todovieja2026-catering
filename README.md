@@ -30,7 +30,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | 10 | 🌙 [Crema calabaza y zanahoria](recetas/crema-calabaza-zanahoria.md) | **19 dic ✅** + tanda 3 el **23 dic ✅** | **Sí** (sin nata) | **1 chupito** × ~30 personas en la cena → ~1,5 L (cubierto con la tanda 3) | ❄️ |
 | 11 | [Nigiri de salmonete](recetas/nigiri-salmonete.md) · [base sushi](recetas/sushi-base.md) | Cortar en tiras y congelar **el 22** · nevera el 30 · montaje 31 | Pescado sí (obligatorio) | 40 uds → **3 bolsas de 6 tiras** (hay 8 bolsas, 44 tiras) | ✅ técnica |
 | 12 | [Nigiri de Wagyu](recetas/nigiri-wagyu.md) | Fileteado en Cárnico, recoger el 31 por la mañana (con el tartar) · montaje 31 | No | ~40 uds (**½ kg limpio**, japonés de importación, láminas ~10 g) · shari 13 g | ✅ técnica |
-| 13 | [Cogollo](recetas/cogollo.md) · comida (miso y naranja) **+ 🌙 cena** (manzana y mostaza) | Vinagretas el 29, lavado el 30, aliño al momento | No | 35 cuartos en cada servicio → ~9 + ~9 cogollos (+ hojas del saam) | ✅ |
+| 13 | [Cogollo](recetas/cogollo.md) · comida (miso y naranja) **+ 🌙 cena** (manzana y mostaza) | Vinagretas el 29, cortar y aliñar al momento el 31 | No | 35 cuartos en cada servicio → ~9 + ~9 cogollos (+ hojas del saam) | ✅ |
 | 14 | 🌙 [Gnocchi](recetas/gnocchi.md) | **21 dic ✅** | ✅ Sí (2 fases) | **1 gnocchi por persona** (en cucharita) · hechos **80** (~7,5–8 g): **40 Todovieja** + 20 Nochebuena + 20 Navidad | ❄️ |
 | 15 | [Canelón](recetas/canelon.md) | Relleno **21 ✅**; montaje 30 | ✅ Relleno sí | 35 uds (Ruscalleda al ~52 %) | ✅ |
 | 16 | 🌙 [Patatas fritas](recetas/patatas-fritas.md) | Método Diego Doal: día 1 **hecho el 18** → ❄️ · fritura el 31 (cena) | ✅ Sí | En fuentes, se cogen con la mano → **2 kg** de Agria, ~7–8 bolsas de 250 g | ❄️ |

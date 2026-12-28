@@ -69,7 +69,7 @@ Cracker → trozo de salmón ahumado → furikake.
 4. Montar en las bandejas de metal, con una tabla debajo para el soplete.
 
 ### 16:15 · Cogollo de miso y naranja · 1 · 36 cuartos
-Empapar 5 min en la vinagreta (agitar antes) → bandeja → comté en lascas → sésamo umeboshi.
+**~16:00: cortar en cuartos** (ya vienen lavados). Empapar 5 min en la vinagreta (agitar antes) → bandeja → comté en lascas → sésamo umeboshi.
 
 ### 16:15 · Steak tartar · A aliña, 1 monta · 35
 Carne + cebolla roja y pepinillo (escurridos) + sal, pimienta y aceite → yemas pasteurizadas con el aliño → remover hasta que brille → probar. Pan pergamino → ~30 g → escamas de sal. En 2 tandas.
