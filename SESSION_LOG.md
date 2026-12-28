@@ -575,3 +575,4 @@ Registro de sesiones de trabajo con Claude.
 - **12:26 · Aceite de sésamo tostado: en Típicos Market**, hoy, que pasa por allí (dicho por el anfitrión; en Mercadona no hay). Propuesto: mirar allí los crackers de maíz.
 - **12:28 · Dicho por el anfitrión:** 1 mantequilla más, en Mercadona. Ruta de ahora: Típicos (aceite de sésamo) → gasolinera → Covirán (tostas de maíz) → casa hacia las 13:00, y entonces el salmonete de la prueba a la nevera. [ ] Leche entera: por confirmar si quedan ~2 L.
 - **12:28 · Lidl, ahora de camino** (dicho por el anfitrión: igual pasa por uno antes de volver a casa). Lista: la del Lidl del lun 28 en `compras/compras.md`, sin nata ni mantequilla (van en Mercadona). Lo que no haya, a Mercadona.
+- **12:29 · Leche entera: hay 2 L seguro** (dicho por el anfitrión); no se compra. **Pan pergamino:** va ahora a por él (Bienvenuti, ~40 trozos).
