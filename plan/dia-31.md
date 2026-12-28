@@ -1,5 +1,8 @@
 # Día 31 · estructura y minuto a minuto (BORRADOR)
 
+> 🚨 **MUY IMPORTANTE · olla exprés (28 dic, dicho por el anfitrión):** en cada cocción, **pendiente solo de la olla**, sin distraerse con nada más. Al apagar, mirar el indicador: **en cuanto baje del todo, abrirla, aún caliente**. Si se enfría cerrada, hace vacío y se bloquea (pasó el 20 dic).
+> El 31 son dos cocciones: tanda 1, 12:45–13:05 · tanda 2, 13:05–13:30. ⚠️ La tanda 2 se pisa con las tortillas (13:15): decidir quién vigila la olla.
+
 🖨️ **Hoja gráfica para la pared** (yo / delegar / sale) → [`imprimibles/Todovieja-jueves-31.pdf`](imprimibles/Todovieja-jueves-31.pdf). **Manda sobre las horas de este borrador.**
 
 🧩 **Cómo se monta cada plato, quién y a qué hora** → [`delegados/montaje-31.md`](../delegados/montaje-31.md)
