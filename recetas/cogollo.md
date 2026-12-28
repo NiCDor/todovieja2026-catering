@@ -4,7 +4,7 @@
 |---|---|
 | Estado | ✅ Decidido: **un cogollo en la comida y otro en la cena**, con vinagretas distintas |
 | Papel | Comida: la verdura del mediodía. Cena: **abreapetito**, de los primeros platos |
-| Cuándo | **Se compran ya lavados y se cortan el 31, en el último momento** (28 dic; mirar que el paquete diga «lavado») · vinagretas **el 29** · el 31, **empapar ~5 min en la vinagreta** justo antes de sacar |
+| Cuándo | **Se compran ya lavados y se cortan el 31, en el último momento** (28 dic; confirmado por el anfitrión que vienen lavados). **Hasta el 31 no se tocan** · vinagretas **el 29** · el 31, **empapar ~5 min en la vinagreta** justo antes de sacar |
 | ¿Congela? | No |
 | Cantidad 35 pax | Comida: **~9 cogollos** (36 cuartos, 1 por persona) · Cena: **~6–7** (menos hambre) · + **~40 hojas** para el saam → comprar **~3 bandejas de 6** |
 | Delegable | **Sí**: montar y aliñar |
@@ -12,7 +12,7 @@
 ## Formato de pie
 - **Cogollo (plato):** cada cogollo **cortado en cuatro a lo largo** → 1 cuarto por persona, se coge por el tronco. Aliñar justo antes de sacar.
 - **Saam:** se usa **una sola hoja** de cogollo como base (ver [saam](saam-costilla-duroc.md)).
-- **Aprovechamiento:** las 2–3 hojas exteriores de cada cogollo (más grandes y abiertas) son las mejores para el saam, y el corazón queda más compacto para los cuartos. Separarlas al lavar el 30.
+- **Aprovechamiento:** las 2–3 hojas exteriores de cada cogollo (más grandes y abiertas) son las mejores para el saam, y el corazón queda más compacto para los cuartos. Separarlas el 31 (20:30).
 
 ## Comida · vinagreta fina de miso, naranja y sésamo
 > ✅ **Prueba del 19 dic (comida con los padres): un éxito.** Aprendizajes:

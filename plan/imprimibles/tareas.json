@@ -193,8 +193,7 @@
           ["17:45", "Canelones: placas + bechamel → cada uno en su cucharita, en la bandeja del horno → film → nevera", "monta"],
           ["18:45", "Mac and cheese: montar en la bandeja → nevera", "monta"],
           ["19:15", "Cortar el salmón ahumado → nevera, tapado", "monta"],
-          ["19:30", "Tartar: picar los encurtidos y preparar el aliño seco", "cocina"],
-          ["19:45", "Cogollos: lavar, secar, cortar en cuartos → nevera con papel húmedo", "monta"]
+          ["19:30", "Tartar: picar los encurtidos y preparar el aliño seco", "cocina"]
         ]},
         {"nombre": "Noche", "tareas": [
           ["—", "Tarta de queso de Toti (el 31 por la mañana el horno está ocupado)", "cocina"],
