@@ -53,9 +53,6 @@ Corteza de trigo → cucharada pequeña → **sal de anchoa** por encima.
 ### 14:35 · Coronation · 1 · 35–40
 Tosta fría → cucharada de coronation (~20 g) → **piparra. Nada más.**
 
-### 15:00 · Abrir y cortar el salmón ahumado · A · 40 trozos
-Cerrado al vacío hasta ahora. Cortar → nevera, tapado, hasta las 15:35.
-
 ### 15:15 · Tomate · 1 · ~36
 Cortar en 4 al momento → aceite de albahaca → sal en escamas → **un palillo en cada cuarto**.
 

@@ -80,7 +80,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 | 14:20 | **Mac n cheese al horno** (25–30 min) | |
 | ~14:35 | | _Ensaladilla sobre corteza + sal de anchoa · coronation sobre el pan de semillas tostado, con piparra_ |
 | 14:55 | **Mac n cheese fuera** → reposo | |
-| **15:00** | **Abrir y cortar el salmón ahumado** (40 trozos) → nevera, tapado, hasta las 15:30 | _Mac n cheese de los niños, en platos_ |
+| **15:00** | | _Mac n cheese de los niños, en platos_ |
 | **~15:10** | **Nigiris: empezar a bolear** (~80 piezas, 45–50 min; solo él) | |
 | 15:15 | | _Tomate con aceite de albahaca y sal, un palillo por cuarto_ |
 | 15:30 | (sigue con los nigiris) | _Langostino crudo con limón, AOVE y Maldon · crackers de nori al momento_ |

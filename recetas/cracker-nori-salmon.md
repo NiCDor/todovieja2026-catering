@@ -16,5 +16,5 @@ Plato muy fácil: todo comprado.
 - **Furikake** (Black Pepper Co, c/ Meléndez Valdés)
 
 ## Montaje (día 31)
-1. **Cerrado al vacío hasta el último momento** (dicho por el anfitrión, 28 dic). Lo corta él el 31, a las ~15:00, justo antes de los nigiris → nevera, tapado, hasta montar.
+1. **Mié 30 por la tarde (~19:30):** abrir, cortar en 40 trozos → **film pegado al salmón, bien cerrado** → lo más frío de la nevera, ≤ 4 °C (28 dic: así se quita una tarea del jueves). Hasta entonces, cerrado al vacío. Mirar en el paquete cuánto aguanta una vez abierto: tienen que ser al menos 24 h.
 2. **Montar justo antes de servir**, para que el cracker no se ablande: trozo de salmón sobre el cracker → furikake por encima.
