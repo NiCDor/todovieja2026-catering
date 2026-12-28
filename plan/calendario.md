@@ -190,7 +190,7 @@
 - Del congelador, hoy no sale nada: el **relleno del canelón** va a la nevera el **mar 29 a las 10:00** (se monta el 30) y el **rabo**, la noche del 29
 - [x] ✅ **Hornazos al congelador** (hecho; confirmado el 28 dic): en cuartos, mitades o enteros, con film; bolsas etiquetadas antes de llenarlas
 - [x] **Congelador a −20 °C** al volver, Super Freeze ya apagado ✅. **La moneda no se puso** → comprobar a ojo: bolsas de caldo y crema con la misma forma, sin jugo congelado en las del salmonete
-- [ ] **Soplete → lun 28 por la tarde:** cargarlo y ver si suelta gas (tiene el tubo de carga). Si no da tiempo (están sus padres), el lun 28 antes de la prueba del salmonete
+- [x] ✅ **Soplete → lun 28 por la tarde:** cargado y probado (se carga **sin boquilla**, bajando un poco la goma del cargador) (tiene el tubo de carga). Si no da tiempo (están sus padres), el lun 28 antes de la prueba del salmonete
 - [ ] **Afilar los cuchillos → lun 28 por la tarde** (el cebollero y alguno pequeño de reserva)
 - [ ] **Repaso de flecos, juntos** (pedido por el anfitrión el 22 dic), antes de comprar el lunes. Mirar en casa y tachar:
   - **Comida:** aceite de freír que queda, sal fina y en escamas, harina, girasol, nata, mantequilla, especias
