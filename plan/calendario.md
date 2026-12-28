@@ -240,7 +240,7 @@
 
 ### Mié 30 · Mañana y tarde · la víspera
 **Mañana**
-- [ ] 9:00 · Pasar los **langostinos** y **3 bolsas de 6 de salmonete** a la nevera (24 h; se sirven crudos, así que no antes). El salmonete, sobre rejilla y papel
+- [ ] 9:00 · Pasar los **langostinos** y **4 bolsas de salmonete (3 de 6 y 1 de 5)** a la nevera (24 h; se sirven crudos, así que no antes). El salmonete, sobre rejilla y papel
 - [ ] Mientras: **patata de la tortilla** (pelador, AOVE a 180 °C, casi sin dorar) → táper con su aceite → nevera
 - [ ] **Ensaladilla, 2ª parte (10 min):** mayonesa de huevo pasteurizado y mezclar, todo frío → táper tapado, ≤ 4 °C
 - [ ] **Freír las cortezas de trigo** → **enfriar del todo** sobre papel → bolsa zip bien cerrada o táper hermético
@@ -264,7 +264,7 @@
 **16:45 · Antes de salir a Panic: compra y descongelación** (lo que falte se compra en esa misma salida)
 
 _¿Se está descongelando en la nevera?_ Tocar cada cosa: si algo sigue como una piedra, a la balda menos fría de la nevera, nunca a la encimera.
-- [ ] Caldo (en boles) · [ ] crema (tarros) · [ ] relleno del canelón (**tiene que estar blando: se monta hoy**) · [ ] rabo · [ ] aceite de albahaca · [ ] langostinos · [ ] 3 bolsas de salmonete
+- [ ] Caldo (en boles) · [ ] crema (tarros) · [ ] relleno del canelón (**tiene que estar blando: se monta hoy**) · [ ] rabo · [ ] aceite de albahaca · [ ] langostinos · [ ] 4 bolsas de salmonete
 
 _Sigue en el congelador:_
 - [ ] Gnocchi · [ ] patatas fritas · [ ] hornazos (salen a las 20:00)

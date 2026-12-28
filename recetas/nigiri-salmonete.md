@@ -7,9 +7,11 @@
 > - **El salmonete se notaba frío:** quizá haya que sacarlo con tiempo. Propuesto: 20 min antes (14:50), tapado.
 > - En la foto: algunos cortes de la piel se abren (hacerlos más superficiales) y las piezas largas sobresalen del arroz.
 > - **Sabor:** muy bestia, a marisco crudo → el **ponzu le va bien**. Sin más, le resultó soso.
-> - [ ] Falta: grosor preferido, segundos de soplete y cómo estaba el arroz.
+> - [ ] Falta: segundos de soplete y cómo estaba el arroz.
+> - **Corte: perfecto, 2 piezas por tira** (dicho por él). Colocar el pescado **centrado**, con el centro de gravedad en lo más alto, para que no se vuelquen; base plana.
 >
 > ✅ **Decidido (28 dic) · manda sobre lo de abajo:** salmonete fuera de la nevera a las **14:50**, tapado → wasabi, piel arriba → **soplete, bastante** (delegado, con soplete de cartucho) → **soja blanca (shiro shoyu), bien, con pincel** → **2–3 bolitas de ponzu** con manga pequeña → quizá **escamas de Maldon** (probar una pieza antes: soja y ponzu ya llevan sal). **Ya no lleva nikiri.**
+> **Bolsas:** a 2 piezas por tira, 40 nigiris son 20 tiras; 3 bolsas de 6 dan solo 36 → el mié 30 sacar **4 bolsas: 3 de 6 y 1 de 5** (23 tiras, 46 piezas).
 > **Ponzu espeso** (hacerlo el mié 30, 12:15; ~60 ml para 40, estimado): 4 cdas de shiro shoyu + 2 cdtas de agua + ½–1 cdta de puré de yuzu, espesado para que la bolita no se corra. [ ] Falta decidir el espesante (goma xantana o maicena) y probarlo.
 
 | Planificación | |

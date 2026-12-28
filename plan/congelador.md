@@ -40,7 +40,7 @@
 | ~~Salsa de tomate de los gnocchi~~ | **no se congela** (22 dic): se hace el 30 | — | — | — |
 | Relleno canelón (media receta) | **2 bolsas llenas** | menos de lo previsto (2,5 L) | **21 noche ✅** | **29 a las 10:00** (nevera) → se monta el 30 por la tarde |
 | Costilla del saam (al vacío, 840 g) | bolsas de vacío planas | ~1 L | 23 ✅ | 29 (nevera) |
-| Salmonete ✅: 8 bolsas al vacío, 44 tiras (5 de 6, 2 de 5, 1 de 4) | bolsas planas, una capa | ~2–2,5 L | 22 | **30 a las 9:00: 3 bolsas de 6** (nevera) · 28 por la mañana: la de 4 (prueba) |
+| Salmonete ✅: 8 bolsas al vacío, 44 tiras (5 de 6, 2 de 5, 1 de 4) | bolsas planas, una capa | ~2–2,5 L | 22 | **30 a las 9:00: 3 bolsas de 6 y 1 de 5** (nevera) · 28 por la mañana: la de 4 (prueba) |
 | Langostinos crudos (~35, ya en el congelador) | caja | ~1,5 L | ya está | 30 (nevera, 24 h) |
 | **Aceite de albahaca** (~250 g, filtrado) | bote de cristal, de pie, lleno casi a ras | ~0,3 L | 21 ✅ | **29 noche (nevera)** → tomate del 31 |
 | **Hornazos** (2, 2,250 kg) | en cuartos, mitades o enteros; film y bolsa | ~4–5 L (estimado) | **27** ✅ | **30 noche** (nevera) → recena |
