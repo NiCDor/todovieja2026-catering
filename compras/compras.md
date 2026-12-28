@@ -90,9 +90,9 @@
 - [x] **Bienvenuti in Italia:** 🟢 **pan pergamino, 2 paquetes** (28 dic; contar que salgan ~40 trozos) · 🟢 **riccioli Rummo, 2 × 500 g** (mac n cheese)
 - [ ] **LIDL**
   - [ ] **Mac n cheese:** **550 g** de cheddar curado (o gouda / gruyère) en pieza · **225 g** de mozzarella de baja humedad · cuña de parmesano ~250 g · panko · ~~pasta~~ (→ Bienvenuti, 2 × 500 g)
-  - [ ] **Tartar:** mostaza de Dijon (también coronation y mac n cheese) · pepinillo agridulce
+  - [ ] **Tartar:** ~~mostaza de Dijon~~ 🟢 comprada (28 dic; también coronation y mac n cheese) · pepinillo agridulce
   - [ ] **Canelón y recena:** emmental rallado · emmental en lonchas ~200 g · pavo en lonchas ~150 g
-  - [ ] **Cogollo:** comté ~200 g · mostaza a la antigua · miel
+  - [ ] **Cogollo:** comté ~200 g · mostaza a la antigua (**mirar antes en casa**: hacen falta ~2 cdas) · miel
   - [ ] **Sal de anchoa:** anchoas en aceite · pan rallado
   - [ ] **Gildas:** boquerones en vinagre, ~50 filetes → **Mercadona, el mismo lun 28**
   - [x] ~~**Nacho:** jalapeños~~ 🟢 2 envases, Mercadona 23 dic

@@ -583,3 +583,4 @@ Registro de sesiones de trabajo con Claude.
 - **12:52 · Benvenuti Italia (tique, 16,56 €):** 2 paquetes de pan pergamino (9,98 €) y 2 de riccioli Rummo (6,58 €) para el mac n cheese. Total de gastos: **485,98 €**. Gastos, compras, calendario y ficha cambiados.
 - **12:59 · Típicos Market (2 tiques, 15,30 €):** aceite de sésamo tostado virgen La Tourangelle (9,85 €; «buenísimo», dice el anfitrión) y Tabasco verde (5,45 €). Total de gastos: **501,28 €**. Las tostas de maíz no salen en el tique → Covirán.
 - **13:01 · El Lidl al que iba está cerrado** (dicho por el anfitrión): esa compra pasa a **esta tarde**. Propuesto: hacerla entera en Mercadona, en un solo viaje. [ ] Parmesano: mirar en casa si hay ~350 g (mac n cheese 160 + canelón, cogollo de la cena y gnocchi); las notas no coinciden.
+- **13:01 · Mostaza de Dijon: comprada** (dicho por el anfitrión). **La de grano (a la antigua):** cree que hay en casa; lo mira al llegar. Compras cambiadas.
