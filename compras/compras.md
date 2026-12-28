@@ -81,7 +81,7 @@
 - [x] **Aceitunas rellenas de anchoa** 🟢 **5 botes**: 2 del 23 dic + 3 comprados en Salamanca (dicho el 27 dic; falta el tique). Ya no se va a Hermanos Ortiz. Contarlas: hacen falta 200 para las gildas + 1 bote para la ensaladilla; si no llegan, 1 bote más en Mercadona
 > **27 dic: Lidl y Mercadona, los dos el lun 28.** Lo que no haya en uno, en el otro. Para el mar 29 solo quedan San Miguel y Covirán.
 - [ ] **Mercadona: pollo asado en 4 trozos**, 1 entero, al vacío (coronation)
-- [ ] **Mercadona: nata para montar 35 %** (dicho por el anfitrión, 28 dic: va corto). Hacen falta ~950 ml: bechamel 750 + salsa de los gnocchi 150–200. El mac n cheese no lleva. **1 brick de 600 ml si en casa queda otro cerrado; 2 si no queda.** El abierto el 21 ya no vale
+- [ ] **Mercadona: nata para montar 35 %** (dicho por el anfitrión, 28 dic: va corto). Hacen falta ~1,35 L: bechamel 750 + gnocchi 150–200 + mac n cheese 400. **2 bricks de 600 ml si en casa queda otro cerrado; 3 si no queda.** El abierto el 21 ya no vale
 - [ ] **Típicos Market (hoy, lun 28): aceite de sésamo tostado** (falta; vinagreta de miso del mar 29) · de paso, mirar **crackers de maíz** (~40, para la tortilla)
 - [ ] **Covirán (hoy, lun 28): tostas de maíz**, ~40 (el 21 no había)
 - [ ] **Mercadona: mantequilla, 1 pastilla más** (dicho por el anfitrión, 28 dic)
@@ -89,7 +89,7 @@
 - ~~Hermanos Ortiz: piparras~~ 🟢 compradas el 23 dic
 - [ ] **Bienvenuti in Italia:** **pan pergamino (~40 trozos): se compra el lun 28** (confirmado el 27 dic)
 - [ ] **LIDL**
-  - [ ] **Mac n cheese:** ~450 g de cheddar curado (o gouda / gruyère) en pieza · ~190 g de mozzarella de baja humedad · cuña de parmesano ~250 g · ~700 g de pasta corta rugosa · panko
+  - [ ] **Mac n cheese:** **550 g** de cheddar curado (o gouda / gruyère) en pieza · **225 g** de mozzarella de baja humedad · cuña de parmesano ~250 g · panko · ~~pasta~~ (→ Bienvenuti, 2 × 500 g)
   - [ ] **Tartar:** mostaza de Dijon (también coronation y mac n cheese) · pepinillo agridulce
   - [ ] **Canelón y recena:** emmental rallado · emmental en lonchas ~200 g · pavo en lonchas ~150 g
   - [ ] **Cogollo:** comté ~200 g · mostaza a la antigua · miel

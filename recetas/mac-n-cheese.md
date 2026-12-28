@@ -2,6 +2,10 @@
 
 > 👧 **16 dic: el mac n cheese es SOLO para los niños (~10).** No va en bocados: **en bandeja grande, cortado y servido en platos. Los niños comen a las 15:00 en punto** (hay niños que llegan tarde). Horario: **13:50** fuera de la nevera → **14:20** al horno (190–200 °C, 25–30 min, tapado los primeros 15, gratinar) → **14:55** fuera, 5 min de reposo → **15:00** a comer. Es su plato (con tortilla y croqueta antes). Cantidad: ración de comida para ~10 niños → **~700 g de pasta seca** (~70 g por niño), como estaba calculado.
 
+> 🔄 **28 dic: se hacen 800 g de pasta, en UNA bandeja · manda sobre las cantidades de abajo.** El anfitrión prefiere que sobre, por si alguien más quiere probar.
+> Pasta 800 g · cheddar curado en pieza 550 g · mozzarella de bloque 225 g · parmesano 160 g (120 g salsa + 40 g gratinar) · mantequilla 115 g (80 g salsa + 35 g panko) · harina 80 g · leche entera 900 ml · nata para montar 400 ml · Dijon 2 cdtas · panko ~80 g.
+> Comprobar que la bandeja (~40 × 30 cm) cabe en la nevera.
+
 | Planificación | |
 |---|---|
 | Estado | ✅ Receta elegida · pendiente de hacer |
