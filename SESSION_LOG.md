@@ -586,3 +586,4 @@ Registro de sesiones de trabajo con Claude.
 - **13:01 · Mostaza de Dijon: comprada** (dicho por el anfitrión). **La de grano (a la antigua):** cree que hay en casa; lo mira al llegar. Compras cambiadas.
 - **13:19 · Hojas impresas ✅** en Workcenter San Bernardo: 13,95 €. Total de gastos: **515,23 €**. Desde aquí, los cambios de plan hay que decírselos para que los apunte a boli. **Compra de la tarde** (dicho por él): empieza por Mercadona, quesos incluidos; al Lidl solo si falta algo.
 - **16:07 · Salmón ahumado comprado ✅** (dicho por el anfitrión): 50 €, da para las 40 tostas. Total de gastos: **565,23 €**. Sale de la compra del mar 29 (en la hoja impresa, tacharlo a boli). [ ] Tienda y tique · [ ] mirar que la fecha pase del 31.
+- **16:10 · Mercadona (dicho por el anfitrión):** compradas cervezas sin gluten para Clara y sal Maldon. [ ] Falta el tique para los gastos y saber qué más se compró allí.

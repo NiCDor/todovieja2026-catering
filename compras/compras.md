@@ -101,7 +101,7 @@
   - [ ] **Aceite para freír:** mirar cuánto queda. El 31 hacen falta **dos aceites**: uno para croquetas (se tira) y otro limpio para las patatas, más el de la tortilla y las cortezas el 30 → ~4–5 L en total (estimado), colando y reutilizando
   - [ ] **Material:** servilletas (muchas), palillos cortos (~150), papel de horno, papel de cocina, film, aluminio, bolsas de basura, chuches
 - [ ] **Nikiri:** dashi (o kombu) y katsuobushi · wasabi bueno, si se quiere
-- [ ] **Sal en escamas** (langostino, tomate, wagyu, tartar; no estaba en ninguna lista)
+- [x] **Sal en escamas** 🟢 Maldon, Mercadona (28 dic) (langostino, tomate, wagyu, tartar; no estaba en ninguna lista)
 - [ ] **Hielo:** 1 bolsa para el **mar 29** (enfriar los huevos del roner) y 2 para el 31 (langostino, tartar). En Lidl el lunes, si cabe en el congelador; si no, en Covirán
 - [ ] **Tarta de queso de Toti y bizcocho de chocolate (los dos los hace Clara, con sus recetas):** pedirle la lista de ingredientes
 
@@ -171,7 +171,7 @@
 - [ ] **AOVE hojiblanca** (cocina + freír)
 - [ ] Carne del relleno de los canelones
 - [ ] Jalapeños
-- [ ] Cerveza sin gluten (para Clara)
+- [x] Cerveza sin gluten (para Clara) 🟢 Mercadona (28 dic)
 - [ ] Bonito del norte (aquí, para no ir al Lidl)
 - [ ] Comté (sin abrir aguanta hasta el 31)
 - [ ] Aceitunas rellenas de anchoa (ensaladilla)

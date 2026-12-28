@@ -115,6 +115,6 @@ Mantequilla fuera a la 1:30. Pan, pavo, emmental, pan → mantequilla por fuera 
 - [ ] **Nombres de los dos ayudantes:** se deciden en los días previos, cuando se sepa quién viene. Serán dos
 - [x] **Alergias o intolerancias:** no hay (confirmado por el anfitrión, 28 dic)
 - [ ] **Copitas:** ¿hay ~25 para el caldo y ~30 vasos de chupito para la crema?
-- [ ] **Sal en escamas y limones:** la sal no estaba en ninguna lista (langostino, tomate, wagyu, tartar)
+- [ ] **Limones** (mar 29). La sal en escamas ya está comprada (28 dic)
 - [ ] **Soplete** con gas, probado el 28
 - [ ] **Hielo** para el langostino el 31
