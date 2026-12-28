@@ -22,7 +22,9 @@ Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de co
 | 12:15 | A | Salmonete: secar, cortar en diagonal (tira gruesa en 3, fina en 2), cortes superficiales en la piel → nevera, piel arriba. Wagyu: 8 piezas por filete → nevera |
 | 12:05 | 1 | **Lomo ibérico:** quitar la tripa y cortar **muy fino, casi transparente** (que A enseñe una loncha de muestra) → bandeja tapada con film |
 | 12:45 | 1 | Patata de la tortilla al horno, tapada, 150 °C |
-| 13:15 | A | Tortillas: patata al huevo → reposo → cuajar → reposo → cortar 3 × 4 a las 13:40 |
+| 13:15 | 1 | Sacar la patata del horno y dejarla tapada |
+| 13:40 | A | Tortilla 1: un tercio de la patata al huevo → cuajar a las 13:50 → reposo de 5 min |
+| 13:50 | 2 | Aceite de las croquetas al fuego, 170–180 °C |
 | 12:05 → 13:30 | A | Arroz, 2 tandas de 250 g: lavar y escurrir 12:05 · remojo 12:20 y 12:45 · olla 12:45 y 13:05 · aliñar 13:05 y 13:30 → paño húmedo, en la encimera (adelantado: empezando a las 13:00, la 2ª tanda chocaba con las croquetas) |
 | 13:20 | 1 | Cortar el pan de semillas en ~40 porciones y tostarlo desde las 13:30: 180–200 °C, 5–8 min → enfriar |
 | 13:40 | 2 | Caldo a hervir · gildas y lomo ibérico fuera de la nevera |
@@ -38,8 +40,8 @@ Del táper a la bandeja. Ya están montadas.
 ### 14:00 · Lomo ibérico de Esther y Javi · 2 · 1–2 lonchas por persona
 Ya cortado → bandeja. Decir de quién es.
 
-### 14:15 · Tortilla · 1 · 36 cuadrados
-Cracker de maíz → cuadrado de tortilla encima. Los niños, los primeros.
+### 14:15, 14:45 y 15:10 · Tortilla · 1 · 12 cuadrados cada vez
+A cuaja de una en una (13:50, 14:35 y 15:00). Cortar en 12 (3 × 4). Tosta sin gluten → cuadrado de tortilla encima. Los niños, los primeros.
 
 ### 14:15 · Croquetas · A fríe, 2 saca · 50
 Aceite a 170–180 °C, tandas pequeñas → papel → bandeja. **Este aceite se tira.**

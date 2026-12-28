@@ -1,7 +1,7 @@
 # Día 31 · estructura y minuto a minuto (BORRADOR)
 
 > 🚨 **MUY IMPORTANTE · olla exprés (28 dic, dicho por el anfitrión):** en cada cocción, **pendiente solo de la olla**, sin distraerse con nada más. Al apagar, mirar el indicador: **en cuanto baje del todo, abrirla, aún caliente**. Si se enfría cerrada, hace vacío y se bloquea (pasó el 20 dic).
-> El 31 son dos cocciones: tanda 1, 12:45–13:05 · tanda 2, 13:05–13:30. ⚠️ La tanda 2 se pisa con las tortillas (13:15): decidir quién vigila la olla.
+> El 31 son dos cocciones: tanda 1, 12:45–13:05 · tanda 2, 13:05–13:30. Las tortillas ya no coinciden (28 dic).
 
 🖨️ **Hoja gráfica para la pared** (yo / delegar / sale) → [`imprimibles/Todovieja-jueves-31.pdf`](imprimibles/Todovieja-jueves-31.pdf). **Manda sobre las horas de este borrador.**
 
@@ -67,7 +67,8 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 - [ ] **Wagyu**: cortar las láminas al tamaño de cada nigiri → nevera
 - [ ] _**Rabo**: calentar a las 16:00 hasta que hierva (no desde la mañana: se reseca)_
 - [ ] **Caldo**: calentar hasta que hierva + toque de jerez → fuego mínimo
-- [ ] 12:45 · **Tortillas**: templar la patata en el horno (tapada, ~150 °C); a las 13:15 → al huevo pasteurizado → reposo de 5–10 min → cuajar (1 padrenuestro por lado) → reposo → cortar en 12 cuadrados
+- [ ] 12:45 · _Templar la **patata de las tortillas** en el horno (tapada, ~150 °C); fuera a las 13:15 y tapada_
+- [ ] **Tortillas, de una en una** (28 dic): patata al huevo 5–10 min antes → cuajar (1 padrenuestro por lado) → 5 min de reposo → cortar en 12. **T1:** huevo 13:40, cuajar 13:50, sale 14:15 · **T2:** huevo 14:25, cuajar 14:35, sale ~14:45 · **T3:** patata un momento a la sartén, huevo 14:50, cuajar 15:00, sale ~15:10
 - [ ] 13:30 · **Salar el lomo alto** → nevera
 - [ ] **12:05–13:30** · **Arroz de sushi** (2 tandas de 250 g seguidas; olla a las 12:45 y a las 13:05): lavar, remojo, olla → abrir en caliente → aliñar → paño húmedo en la encimera. Se usa a las 15:50, con ~2 h de reposo
 - [ ] ~13:30 · **Cortar (5 min) y tostar el pan del coronation**: 180–200 °C, ~5–8 min, y enfriar. El horno queda libre entre la patata de la tortilla y el mac n cheese
@@ -79,11 +80,11 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 | Hora | Anfitrión | Ayudantes |
 |---|---|---|
 | 14:00 | Caldo a copitas | _Gildas · lomo ibérico de Esther y Javi · copitas de caldo_ |
-| 14:15 | **Freír croquetas** (170–180 °C) · **ese aceite se tira** después | _Tortilla sobre cracker de maíz · croquetas a las bandejas_ |
+| 14:15 | **Freír croquetas** (170–180 °C) · **ese aceite se tira** después | _Tortilla 1 sobre la tosta · croquetas a las bandejas_ |
 | 14:20 | **Mac n cheese al horno** (25–30 min) | |
-| ~14:35 | | _Ensaladilla sobre corteza + sal de anchoa · coronation sobre el pan de semillas tostado, con piparra_ |
+| ~14:35 | **Cuajar la tortilla 2** (14:50, patata de la 3 al huevo) | _Ensaladilla sobre corteza + sal de anchoa · coronation sobre el pan de semillas tostado, con piparra_ |
 | 14:55 | **Mac n cheese fuera** → reposo | |
-| **15:00** | | _Mac n cheese de los niños, en platos_ |
+| **15:00** | **Cuajar la tortilla 3** | _Mac n cheese de los niños, en platos_ |
 | **~15:10** | **Nigiris: empezar a bolear** (~80 piezas, 45–50 min; solo él) | |
 | 15:15 | | _Tomate con aceite de albahaca y sal, un palillo por cuarto_ |
 | 15:30 | (sigue con los nigiris) | _Langostino crudo con limón, AOVE y Maldon · crackers de nori al momento_ |

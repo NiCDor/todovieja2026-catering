@@ -225,7 +225,7 @@
 - [ ] ⚠️ **10:00 · Caldo a la nevera, cada bolsa dentro de un bol o táper.** **Nunca metiendo la bolsa en agua**: van muy llenas y se pueden romper (preocupa al anfitrión: recordárselo). Lento, en nevera, hasta el 31
 - [ ] **10:00 · Todos los tarros (3 o 4) de crema de calabaza a la nevera.** Son de cristal: nada de agua caliente
 - [ ] **10:00 · Relleno del canelón a la nevera** (2 bolsas): se monta el mié 30 por la tarde (decidido el 27 dic)
-- [ ] **Covirán**: crackers de maíz (tortilla)
+- [ ] **Covirán**: hielo, 1 bolsa (las tostas de la tortilla las compra Clara)
 - [ ] Mañana · **compra fresca**: Frutería San Miguel (patatas Kennebec para la tortilla, patatas y zanahoria de la ensaladilla, cogollos, **~30 huevos** (cambio del 21 dic: se compran aquí, no el lun 21), **tomates Raf**, **salmón ahumado**, limones, hierbas) (el pollo asado se compra el lun 28)
 - [ ] **Coronation**: desmenuzar el pollo asado de Mercadona (ya no se asa en casa) + base de curry reducida → nevera
 - [ ] **Al volver de la compra (~10:30)** · **Huevos pasteurizados en el roner**: 57 °C, 75 min, con cáscara → agua con hielo → nevera (**~18**: tortilla 9 + 5 yemas del tartar + 2 de la mayonesa de la ensaladilla + margen). **Primero los huevos y por la tarde la costilla**: mismo roner

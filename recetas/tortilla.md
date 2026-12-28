@@ -1,6 +1,8 @@
 # Tortilla
 
 > 🔄 **28 dic: la base son tostas sin gluten de Mercadona** (~40, las compra Clara). En Covirán ya no venden las de maíz. Donde ponga «cracker de maíz», es esta tosta. Montar en el último momento.
+>
+> 🔄 **28 dic: las 3 tortillas se cuajan de una en una**, no todas a las 13:15 (dicho por el anfitrión: a esa hora no hay nadie, y fría es desagradable). Cuajar a las **13:50, 14:35 y 15:00**; la patata, al huevo 10 min antes.
 
 | Planificación | |
 |---|---|
