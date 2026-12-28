@@ -26,5 +26,6 @@
 | 28 dic | Típicos Market (c/ Galileo, 33) | Aceite virgen de sésamo La Tourangelle 250 ml 9,85 · Tabasco verde 5,45 | 15,30 € | 2 tiques |
 | 28 dic | Workcenter (San Bernardo) | Impresión de las 9 hojas del plan | 13,95 € | Foto del datáfono, sin desglose |
 | 28 dic | Tienda sin apuntar | Salmón ahumado para los 40 crackers de nori | 50,00 € | Dicho por el anfitrión, sin tique |
+| 28 dic | Mercadona | Nata para montar ×3 6,75 · emmental en lonchas ×4 8,00 · preparado crujiente 1,60 · emmental rallado 1,60 · pollo asado troceado 7,56 · cheddar ×2 5,90 · pechuga de pavo en lonchas ×4 9,80 · Grana Padano 3,58 | 44,79 € | Tique |
 
-**Total:** 565,23 €
+**Total:** 610,02 €

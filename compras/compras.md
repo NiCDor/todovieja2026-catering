@@ -80,24 +80,24 @@
 > **22 dic, 21:25: el lunes se va al LIDL, no a Mercadona.** Esta lista sustituye a la «segunda compra en Mercadona» de más abajo. Lo que no haya en Lidl → Mercadona, el mar 29 (se va igualmente, por el pollo asado).
 - [x] **Aceitunas rellenas de anchoa** 🟢 **5 botes**: 2 del 23 dic + 3 comprados en Salamanca (dicho el 27 dic; falta el tique). Ya no se va a Hermanos Ortiz. Contarlas: hacen falta 200 para las gildas + 1 bote para la ensaladilla; si no llegan, 1 bote más en Mercadona
 > **27 dic: Lidl y Mercadona, los dos el lun 28.** Lo que no haya en uno, en el otro. Para el mar 29 solo quedan San Miguel y Covirán.
-- [ ] **Mercadona: pollo asado en 4 trozos**, 1 entero, al vacío (coronation)
-- [ ] **Mercadona: nata para montar 35 %** (dicho por el anfitrión, 28 dic: va corto). Hacen falta ~1,35 L: bechamel 750 + gnocchi 150–200 + mac n cheese 400. **2 bricks de 600 ml si en casa queda otro cerrado; 3 si no queda.** El abierto el 21 ya no vale
+- [x] 🟢 **Mercadona: pollo asado en 4 trozos**, 1 entero, al vacío (coronation)
+- [x] 🟢 (3 bricks) **Mercadona: nata para montar 35 %** (dicho por el anfitrión, 28 dic: va corto). Hacen falta ~1,35 L: bechamel 750 + gnocchi 150–200 + mac n cheese 400. **2 bricks de 600 ml si en casa queda otro cerrado; 3 si no queda.** El abierto el 21 ya no vale
 - [x] **Típicos Market:** 🟢 aceite de sésamo tostado virgen, La Tourangelle 250 ml · 🟢 Tabasco verde (28 dic)
 - [ ] **Covirán (hoy, lun 28): tostas de maíz**, ~40 (el 21 no había)
-- [ ] **Mercadona: mantequilla, 1 pastilla más** (dicho por el anfitrión, 28 dic)
+- [ ] **Lidl (28 dic, tarde): mantequilla, 1 pastilla · girasol, 1 L**
 - [ ] **Mercadona: boquerones en vinagre**, ~50 filetes (4–5 tarrinas): las gildas se hacen el lunes
 - ~~Hermanos Ortiz: piparras~~ 🟢 compradas el 23 dic
 - [x] **Bienvenuti in Italia:** 🟢 **pan pergamino, 2 paquetes** (28 dic; contar que salgan ~40 trozos) · 🟢 **riccioli Rummo, 2 × 500 g** (mac n cheese)
 - [ ] **LIDL**
-  - [ ] **Mac n cheese:** **550 g** de cheddar curado (o gouda / gruyère) en pieza · **225 g** de mozzarella de baja humedad · cuña de parmesano ~250 g · panko · ~~pasta~~ (→ Bienvenuti, 2 × 500 g)
+  - [ ] **Mac n cheese:** 🟢 cheddar ×2 (comprobar que suman 550 g) · **225 g** de mozzarella de baja humedad **(falta)** · 🟢 Grana Padano · 🟢 preparado crujiente (en lugar del panko) · ~~pasta~~ (→ Bienvenuti, 2 × 500 g)
   - [ ] **Tartar:** ~~mostaza de Dijon~~ 🟢 comprada (28 dic; también coronation y mac n cheese) · pepinillo agridulce
-  - [ ] **Canelón y recena:** emmental rallado · emmental en lonchas ~200 g · pavo en lonchas ~150 g
-  - [ ] **Cogollo:** comté ~200 g · mostaza a la antigua (**mirar antes en casa**: hacen falta ~2 cdas) · miel
+  - [x] **Canelón y recena** 🟢: emmental rallado · emmental en lonchas ~200 g · pavo en lonchas ~150 g
+  - [ ] **Cogollo:** comté ~200 g · mostaza a la antigua (~2 cdas) · ~~miel~~ (hay en casa)
   - [ ] **Sal de anchoa:** anchoas en aceite (→ **Mercadona**, 28 dic) · pan rallado
   - [ ] **Gildas:** boquerones en vinagre, ~50 filetes → **Mercadona, el mismo lun 28**
   - [x] ~~**Nacho:** jalapeños~~ 🟢 2 envases, Mercadona 23 dic
   - [ ] **Lácteos:** ~~nata~~ (→ Mercadona) · mantequilla para la recena, si no queda
-  - [ ] **Despensa:** ~~sal fina~~ (🟢 23 dic), girasol (mayonesa y vinagreta), harina si falta, vino blanco, fino (1 botella)
+  - [ ] **Despensa:** ~~sal fina~~ (🟢 23 dic), harina si falta, ~~vino blanco, fino, AOVE y mayonesa de bote~~ (hay en casa, 28 dic)
   - [ ] **Aceite para freír:** mirar cuánto queda. El 31 hacen falta **dos aceites**: uno para croquetas (se tira) y otro limpio para las patatas, más el de la tortilla y las cortezas el 30 → ~4–5 L en total (estimado), colando y reutilizando
   - [ ] **Material:** servilletas (muchas), palillos cortos (~150), papel de horno, papel de cocina, film, aluminio, bolsas de basura, chuches
 - [ ] **Nikiri:** dashi (o kombu) y katsuobushi · wasabi bueno, si se quiere
