@@ -565,3 +565,9 @@ Registro de sesiones de trabajo con Claude.
 - **12:23 · Cogollos, confirmado por el anfitrión:** vienen lavados y **no se tocan hasta el 31**; ese día solo se cortan. Quitada cualquier tarea anterior (ficha y `tareas.json`). Siguen la compra y las 2 vinagretas del mar 29. En las hojas, pendiente con el resto de cambios: quitar el bloque de las 12:15 del mié 30.
 - **12:24 · Checklist del mié 30** (pedido por el anfitrión: compra, descongelación y cosas cortadas, por la tarde y con margen para comprar). Escrito en `plan/calendario.md`. Propuesto en dos partes: **16:45** (compra y descongelación, antes de salir a Panic) y **20:00** (todo hecho y en la nevera). **Pendiente de pasar a las hojas**, cuando avise: probablemente en una hoja propia; sustituye a «A mano para el 31».
 - **12:24 · Dos checklists el mié 30, confirmado por el anfitrión:** uno a media tarde y otro a última hora. Quedan a las 16:45 y a las 20:00 (horas propuestas).
+- **12:25 · Repaso exhaustivo (pedido por el anfitrión). Dudas abiertas, preguntadas en el chat:**
+  - [ ] **En casa o no:** cortezas de trigo · totopos · chipotle · furikake · sésamo umeboshi · aceite de sésamo tostado · curry · pimentón picante · caldo de brick · tomate concentrado · mangas · wasabi · ~140 piparras · leche (~2 L: **no estaba en la lista del Lidl**) · nata (~925 ml: bechamel 750 + gnocchi ~175) · mantequilla (~300 g)
+  - [ ] **Comprado hoy:** pollo asado, boquerones, pan pergamino, Lidl · ¿cogollos ya comprados?
+  - [ ] **Hecho sin apuntar:** salmonete de prueba en la nevera · gildas, nikiri, sal de anchoa · tarros de crema (3 o 4) · las ~40 cucharitas de vuelta de Guadalajara
+  - [ ] **Por decidir:** lomo reserva de Cárnicas Mulas (705 g): dónde sale · 5 sándwiches además de los hornazos · carrilleras · ayudantes · alergias · quién compra y prepara los cócteles de bienvenida
+  - [ ] Olla exprés: goma y válvula, tras el bloqueo del 20 · tortilla sobre cracker de maíz, sin probar
