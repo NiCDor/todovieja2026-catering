@@ -1,5 +1,13 @@
 # Nigiri de salmonete
 
+> 🧪 **Prueba del 28 dic (cena, 9 nigiris; arroz aliñado a las 19:02)** · lo que dice el anfitrión:
+> - **~30 s por nigiri** en montar → 80 piezas ≈ 40 min (cálculo). El **soplete se puede delegar** y va en paralelo.
+> - **Admite mucho, mucho soplete.**
+> - La llama se apagó pronto: teme tener que recargar muy a menudo.
+> - **El salmonete se notaba frío:** quizá haya que sacarlo con tiempo. Propuesto: 20 min antes (14:50), tapado.
+> - En la foto: algunos cortes de la piel se abren (hacerlos más superficiales) y las piezas largas sobresalen del arroz.
+> - [ ] Falta: grosor preferido, salsa (ponzu o Maldon), segundos de soplete y cómo estaba el arroz.
+
 | Planificación | |
 |---|---|
 | Estado | ✅ Técnica definida (avozmechef) · 🧪 **prueba obligatoria antes del 31** (primera vez que lo hace; decidido el 21 dic) |
