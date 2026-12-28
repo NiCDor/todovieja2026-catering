@@ -4,14 +4,14 @@
 |---|---|
 | Estado | ✅ Decidido (17 dic) |
 | Cuándo | **Comprar el pan el mié 30** en Panic (el pan de molde solo lo hay **miércoles y viernes**) · cocinar **el 1 de enero, de 2:00 a 3:00** |
-| ¿Congela? | Los sándwiches, no. Los **hornazos, sí: hoy dom 27** |
+| ¿Congela? | Los sándwiches, no. Los **hornazos, sí: congelados el dom 27** ✅ |
 | Cantidad | **~20 personas** → **5 sándwiches cortados en 4 = 20 trozos** (1 por persona) |
 | Servicio | **Recena**, de madrugada |
 | Delegable | Montar los sándwiches: sí |
 
 ## Hornazo (comprado el 26 dic)
 - **2 hornazos de Salamanca** (La Tahona de la Abuela Leonor), 2,250 kg en total. Salen en la recena, cortados en trozos para comer con la mano.
-- [ ] **Se congelan el dom 27** (decidido por el anfitrión; hasta entonces, en la nevera). Propuesto: en cuartos o mitades (no en porciones individuales, que se secan), o enteros si caben, bien envueltos en film y en bolsas etiquetadas **antes de llenarlas** (`HORNAZO · 27-dic`). Si hoy no caben: el mar 29 a las 10:00, cuando salen el caldo y la crema.
+- [x] ✅ **Congelados** (confirmado el 28 dic). **Se congelan el dom 27** (decidido por el anfitrión; hasta entonces, en la nevera). Propuesto: en cuartos o mitades (no en porciones individuales, que se secan), o enteros si caben, bien envueltos en film y en bolsas etiquetadas **antes de llenarlas** (`HORNAZO · 27-dic`). Si hoy no caben: el mar 29 a las 10:00, cuando salen el caldo y la crema.
 - [ ] **Descongelar (propuesto):** a la nevera el **mié 30 por la noche** · en la recena, golpe de horno hasta que estén bien calientes por dentro.
 - [ ] Por confirmar: si se mantienen los 5 sándwiches o se hacen menos.
 

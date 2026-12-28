@@ -550,3 +550,6 @@ Registro de sesiones de trabajo con Claude.
 - **23:25 · Web v1.55:** la etiqueta del Ondarito y la Limonada Cha Cha Cha pasa a decir "Cocktail de bienvenida" (dicho por el anfitrión).
 - **23:35 · Corrección del anfitrión (web v1.56), anula lo anterior sobre los pepinillos:** **Ondarito** = vermú, **mezcal 400 Conejos**, un twist de limón y una aceituna, **sin pepinillos**; es la estrella de la casa. **Negroni** = ginebra, Campari y vermú a partes iguales, **con pepinillos** (al estilo Dua Lipa), que es como se sirve en Palma 42. Para la compra de la barra: mezcal 400 Conejos y pepinillos. La piel de naranja del Negroni es propuesta de Claude.
 - **23:45 · Ondarito, tono serio (dicho por el anfitrión, web v1.57):** le tiene mucho respeto al mezcal por ser una bebida ceremonial; la ficha cuenta sin bromas el origen de 400 Conejos (Centzon Totochtin, los dioses mexicas de la bebida del maguey, hijos de Mayahuel; 400 = incontables). Escena nueva: luna llena, magueyes, humo y dos conejos quietos.
+
+## 2026-12-28
+- **11:43 · Dicho por el anfitrión:** hornazos congelados ✅ y todo lo que había que congelar, hecho; del resto del lunes, nada todavía. **Coronation: entero el mar 29** (resuelve la duda del 27 dic; el plan ya lo tenía así). **Soplete y cuchillos: hoy por la tarde.** Calendario, congelador y ficha de la recena cambiados.
