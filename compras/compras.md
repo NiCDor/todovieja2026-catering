@@ -93,7 +93,7 @@
   - [ ] **Tartar:** ~~mostaza de Dijon~~ 🟢 comprada (28 dic; también coronation y mac n cheese) · pepinillo agridulce
   - [ ] **Canelón y recena:** emmental rallado · emmental en lonchas ~200 g · pavo en lonchas ~150 g
   - [ ] **Cogollo:** comté ~200 g · mostaza a la antigua (**mirar antes en casa**: hacen falta ~2 cdas) · miel
-  - [ ] **Sal de anchoa:** anchoas en aceite · pan rallado
+  - [ ] **Sal de anchoa:** anchoas en aceite (→ **Mercadona**, 28 dic) · pan rallado
   - [ ] **Gildas:** boquerones en vinagre, ~50 filetes → **Mercadona, el mismo lun 28**
   - [x] ~~**Nacho:** jalapeños~~ 🟢 2 envases, Mercadona 23 dic
   - [ ] **Lácteos:** ~~nata~~ (→ Mercadona) · mantequilla para la recena, si no queda
