@@ -220,6 +220,7 @@
 - [ ] Noche: pasar a la nevera la **costilla del saam** (sin abrir la bolsa)
 
 ### Mar 29 · Mañana y tarde
+🖨️ **Hojas para la pared, mar 29 y mié 30** → [`imprimibles/Todovieja-martes-29-y-miercoles-30.pdf`](imprimibles/Todovieja-martes-29-y-miercoles-30.pdf). **Mandan sobre las horas de esta lista** (28 dic).
 - [ ] ⚠️ **10:00 · Caldo a la nevera, cada bolsa dentro de un bol o táper.** **Nunca metiendo la bolsa en agua**: van muy llenas y se pueden romper (preocupa al anfitrión: recordárselo). Lento, en nevera, hasta el 31
 - [ ] **10:00 · Todos los tarros (3 o 4) de crema de calabaza a la nevera.** Son de cristal: nada de agua caliente
 - [ ] **10:00 · Relleno del canelón a la nevera** (2 bolsas): se monta el mié 30 por la tarde (decidido el 27 dic)
@@ -250,7 +251,9 @@
 - [ ] **Mac n cheese**: montar en la bandeja → nevera
 - [ ] **Cortar el salmón ahumado** en trozos → nevera, tapado
 - [ ] **Tartar**: preparar el aliño seco (Dijon, Worcestershire, Tabasco). El picado, el **jueves por la mañana** (decidido el 22 dic, 21:23)
-- [ ] Lavar y secar los **cogollos** y cortarlos en cuartos → nevera con papel húmedo
+- [ ] (Por la mañana, 12:15) Lavar y secar los **cogollos**, apartar **40 hojas para el saam** y cortar el resto en cuartos → nevera con papel húmedo
+- [ ] (Por la mañana, 12:45) **Lomo ibérico de Esther y Javi**: cortar muy fino → al vacío → nevera (faltaba en esta lista)
+- [ ] **Hielo: 2 bolsas** para el 31 (langostino y tartar)
 - [ ] Noche: **hornazos a la nevera** (recena)
 - [ ] **Tarta de queso de Toti (la hace Clara): esta noche** (el 31 por la mañana el horno está ocupado)
 - [ ] **Bizcocho de chocolate de Clara** (lo hace ella hoy; turnarse el horno con la tarta de queso)

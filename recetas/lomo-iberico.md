@@ -5,7 +5,7 @@
 | Planificación | |
 |---|---|
 | Estado | ✅ Ya en casa (regalo, 18 dic) · **coste 0 €** |
-| Cuándo | Cortar el **31 por la mañana** · sacar **20–30 min antes** de servir |
+| Cuándo | Cortar el **mié 30** y guardar al vacío en la nevera (como en la vista de pájaro) · sacar **20–30 min antes** de servir |
 | ¿Congela? | No hace falta: guardar en lugar fresco o en nevera, envuelto en un paño o papel |
 | Cantidad 35 pax | 1–2 lonchas finas por persona (~35–70) · se puede repetir, como las gildas |
 | Bloque | Comida · **1 · Bienvenida y picoteo** (con el caldo y las gildas) |

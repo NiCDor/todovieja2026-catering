@@ -28,7 +28,8 @@
 
 > 65 °C durante 18 h pasteuriza la carne de sobra. El riesgo está después: no dejarla templada, enfriar rápido y nunca abrir la bolsa hasta el día que se use.
 
-## Jugo → reducción (salsa) · **el 30** ✅
+## Jugo → reducción (salsa) · **el mar 29 por la tarde** ✅
+> 28 dic: manda el calendario, que lo pone el **29**. Donde abajo dice 30, es 29.
 Decidido: **se congela todo junto** (carne + jugo en la misma bolsa) y el jugo se saca **el día antes**, no recién cocinado ni el mismo 31.
 1. **30 de diciembre** (bolsas ya descongeladas en nevera desde el 29): el jugo frío es **gelatina**, así que hay que calentar las bolsas cerradas en el roner a ~60 °C, 30–45 min, hasta que se vuelva líquido.
 2. Abrir → **colar el jugo** a un cazo → la carne, a un táper en la nevera (o deshuesarla ya, en templado se hace mejor).
