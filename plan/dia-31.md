@@ -1,6 +1,6 @@
 # Día 31 · estructura y minuto a minuto (BORRADOR)
 
-> 🚨 **MUY IMPORTANTE · olla exprés (28 dic, dicho por el anfitrión):** en cada cocción, **pendiente solo de la olla**, sin distraerse con nada más. Al apagar, mirar el indicador: **en cuanto baje del todo, abrirla, aún caliente**. Si se enfría cerrada, hace vacío y se bloquea (pasó el 20 dic).
+> 🚨 **MUY IMPORTANTE · olla exprés (28 dic, dicho por el anfitrión):** en cada cocción, **pendiente solo de la olla**, sin distraerse con nada más. Al apagar: **3 minutos, no más → sacar el vapor que quede a mano, poco a poco → abrir, aún caliente** (así lo ha hecho siempre él). Cara y manos lejos del chorro; si sale espuma, parar y esperar. Abrir solo con el indicador abajo del todo. Si se enfría cerrada, hace vacío y se bloquea (pasó el 20 dic).
 > El 31 son dos cocciones: tanda 1, 12:45–13:05 · tanda 2, 13:05–13:30. Las tortillas ya no coinciden (28 dic).
 
 🖨️ **Hoja gráfica para la pared** (yo / delegar / sale) → [`imprimibles/Todovieja-jueves-31.pdf`](imprimibles/Todovieja-jueves-31.pdf). **Manda sobre las horas de este borrador.**
