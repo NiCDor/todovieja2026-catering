@@ -231,14 +231,14 @@
 - [ ] **Coronation**: desmenuzar el pollo asado de Mercadona (ya no se asa en casa) + base de curry reducida → nevera
 - [ ] **Al volver de la compra (~10:30)** · **Huevos pasteurizados en el roner**: 57 °C, 75 min, con cáscara → agua con hielo → nevera (**22**, por si son 4 tortillas: 12 + 5 yemas del tartar + 2 de la mayonesa de la ensaladilla + margen). **Primero los huevos y por la tarde la costilla**: mismo roner
 - [ ] **Ensaladilla, 1ª parte:** cocer patata, zanahoria y huevos duros → enfriar rápido → nevera, tapado (se mezcla el mié 30)
-- [ ] **Coronation**: con la base ya fría, mezclarla con mayonesa de bote, yogur y el pollo (pasa del 30 al 29) → nevera
+- [ ] **Coronation** (en cuanto la base esté fría, sin esperar a la tarde): con la base ya fría, mezclarla con mayonesa de bote, yogur y el pollo (pasa del 30 al 29) → nevera
 - [ ] **Saam** (propuesto el 29: al roner a las **16:45** y ~1 h, porque la costilla ha salido hoy y seguirá medio congelada): bolsas al roner (~60 °C) → sacar el jugo → clarificar y reducir → nevera · deshuesar la costilla · mayonesa de chipotle **con mayonesa comercial** (ya hay)
 - [ ] **Las dos vinagretas** del cogollo → frascos, nevera (pasan del 30 al 29, 27 dic)
 - [ ] **Preparar la estación del 31**: copitas, cucharitas, palillos, bandejas, tabla del lomo, termo del caldo. Dejar cada bandeja con una nota de qué va en ella
 - [ ] **Tablas de madera para los nigiris:** ver cuántas hay, lavarlas y dejarlas secas y con su nota (29 dic)
 - [ ] **Chequeo de herramientas y utensilios del 31**: repasar receta por receta lo que hace falta (olla exprés, roner, termómetro, soplete, báscula, pelador, cebollero afilado, mangas, espátula del arroz, bol del tezu, cucharones, **abanico (pedírselo a Clara)**, papel, film, guantes…) y dejarlo a mano y localizado
-- [ ] Noche: pasar a la nevera el **rabo** y las **2 bolsas de carrilleras** (las dos cosas a la vez, dicho por el anfitrión, 29 dic)
-- [ ] Noche: pasar a la nevera el **aceite de albahaca** (el salmonete, mejor el 30 a las 9:00) (⚠️ está en el congelador desde el 21 dic, en bote de cristal: **no olvidar sacarlo**)
+- [ ] **Antes de salir al evento** (29 dic: vuelve hacia la 1:00): pasar a la nevera el **rabo** y las **2 bolsas de carrilleras** (las dos cosas a la vez, dicho por el anfitrión, 29 dic)
+- [ ] **Antes de salir al evento:** pasar a la nevera el **aceite de albahaca** (el salmonete, mejor el 30 a las 9:00) (⚠️ está en el congelador desde el 21 dic, en bote de cristal: **no olvidar sacarlo**)
 
 ### Mié 30 · Mañana y tarde · la víspera
 **Mañana**
