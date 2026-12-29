@@ -614,3 +614,4 @@ Registro de sesiones de trabajo con Claude.
 - **11:11 · Caldo de Chris Young: 5 bolsas** (el anfitrión cree que no había más). Revisadas las notas: tres tandas de 2 bolsas (19, 21 y 22 dic) = 6; no consta que saliera ninguna. Se da por buena la cuenta de 5; llega para las ~25 copitas de 15 cl.
 - **11:11 · Caldo, confirmado por el anfitrión:** 5 bolsas llenas de Chris Young; hay otras 2, de los otros caldos (no van el 31).
 - **11:11 · Ha aparecido una bolsa más** (dicho por el anfitrión). Se entiende que es de Chris Young → 6, como decían las notas. [ ] Confirmar que no era la segunda de relleno del canelón.
+- **11:11 · Relleno del canelón: 1 bolsa** (el anfitrión cree que no hay más; las notas decían 2). La bolsa que apareció era de caldo → 6 de Chris Young. **Propuesto:** pesarla y repartir a ~20 g por canelón (700 g → 35, 800 g → 40).

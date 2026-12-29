@@ -60,7 +60,7 @@ Leche entera 750 ml · nata 750 ml · harina 32 g · mantequilla 50 g · sal 15 
 5. **Enfriar rápido** (bandeja extendida en nevera) → **mangas planas de ~1 kg** → ❄️ (~2,5 L de congelador).
 
 ### Mar 29, 10:00
-Pasar las 2 bolsas a la nevera.
+Pasar el relleno a la nevera. **29 dic: solo aparece 1 bolsa** (las notas decían 2). Pesarla: a ~20 g por canelón mini (propuesto), 700 g dan 35 y 800 g dan 40. Si pesa menos, menos relleno por pieza y algo más de bechamel.
 
 ### Mié 30 por la tarde · Montaje
 > Cuanto más tarde, mejor: ya montado con la bechamel, en la nevera la placa se ablanda y la bechamel se espesa. Una noche aguanta bien.
