@@ -204,18 +204,18 @@
 
 ### Lun 28 · Mañana y tarde
 - [ ] ⏰ **Antes del Lidl: hablar con Clara** y que diga los ingredientes de la tarta de queso y del bizcocho (recordárselo al anfitrión si no lo ha hecho)
-- [ ] **Antes del Lidl: repaso de casa** (lista del dom 27)
-- [ ] **Tarde: soplete** cargado (antes de la prueba del salmonete) y **afilar cuchillos** (dicho por el anfitrión, 28 dic)
-- [ ] Mañana · **compra**: **Lidl** (quesos del mac n cheese, Dijon, pepinillo y el resto) → lista del lun 28 en `compras/compras.md`
+- [x] **Antes del Lidl: repaso de casa** ✅ (28 dic: en casa hay mayonesa, miel, AOVE, vinos, pan rallado, pepinillos y 2 L de leche)
+- [x] **Tarde: soplete** cargado ✅ y **cuchillos** (los estuvo afilando el 28 por la tarde)
+- [x] ✅ Mañana · **compra**: **Lidl** (quesos del mac n cheese, Dijon, pepinillo y el resto) → lista del lun 28 en `compras/compras.md`
 - [x] ~~Crema de calabaza~~ ✅ hecha el sáb 19 (2 tandas) y congelada
 - [x] **Bienvenuti in Italia** (Blasco de Garay, 26): pan pergamino ✅ y pasta del mac n cheese ✅
-- [ ] ⏰ **Mercadona (recordárselo):** todo lo pendiente, mañana (dicho por el anfitrión, 27 dic), con los **boquerones** (~50 filetes) para las gildas. También el **pollo asado** del coronation (al vacío: cerrado en la nevera hasta usarlo; mirar la fecha). **A Hermanos Ortiz ya no se va** (27 dic)
+- [x] ✅ **Mercadona:** todo lo pendiente, mañana (dicho por el anfitrión, 27 dic), con los **boquerones** (~50 filetes) para las gildas. También el **pollo asado** del coronation (al vacío: cerrado en la nevera hasta usarlo; mirar la fecha). **A Hermanos Ortiz ya no se va** (27 dic)
 - [ ] **Gildas** (100) → táper en nevera, **con un poco de su jugo** (pasan al 28; dicho por el anfitrión)
 - [ ] ⏭️ **Gildas:** esta noche si da tiempo; si no, el **mar 29 a las 12:45** (28 dic)
 - ~~**Nikiri**~~: ya no se hace; el salmonete lleva soja blanca y ponzu (28 dic)
 - [ ] **Sal de anchoa** → táper seco, fuera de la nevera
-- [ ] 🌙 **Prueba del salmonete y práctica de nigiri: en la cena** (dicho por el anfitrión, 28 dic). El arroz, aliñado **2 h 45 antes de cenar**, como la 1ª tanda del 31 (aliñada 13:05, servida 15:50). Cena 21:00–21:30 (dicho por el anfitrión): en Mercadona a las 17:24, se retrasa: remojo 18:00 · olla 18:25 · aliñar 18:45 · bolear 20:50 · cenar 21:30 → 2 h 45 de reposo, como la 1ª tanda del 31
-- [ ] **Práctica de nigiri** (**250 g de arroz: una tanda exacta del 31**, 28 dic; agua 250 g · vinagre de ume 44 g · sal 6 g · azúcar 6 g, formado de 13 g, con pescado barato o atún congelado apto para crudo) · 🧪 **prueba del nigiri de salmonete** (primera vez): la **bolsa de 4 tiras** (**a la nevera el mismo 28 a primera hora**) · **sin arroz**: solo el lomo, cortes en la piel + soplete · **soplete listo**
+- [x] ✅ 🌙 **Prueba del salmonete y práctica de nigiri: en la cena** (dicho por el anfitrión, 28 dic). El arroz, aliñado **2 h 45 antes de cenar**, como la 1ª tanda del 31 (aliñada 13:05, servida 15:50). Cena 21:00–21:30 (dicho por el anfitrión): en Mercadona a las 17:24, se retrasa: remojo 18:00 · olla 18:25 · aliñar 18:45 · bolear 20:50 · cenar 21:30 → 2 h 45 de reposo, como la 1ª tanda del 31
+- [x] ✅ **Práctica de nigiri** (**250 g de arroz: una tanda exacta del 31**, 28 dic; agua 250 g · vinagre de ume 44 g · sal 6 g · azúcar 6 g, formado de 13 g, con pescado barato o atún congelado apto para crudo) · 🧪 **prueba del nigiri de salmonete** (primera vez): la **bolsa de 4 tiras** (**a la nevera el mismo 28 a primera hora**) · **sin arroz**: solo el lomo, cortes en la piel + soplete · **soplete listo**
 - [x] **Panic:** ✅ confirmado (27 dic): el molde de la recena (se recoge el 30) y el pan de semillas + 2 bastones (se recogen el 31)
 - [x] Cárnico: ✅ **encargado (23 dic) y confirmado (27 dic): el 31 a las 9:00 se recoge todo**: croquetas, **lomo alto y wagyu fileteado** y **el tartar cortado a cuchillo**, en el paseo de Laika
 - [ ] Noche: pasar a la nevera la **costilla del saam** (sin abrir la bolsa)
@@ -227,9 +227,9 @@
 - [ ] **10:00 · Relleno del canelón a la nevera** (2 bolsas): se monta el mié 30 por la tarde (decidido el 27 dic)
 - [ ] **Ferretería**: soplete de cartucho y 2 cartuchos
 - [ ] **Covirán**: hielo, 1 bolsa (las tostas de la tortilla las compra Clara)
-- [ ] Mañana · **compra fresca**: Frutería San Miguel (patatas Kennebec para la tortilla, patatas y zanahoria de la ensaladilla, cogollos, **~30 huevos** (cambio del 21 dic: se compran aquí, no el lun 21), **tomates Raf**, **salmón ahumado**, limones, hierbas) (el pollo asado se compra el lun 28)
+- [ ] Mañana · **compra fresca**: Frutería San Miguel (patatas Kennebec para la tortilla, patatas y zanahoria de la ensaladilla, cogollos, **30 huevos**, **tomates Raf**, limones, naranjas, cebolla, cebolla roja y ajo; ~~salmón ahumado~~ ya comprado). **Patata Kennebec: 2,5 kg**, por si son 4 tortillas (el pollo asado se compra el lun 28)
 - [ ] **Coronation**: desmenuzar el pollo asado de Mercadona (ya no se asa en casa) + base de curry reducida → nevera
-- [ ] **Al volver de la compra (~10:30)** · **Huevos pasteurizados en el roner**: 57 °C, 75 min, con cáscara → agua con hielo → nevera (**~18**: tortilla 9 + 5 yemas del tartar + 2 de la mayonesa de la ensaladilla + margen). **Primero los huevos y por la tarde la costilla**: mismo roner
+- [ ] **Al volver de la compra (~10:30)** · **Huevos pasteurizados en el roner**: 57 °C, 75 min, con cáscara → agua con hielo → nevera (**22**, por si son 4 tortillas: 12 + 5 yemas del tartar + 2 de la mayonesa de la ensaladilla + margen). **Primero los huevos y por la tarde la costilla**: mismo roner
 - [ ] **Ensaladilla, 1ª parte:** cocer patata, zanahoria y huevos duros → enfriar rápido → nevera, tapado (se mezcla el mié 30)
 - [ ] **Coronation**: con la base ya fría, mezclarla con mayonesa de bote, yogur y el pollo (pasa del 30 al 29) → nevera
 - [ ] **Saam**: bolsas al roner (~60 °C) → sacar el jugo → clarificar y reducir → nevera · deshuesar la costilla · mayonesa de chipotle **con mayonesa comercial** (ya hay)
