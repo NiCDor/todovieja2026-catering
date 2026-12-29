@@ -18,7 +18,9 @@ Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de co
 - **Si preguntan y no lo sabes, no lo adivines:** pregunta a A.
 - **Ensaladilla y coronation, celíacas:** en tosta sin gluten, montadas aparte y con cuchara limpia. La ensaladilla, **sin sal de anchoa** (lleva pan rallado).
 - **Tartar:** la Perrins lleva **pescado y gluten**. Con la tosta sin gluten no basta.
-- **Nigiris:** la soja blanca y el ponzu del salmonete llevan trigo, y el wagyu va al lado. **Se hace uno 100 % sin gluten a quien lo pida:** solo con sal, antes de abrir la soja, y en plato aparte.
+- **Nigiris: solo soja sin gluten**, también en el ponzu. La blanca y la uzukuchi, guardadas: llevan trigo. El wagyu de la persona alérgica al pescado, montado aparte.
+- **Cogollo de miso: el sésamo rosa lleva anchoa.** Apartar uno sin él para la persona alérgica al pescado.
+- **Nori con salmón:** no es para celíacas (el furikake suele llevar trigo).
 - **Sin versión sin gluten:** croquetas (de jamón), mac n cheese, canelón, bizcocho, gnocchi. La tarta de queso lleva una pizca de harina.
 
 ## Antes de las 14:00
@@ -81,12 +83,12 @@ El salmón ya está cortado desde el miércoles. En dos tandas de 20, para que e
 
 ### 15:10 → 15:50 · Nigiris, los dos a la vez · solo A · 40 + 40
 1. Bolear 80 bolitas de 13 g; taparlas con paño húmedo.
-2. **Salmonete** (fuera de la nevera a las 14:50, tapado): A monta: punto de wasabi → pescado con la **piel arriba**. **Ayudante 1:** soplete en la piel, bastante → soja blanca con pincel → 2–3 bolitas de ponzu → Maldon.
+2. **Salmonete** (fuera de la nevera a las 14:50, tapado): A monta: punto de wasabi → pescado con la **piel arriba**. **Ayudante 1:** soplete en la piel, bastante → soja sin gluten con pincel → 2–3 bolitas de ponzu → Maldon.
 3. **Wagyu:** **sartén a tope, ~20 s por un lado, antes de montar** (28 dic: el soplete, solo para el salmonete) → lámina encima → **sal en escamas**. Siempre marcado, nunca crudo.
 4. Montar en las bandejas de metal, con una tabla debajo para el soplete. **Servir en madera húmeda** (29 dic): tras el soplete, pasar los nigiris a la tabla; la soja, el ponzu y la Maldon, ya en la madera. Nunca el soplete sobre la madera.
 
 ### 16:15 · Cogollo de miso y naranja · 2 · 36 cuartos
-**~16:00: cortar en cuartos** (ya vienen lavados). Empapar 5 min en la vinagreta (agitar antes) → bandeja → comté en lascas → sésamo umeboshi.
+**~16:00: cortar en cuartos** (ya vienen lavados). Empapar 5 min en la vinagreta (agitar antes) → bandeja → comté en lascas → **apartar uno sin sésamo** (alergia al pescado) → sésamo umeboshi.
 
 ### 16:15 · Steak tartar · A aliña, 2 monta · 35
 Carne + cebolla roja y pepinillo (escurridos) + sal, pimienta y aceite → yemas pasteurizadas con el aliño → remover hasta que brille → probar. Pan pergamino → ~30 g → escamas de sal. En 2 tandas.

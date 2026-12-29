@@ -101,7 +101,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 | **~15:10** | **Nigiris: empezar a bolear** (~80 piezas, 45–50 min; solo él) | |
 | 15:15 | | _Tomate con aceite de albahaca y sal, un palillo por cuarto_ |
 | 15:30 | (sigue con los nigiris) | _Langostino crudo con limón, AOVE y Maldon · crackers de nori al momento_ |
-| 15:50 | **Nigiris, de golpe**: salmonete montado y wagyu a la sartén | _Soplete al salmonete, soja blanca, bolitas de ponzu, Maldon_ |
+| 15:50 | **Nigiris, de golpe**: salmonete montado y wagyu a la sartén | _Soplete al salmonete, soja sin gluten, bolitas de ponzu, Maldon_ |
 | 16:15 | **Steak tartar**: aliñar la carne ya cortada, justo antes de servir (antes estaba a las 15:30 y chocaba con los nigiris) | _Cogollo de miso y naranja (aliñar al momento)_ |
 | 16:20 | **Canelones al horno** en sus cucharas (vigilar desde los 15 min) | _Steak tartar en pan pergamino · nachos con rabo_ |
 | ~16:45 | **Canelones fuera**, 3–4 min de reposo | _Canelones a la mesa_ |

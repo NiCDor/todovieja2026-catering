@@ -30,7 +30,7 @@ Proporción de partida (~250 ml, para 6 cogollos):
 | Aceite neutro (girasol) | 5 cdas |
 | Aceite de sésamo **tostado** | 1–2 cdtas |
 | **Topping:** queso **Comté** en lascas finas (pelador) | ~150–200 g |
-| **Topping:** **sésamo umeboshi** (ya lo tienes) | por encima |
+| **Topping:** **sésamo umeboshi** (ya lo tienes) ⚠️ **lleva salsa de anchoa** (etiqueta, 29 dic): apartar antes el de la persona alérgica al pescado | por encima |
 
 - **Sésamo umeboshi:** si es crudo, tostarlo 1–2 min en sartén sin aceite justo antes (despierta el aroma). Es salado y ácido: ojo con la sal total, porque el miso ya sala. Probar el bocado completo.
 - **Sésamo tostado con cuidado:** es mucho más potente que el aceite de oliva. Usado como aceite principal tapa la naranja y el miso. Mejor una base de aceite neutro y el sésamo tostado como aroma.

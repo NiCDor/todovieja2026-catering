@@ -114,6 +114,7 @@
 > - [x] 🟢 **Covirán:** hielo, 1 bolsa
 > - [ ] **Si aparece:** goma xantana (ponzu) · ~~patata Agria 1 kg~~ · 🟢 puré de patata en copos, natural (Covirán, 29 dic)
 > - [ ] **Clara:** tostas sin gluten de Mercadona (**~50**: son 4 tortillas; propuesto el 29 dic: **~60**, para las celíacas en ensaladilla, coronation y tartar) · servilletas, palillos, papel, film, aluminio, bolsas de basura, chuches · lo de sus postres
+> - [ ] ⚠️ **Soja sin gluten, 1 botella**, antes del ponzu del mié 30 a las 12:15 (nigiris, 29 dic)
 > - [ ] **Mié 30:** **vino blanco** (queda muy poco; antes de la salsa de los gnocchi, 11:30) · pan de molde en Panic · hielo, 2 bolsas
 
 **Covirán** (10 min)

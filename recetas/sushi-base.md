@@ -1,5 +1,7 @@
 # Base de sushi: arroz (shari), salsa nikiri y estación
 
+> 🌾 **29 dic: en los nigiris, solo soja sin gluten** (ponzu incluido). La shiro shoyu y la uzukuchi llevan trigo: no se usan el 31.
+
 Común a los dos nigiris: [salmonete](nigiri-salmonete.md) y [wagyu](nigiri-wagyu.md).
 
 **Fuentes:** serie *Aprendiendo Sushi* de avozmechef. [1 · Arroz](fuentes/sushi-1-arroz-avozmechef.md) · [2 · Nikiri](fuentes/sushi-2-nikiri-avozmechef.md) · [3 · Cortes y nigiri](fuentes/sushi-3-cortes-nigiri-avozmechef.md) · [4 · Flujo de servicio](fuentes/sushi-4-flujo-servicio-avozmechef.md)

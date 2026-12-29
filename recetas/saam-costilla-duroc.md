@@ -34,7 +34,7 @@ Decidido: **se congela todo junto** (carne + jugo en la misma bolsa) y el jugo s
 1. **30 de diciembre** (bolsas ya descongeladas en nevera desde el 29): el jugo frío es **gelatina**, así que hay que calentar las bolsas cerradas en el roner a ~60 °C, 30–45 min, hasta que se vuelva líquido.
 2. Abrir → **colar el jugo** a un cazo → la carne, a un táper en la nevera (o deshuesarla ya, en templado se hace mejor).
 3. **Clarificar:** llevar el jugo a hervor; las proteínas cuajan → colar por un paño o un colador fino.
-4. Reducir hasta que **nape y brille** (mucha gelatina: no necesita espesante). **Probar antes de añadir soja o sal:** la salmuera ya sala el jugo y al reducir se concentra. Equilibrar con un toque de soja, miel o vinagre de arroz si hace falta → frasco en nevera.
+4. Reducir hasta que **nape y brille** (mucha gelatina: no necesita espesante). **Probar antes de añadir soja o sal:** la salmuera ya sala el jugo y al reducir se concentra. Equilibrar con miel o vinagre de arroz si hace falta (**sin soja**, 29 dic: queda sin gluten) → frasco en nevera.
 - Así, el 31 solo hay que calentar la reducción y glasear.
 - ¿Por qué no sacar el jugo en caliente al terminar la cocción? Habría que abrir y volver a envasar carne caliente y con líquido (difícil con la envasadora y más manipulación). Congelado todo junto, la bolsa no se abre hasta el 30.
 
@@ -42,7 +42,7 @@ Decidido: **se congela todo junto** (carne + jugo en la misma bolsa) y el jugo s
 - (Si no se hizo el 30) deshuesar → porcionar en bocados → glasear con la reducción → **soplete o grill** para caramelizar. Servir templado.
 
 ## Mayonesa de chipotle (si da tiempo)
-- Mayonesa (comercial o con huevo pasteurizado) + **chipotle en adobo** triturado (empezar con 1 chipotle por cada 150 g de mayo y probar) + unas gotas de lima o limón. Se hace el **30** y se guarda en manga o biberón en la nevera.
+- Mayonesa (comercial o con huevo pasteurizado) + **chipotle seco puro** (29 dic: no es en adobo) → propuesto: quitar rabo y semillas, 20–30 min en agua caliente, escurrir y triturar fino; empezar con 1 por cada 150 g de mayo y probar + unas gotas de lima o limón. Se hace el **30** y se guarda en manga o biberón en la nevera.
 
 ## Punto fresco · encurtido de cebolla roja ✅
 Decidido el 16 dic: **cebolla roja encurtida**, la clásica.

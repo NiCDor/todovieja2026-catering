@@ -1,6 +1,6 @@
 # Nigiri de Wagyu
 
-> ⚠️ **Alérgenos:** cuidado al montarlo junto al salmonete (pescado y soja). Ver [`alergenos.md`](../alergenos.md).
+> ⚠️ **Alérgenos:** si se le pone soja, **soja sin gluten** (29 dic). Cuidado al montarlo junto al salmonete (pescado). Ver [`alergenos.md`](../alergenos.md).
 
 | Planificación | |
 |---|---|
