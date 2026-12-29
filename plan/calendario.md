@@ -213,7 +213,7 @@
 - [ ] **Gildas** (100) → táper en nevera, **con un poco de su jugo** (pasan al 28; dicho por el anfitrión)
 - [ ] ⏭️ **Gildas:** no se hicieron el 28 → **mar 29 por la mañana**, mientras van el roner y la olla (dicho por el anfitrión, 11:11)
 - ~~**Nikiri**~~: ya no se hace; el salmonete lleva soja blanca y ponzu (28 dic)
-- [ ] **Sal de anchoa** → táper seco, fuera de la nevera → no se hizo el 28: **mar 29 por la mañana**, con las gildas
+- [ ] **Sal de anchoa** → táper seco, fuera de la nevera → no se hizo el 28 ni el 29: **mié 30 por la noche**
 - [x] ✅ 🌙 **Prueba del salmonete y práctica de nigiri: en la cena** (dicho por el anfitrión, 28 dic). El arroz, aliñado **2 h 45 antes de cenar**, como la 1ª tanda del 31 (aliñada 13:05, servida 15:50). Cena 21:00–21:30 (dicho por el anfitrión): en Mercadona a las 17:24, se retrasa: remojo 18:00 · olla 18:25 · aliñar 18:45 · bolear 20:50 · cenar 21:30 → 2 h 45 de reposo, como la 1ª tanda del 31
 - [x] ✅ **Práctica de nigiri** (**250 g de arroz: una tanda exacta del 31**, 28 dic; agua 250 g · vinagre de ume 44 g · sal 6 g · azúcar 6 g, formado de 13 g, con pescado barato o atún congelado apto para crudo) · 🧪 **prueba del nigiri de salmonete** (primera vez): la **bolsa de 4 tiras** (**a la nevera el mismo 28 a primera hora**) · **sin arroz**: solo el lomo, cortes en la piel + soplete · **soplete listo**
 - [x] **Panic:** ✅ confirmado (27 dic): el molde de la recena (se recoge el 30) y el pan de semillas + 2 bastones (se recogen el 31)
@@ -233,9 +233,9 @@
 - [x] ✅ (cocido; comprobar que está en la nevera) **Ensaladilla, 1ª parte:** cocer patata, zanahoria y huevos duros → enfriar rápido → nevera, tapado (se mezcla el mié 30)
 - [ ] **Coronation** (en cuanto la base esté fría, sin esperar a la tarde): con la base ya fría, mezclarla con mayonesa de bote, yogur y el pollo (pasa del 30 al 29) → nevera
 - [ ] **Saam** (propuesto el 29: al roner a las **16:45** y ~1 h, porque la costilla ha salido hoy y seguirá medio congelada): bolsas al roner (~60 °C) → sacar el jugo → clarificar y reducir → nevera · deshuesar la costilla · mayonesa de chipotle **con mayonesa comercial** (ya hay)
-- [ ] **Por la tarde: sal de anchoa y 100 gildas** (decidido por el anfitrión, 29 dic, 14:13; hora propuesta: 16:45–17:45, mientras la costilla está en el roner): apartar antes 1 bote de aceitunas y ~40 piparras
+- [ ] **Por la tarde: 100 gildas** (decidido por el anfitrión, 29 dic, 14:13; la sal de anchoa pasa al mié 30 por la noche; hora propuesta: 16:45–17:45, mientras la costilla está en el roner): apartar antes 1 bote de aceitunas y ~40 piparras
 - [ ] **Las dos vinagretas** del cogollo → frascos, nevera (pasan del 30 al 29, 27 dic)
-- [ ] **Antes de salir al evento** (29 dic: vuelve hacia la 1:00): pasar a la nevera el **rabo** y las **2 bolsas de carrilleras** (las dos cosas a la vez, dicho por el anfitrión, 29 dic)
+- [ ] **Antes de salir al evento, hacia las 20:00** (29 dic: vuelve hacia la 1:00): pasar a la nevera el **rabo** y las **2 bolsas de carrilleras** (las dos cosas a la vez, dicho por el anfitrión, 29 dic)
 - [ ] **Antes de salir al evento:** pasar a la nevera el **aceite de albahaca** (el salmonete, mejor el 30 a las 9:00) (⚠️ está en el congelador desde el 21 dic, en bote de cristal: **no olvidar sacarlo**)
 
 ### Mié 30 · Mañana y tarde · la víspera
@@ -262,6 +262,7 @@
 - [ ] **Abrir y cortar el salmón ahumado** (~19:30, no antes) → film pegado al salmón, bien cerrado → lo más frío de la nevera (≤ 4 °C)
 - [ ] **Tartar**: preparar el aliño seco (Dijon, Worcestershire, Tabasco). El picado, el **jueves por la mañana** (decidido el 22 dic, 21:23)
 - [ ] **Hielo: 2 bolsas** para el 31 (langostino y tartar)
+- [ ] **Noche: sal de anchoa** (dicho por el anfitrión, 29 dic; hora propuesta: ~20:00) → **enfriar del todo** → bote bien cerrado, seco, fuera de la nevera
 - [ ] Noche: **hornazos a la nevera** (recena)
 - [ ] **Tarta de queso de Toti (la hace Clara): esta noche** (el 31 por la mañana el horno está ocupado)
 - [ ] **Bizcocho de chocolate de Clara** (lo hace ella hoy; turnarse el horno con la tarta de queso)
