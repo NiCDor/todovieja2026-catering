@@ -124,5 +124,6 @@ Ficha: [recena](../recetas/recena.md).
 
 ## Servicio con bandejas (17 dic)
 - **5–6 bandejas de metal tipo catering (~50 × 30 cm)**: ahí salen casi todos los aperitivos y se montan (y se dan de soplete) los nigiris.
+- **Nigiris, servir en madera** (confirmado el 29 dic): montar y soplete en acero húmedo → pasar a **tabla de madera humedecida** → soja, ponzu y Maldon ya en la madera. El soplete, nunca sobre la madera. El wagyu, de la sartén a la madera.
 - Las bandejas **se dan a los invitados**, se las pasan de pie y comen con la mano; vuelve vacía → el pinche la lava → siguiente plato.
 - 1–2 pinches como mucho, sobre todo para emplatar.

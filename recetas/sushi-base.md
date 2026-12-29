@@ -84,7 +84,7 @@ Receta base (~200 ml), suficiente para los 80 nigiris:
 > 🧪 **28 dic, práctica:** el anfitrión tuvo que aplastar bastante las bolas para que no se desmoronaran; buen resultado, pero irregulares. En la bandeja de acero **se pegan un poco**. Propuesto, sin probar:
 > - **Formado:** bola sobre el primer tramo de los dedos (pegado a la palma), dedos juntos; 2–3 presiones firmes con índice y corazón, girando media vuelta. Plan B: film.
 > - **Bandeja:** pasarle un paño húmedo con tezu justo antes de poner los nigiris. **Nada de papel debajo mientras se usa el soplete.**
-> - **Idea del anfitrión (28 dic): montar y sopletear en acero húmedo → pasar a madera húmeda.** Opinión: buena; la soja, el ponzu y la Maldon, ya en la madera. El wagyu, directo a la madera. Soplete, nunca sobre la madera. [ ] Por confirmar, y ver qué tablas hay.
+> - **Idea del anfitrión (28 dic): montar y sopletear en acero húmedo → pasar a madera húmeda.** Opinión: buena; la soja, el ponzu y la Maldon, ya en la madera. El wagyu, directo a la madera. Soplete, nunca sobre la madera. ✅ **Confirmado por el anfitrión (29 dic).** [ ] Ver qué tablas hay (apartar la del lomo alto, que es para la cena).
 > - **Que se queden de pie:** pescado centrado; aplanar la base con un toque suave ya en la bandeja.
 - Cuchillo largo **muy afilado** (yanagiba o de chef fino). Afilarlo el 30.
 - Paño húmedo para limpiar la hoja tras cada corte.
