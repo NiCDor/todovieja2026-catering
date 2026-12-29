@@ -70,7 +70,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 - [ ] 12:45 · _Templar la **patata de las tortillas** en el horno (tapada, ~150 °C); fuera a las 13:15 y tapada_
 - [ ] **Tortillas, de una en una** (28 dic): patata al huevo 5–10 min antes → cuajar (1 padrenuestro por lado) → 5 min de reposo → cortar en 12. **T1:** huevo 13:40, cuajar 13:50, sale 14:15 · **T2:** huevo 14:25, cuajar 14:35, sale ~14:45 · **T3:** patata un momento a la sartén, huevo 14:50, cuajar 15:00, sale ~15:10
 - [ ] 13:30 · **Salar el lomo alto** → nevera
-- [ ] **12:05–13:30** · **Arroz de sushi** (2 tandas de 250 g seguidas; olla a las 12:45 y a las 13:05): lavar, remojo, olla → abrir en caliente → aliñar → paño húmedo en la encimera. Se usa a las 15:50, con ~2 h de reposo
+- [ ] **12:05–13:30** · **Arroz de sushi** (2 tandas de 250 g seguidas; olla a las 12:45 y a las 13:05): lavar, remojo, olla → abrir en caliente → aliñar → paño húmedo en la encimera. Se usa a las 15:50, con ~2 h de reposo. **Que no se seque (propuesto, 29 dic):** paño bien húmedo pegado al arroz + film o tapa encima; rehumedecer el paño a las 14:20
 - [ ] ~13:30 · **Cortar (5 min) y tostar el pan del coronation**: 180–200 °C, ~5–8 min, y enfriar. El horno queda libre entre la patata de la tortilla y el mac n cheese
 - [ ] 13:50 · Sacar el mac n cheese de la nevera
 - [ ] _Cortar los tomates en cuartos (al momento de servir) · sacar las gildas 20 min antes_
