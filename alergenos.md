@@ -27,7 +27,7 @@
 | Ensaladilla rusa | **SÍ** | no | **SÍ** | no | **SÍ** | Patata, zanahoria, huevo, bonito del norte, aceitunas rellenas de anchoa, mayonesa casera, corteza de trigo y sal de anchoa (con pan rallado) | ¿Celíaca o sin gluten? No cojas de la bandeja: pide la tuya en tosta especial sin gluten y SIN sal de anchoa, que lleva pan rallado. Pregunta en cocina. |
 | Coronation chicken | no | no | **SÍ** | **SÍ** | **SÍ** | Pollo asado, cebolla, tomate, curry, pimentón picante, vino blanco, caldo de pollo, mayonesa, yogur griego, mermelada de melocotón, mostaza de Dijon, pan de semillas y piparra | ¿Celíaca o sin gluten? No cojas de la bandeja: pide la tuya en tosta especial sin gluten. Pregunta en cocina. |
 | Tomate de invierno | no | no | no | no | no | Tomate tipo Raf, aceite de oliva, albahaca y sal en escamas | El único plato del aperitivo sin carne, pescado, huevo ni gluten. |
-| Mac and cheese (solo peques… o no) | no | no | **SÍ** | no | no | Pasta de trigo, cheddar, mozzarella, parmesano, leche, nata, mantequilla, harina, mostaza y panko | Mucho gluten y mucho lácteo. No hay versión sin gluten. |
+| Mac and cheese (solo peques… o no) | no | no | **SÍ** | no | no | Pasta de trigo, cheddar, mozzarella, grana padano, leche, nata, mantequilla, harina, mostaza y pan crujiente | Mucho gluten y mucho lácteo. No hay versión sin gluten. |
 
 ### 🍽️ Comida
 | Plato | 🐟 Pescado | 🦐 Marisco | 🌾 Gluten | 🥩 Carne | 🥚 Huevo | Ingredientes | Aviso |
@@ -38,7 +38,7 @@
 | Nigiri de wagyu | no | no | no | **SÍ** | no | Wagyu japonés A5, arroz de sushi, vinagre de arroz y sal en escamas | Se le puede poner soja, y es sin gluten. No lleva pescado, pero se monta al lado del salmonete: si tienes alergia, avisa antes en cocina. |
 | Cogollo de miso y naranja | **SÍ** | no | no | no | no | Cogollo, miso blanco, naranja, vinagre de arroz, aceite de girasol y de sésamo, queso comté y sésamo umeboshi | Ojo: el sésamo umeboshi, el rosa de encima, lleva salsa de anchoa. Con alergia al pescado, no lo cojas de la bandeja: pide en cocina uno sin ese sésamo. |
 | Steak tartar | **SÍ** | no | **SÍ** | **SÍ** | **SÍ** | Ternera cruda, cebolla roja, pepinillo agridulce, yema pasteurizada, mostaza de Dijon, salsa Perrins, Tabasco, aceite de oliva y pan pergamino | El de la bandeja lleva salsa Perrins, que tiene anchoa y gluten. Hay otro sin gluten y sin anchoa, con soja sin gluten y en tosta especial: si eres celíaca o tienes alergia al pescado, pregunta por él en cocina. |
-| Nacho con rabo de toro | no | no | no | **SÍ** | no | Rabo de toro, verduras, tomate, Pedro Ximénez, vino tinto, caldo, totopo de maíz y jalapeño | El totopo es de maíz y el guiso no lleva harina. |
+| Nacho con rabo de toro | no | no | no | **SÍ** | no | Rabo de toro, verduras, tomate, vino tinto, caldo, mantequilla, totopo de maíz y jalapeño | El totopo es de maíz y el guiso no lleva harina. |
 | Canelón | no | no | **SÍ** | **SÍ** | no | Pollo, cerdo y ternera asados, verduras, miga de pan, nata, leche, harina, mantequilla, placa de canelón, emmental y parmesano | Lleva gluten y no hay versión sin él. La cucharita sale caliente: cuidado. |
 | Bizcocho de chocolate de Clara | no | no | **SÍ** | no | **SÍ** | Chocolate, huevos y harina de trigo, entre otras cosas que solo sabe Clara | Lleva bastante harina: si eres celíaca, este no. |
 

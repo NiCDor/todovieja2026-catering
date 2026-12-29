@@ -165,7 +165,7 @@
 - [ ] Termómetro de nevera
 - [ ] Harina de repostería (gnocchi) + harina normal (bechamel), tomate concentrado
 - [ ] Pasta corta (mac n cheese), placas de canelón
-- [ ] **Fino: 1 botella de 75 cl** para el caldo del 31 (~4–5 cl por ½ L) · Vinagre de sidra (caldo), brandy, Jerez dulce y seco (canelón), Pedro Ximénez (carrilleras), manteca de cerdo
+- [ ] **Fino: 1 botella de 75 cl** para el caldo del 31 (~4–5 cl por ½ L) · Vinagre de sidra (caldo), brandy, Jerez dulce y seco (canelón), ~~Pedro Ximénez~~ (no se usa), manteca de cerdo
 - [ ] Sushi: dashi o kombu + katsuobushi, wasabi bueno
 - [ ] Saam: chipotle en adobo → **en Black Pepper Co** (lun 21) · 🟢 bolsas de vacío (ya hay)
 - [ ] Coronation: curry suave (ficha de Diego Doal: sin chutney)
@@ -251,7 +251,7 @@
 - Canelón: emmental rallado · Recena: emmental en lonchas y pavo (solo si caducan después del 31)
 - Cogollo: mostaza a la antigua, miel
 - Cebollas rojas para la encurtida del saam: **mirar cuántas quedan** (el guiso del 21 llevó cebolla roja). Con las **2 que quedaban** se hace un **tarro pequeño** (21 dic, 21:49). Comprar más solo si se gastan esta noche o se quiere un tarro entero
-- Despensa: **sal** (añadida el 21 dic, 21:17) · harina de repostería y normal, fino (1 botella), PX, vino blanco, girasol (mayonesas)
+- Despensa: **sal** (añadida el 21 dic, 21:17) · harina de repostería y normal, fino (1 botella), vino blanco, girasol (mayonesas)
 - Gildas: boquerones solo si la fecha llega al 31
 - Material: papel de horno, film, aluminio, servilletas (muchas), palillos cortos (~150), chuches
 - Ya NO: bonito (2 botes, Lidl 20 dic) · tomate concentrado (Covirán 19 dic) · brandy y Jerez dulce (sustituidos)

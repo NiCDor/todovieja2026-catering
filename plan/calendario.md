@@ -280,7 +280,7 @@ _Sigue en el congelador:_
 
 _¿Está comprado?_
 - [x] **Puré de patata en copos** 🟢 (Covirán, 29 dic)
-- [ ] **Bases:** crackers de maíz (40) · crackers de nori (40) · totopos · pan pergamino · cortezas de trigo
+- [ ] **Bases:** tostas sin gluten (~60) · crackers de nori (40) · totopos · pan pergamino · cortezas de trigo
 - [ ] **Fresco:** cogollos · tomates (10–11) · limones · cebolla roja · salmón ahumado · huevos con P (9 de la tortilla y 5 del tartar)
 - [ ] **Lácteos:** nata (salsa de los gnocchi: 150–200 ml, y bechamel: 750 ml) · leche · mantequilla (bechamel, mac n cheese y recena) · comté · parmesano · emmental rallado y en lonchas · pavo
 - [ ] **Toques:** panko · sal en escamas · furikake · sésamo umeboshi · jalapeños · piparras (~40) · wasabi · pepinillo · Dijon · Perrins · Tabasco · fino

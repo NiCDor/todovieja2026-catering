@@ -29,7 +29,7 @@ Arroz, nikiri y estación → [`sushi-base.md`](sushi-base.md).
    - Alternativa: comprar la pieza entera, darle forma de bloque (saku), dejarla 30–40 min en el congelador para que endurezca y cortarla tú con el cuchillo de sushi.
 2. Pieza de lomo alto o bajo, o de picaña, de wagyu o de cruce.
 4. Formar el nigiri → **aburi** con soplete unos segundos hasta que la grasa infiltrada brille y empiece a fundirse.
-5. Acabado: una pincelada de nikiri (o unas escamas de sal + cebollino), y servir al momento.
+5. Acabado: **sal en escamas** (y soja sin gluten, si se quiere). ~~Nikiri, cebollino~~: no van.
 
 ## Dudas
 - ✅ **Origen: wagyu japonés de importación** (18 dic, seguro). Pendiente: qué pieza, grado (¿A5?) y precio. Recogida: 31 a las 9:00 (confirmado el 27 dic).

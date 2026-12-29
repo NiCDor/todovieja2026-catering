@@ -11,7 +11,11 @@
 > ⚖️ **Cantidad real (dato del anfitrión, 16 dic):** **1 kg de rabo de toro en crudo da para 35 nachos o más.** Bocado pequeño. Sustituye a los cálculos anteriores.
 
 ## Rabo
-**Misma receta que las [carrilleras](carrilleras.md), con vino tinto**: sellar, sofrito, tomate concentrado, PX, vino tinto, caldo hasta cubrir y cocción larga. Diferencias:
+> ⚠️ **No lleva Pedro Ximénez** (corregido por el anfitrión, 29 dic, 16:21).
+>
+> ✅ **Tanda real (20 dic):** salsa colada, solo el líquido, reducida a la mitad, y **40–50 g de mantequilla fría** fuera del fuego («espectacular»). Carne en hebras cortas, mezclada en caliente. Ya está salada: no añadir sal. **Lleva lácteos.**
+
+**Misma técnica que las [carrilleras](carrilleras.md), con vino tinto**: sellar, sofrito, tomate concentrado, vino tinto, caldo hasta cubrir y cocción larga. Diferencias:
 - Pedir el rabo cortado en rodajas por las juntas. ~~Enharinarlo ligeramente antes de sellar~~ → **sin harina** (dicho por el anfitrión, 29 dic): el guiso no lleva gluten.
 - **Cocción: 3–4 h** a fuego mínimo y tapado (más que la carrillera), hasta que la carne se separe sola del hueso. En exprés: ~50–60 min.
 - Enfriar en la salsa toda la noche → al día siguiente quitar la grasa cuajada, deshuesar y desmigar (con cuidado con los cartílagos).

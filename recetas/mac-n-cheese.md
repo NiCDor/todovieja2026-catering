@@ -20,6 +20,8 @@
 
 > ⚖️ **Reescalado a 35 bocados (16 dic):** la tabla está calculada para ×2,5. Para 35 bocados (cazuelitas o cuadrados gratinados de ~60 g), usar **×1,5 → ~700 g de pasta, ~750 g de queso en total, ~1,1 L de leche (+15 %)**.
 
+> 🛒 **Comprado de verdad (28 dic):** cheddar ×2, mozzarella rallada, **Grana Padano** (en lugar de parmesano) y **preparado crujiente** (en lugar de panko; lleva gluten).
+
 ## Ingredientes ×2,5
 | Ingrediente | Original | **×2,5** |
 |---|---|---|

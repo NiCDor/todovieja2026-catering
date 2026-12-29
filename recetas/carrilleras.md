@@ -16,6 +16,8 @@
 > 🌾 **Sin harina** (dicho por el anfitrión, 29 dic): el guiso no lleva gluten. Con pan, sí; el puré en copos, mirar la etiqueta.
 
 ## Ingredientes (1,5 kg)
+> Receta de partida (Diego Doal). **Lo que se hizo de verdad está abajo, en «Tanda real del dom 20»: vino blanco, y sin Pedro Ximénez ni tomate triturado apuntados.**
+
 | Ingrediente | Cantidad |
 |---|---|
 | Carrilleras de ternera limpias (sin telas gruesas, sin quitar el colágeno interno) | 1,5 kg |

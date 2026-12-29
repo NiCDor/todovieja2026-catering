@@ -79,7 +79,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 - [ ] **Salmonete**: secar, cortar en diagonal: **cada tira en 2** (decidido en la prueba del 28), incisiones en la piel → nevera, piel hacia arriba
 - [ ] **Wagyu**: cortar las láminas al tamaño de cada nigiri → nevera
 - [ ] _**Rabo**: calentar a las 16:00 hasta que hierva (no desde la mañana: se reseca)_
-- [ ] **Caldo**: calentar hasta que hierva + toque de jerez → fuego mínimo
+- [ ] **Caldo**: calentar hasta que hierva → fuera del fuego, el fino (~4 cl por ½ L); un termo aparte sin fino
 - [ ] 13:30 · _Templar la **patata de las tortillas** en el horno (tapada, ~150 °C); fuera a las 14:05 y tapada_
 - [ ] **Tortillas, de una en una** (28 dic): patata al huevo 5–10 min antes → cuajar (1 padrenuestro por lado) → 5 min de reposo → cortar en 12. **4 tortillas:** cuajar a las 14:15, 14:30, 14:45 y 15:00; patata al huevo 10 min antes (ver el cuadro de arriba)
 - [ ] 13:30 · **Salar el lomo alto** → nevera
