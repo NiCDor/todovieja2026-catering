@@ -14,6 +14,8 @@ Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de co
 - ⚡ **Con horno y placa a tope (14:15 y 22:30), calefacción, lavavajillas y lavadora apagados**: el 20 dic saltó la luz.
 
 ## Antes de las 14:00
+
+**12:00 · 10 min con A:** repasar esta hoja entera y ver dónde está cada cosa. **14:00 · 5 min:** repaso rápido. **De 15:10 a 15:50, A solo hace nigiris:** no se le interrumpe; todo lo demás lo sacan 1 y 2.
 | Hora | Quién | Qué |
 |---|---|---|
 | 9:00 | A | Paseo de Laika: Cárnico a las 9:00, Panic a la vuelta. Al llegar, la carne a la nevera y salar el lomo alto |
@@ -43,7 +45,7 @@ Ya cortado → bandeja. Decir de quién es.
 ### 14:35, 14:55 y 15:10 · Tortilla · 1 · 12 cuadrados cada vez
 A cuaja de una en una (14:20, 14:45 y 15:00). Cortar en 12 (3 × 4). Tosta sin gluten → cuadrado de tortilla encima. Los niños, los primeros.
 
-### 14:25 · Croquetas · A fríe, 2 saca · 50
+### 14:25 · Croquetas · 2 (A está con las tortillas) · 50
 Aceite a 170–180 °C, tandas pequeñas → papel → bandeja. **Este aceite se tira.**
 
 ### 14:20 → 15:00 · Mac n cheese · A y 2 · ~10 niños

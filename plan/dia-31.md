@@ -7,7 +7,10 @@
 
 > 🔄 **29 dic, 11:20 · Tortillas y arroz (manda sobre la hoja impresa; corregirla a boli).** El anfitrión no quiere cuajar la primera tortilla antes de que haya gente. Horas propuestas:
 > - **Tortilla 1:** patata al huevo 14:10 · cuajar 14:20 · sale ~14:35 (dicho por el anfitrión: a partir de las 14:10 o 14:20; antes están el caldo, las gildas y el lomo). **Tortilla 2:** 14:35 · 14:45 · ~14:55. **Tortilla 3:** igual (14:50 · 15:00 · ~15:10).
-> - **Croquetas: freír a las 14:25**, después de cuajar; salen con la tortilla. El aceite, al fuego a las 14:10.
+> - **14:10–15:10, la hora de las tortillas; de 15:10 a 15:50, solo nigiris, nada más** (dicho por el anfitrión, 11:23). **Si son 4 tortillas**, caben: cuajar a las 14:15, 14:30, 14:45 y 15:00 (patata al huevo 10 min antes; la primera, a las 14:05).
+> - **Explicar a los ayudantes** (dicho por el anfitrión). Propuesto: 10 min a las 12:00, con la hoja de montaje, y repaso de 5 min a las 14:00, antes de la primera tortilla.
+> - **Para que sea así, propuesto:** croquetas, paño del arroz (14:40), salmonete fuera (14:50) y corte de la última tortilla, de los ayudantes.
+> - **Croquetas: freír a las 14:25** (ayudante 2, propuesto); salen con la tortilla. El aceite, al fuego a las 14:10.
 > - **Pan del coronation al horno a las 13:15**; **patata de la tortilla, de 13:35 a 14:10**, tapada, a 150 °C → 14:20 mac n cheese.
 > - **Arroz, 25 min más tarde:** lavar 12:30 · remojo 12:45 y 13:10 · olla 13:10 y 13:30 · aliñar 13:30 y 13:55. Al servir (15:50): 2 h 20 y 1 h 55 de reposo. Rehumedecer el paño a las 14:40.
 
@@ -89,8 +92,8 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 | 14:10 | | _Patata al huevo, tortilla 1 · aceite de las croquetas al fuego_ |
 | 14:20 | **Mac n cheese al horno** (25–30 min) | |
 | 14:20 | **Cuajar la tortilla 1** (sale ~14:35) | |
-| 14:25 | **Freír croquetas** (170–180 °C) · **ese aceite se tira** después | _Croquetas a las bandejas, con la tortilla 1 sobre la tosta (14:35)_ |
-| 14:45 | **Cuajar la tortilla 2** (14:50, patata de la 3 al huevo y **salmonete fuera de la nevera**) | _Ensaladilla sobre corteza + sal de anchoa · coronation sobre el pan de semillas tostado, con piparra_ |
+| 14:25 | (tortillas) | _Freír croquetas (170–180 °C; ese aceite se tira después) y a las bandejas, con la tortilla 1 sobre la tosta (14:35)_ |
+| 14:45 | **Cuajar la tortilla 2** | _14:40 mojar el paño del arroz · 14:50 patata de la 3 al huevo y **salmonete fuera de la nevera** · ensaladilla sobre corteza + sal de anchoa · coronation sobre el pan de semillas tostado, con piparra_ |
 | 14:55 | **Mac n cheese fuera** → reposo | |
 | **15:00** | **Cuajar la tortilla 3** | _Mac n cheese de los niños, en platos_ |
 | **~15:10** | **Nigiris: empezar a bolear** (~80 piezas, 45–50 min; solo él) | |
