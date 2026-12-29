@@ -225,7 +225,7 @@
 - [x] ✅ _(13:41: las 6, en la nevera, en una bandeja y algo de pie, porque no cabían; **mirar si gotean** a media tarde, antes de salir y a la 1:00. Le parece buena idea meter cada una en otra bolsa zip de 3 L mientras estén duras)_ **10:00 · Caldo a la nevera, cada bolsa dentro de un bol o táper.** **Nunca metiendo la bolsa en agua**: van muy llenas y se pueden romper (preocupa al anfitrión: recordárselo). Lento, en nevera, hasta el 31
 - [x] ✅ _(en la nevera, 13:41)_ **10:00 · Todos los tarros (3 o 4) de crema de calabaza a la nevera.** Son de cristal: nada de agua caliente
 - [x] ✅ _(en la nevera, 13:41; 1 bolsa de 750 g → 40 canelones de ~18 g; la segunda ha aparecido y también está fuera del congelador)_ **10:00 · Relleno del canelón a la nevera** (2 bolsas): se monta el mié 30 por la tarde (decidido el 27 dic)
-- [ ] **Ferretería**: soplete de cartucho y 2 cartuchos
+- [x] ✅ **Ferretería** (comprado y probado): soplete de cartucho y 2 cartuchos
 - [x] **Covirán**: hielo, 1 bolsa ✅, caldo Aneto y puré en copos ✅ (las tostas de la tortilla las compra Clara)
 - [x] ✅ Mañana · **compra fresca** (66 €): Frutería San Miguel (patatas Kennebec para la tortilla, patatas y zanahoria de la ensaladilla, cogollos, **30 huevos**, **tomates Raf**, limones, naranjas, cebolla, cebolla roja y ajo; ~~salmón ahumado~~ ya comprado). **Patata Kennebec: 2,5 kg**, por si son 4 tortillas (el pollo asado se compra el lun 28)
 - [ ] 🔄 _(13:39: base reduciendo, con el jugo del pollo dentro; pollo desmenuzándose)_ **Coronation**: desmenuzar el pollo asado de Mercadona (ya no se asa en casa) + base de curry reducida → nevera

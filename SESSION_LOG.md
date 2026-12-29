@@ -656,7 +656,7 @@ Registro de sesiones de trabajo con Claude.
 - [ ] Sal de anchoa · 100 gildas · 2 vinagretas
 - [ ] 16:45 costilla al roner (60 °C, ~1 h) → 17:45 salsa y deshuesar → 18:30 mayonesa de chipotle
 - [ ] **Antes de salir al evento:** rabo, 2 bolsas de carrilleras y aceite de albahaca a la nevera
-- [ ] Soplete de cartucho de rosca y 2 cartuchos (iba a la ferretería; sin confirmar)
+- [x] Soplete de cartucho de rosca, comprado y probado
 
 **Mañana, mié 30:** ver `plan/calendario.md`. Nuevo: patata para 4 tortillas, vino blanco, bandejas y tablas de madera a las 12:30.
 
@@ -669,3 +669,4 @@ Registro de sesiones de trabajo con Claude.
 - **13:41 · Caldo, crema, relleno y costilla, en la nevera ✅** (dicho por el anfitrión). Los caldos van en una bandeja y un poco de pie, porque no cabían; le preocupa que goteen fuera. Propuesto: doble bolsa (zip de 3 L) mientras siguen duros y mirarlos a media tarde, antes del evento y a la vuelta.
 - **13:42 · Segunda bolsa de relleno: fuera del congelador**, en la nevera, con la otra (confirmado). Canelones más generosos, ~30 g si caben. **Caldos:** ve bien la doble bolsa zip de 3 L; si gotea, se corta una esquina y se vierte a la olla, sin perder nada. [ ] Hecho.
 - **13:42 · Más canelones, para un antojo a medianoche** (idea del anfitrión), con el relleno que sobre: en una fuente, montada el mié 30. [ ] Contar placas (2 cajas) y si llega la bechamel.
+- **13:43 · Soplete de cartucho de rosca comprado ✅** (dicho por el anfitrión): probado en la ferretería, ~25 €. **No entra en los gastos**, porque se lo queda él. Total sin cambios: 729,96 €. [ ] Cuántos cartuchos.

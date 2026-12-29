@@ -3,6 +3,7 @@
 **Para qué:** saber cuánto pedir a cada invitado. Idea inicial: **20–30 € la comida + 20–30 € la cena + algo más por las copas** (precio final por decidir).
 
 **Regla:** después de cada compra, foto del tique → se apunta aquí.
+- **No se apunta:** el soplete de cartucho y su gas (29 dic, ~25 €): se lo queda el anfitrión para su uso.
 - **No se apunta:** el salmón ahumado de Guadalajara (23 dic, San Miguel); es un regalo.
 - Los **huesos del caldo** se apuntan **por dos** (cubren la tanda que ya se gastó antes de empezar el registro).
 
@@ -33,4 +34,4 @@
 
 **Total:** 729,96 €
 
-**Previsión (29 dic, dicha por el anfitrión):** ~1.000 € de comida, con la bebida aparte. Entre 35 personas, ~29 € por cabeza. Falta sumar el encargo de Cárnico, Panic, el soplete, lo que compre Clara, el hielo y los tiques de Típicos y Black Pepper Co del 23.
+**Previsión (29 dic, dicha por el anfitrión):** ~1.000 € de comida, con la bebida aparte. Entre 35 personas, ~29 € por cabeza. Falta sumar el encargo de Cárnico, Panic, lo que compre Clara, el hielo y los tiques de Típicos y Black Pepper Co del 23.
