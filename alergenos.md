@@ -22,7 +22,7 @@
 | Gildas | **SÍ** | no | no | no | no | Aceitunas rellenas de anchoa, boquerón en vinagre y piparra dulce | — |
 | Lomo ibérico de Esther y Javi | no | no | no | **SÍ** | no | Lomo ibérico curado y nada más | — |
 | Tortilla de patata | no | no | no | no | **SÍ** | Patata, huevo pasteurizado, aceite de oliva virgen extra y sal, sobre una tosta sin gluten | La tosta de la tortilla ya es sin gluten para todo el mundo. |
-| Croquetas de jamón | no | no | **SÍ** | **SÍ** | ❓ | Croqueta de jamón fresca de carnicería, rebozada | Llevan gluten y no hay versión sin él. El huevo del rebozado está sin confirmar. |
+| Croquetas de jamón | no | no | **SÍ** | **SÍ** | no | Croqueta de jamón fresca de carnicería, rebozada | Llevan gluten y no hay versión sin él. Sin huevo. |
 | Ensaladilla rusa | **SÍ** | no | **SÍ** | no | **SÍ** | Patata, zanahoria, huevo, bonito del norte, aceitunas rellenas de anchoa, mayonesa casera, corteza de trigo y sal de anchoa (con pan rallado) | ¿Celíaca o sin gluten? No cojas de la bandeja: pide la tuya en tosta especial sin gluten y SIN sal de anchoa, que lleva pan rallado. Pregunta en cocina. |
 | Coronation chicken | no | no | **SÍ** | **SÍ** | **SÍ** | Pollo asado, cebolla, tomate, curry, pimentón picante, vino blanco, caldo de pollo, mayonesa, yogur griego, mermelada de melocotón, mostaza de Dijon, pan de semillas y piparra | ¿Celíaca o sin gluten? No cojas de la bandeja: pide la tuya en tosta especial sin gluten. Pregunta en cocina. |
 | Tomate de invierno | no | no | no | no | no | Tomate tipo Raf, aceite de oliva, albahaca y sal en escamas | El único plato del aperitivo sin carne, pescado, huevo ni gluten. |
@@ -79,6 +79,6 @@
 ## Etiquetas por mirar
 - [ ] Crackers de nori · [ ] furikake · [ ] miso · [ ] sésamo umeboshi · [ ] totopos · [ ] chipotle · [ ] tostas sin gluten
 - [ ] Perrins de casa · [ ] soja blanca · [ ] caldo de brick · [ ] pollo asado · [ ] lomo ibérico · [ ] aceitunas, boquerones y piparras · [ ] mostazas · [ ] mayonesa · [ ] curry
-- [x] **Rabo y carrilleras: sin harina** · [x] **croquetas: de jamón, con gluten** ([ ] huevo del rebozado) · [x] **canelón: sin huevo**
+- [x] **Rabo y carrilleras: sin harina** · [x] **croquetas: de jamón, con gluten y sin huevo** · [x] **canelón: sin huevo**
 - [x] **Bizcocho:** bastante harina y huevos · **tarta de queso:** huevos, lácteos y **una pizca** de harina
 - _Todo lo marcado, dicho por el anfitrión, 29 dic, 15:20._
