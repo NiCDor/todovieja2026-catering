@@ -5,7 +5,7 @@
 **La misma información está en la web**, en la ficha de cada plato (claraynico.com/todovieja2026 → Menú). Si algo cambia aquí, cambiarlo también allí (`CONFIG.fichas`).
 
 ## 🚨 Lo que no se ve a simple vista
-1. **Steak tartar: la salsa Perrins lleva anchoa (pescado) y vinagre de malta de cebada (gluten).** Lo pone la [ficha del producto](https://www.elcorteingles.es/supermercado/B001018017600406-perrins-salsa-perrins-botella-150-ml/); mirar también la botella de casa. Cambiar la tosta no basta.
+1. **Steak tartar: la salsa Perrins lleva anchoa (pescado) y vinagre de malta de cebada (gluten).** Lo pone la [ficha del producto](https://www.elcorteingles.es/supermercado/B001018017600406-perrins-salsa-perrins-botella-150-ml/); mirar también la botella de casa. Cambiar la tosta no basta. ✅ **Habrá uno sin gluten y sin anchoa**, con soja sin gluten en lugar de Perrins (confirmado por el anfitrión, 29 dic, 16:19).
 2. **Ensaladilla: la sal de anchoa lleva pan rallado.** Para las celíacas, tosta sin gluten **y sin sal de anchoa**.
 3. **Sésamo umeboshi del cogollo: lleva salsa de pescado (anchoa)**, según su etiqueta (foto del 29 dic). No es apto para la persona alérgica: apartarle un cuarto **antes** de echar el sésamo.
 4. **Nigiris: ✅ soja sin gluten en los dos** (decidido por el anfitrión, 29 dic, 15:35), también en el ponzu. La soja blanca (shiro shoyu) y la uzukuchi que hay en casa llevan trigo: **no usarlas**. El wagyu no lleva pescado, pero se monta al lado del salmonete.
@@ -37,7 +37,7 @@
 | Nigiri de salmonete al soplete | **SÍ** | no | no | no | no | Salmonete, arroz de sushi, vinagre de arroz, wasabi, soja sin gluten, ponzu de yuzu (con la misma soja) y sal en escamas | La soja de los nigiris es sin gluten, también la del ponzu. |
 | Nigiri de wagyu | no | no | no | **SÍ** | no | Wagyu japonés A5, arroz de sushi, vinagre de arroz y sal en escamas | Se le puede poner soja, y es sin gluten. No lleva pescado, pero se monta al lado del salmonete: si tienes alergia, avisa antes en cocina. |
 | Cogollo de miso y naranja | **SÍ** | no | no | no | no | Cogollo, miso blanco, naranja, vinagre de arroz, aceite de girasol y de sésamo, queso comté y sésamo umeboshi | Ojo: el sésamo umeboshi, el rosa de encima, lleva salsa de anchoa. Con alergia al pescado, no lo cojas de la bandeja: pide en cocina uno sin ese sésamo. |
-| Steak tartar | **SÍ** | no | **SÍ** | **SÍ** | **SÍ** | Ternera cruda, cebolla roja, pepinillo agridulce, yema pasteurizada, mostaza de Dijon, salsa Perrins, Tabasco, aceite de oliva y pan pergamino | Ojo, dos trampas: la salsa Perrins lleva anchoa y también cebada (gluten). Con alergia al pescado, no lo cojas. Celíacas: cambiar la tosta no basta; preguntad en cocina si hay uno sin Perrins y en tosta especial sin gluten. |
+| Steak tartar | **SÍ** | no | **SÍ** | **SÍ** | **SÍ** | Ternera cruda, cebolla roja, pepinillo agridulce, yema pasteurizada, mostaza de Dijon, salsa Perrins, Tabasco, aceite de oliva y pan pergamino | El de la bandeja lleva salsa Perrins, que tiene anchoa y gluten. Hay otro sin gluten y sin anchoa, con soja sin gluten y en tosta especial: si eres celíaca o tienes alergia al pescado, pregunta por él en cocina. |
 | Nacho con rabo de toro | no | no | no | **SÍ** | no | Rabo de toro, verduras, tomate, Pedro Ximénez, vino tinto, caldo, totopo de maíz y jalapeño | El totopo es de maíz y el guiso no lleva harina. |
 | Canelón | no | no | **SÍ** | **SÍ** | no | Pollo, cerdo y ternera asados, verduras, miga de pan, nata, leche, harina, mantequilla, placa de canelón, emmental y parmesano | Lleva gluten y no hay versión sin él. La cucharita sale caliente: cuidado. |
 | Bizcocho de chocolate de Clara | no | no | **SÍ** | no | **SÍ** | Chocolate, huevos y harina de trigo, entre otras cosas que solo sabe Clara | Lleva bastante harina: si eres celíaca, este no. |
@@ -63,15 +63,15 @@
 | Cócteles | ❓ | no | ❓ | no | ❓ | Ondarito: que la aceituna **no** sea de las rellenas de anchoa. Cerveza sin gluten 🟢 |
 
 ## Qué pueden comer (según lo confirmado hasta hoy)
-- **Alergia a pescado y marisco, evitar:** gildas, ensaladilla, langostino, nori con salmón, salmonete, tartar y **cogollo de miso con el sésamo rosa** (uno sin él, sí). **Wagyu:** montado aparte.
-- **Celíacas, sin cambios:** caldo, gildas, lomo ibérico, tortilla, tomate, langostino, cogollo con mostaza antigua, crema, lomo alto (sin el pan), patatas fritas. **En tosta sin gluten:** ensaladilla (sin sal de anchoa) y coronation. **También:** los dos nigiris (con soja sin gluten), cogollo de miso, nacho y saam. **No:** croquetas, nori con salmón, mac n cheese, canelón, bizcocho y gnocchi. **Tarta de queso:** lleva solo una pizca de harina; no es apta para celíacas, y quien solo evita el gluten decide. **Tartar:** solo si se aparta uno sin Perrins y en tosta sin gluten.
+- **Alergia a pescado y marisco, evitar:** gildas, ensaladilla, langostino, nori con salmón, salmonete, tartar (salvo el especial, sin Perrins) y **cogollo de miso con el sésamo rosa** (uno sin él, sí). **Wagyu:** montado aparte.
+- **Celíacas, sin cambios:** caldo, gildas, lomo ibérico, tortilla, tomate, langostino, cogollo con mostaza antigua, crema, lomo alto (sin el pan), patatas fritas. **En tosta sin gluten:** ensaladilla (sin sal de anchoa) y coronation. **También:** los dos nigiris (con soja sin gluten), cogollo de miso, nacho y saam. **No:** croquetas, nori con salmón, mac n cheese, canelón, bizcocho y gnocchi. **Tarta de queso:** lleva solo una pizca de harina; no es apta para celíacas, y quien solo evita el gluten decide. **Tartar:** el especial, sin Perrins y en tosta sin gluten.
 - **Come pescado y huevos, pero no carne:** gildas, tortilla, ensaladilla, tomate, mac n cheese, langostino, nori, salmonete, los dos cogollos, gnocchi, patatas fritas y postres. **Croquetas no:** son de jamón.
 
 ## Pasos propuestos (sin confirmar por el anfitrión)
 - [ ] **Tostas sin gluten: ~60, no 50.** Las 4 tortillas gastan 48, y hacen falta para la ensaladilla, el coronation y el tartar de las celíacas.
 - [x] **Salsa del saam, sin soja** (confirmado por el anfitrión, 29 dic). El chipotle es seco y puro, sin adobo.
 - [ ] **Mié 30:** freír la patata de la tortilla antes que las cortezas. Aceite aparte para las patatas fritas del 31.
-- [ ] **Tartar:** apartar carne, cebolla y pepinillo **antes** de echar la Perrins y aliñarla sin ella.
+- [x] **Tartar especial, confirmado (29 dic):** sin Perrins, con soja sin gluten, en tosta sin gluten. Cómo (propuesto): apartar carne, cebolla y pepinillo para 3–4 bocados y aliñarlos **los primeros**, con cuchara y bol limpios.
 - [ ] **Comprar soja sin gluten** antes de hacer el ponzu (mié 30, 12:15). Pincel limpio.
 - [ ] **Cogollo de miso para la persona alérgica:** apartarlo antes de echar el sésamo umeboshi.
 - [ ] **Wagyu para la persona alérgica:** montarlo el primero, con las manos limpias, y servirlo en plato aparte.

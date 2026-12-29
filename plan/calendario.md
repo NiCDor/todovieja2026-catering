@@ -258,7 +258,7 @@
 - [ ] **Canelones** (se montan hoy y no el 29: así la placa no se ablanda ni la bechamel se espesa tanto): placas + bechamel → **cada canelón en su cucharita**, en la bandeja del horno → film → nevera
 - [ ] _Opcional:_ con el relleno que sobre, **fuente de canelones para la medianoche** → tapada, nevera
 - [ ] **Mac n cheese**: montar en la bandeja → nevera
-- [ ] ⚠️ **Antes de las 12:15: comprar soja sin gluten** (nigiris y ponzu, 29 dic)
+- [ ] ⚠️ **Antes de las 12:15: comprar soja sin gluten** (nigiris, ponzu y tartar especial, 29 dic)
 - [ ] **12:15 · Ponzu espeso, con soja sin gluten,** para el salmonete → manga pequeña → nevera
 - [ ] **Abrir y cortar el salmón ahumado** (~19:30, no antes) → film pegado al salmón, bien cerrado → lo más frío de la nevera (≤ 4 °C)
 - [ ] **Tartar**: preparar el aliño seco (Dijon, Worcestershire, Tabasco). El picado, el **jueves por la mañana** (decidido el 22 dic, 21:23)

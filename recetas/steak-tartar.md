@@ -1,6 +1,6 @@
 # Steak tartar (montadito)
 
-> ⚠️ **Alérgenos:** la salsa Perrins lleva pescado (anchoa) y gluten (cebada). Ver [`alergenos.md`](../alergenos.md).
+> ⚠️ **Alérgenos:** la salsa Perrins lleva pescado (anchoa) y gluten (cebada). ✅ **Se hace otro sin gluten y sin anchoa** (confirmado, 29 dic): **soja sin gluten en lugar de Perrins**, en tosta sin gluten. El aliño del mié 30 lleva Perrins: **para el especial, no usarlo**; mezclar aparte Dijon, Tabasco y soja sin gluten. Ver [`alergenos.md`](../alergenos.md).
 
 | Planificación | |
 |---|---|
