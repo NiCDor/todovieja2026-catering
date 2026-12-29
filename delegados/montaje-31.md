@@ -1,6 +1,6 @@
 # 🧩 Montaje de los platos · jueves 31
 
-🖨️ **Hoja gráfica para la pared (3 A4: mañana, comida, cena):** [`plan/imprimibles/Todovieja-jueves-31.pdf`](../plan/imprimibles/Todovieja-jueves-31.pdf) · [versión editable](https://claude.ai/artifact/PCBo3Ky7HTRv3dMGgX4rkn). Si las horas no coinciden, manda la hoja gráfica.
+🖨️ **Hoja gráfica para la pared (4 A4: mañana, comida en dos partes, cena):** [`plan/imprimibles/Todovieja-jueves-31.pdf`](../plan/imprimibles/Todovieja-jueves-31.pdf) · [versión editable](https://claude.ai/artifact/PCBo3Ky7HTRv3dMGgX4rkn). Si las horas no coinciden, manda la hoja gráfica.
 
 Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de cocina, el más intensivo, codo con codo con A · **2** = segundo ayudante de cocina (calienta, hornea, soplete) · **3** = emplata y sirve: saca, pasa, repone y recoge bandejas. Nombres: 1 = ________ · 2 = ________ · 3 = ________
 

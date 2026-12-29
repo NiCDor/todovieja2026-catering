@@ -3,9 +3,9 @@
 > 🚨 **MUY IMPORTANTE · olla exprés (28 dic, dicho por el anfitrión):** en cada cocción, **pendiente solo de la olla**, sin distraerse con nada más. Al apagar: **3 minutos, no más → sacar el vapor que quede a mano, poco a poco → abrir, aún caliente** (así lo ha hecho siempre él). Cara y manos lejos del chorro; si sale espuma, parar y esperar. Abrir solo con el indicador abajo del todo. Si se enfría cerrada, hace vacío y se bloquea (pasó el 20 dic).
 > El 31 son dos cocciones: tanda 1, 13:10–13:30 · tanda 2, 13:30–13:55 (29 dic). Las tortillas ya no coinciden (28 dic).
 
-🖨️ **Hoja gráfica para la pared** (yo / delegar / sale) → [`imprimibles/Todovieja-jueves-31.pdf`](imprimibles/Todovieja-jueves-31.pdf). **Manda sobre las horas de este borrador**, salvo en el cambio del 29 dic:
+🖨️ **Hoja gráfica para la pared** (yo / delegar / sale) → [`imprimibles/Todovieja-jueves-31.pdf`](imprimibles/Todovieja-jueves-31.pdf). **Manda sobre las horas de este borrador.** Rehecha el 29 dic: ahora son **4 hojas** y ya llevan estos cambios:
 
-> 🔄 **29 dic, 11:20 · Tortillas y arroz (manda sobre la hoja impresa; corregirla a boli).** El anfitrión no quiere cuajar la primera tortilla antes de que haya gente. Horas propuestas:
+> 🔄 **29 dic, 11:20 · Tortillas y arroz (ya en las hojas nuevas; las impresas el 28 no valen).** El anfitrión no quiere cuajar la primera tortilla antes de que haya gente. Horas propuestas:
 > - ✅ **De 14:10 a 15:10 el anfitrión solo hace tortillas y croquetas** (dicho por él, 11:23): cuaja las **4 tortillas**, las corta y las emplata, y fríe las croquetas. **A las 15:10, nigiris y nada más.** Todo lo demás, los ayudantes. Minuto a minuto (propuesto):
 >   - 14:05 patata al huevo, T1 (y después 14:20, 14:35 y 14:50) · 14:10 aceite de las croquetas al fuego
 >   - **14:15 cuajar T1** · 14:20 croquetas, 25 · 14:25 cortar y emplatar T1
