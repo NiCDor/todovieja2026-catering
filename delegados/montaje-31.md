@@ -23,8 +23,8 @@ Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de co
 | 12:05 | 1 | **Lomo ibérico:** quitar la tripa y cortar **muy fino, casi transparente** (que A enseñe una loncha de muestra) → bandeja tapada con film |
 | 13:35 | 1 | Patata de la tortilla al horno, tapada, 150 °C |
 | 14:10 | 1 | Sacar la patata del horno y dejarla tapada; subir el horno a 190 °C |
-| 14:15 | 1 | Tortilla 1: un tercio de la patata al huevo → A cuaja a las 14:25 → reposo de 5 min |
-| 13:50 | 2 | Aceite de las croquetas al fuego, 170–180 °C |
+| 14:10 | 1 | Tortilla 1: un tercio de la patata al huevo → A cuaja a las 14:20 → reposo de 5 min |
+| 14:10 | 2 | Aceite de las croquetas al fuego, 170–180 °C |
 | 12:30 → 13:55 | A | Arroz, 2 tandas de 250 g: lavar y escurrir 12:30 · remojo 12:45 y 13:10 · olla 13:10 y 13:30 · aliñar 13:30 y 13:55 → paño húmedo pegado y film, en la encimera; rehumedecer a las 14:40 (cambio del 29 dic: se secaba) |
 | 13:05 | 1 | Cortar el pan de semillas en ~40 porciones y tostarlo desde las 13:15: 180–200 °C, 5–8 min → enfriar |
 | 13:40 | 2 | Caldo a hervir · gildas y lomo ibérico fuera de la nevera |
@@ -40,19 +40,19 @@ Del táper a la bandeja. Ya están montadas.
 ### 14:00 · Lomo ibérico de Esther y Javi · 2 · 1–2 lonchas por persona
 Ya cortado → bandeja. Decir de quién es.
 
-### 14:40, 14:55 y 15:10 · Tortilla · 1 · 12 cuadrados cada vez
-A cuaja de una en una (14:25, 14:45 y 15:00). Cortar en 12 (3 × 4). Tosta sin gluten → cuadrado de tortilla encima. Los niños, los primeros.
+### 14:35, 14:55 y 15:10 · Tortilla · 1 · 12 cuadrados cada vez
+A cuaja de una en una (14:20, 14:45 y 15:00). Cortar en 12 (3 × 4). Tosta sin gluten → cuadrado de tortilla encima. Los niños, los primeros.
 
-### 14:15 · Croquetas · A fríe, 2 saca · 50
+### 14:25 · Croquetas · A fríe, 2 saca · 50
 Aceite a 170–180 °C, tandas pequeñas → papel → bandeja. **Este aceite se tira.**
 
 ### 14:20 → 15:00 · Mac n cheese · A y 2 · ~10 niños
 Panko, mantequilla y parmesano por encima → horno 190–200 °C, 25–30 min (tapado los 15 primeros) → fuera a las 14:55 → cortar → **platos** a las 15:00 en punto.
 
-### 14:35 · Ensaladilla · 1 · 35
+### 14:45 · Ensaladilla · 1 · 35
 Corteza de trigo → cucharada pequeña → **sal de anchoa** por encima.
 
-### 14:35 · Coronation · 1 · 35–40
+### 14:45 · Coronation · 1 · 35–40
 Tosta fría → cucharada de coronation (~20 g) → **piparra. Nada más.**
 
 ### 15:15 · Tomate · 1 · ~36

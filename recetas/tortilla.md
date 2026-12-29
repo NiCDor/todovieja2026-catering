@@ -2,7 +2,7 @@
 
 > 🔄 **28 dic: la base son tostas sin gluten de Mercadona** (~40, las compra Clara). En Covirán ya no venden las de maíz. Donde ponga «cracker de maíz», es esta tosta. Montar en el último momento.
 >
-> 🔄 **28 dic: las 3 tortillas se cuajan de una en una**, no todas a las 13:15 (dicho por el anfitrión: a esa hora no hay nadie, y fría es desagradable). ~~Cuajar a las 13:50, 14:35 y 15:00~~ → **29 dic: a las 14:25, 14:45 y 15:00** (la primera, cuando ya haya gente); la patata, al huevo 10 min antes, y al horno de 13:35 a 14:10.
+> 🔄 **28 dic: las 3 tortillas se cuajan de una en una**, no todas a las 13:15 (dicho por el anfitrión: a esa hora no hay nadie, y fría es desagradable). ~~Cuajar a las 13:50, 14:35 y 15:00~~ → **29 dic: a las 14:20, 14:45 y 15:00** (la primera, cuando ya haya gente); la patata, al huevo 10 min antes, y al horno de 13:35 a 14:10.
 >
 > ❓ **29 dic: quizá 4 tortillas** (dicho por el anfitrión): 12 huevos, ~1,92 kg de patata sin pelar, 48 trozos. Se compra ya para 4. Si se hace, la 4ª necesita hueco: por decidir (de 15:10 a 15:50 está con los nigiris).
 
