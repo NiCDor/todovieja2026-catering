@@ -2,7 +2,7 @@
 
 🖨️ **Hoja gráfica para la pared (4 A4: mañana, comida en dos partes, cena):** [`plan/imprimibles/Todovieja-jueves-31.pdf`](../plan/imprimibles/Todovieja-jueves-31.pdf) · [versión editable](https://claude.ai/artifact/PCBo3Ky7HTRv3dMGgX4rkn). Si las horas no coinciden, manda la hoja gráfica.
 
-Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de cocina, el más intensivo, codo con codo con A · **2** = segundo ayudante de cocina (calienta, hornea, soplete) · **3** = emplata y sirve: saca, pasa, repone y recoge bandejas. Nombres: 1 = ________ · 2 = ________ · 3 = ________
+Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de cocina y soplete, el que más controla · **2** = segundo ayudante de cocina · **3** = emplata y sirve: saca, pasa, repone y recoge bandejas. Nombres (29 dic): 1 = **Luisfer** · 2 = **Juan** · 3 = ________
 
 **Reglas**
 - Todo se come **de pie y con la mano**. Un bocado por persona.
@@ -23,15 +23,15 @@ Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de co
 | 11:30 | A | **Langostinos:** quitar la cabeza, pelar dejando la cola, quitar la tripa → nevera, sobre hielo. **No se delega** |
 | 12:05 | A | **Tartar:** picar muy fino cebolla roja y pepinillo agridulce (5 min) → escurrir → táper cerrado, nevera |
 | 12:15 | A | Salmonete: secar, cortar en diagonal (cada tira en 2), cortes superficiales en la piel → nevera, piel arriba. Wagyu: 8 piezas por filete → nevera |
-| 12:05 | 1 | **Lomo ibérico:** quitar la tripa y cortar **muy fino, casi transparente** (que A enseñe una loncha de muestra) → bandeja tapada con film |
-| 13:30 | 1 | Patata de la tortilla al horno, tapada, 150 °C |
-| 14:05 | 1 | Sacar la patata del horno y dejarla tapada; subir el horno a 190 °C |
+| 12:05 | 2 | **Lomo ibérico:** quitar la tripa y cortar **muy fino, casi transparente** (que A enseñe una loncha de muestra) → bandeja tapada con film |
+| 13:30 | 2 | Patata de la tortilla al horno, tapada, 150 °C |
+| 14:05 | 2 | Sacar la patata del horno y dejarla tapada; subir el horno a 190 °C |
 | 14:05 | A | Tortilla 1: un cuarto de la patata al huevo → cuajar a las 14:15 → reposo de 5 min |
 | 14:10 | A | Aceite de las croquetas al fuego, 170–180 °C |
 | 12:30 → 13:55 | A | Arroz, 2 tandas de 250 g: lavar y escurrir 12:30 · remojo 12:45 y 13:10 · olla 13:10 y 13:30 · aliñar 13:30 y 13:55 → paño húmedo pegado y film, en la encimera; rehumedecer a las 14:40 (cambio del 29 dic: se secaba) |
-| 13:05 | 1 | Cortar el pan de semillas en ~40 porciones y tostarlo desde las 13:15: 180–200 °C, 5–8 min → enfriar |
-| 13:40 | 2 | Caldo a hervir · gildas y lomo ibérico fuera de la nevera |
-| 13:50 | 2 | Mac n cheese fuera de la nevera |
+| 13:05 | 2 | Cortar el pan de semillas en ~40 porciones y tostarlo desde las 13:15: 180–200 °C, 5–8 min → enfriar |
+| 13:40 | 1 | Caldo a hervir · gildas y lomo ibérico fuera de la nevera |
+| 13:50 | 1 | Mac n cheese fuera de la nevera |
 
 ## Comida
 ### 14:00 · Caldo · A y 3 · ~25 copitas
@@ -49,64 +49,64 @@ A cuaja de una en una (14:15, 14:30, 14:45 y 15:00). Cortar en 12 (3 × 4). Tost
 ### 14:20 y 14:35 · Croquetas · A fríe, en dos tandas de 25; 3 las pasa · 50
 Aceite a 170–180 °C, tandas pequeñas → papel → bandeja. **Este aceite se tira.**
 
-### 14:20 → 15:00 · Mac n cheese · 2 · ~10 niños
+### 14:20 → 15:00 · Mac n cheese · 1 · ~10 niños
 Panko, mantequilla y parmesano por encima → horno 190–200 °C, 25–30 min (tapado los 15 primeros) → fuera a las 14:55 → cortar → **platos** a las 15:00 en punto.
 
-### 14:45 · Ensaladilla · 1 · 35
+### 14:45 · Ensaladilla · 2 · 35
 Corteza de trigo → cucharada pequeña → **sal de anchoa** por encima.
 
-### 14:45 · Coronation · 2 · 35–40
+### 14:45 · Coronation · 1 · 35–40
 Tosta fría → cucharada de coronation (~20 g) → **piparra. Nada más.**
 
 ### ⚠️ 15:10 → 15:50 · El rato más apretado
-**A** está solo con los nigiris. **Dos en cocina y uno emplatando y sirviendo** (dicho por el anfitrión, 29 dic; tareas propuestas). **1:** tomate (15:15) y langostino (15:30). **2:** nori con salmón (15:30) y después soplete y salsas del salmonete (~15:40). **3:** saca y recoge las bandejas, y pasa los nigiris a la madera.
+**A** está solo con los nigiris. **Dos en cocina y uno emplatando y sirviendo** (dicho por el anfitrión, 29 dic; tareas propuestas). **2:** tomate (15:15) y langostino (15:30). **1:** nori con salmón (15:30) y después soplete y salsas del salmonete (~15:40). **3:** saca y recoge las bandejas, y pasa los nigiris a la madera.
 
-### 15:15 · Tomate · 1 · ~36
+### 15:15 · Tomate · 2 · ~36
 Cortar en 4 al momento → aceite de albahaca → sal en escamas → **un palillo en cada cuarto**.
 
-### 15:30 · Langostino crudo · 1 · ~35
+### 15:30 · Langostino crudo · 2 · ~35
 Bandeja fría, sobre hielo → hilo de aceite → ralladura de limón (**sin zumo**) → sal en escamas. Se coge por la cola.
 
-### 15:35 · Cracker de nori con salmón · 2 · 40
+### 15:35 · Cracker de nori con salmón · 1 · 40
 El salmón ya está cortado desde el miércoles. En dos tandas de 20, para que el cracker no se ablande. Cracker → trozo de salmón ahumado → furikake.
 
 ### 15:10 → 15:50 · Nigiris, los dos a la vez · solo A · 40 + 40
 1. Bolear 80 bolitas de 13 g; taparlas con paño húmedo.
-2. **Salmonete** (fuera de la nevera a las 14:50, tapado): A monta: punto de wasabi → pescado con la **piel arriba**. **Ayudante 2:** soplete en la piel, bastante → soja blanca con pincel → 2–3 bolitas de ponzu → Maldon.
+2. **Salmonete** (fuera de la nevera a las 14:50, tapado): A monta: punto de wasabi → pescado con la **piel arriba**. **Ayudante 1:** soplete en la piel, bastante → soja blanca con pincel → 2–3 bolitas de ponzu → Maldon.
 3. **Wagyu:** **sartén a tope, ~20 s por un lado, antes de montar** (28 dic: el soplete, solo para el salmonete) → lámina encima → **sal en escamas**. Siempre marcado, nunca crudo.
 4. Montar en las bandejas de metal, con una tabla debajo para el soplete. **Servir en madera húmeda** (29 dic): tras el soplete, pasar los nigiris a la tabla; la soja, el ponzu y la Maldon, ya en la madera. Nunca el soplete sobre la madera.
 
-### 16:15 · Cogollo de miso y naranja · 1 · 36 cuartos
+### 16:15 · Cogollo de miso y naranja · 2 · 36 cuartos
 **~16:00: cortar en cuartos** (ya vienen lavados). Empapar 5 min en la vinagreta (agitar antes) → bandeja → comté en lascas → sésamo umeboshi.
 
-### 16:15 · Steak tartar · A aliña, 1 monta · 35
+### 16:15 · Steak tartar · A aliña, 2 monta · 35
 Carne + cebolla roja y pepinillo (escurridos) + sal, pimienta y aceite → yemas pasteurizadas con el aliño → remover hasta que brille → probar. Pan pergamino → ~30 g → escamas de sal. En 2 tandas.
 
-### 16:30 · Nacho con rabo · 2 calienta desde las 16:00, 1 monta · 35
+### 16:30 · Nacho con rabo · 1 calienta desde las 16:00, 2 monta · 35
 Rabo a hervir → totopo → cucharada → rodaja de jalapeño. **Sacar cada bandeja al minuto.**
 
-### 16:20 → 16:50 · Canelón · A y 2 · 35–40
+### 16:20 → 16:50 · Canelón · A y 1 · 35–40
 Ya están en sus cucharitas → emmental y parmesano → horno 180 °C, tapado al principio, ~15 min o más (centro > 75 °C) → grill → **3–4 min de reposo**: las cucharas queman.
 
 ### 17:30 · Bizcocho de chocolate de Clara · 3
 
 ## Descanso de A: 18:00–20:30
 **1, 2 y 3:** recoger · **lavar y secar las ~40 cucharitas** (son las de los gnocchi) · sacar la basura · preparar bandejas de la cena.
-**20:45 · 2:** crema y salsa de los gnocchi al fuego (la nata de la salsa, al calentarla). **21:00 · A:** lomo al horno, 120 °C, con sonda, de la nevera al horno.
+**20:45 · 1:** crema y salsa de los gnocchi al fuego (la nata de la salsa, al calentarla). **21:00 · A:** lomo al horno, 120 °C, con sonda, de la nevera al horno.
 
 ## Cena · ~30 personas
-### 22:00 · Cogollo de manzana y mostaza · 1 · ~30 cuartos
+### 22:00 · Cogollo de manzana y mostaza · 2 · ~30 cuartos
 Vinagreta (agitar antes) → parmesano en lascas.
 
-### 22:05 · Crema de calabaza · 2 · ~30 chupitos
+### 22:05 · Crema de calabaza · 1 · ~30 chupitos
 Batir si se ha separado → hervir → jarra → chupitos de ~5 cl.
 
-### 22:15 · Gnocchi · A cuece, 1 emplata · 40
+### 22:15 · Gnocchi · A cuece, 2 emplata · 40
 Del congelador al agua con sal, hervor suave → flotan → 20–30 s → a la salsa → **uno por cucharita** → parmesano y pimienta.
 
 ### 22:30 · Lomo alto con patatas · A corta y fríe, 3 saca
 1. Lomo a 40 °C dentro → sellar 30 s por lado a fuego máximo → reposo 5 min → **cortar muy fino** → plato caliente.
-2. A la vez, patatas **congeladas** a aceite limpio a 200 °C, 3 min 30 s, bolsa a bolsa → sal → fuente. **1** corta los bastones de pan.
+2. A la vez, patatas **congeladas** a aceite limpio a 200 °C, 3 min 30 s, bolsa a bolsa → sal → fuente. **2** corta los bastones de pan.
 
 ### 22:50 · Saam de costilla · 1 y 2 · 35
 Costilla en bocados, glaseada con su reducción y bien caliente (horno que deja libre el lomo; soplete para caramelizar). Hoja de cogollo **seca** → costilla → punto de mayonesa de chipotle → cebolla encurtida **escurrida**.
@@ -120,7 +120,7 @@ Mantequilla fuera a la 1:30. Pan, pavo, emmental, pan → mantequilla por fuera 
 ---
 
 ## ❗ Lo que falta por concretar
-- [ ] **Nombres de los tres ayudantes** (29 dic: dos en cocina y uno emplatando y sirviendo)
+- [ ] **Tercer ayudante** (emplata y sirve): sin decidir. Luisfer (1, cocina y soplete) y Juan (2, cocina), dichos el 29 dic. [ ] A qué hora llega cada uno
 - [x] **Alergias o intolerancias:** no hay (confirmado por el anfitrión, 28 dic)
 - [ ] **Copitas:** ¿hay ~25 para el caldo y ~30 vasos de chupito para la crema?
 - [ ] **Limones** (mar 29). La sal en escamas ya está comprada (28 dic)

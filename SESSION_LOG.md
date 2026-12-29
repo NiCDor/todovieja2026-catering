@@ -662,7 +662,7 @@ Registro de sesiones de trabajo con Claude.
 
 **Por confirmar con el anfitrión**
 - [ ] ¿Caldo (6 bolsas, en boles), crema, relleno y costilla están ya en la nevera? ¿La segunda bolsa de relleno sigue congelada?
-- [ ] Nombres de los 3 ayudantes, y si llegan a las 12:00
+- [ ] Ayudantes: Luisfer (1) y Juan (2) ✅; falta el tercero, y a qué hora llega cada uno
 - [x] Hojas nuevas del jueves: hechas (4 A4). [ ] Imprimirlas el mié 30
 - [ ] Segundos de soplete en la prueba · cuántas tablas de madera hay · espesante del ponzu
 - [ ] Clara: ~50 tostas sin gluten; quedan 11 huevos libres para sus postres
@@ -671,3 +671,4 @@ Registro de sesiones de trabajo con Claude.
 - **13:42 · Más canelones, para un antojo a medianoche** (idea del anfitrión), con el relleno que sobre: en una fuente, montada el mié 30. [ ] Contar placas (2 cajas) y si llega la bechamel.
 - **13:43 · Soplete de cartucho de rosca comprado ✅** (dicho por el anfitrión): probado en la ferretería, ~25 €. **No entra en los gastos**, porque se lo queda él. Total sin cambios: 729,96 €. [ ] Cuántos cartuchos.
 - **13:44 · Hojas nuevas del jueves** (pedidas por el anfitrión): **4 A4**, porque la comida ya no cabía en una. Llevan 4 tortillas, croquetas y arroz con las horas nuevas, los nigiris servidos en madera, las tareas numeradas por ayudante (1 y 2 cocina, 3 emplata y sirve) con hueco para los nombres, carrilleras y canelones de medianoche. PDF: `plan/imprimibles/Todovieja-jueves-31.pdf`, y también en el PDF con todas. Borrado `Todovieja-reimprimir-jueves.pdf`, que ya no valía. Las del martes y miércoles, sin cambiar (dicen 3 tortillas y las bandejas el martes).
+- **13:48 · Ayudantes** (dicho por el anfitrión): **Luisfer**, dentro de la cocina con él, es el que más controla de cocina y soplete; **Juan**, el segundo; el **tercero, sin decidir**. No sabe a qué hora llega cada uno. En las hojas y en el montaje, Luisfer pasa a ser el 1 y Juan el 2 (se intercambian los números, para que el soplete sea de Luisfer). PDF rehecho.
