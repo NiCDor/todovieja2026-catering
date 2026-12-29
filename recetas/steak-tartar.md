@@ -1,5 +1,7 @@
 # Steak tartar (montadito)
 
+> ⚠️ **Alérgenos:** la salsa Perrins lleva pescado (anchoa) y gluten (cebada). Ver [`alergenos.md`](../alergenos.md).
+
 | Planificación | |
 |---|---|
 | Estado | ✅ Receta elegida |

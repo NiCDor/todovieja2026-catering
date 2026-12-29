@@ -1,5 +1,7 @@
 # Ensaladilla
 
+> ⚠️ **Alérgenos:** lleva pescado, huevo y gluten; la sal de anchoa lleva pan rallado. Celíacas: tosta sin gluten y sin sal de anchoa. Ver [`alergenos.md`](../alergenos.md).
+
 | Planificación | |
 |---|---|
 | Estado | ✅ Receta del anfitrión (falta reescalar a 35) |

@@ -1,5 +1,7 @@
 # Nigiri de Wagyu
 
+> ⚠️ **Alérgenos:** cuidado al montarlo junto al salmonete (pescado y soja). Ver [`alergenos.md`](../alergenos.md).
+
 | Planificación | |
 |---|---|
 | Estado | ✅ **Probado el 19 dic: brutal** · corte elegido: lomo bajo A5 japonés (Cárnico) |

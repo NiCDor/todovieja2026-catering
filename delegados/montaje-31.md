@@ -13,6 +13,14 @@ Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de co
 
 - ⚡ **Con horno y placa a tope (14:15 y 22:30), calefacción, lavavajillas y lavadora apagados**: el 20 dic saltó la luz.
 
+## ⚠️ Alergias (29 dic)
+**Una persona alérgica al pescado y al marisco, y un par de celíacas.** Tabla completa: [`alergenos.md`](../alergenos.md).
+- **Si preguntan y no lo sabes, no lo adivines:** pregunta a A.
+- **Ensaladilla y coronation, celíacas:** en tosta sin gluten, montadas aparte y con cuchara limpia. La ensaladilla, **sin sal de anchoa** (lleva pan rallado).
+- **Tartar:** la Perrins lleva **pescado y gluten**. Con la tosta sin gluten no basta.
+- **Salmonete:** la soja blanca y el ponzu llevan trigo. **Wagyu:** va junto al salmonete.
+- **Sin versión sin gluten:** croquetas, mac n cheese, canelón, gnocchi.
+
 ## Antes de las 14:00
 
 **12:00 · 10 min con A:** repasar esta hoja entera y ver dónde está cada cosa. **14:00 · 5 min:** repaso rápido. **De 14:10 a 15:10, A solo hace tortillas y croquetas. De 15:10 a 15:50, A solo hace nigiris:** no se le interrumpe; todo lo demás es de 1, 2 y 3.
@@ -122,7 +130,7 @@ Mantequilla fuera a la 1:30. Pan, pavo, emmental, pan → mantequilla por fuera 
 
 ## ❗ Lo que falta por concretar
 - [ ] **Tercer ayudante** (emplata y sirve): sin decidir. Luisfer (1, cocina y soplete) y Juan (2, monta al otro lado), dichos el 29 dic. [ ] A qué hora llega cada uno
-- [x] **Alergias o intolerancias:** no hay (confirmado por el anfitrión, 28 dic)
+- [ ] **Alergias:** sí las hay (29 dic); ver el aviso de arriba y [`alergenos.md`](../alergenos.md). Faltan etiquetas por mirar
 - [ ] **Copitas:** ¿hay ~25 para el caldo y ~30 vasos de chupito para la crema?
 - [ ] **Limones** (mar 29). La sal en escamas ya está comprada (28 dic)
 - [ ] **Soplete** con gas, probado el 28

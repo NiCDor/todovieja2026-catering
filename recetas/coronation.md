@@ -1,5 +1,7 @@
 # Coronation chicken (montadito)
 
+> ⚠️ **Alérgenos:** lleva gluten (pan), carne y huevo. Celíacas: en tosta sin gluten. Ver [`alergenos.md`](../alergenos.md).
+
 | Planificación | |
 |---|---|
 | Estado | ✅ Receta elegida |

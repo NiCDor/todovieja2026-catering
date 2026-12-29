@@ -6,7 +6,7 @@ Comida/cena de Nochevieja para 30–40 personas (base de cálculo: **35**).
 
 🍽️ **Orden de servicio de la comida y la cena** → [`plan/dia-31.md`](plan/dia-31.md)
 
-📅 Calendario → [`plan/calendario.md`](plan/calendario.md) · ❄️ Congelador → [`plan/congelador.md`](plan/congelador.md) · 🛒 Compras → [`compras/compras.md`](compras/compras.md) · 🕛 Día 31 → [`plan/dia-31.md`](plan/dia-31.md) · 🧩 Montaje de los platos → [`delegados/montaje-31.md`](delegados/montaje-31.md) · 🧯 Seguridad → [`seguridad.md`](seguridad.md) · 🚨 Incidencias → [`incidencias/`](incidencias/olla-expres-bloqueada.md)
+📅 Calendario → [`plan/calendario.md`](plan/calendario.md) · ❄️ Congelador → [`plan/congelador.md`](plan/congelador.md) · 🛒 Compras → [`compras/compras.md`](compras/compras.md) · 🕛 Día 31 → [`plan/dia-31.md`](plan/dia-31.md) · 🧩 Montaje de los platos → [`delegados/montaje-31.md`](delegados/montaje-31.md) · 🧯 Seguridad → [`seguridad.md`](seguridad.md) · ⚠️ **Alérgenos** → [`alergenos.md`](alergenos.md) · 🚨 Incidencias → [`incidencias/`](incidencias/olla-expres-bloqueada.md)
 
 ## Menú y estado
 
@@ -55,7 +55,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 - [x] Postres (16 dic): comida → **bizcocho de chocolate de Clara** · cena → **tarta de queso de Toti** (así se llama en casa)
 - [ ] Sushi: **13 g de shari por nigiri → 500 g de arroz en seco (2 tandas de 250 g)** · prueba el lun 21 · wagyu: japonés de importación, ½ kg limpio (falta pieza, grado y precio).
 - [ ] Ideas sin decidir en [`ideas/`](ideas/) (huevos rellenos, spanakopita…).
-- [x] Alergias o intolerancias: **no hay** (confirmado por el anfitrión, 28 dic).
+- [ ] ⚠️ **Alergias (29 dic): una persona alérgica al pescado y al marisco, y un par de celíacas** → [`alergenos.md`](alergenos.md) (anula el «no hay» del 28 dic).
 - [x] **Formato de pie, plato a plato (16 dic):** sin cubiertos, todo con la mano.
   - Sobre una base que se come: **ensaladilla** → corteza de trigo frita · **coronation** → pan de semillas de Panic · **tortilla** → cracker de maíz (Covirán) · **salmón** → cracker de nori · **nacho** → totopo · **tartar** → pan pergamino (Bienvenuti in Italia, Blasco de Garay 26)
   - En cucharita (las mismas ~40): **canelón** (comida) → se lavan → **gnocchi** (cena)

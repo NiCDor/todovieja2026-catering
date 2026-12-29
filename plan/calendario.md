@@ -243,7 +243,7 @@
 - [ ] 9:00 · Pasar los **langostinos** y **4 bolsas de salmonete (3 de 6 y 1 de 5)** a la nevera (24 h; se sirven crudos, así que no antes). El salmonete, sobre rejilla y papel
 - [ ] Mientras: **patata de la tortilla: toda, 2,4 kg, para 4 tortillas** (pesarla ya frita y repartir en 4; ~245 g fritos por tortilla, propuesto) (pelador, AOVE a 180 °C, casi sin dorar) → táper con su aceite → nevera
 - [ ] **Ensaladilla, 2ª parte (10 min):** 3 huevos duros (bolsa amarilla) · mayonesa **sin vinagre** en principio (la patata ya lleva; probar) con huevo pasteurizado (cartón con P) y mezclar, todo frío → táper tapado, ≤ 4 °C
-- [ ] **Freír las cortezas de trigo** → **enfriar del todo** sobre papel → bolsa zip bien cerrada o táper hermético
+- [ ] **Freír las cortezas de trigo, siempre después de la patata de la tortilla** (celíacas, 29 dic: ese aceite ya no vale para nada sin gluten) → **enfriar del todo** sobre papel → bolsa zip bien cerrada o táper hermético
 - [ ] 🖨️ **Imprimir las 4 hojas nuevas del jueves** (`imprimibles/Todovieja-jueves-31.pdf`), al ir a por el pan, y tirar las viejas
 - [ ] ⚠️ **Vino blanco:** queda muy poco (había ~100 ml y el coronation lleva 80) → comprar para la salsa de los gnocchi
 - [ ] **Salsa de los gnocchi** ×1 (40 gnocchi): hacerla hoy entera hasta triturar, **sin nata** → nevera; el 31 se calienta y se añade la nata. Con lo aprendido en Guadalajara (cambio del 22 dic: ya no se congela)

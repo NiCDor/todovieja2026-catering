@@ -1,5 +1,7 @@
 # Nigiri de salmonete
 
+> ⚠️ **Alérgenos:** lleva pescado y gluten (soja blanca y ponzu). Ver [`alergenos.md`](../alergenos.md).
+
 > 🧪 **Prueba del 28 dic (cena, 9 nigiris; arroz aliñado a las 19:02)** · lo que dice el anfitrión:
 > - **~30 s por nigiri** en montar → 80 piezas ≈ 40 min (cálculo). El **soplete se puede delegar** y va en paralelo.
 > - **Admite mucho, mucho soplete.**

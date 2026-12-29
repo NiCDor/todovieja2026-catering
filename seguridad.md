@@ -1,5 +1,7 @@
 # Seguridad alimentaria · reglas que mandan sobre todo lo demás
 
+> ⚠️ **Alergias (29 dic):** una persona alérgica al pescado y al marisco, y un par de celíacas → [`alergenos.md`](alergenos.md)
+
 ## Temperaturas clave
 | Qué | Valor |
 |---|---|
