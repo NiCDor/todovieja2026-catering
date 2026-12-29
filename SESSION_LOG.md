@@ -645,3 +645,24 @@ Registro de sesiones de trabajo con Claude.
 - **13:09 · Frutería San Miguel, 66 €** (dicho por el anfitrión; compra fresca de hoy, sin tique). Total de gastos: **729,96 €**. [ ] Hielo de hoy y tiques de Típicos y Black Pepper Co del 23.
 - **13:21 · Dónde está cada huevo** (dicho por el anfitrión): los **3 duros, en una bolsa zip amarilla**, sin etiqueta; los **22 pasteurizados, en su cartón con la P** y la fecha 29 (no escribe en la cáscara). Ninguno con fisura. **Ensaladilla:** la patata lleva ya sal y vinagre; no piensa echar vinagre a la mayonesa (probar mañana). La bandeja se enfría en la terraza, con film suelto. [ ] Meterla en la nevera.
 - **13:21 · La bolsa amarilla de los huevos duros sí lleva etiqueta**, con cinta de carrocero (dicho por el anfitrión).
+- **13:22–13:39 · Coronation en marcha** (por voz): base con cebolla tostada, concentrado, curry, pimentón, 80 ml de vino y 250 ml de Aneto; **se le añade el jugo del pollo asado** y sigue reduciendo. **Un solo pollo**, no dos. Pollo sacado de la nevera hacia las 13:23. El resto del caldo, en la nevera.
+- **Huevos** (cartón con P, al fondo) y bolsa amarilla con cinta «Huevos duros, 29 de diciembre»: a la nevera.
+- **Presupuesto** (dicho por el anfitrión): estima ~1.000 € de comida, bebida aparte. Llevamos **729,96 €**.
+
+## Estado al cerrar (mar 29, 13:39) · se retoma en un chat nuevo
+**Hoy, por hacer**
+- [ ] Coronation: reducir la base a pasta → enfriar del todo → mezclar con mayonesa de bote, yogur, mermelada y Dijon, y el pollo
+- [ ] Patata de la ensaladilla: de la terraza a la nevera, bien cerrada, en cuanto esté fría
+- [ ] Sal de anchoa · 100 gildas · 2 vinagretas
+- [ ] 16:45 costilla al roner (60 °C, ~1 h) → 17:45 salsa y deshuesar → 18:30 mayonesa de chipotle
+- [ ] **Antes de salir al evento:** rabo, 2 bolsas de carrilleras y aceite de albahaca a la nevera
+- [ ] Soplete de cartucho de rosca y 2 cartuchos (iba a la ferretería; sin confirmar)
+
+**Mañana, mié 30:** ver `plan/calendario.md`. Nuevo: patata para 4 tortillas, vino blanco, bandejas y tablas de madera a las 12:30.
+
+**Por confirmar con el anfitrión**
+- [ ] ¿Caldo (6 bolsas, en boles), crema, relleno y costilla están ya en la nevera? ¿La segunda bolsa de relleno sigue congelada?
+- [ ] Nombres de los 3 ayudantes, y si llegan a las 12:00
+- [ ] ¿Hojas nuevas del jueves? Las impresas 1 y 2 tienen horas antiguas de arroz, tortillas, croquetas y horno, y 3 tortillas en vez de 4
+- [ ] Segundos de soplete en la prueba · cuántas tablas de madera hay · espesante del ponzu
+- [ ] Clara: ~50 tostas sin gluten; quedan 11 huevos libres para sus postres

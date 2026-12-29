@@ -19,6 +19,8 @@
 
 > ⚖️ **21 dic: 1 solo pollo · manda sobre las tablas ×4 y ×3,5.** Un pollo asado da ~600–700 g de carne (estimación) → ~18–20 g por bocado para 35. **Salsa ×1,6 de la receta original** (~40 % de la columna ×4): 1½ cebollas · 1½ cdas de tomate concentrado · 3 cdtas de curry · 1½ cdtas de pimentón picante · ~80 ml de vino blanco · ~250–300 ml de caldo · ~100 g de mayonesa · ~80 g de yogur griego (con 1 basta) · 2 cdas de mermelada · 1½ cdtas de Dijon. Añadir la salsa al pollo poco a poco.
 
+> 🧪 **Tanda real del 29 dic:** 1 pollo entero de Mercadona (2 muslos y 2 pechugas, en 4 bolsas; confirma que no hace dos, porque sobraría) · cebolla pochada hasta tostar · 1½ cdas soperas de concentrado · 3 cdtas de curry y 1½ de pimentón picante, **de café** · 80 ml de vino blanco · 250 ml de caldo Aneto · **el jugo de las 4 bolsas del pollo, echado a la base para que se concentre** (va salado: probar antes de salar). En la vitro, a 6–6,5.
+
 ## Ingredientes ×4
 | | Original | **×4** |
 |---|---|---|

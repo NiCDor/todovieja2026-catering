@@ -226,13 +226,14 @@
 - [ ] _(11:09: toda fuera del congelador ✅; confirmar nevera)_ **10:00 · Todos los tarros (3 o 4) de crema de calabaza a la nevera.** Son de cristal: nada de agua caliente
 - [ ] _(11:09: fuera 1 bolsa de 750 g → 40 canelones de ~18 g; la segunda ha aparecido y se propone dejarla congelada)_ **10:00 · Relleno del canelón a la nevera** (2 bolsas): se monta el mié 30 por la tarde (decidido el 27 dic)
 - [ ] **Ferretería**: soplete de cartucho y 2 cartuchos
-- [ ] **Covirán**: hielo, 1 bolsa (las tostas de la tortilla las compra Clara)
-- [ ] Mañana · **compra fresca**: Frutería San Miguel (patatas Kennebec para la tortilla, patatas y zanahoria de la ensaladilla, cogollos, **30 huevos**, **tomates Raf**, limones, naranjas, cebolla, cebolla roja y ajo; ~~salmón ahumado~~ ya comprado). **Patata Kennebec: 2,5 kg**, por si son 4 tortillas (el pollo asado se compra el lun 28)
-- [ ] **Coronation**: desmenuzar el pollo asado de Mercadona (ya no se asa en casa) + base de curry reducida → nevera
+- [x] **Covirán**: hielo, 1 bolsa ✅, caldo Aneto y puré en copos ✅ (las tostas de la tortilla las compra Clara)
+- [x] ✅ Mañana · **compra fresca** (66 €): Frutería San Miguel (patatas Kennebec para la tortilla, patatas y zanahoria de la ensaladilla, cogollos, **30 huevos**, **tomates Raf**, limones, naranjas, cebolla, cebolla roja y ajo; ~~salmón ahumado~~ ya comprado). **Patata Kennebec: 2,5 kg**, por si son 4 tortillas (el pollo asado se compra el lun 28)
+- [ ] 🔄 _(13:39: base reduciendo, con el jugo del pollo dentro; pollo desmenuzándose)_ **Coronation**: desmenuzar el pollo asado de Mercadona (ya no se asa en casa) + base de curry reducida → nevera
 - [x] ✅ (22, al hielo hacia las 13:00) **Al volver de la compra (~10:30)** · **Huevos pasteurizados en el roner**: 57 °C, 75 min, con cáscara → agua con hielo → nevera (**22**, por si son 4 tortillas: 12 + 5 yemas del tartar + 2 de la mayonesa de la ensaladilla + margen). **Primero los huevos y por la tarde la costilla**: mismo roner
 - [x] ✅ (cocido; comprobar que está en la nevera) **Ensaladilla, 1ª parte:** cocer patata, zanahoria y huevos duros → enfriar rápido → nevera, tapado (se mezcla el mié 30)
 - [ ] **Coronation** (en cuanto la base esté fría, sin esperar a la tarde): con la base ya fría, mezclarla con mayonesa de bote, yogur y el pollo (pasa del 30 al 29) → nevera
 - [ ] **Saam** (propuesto el 29: al roner a las **16:45** y ~1 h, porque la costilla ha salido hoy y seguirá medio congelada): bolsas al roner (~60 °C) → sacar el jugo → clarificar y reducir → nevera · deshuesar la costilla · mayonesa de chipotle **con mayonesa comercial** (ya hay)
+- [ ] **Sal de anchoa y 100 gildas** (sin hacer a las 13:39): apartar antes 1 bote de aceitunas y ~40 piparras
 - [ ] **Las dos vinagretas** del cogollo → frascos, nevera (pasan del 30 al 29, 27 dic)
 - [ ] **Antes de salir al evento** (29 dic: vuelve hacia la 1:00): pasar a la nevera el **rabo** y las **2 bolsas de carrilleras** (las dos cosas a la vez, dicho por el anfitrión, 29 dic)
 - [ ] **Antes de salir al evento:** pasar a la nevera el **aceite de albahaca** (el salmonete, mejor el 30 a las 9:00) (⚠️ está en el congelador desde el 21 dic, en bote de cristal: **no olvidar sacarlo**)
@@ -240,9 +241,10 @@
 ### Mié 30 · Mañana y tarde · la víspera
 **Mañana**
 - [ ] 9:00 · Pasar los **langostinos** y **4 bolsas de salmonete (3 de 6 y 1 de 5)** a la nevera (24 h; se sirven crudos, así que no antes). El salmonete, sobre rejilla y papel
-- [ ] Mientras: **patata de la tortilla** (pelador, AOVE a 180 °C, casi sin dorar) → táper con su aceite → nevera
-- [ ] **Ensaladilla, 2ª parte (10 min):** mayonesa de huevo pasteurizado y mezclar, todo frío → táper tapado, ≤ 4 °C
+- [ ] Mientras: **patata de la tortilla: toda, 2,4 kg, para 4 tortillas** (pesarla ya frita y repartir en 4; ~245 g fritos por tortilla, propuesto) (pelador, AOVE a 180 °C, casi sin dorar) → táper con su aceite → nevera
+- [ ] **Ensaladilla, 2ª parte (10 min):** 3 huevos duros (bolsa amarilla) · mayonesa **sin vinagre** en principio (la patata ya lleva; probar) con huevo pasteurizado (cartón con P) y mezclar, todo frío → táper tapado, ≤ 4 °C
 - [ ] **Freír las cortezas de trigo** → **enfriar del todo** sobre papel → bolsa zip bien cerrada o táper hermético
+- [ ] ⚠️ **Vino blanco:** queda muy poco (había ~100 ml y el coronation lleva 80) → comprar para la salsa de los gnocchi
 - [ ] **Salsa de los gnocchi** ×1 (40 gnocchi): hacerla hoy entera hasta triturar, **sin nata** → nevera; el 31 se calienta y se añade la nata. Con lo aprendido en Guadalajara (cambio del 22 dic: ya no se congela)
 - ~~Parmentier de las carrilleras~~ → el mié 30 **no se hace nada**: puré en copos, al momento, el 31 y solo si salen las carrilleras (29 dic); si no, con pan
 - _Pasa del mar 29 al mié 30 (dicho por el anfitrión, 29 dic). Hora propuesta: 12:30, cuando acabe el ponzu:_

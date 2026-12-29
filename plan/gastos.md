@@ -32,3 +32,5 @@
 | 29 dic | Covirán | Puré de patata en copos, natural · caldo de pollo Aneto, 1 brick | 5,79 € | Dicho por el anfitrión, sin tique |
 
 **Total:** 729,96 €
+
+**Previsión (29 dic, dicha por el anfitrión):** ~1.000 € de comida, con la bebida aparte. Entre 35 personas, ~29 € por cabeza. Falta sumar el encargo de Cárnico, Panic, el soplete, lo que compre Clara, el hielo y los tiques de Típicos y Black Pepper Co del 23.
