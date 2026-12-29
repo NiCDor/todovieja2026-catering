@@ -47,7 +47,7 @@ Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de co
 ### 14:00 · Caldo · A y 3 · ~25 copitas
 Hervir → fuera del fuego → fino (~4 cl por ½ L, probar) → copitas con jarra o termo. **Un termo aparte sin fino.** Los niños no toman.
 
-### 14:00 · Gildas · 3 · ~100
+### 14:00 · Gildas · 3 · 39 (una por persona)
 Del táper a la bandeja. Ya están montadas.
 
 ### 14:00 · Lomo ibérico de Esther y Javi · 3 · 1–2 lonchas por persona

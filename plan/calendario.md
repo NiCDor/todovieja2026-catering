@@ -233,7 +233,7 @@
 - [x] ✅ (cocido; comprobar que está en la nevera) **Ensaladilla, 1ª parte:** cocer patata, zanahoria y huevos duros → enfriar rápido → nevera, tapado (se mezcla el mié 30)
 - [x] ✅ _(1,236 kg → 40 tostas de ~30 g; comprobar que está en la nevera)_ **Coronation** (en cuanto la base esté fría, sin esperar a la tarde): con la base ya fría, mezclarla con mayonesa de bote, yogur y el pollo (pasa del 30 al 29) → nevera
 - [ ] **Saam** (propuesto el 29: al roner a las **16:45** y ~1 h, porque la costilla ha salido hoy y seguirá medio congelada): bolsas al roner (~60 °C) → sacar el jugo → clarificar y reducir → nevera · deshuesar la costilla · mayonesa de chipotle **con mayonesa comercial** (ya hay)
-- [ ] **Por la tarde: 100 gildas** (decidido por el anfitrión, 29 dic, 14:13; la sal de anchoa pasa al mié 30 por la noche; hora propuesta: 16:45–17:45, mientras la costilla está en el roner): apartar antes 1 bote de aceitunas y ~40 piparras
+- [ ] **Por la tarde: ~~100~~ 39 gildas** (3 paquetes de boquerones; más ocuparían mucho en la nevera, dicho a las 18:02) (decidido por el anfitrión, 29 dic, 14:13; la sal de anchoa pasa al mié 30 por la noche; hora propuesta: 16:45–17:45, mientras la costilla está en el roner): apartar antes 1 bote de aceitunas y ~40 piparras
 - [ ] **Las dos vinagretas** del cogollo → frascos, nevera (pasan del 30 al 29, 27 dic)
 - [ ] **Antes de salir al evento, hacia las 20:00** (29 dic: vuelve hacia la 1:00): pasar a la nevera el **rabo** y las **2 bolsas de carrilleras** (las dos cosas a la vez, dicho por el anfitrión, 29 dic)
 - [ ] **Antes de salir al evento:** pasar a la nevera el **aceite de albahaca** (el salmonete, mejor el 30 a las 9:00) (⚠️ está en el congelador desde el 21 dic, en bote de cristal: **no olvidar sacarlo**)
