@@ -228,10 +228,10 @@
 - [x] ✅ **Ferretería** (comprado y probado): soplete de cartucho y 2 cartuchos
 - [x] **Covirán**: hielo, 1 bolsa ✅, caldo Aneto y puré en copos ✅ (las tostas de la tortilla las compra Clara)
 - [x] ✅ Mañana · **compra fresca** (66 €): Frutería San Miguel (patatas Kennebec para la tortilla, patatas y zanahoria de la ensaladilla, cogollos, **30 huevos**, **tomates Raf**, limones, naranjas, cebolla, cebolla roja y ajo; ~~salmón ahumado~~ ya comprado). **Patata Kennebec: 2,5 kg**, por si son 4 tortillas (el pollo asado se compra el lun 28)
-- [ ] 🔄 _(13:39: base reduciendo, con el jugo del pollo dentro; pollo desmenuzándose)_ **Coronation**: desmenuzar el pollo asado de Mercadona (ya no se asa en casa) + base de curry reducida → nevera
+- [x] ✅ _(hecho; 1,236 kg, 14:28)_ **Coronation**: desmenuzar el pollo asado de Mercadona (ya no se asa en casa) + base de curry reducida → nevera
 - [x] ✅ (22, al hielo hacia las 13:00) **Al volver de la compra (~10:30)** · **Huevos pasteurizados en el roner**: 57 °C, 75 min, con cáscara → agua con hielo → nevera (**22**, por si son 4 tortillas: 12 + 5 yemas del tartar + 2 de la mayonesa de la ensaladilla + margen). **Primero los huevos y por la tarde la costilla**: mismo roner
 - [x] ✅ (cocido; comprobar que está en la nevera) **Ensaladilla, 1ª parte:** cocer patata, zanahoria y huevos duros → enfriar rápido → nevera, tapado (se mezcla el mié 30)
-- [ ] **Coronation** (en cuanto la base esté fría, sin esperar a la tarde): con la base ya fría, mezclarla con mayonesa de bote, yogur y el pollo (pasa del 30 al 29) → nevera
+- [x] ✅ _(1,236 kg → 40 tostas de ~30 g; comprobar que está en la nevera)_ **Coronation** (en cuanto la base esté fría, sin esperar a la tarde): con la base ya fría, mezclarla con mayonesa de bote, yogur y el pollo (pasa del 30 al 29) → nevera
 - [ ] **Saam** (propuesto el 29: al roner a las **16:45** y ~1 h, porque la costilla ha salido hoy y seguirá medio congelada): bolsas al roner (~60 °C) → sacar el jugo → clarificar y reducir → nevera · deshuesar la costilla · mayonesa de chipotle **con mayonesa comercial** (ya hay)
 - [ ] **Por la tarde: 100 gildas** (decidido por el anfitrión, 29 dic, 14:13; la sal de anchoa pasa al mié 30 por la noche; hora propuesta: 16:45–17:45, mientras la costilla está en el roner): apartar antes 1 bote de aceitunas y ~40 piparras
 - [ ] **Las dos vinagretas** del cogollo → frascos, nevera (pasan del 30 al 29, 27 dic)

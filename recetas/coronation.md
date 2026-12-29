@@ -23,7 +23,7 @@
 
 > 🥣 **Salsa de la tanda real (29 dic, ~14:05), con las cucharadas de Diego Doal:** 4 cdas de mayonesa · 3 cdas de yogur griego · 2 cdas de mermelada · 1 cdta **de café** de Dijon. Ya está bastante húmedo; falta añadir el concentrado, que se está enfriando.
 
-> ⚠️ **Puede quedarse corta la mezcla** (dicho por el anfitrión, 29 dic) → **tapas más austeras**: menos coronation en cada tosta. Propuesto: pesar la mezcla y dividir entre 35 antes de montar.
+> ✅ **Peso final: 1,236 kg → 40 tostas de ~30 g** (dicho por el anfitrión, 29 dic, 14:28). No se queda corto: anula lo de las tapas austeras.
 
 ## Ingredientes ×4
 | | Original | **×4** |
