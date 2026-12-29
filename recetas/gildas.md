@@ -12,7 +12,7 @@ Solo un tipo: **gilda de boquerón**.
 
 ## Ingredientes (por gilda)
 - **Palillo corto** (nunca largos)
-- **2 aceitunas rellenas de anchoa** (tipo La Española, la de toda la vida)
+- **2 aceitunas rellenas de anchoa** (**solo La Española**, ver Aprendizajes)
 - **1 piparra dulce**
 - **1 trozo de boquerón en vinagre** (el de Mercadona está bien)
 
@@ -27,3 +27,10 @@ Solo un tipo: **gilda de boquerón**.
 ## Elaboración y día 31
 - Montar el 28 y guardar en táper en la nevera **con un poco de su jugo** (el líquido de las piparras y las aceitunas; dicho por el anfitrión, 27 dic). Escurrir antes de servir.
 - Sacar ~20 min antes de servir: frías pierden aroma.
+
+## Aprendizajes (29 dic, montándolas)
+- 🫒 **Aceitunas: a partir de ahora, comprar solo La Española.** Es la mejor: más gorda y con mejor textura (dicho por el anfitrión).
+- **Cantidad real: 78 gildas**, no 100. Manda el boquerón: 6 paquetes de 13. Le parece perfecto así.
+- **Piparra sin rabito** (bonito, pero incómodo de comer): una grande o dos pequeñas.
+- **Aceite:** bañadas en el aceite del boquerón y el de la piparra, sin el agua de las aceitunas. Escurrir bien antes de servir, para que no manchen.
+- Cada bote trae unas 30 aceitunas.
