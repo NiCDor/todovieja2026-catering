@@ -606,3 +606,5 @@ Registro de sesiones de trabajo con Claude.
 - **22:49 · Práctica de nigiri** (dicho por el anfitrión): bolas irregulares, hubo que apretar bastante; se pegan un poco a la bandeja de acero. Trucos propuestos, en la ficha del sushi.
 - **22:55 · Salmonete, corte decidido** (dicho por el anfitrión): los cortes de hoy, perfectos, **2 piezas por tira**; centrarlos mejor sobre el arroz y aplanar la base. Cuenta: 3 bolsas de 6 dan 36 → **sacar también una de 5** (46 piezas). Ficha, calendario, congelador, día 31 y hojas del 30 cambiados.
 - **22:58 · Salmonete en el congelador, contado por el anfitrión:** 4 bolsas de 6 y 2 de 5 = 34 tiras → 68 nigiris a 2 por tira. El inventario del 22 dic decía 5 de 6: sobraba una en las notas. Se sacan 4 (3 de 6 y 1 de 5 → 46 piezas) y quedan 2 de margen (6 + 5 → 22 piezas).
+
+- **2026-12-29 · 10:36 · Quizá 4 tortillas en vez de 3** (dicho por el anfitrión, en la compra). Se compra ya para 4: patata Kennebec 2,5 kg (4 × 480 g = 1,92 kg), 30 huevos valen (12 + 5 + 8 = 25). Roner: 22 huevos. Tostas: ~50 (4 × 12 = 48), avisar a Clara. [ ] Decidir si se hace y a qué hora se cuaja.
