@@ -3,7 +3,13 @@
 > 🚨 **MUY IMPORTANTE · olla exprés (28 dic, dicho por el anfitrión):** en cada cocción, **pendiente solo de la olla**, sin distraerse con nada más. Al apagar: **3 minutos, no más → sacar el vapor que quede a mano, poco a poco → abrir, aún caliente** (así lo ha hecho siempre él). Cara y manos lejos del chorro; si sale espuma, parar y esperar. Abrir solo con el indicador abajo del todo. Si se enfría cerrada, hace vacío y se bloquea (pasó el 20 dic).
 > El 31 son dos cocciones: tanda 1, 12:45–13:05 · tanda 2, 13:05–13:30. Las tortillas ya no coinciden (28 dic).
 
-🖨️ **Hoja gráfica para la pared** (yo / delegar / sale) → [`imprimibles/Todovieja-jueves-31.pdf`](imprimibles/Todovieja-jueves-31.pdf). **Manda sobre las horas de este borrador.**
+🖨️ **Hoja gráfica para la pared** (yo / delegar / sale) → [`imprimibles/Todovieja-jueves-31.pdf`](imprimibles/Todovieja-jueves-31.pdf). **Manda sobre las horas de este borrador**, salvo en el cambio del 29 dic:
+
+> 🔄 **29 dic, 11:20 · Tortillas y arroz (manda sobre la hoja impresa; corregirla a boli).** El anfitrión no quiere cuajar la primera tortilla antes de que haya gente. Horas propuestas:
+> - **Tortilla 1:** patata al huevo 14:15 · cuajar 14:25 · sale ~14:40. **Tortilla 2:** 14:35 · 14:45 · ~14:55. **Tortilla 3:** igual (14:50 · 15:00 · ~15:10).
+> - **Croquetas a las 14:15**, igual: son lo primero caliente, con el caldo, las gildas y el lomo.
+> - **Pan del coronation al horno a las 13:15**; **patata de la tortilla, de 13:35 a 14:10**, tapada, a 150 °C → 14:20 mac n cheese.
+> - **Arroz, 25 min más tarde:** lavar 12:30 · remojo 12:45 y 13:10 · olla 13:10 y 13:30 · aliñar 13:30 y 13:55. Al servir (15:50): 2 h 20 y 1 h 55 de reposo. Rehumedecer el paño a las 14:40.
 
 🧩 **Cómo se monta cada plato, quién y a qué hora** → [`delegados/montaje-31.md`](../delegados/montaje-31.md)
 
@@ -24,7 +30,7 @@
 | Hora aprox. | Bloque | Platos | Por qué |
 |---|---|---|---|
 | **14:00** | 1 · Bienvenida y picoteo | **Caldo** en copita · **gildas** · **lomo ibérico de Esther y Javi** 🎁 | Algo caliente y bebible para abrir, y el ácido de la gilda despierta el apetito. Lomo regalo de Esther y Javi. Los tres aguantan a los rezagados |
-| ~14:15 | 2 · Tortilla y croqueta | **Tortilla** (3 × 12 cuadrados) · **croqueta** | **Para todos a la vez**, niños incluidos: abren boca a medida que llegan. Y la tortilla te la quitas de encima |
+| 14:15 (croqueta) · ~14:40 (tortilla) | 2 · Croqueta y tortilla | **Tortilla** (3 × 12 cuadrados) · **croqueta** | **Para todos a la vez**, niños incluidos: abren boca a medida que llegan. Y la tortilla te la quitas de encima |
 | **15:00 en punto** | 👧 Niños | **Mac n cheese** en bandeja, cortado y en platos | **Solo para los niños** (~10), en paralelo a lo que toque a los adultos. A las 15:00, para que lleguen también los rezagados |
 | ~14:45 | 3 · Las dos ensaladillas | **Ensaladilla** · **coronation** | Frías, desde la nevera y en bandejas pequeñas (regla de 2 h) |
 | ~15:15 | 🍅 Limpia | **Tomate** con aceite de albahaca | Fresco y limpio antes del pescado |
@@ -67,11 +73,11 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 - [ ] **Wagyu**: cortar las láminas al tamaño de cada nigiri → nevera
 - [ ] _**Rabo**: calentar a las 16:00 hasta que hierva (no desde la mañana: se reseca)_
 - [ ] **Caldo**: calentar hasta que hierva + toque de jerez → fuego mínimo
-- [ ] 12:45 · _Templar la **patata de las tortillas** en el horno (tapada, ~150 °C); fuera a las 13:15 y tapada_
-- [ ] **Tortillas, de una en una** (28 dic): patata al huevo 5–10 min antes → cuajar (1 padrenuestro por lado) → 5 min de reposo → cortar en 12. **T1:** huevo 13:40, cuajar 13:50, sale 14:15 · **T2:** huevo 14:25, cuajar 14:35, sale ~14:45 · **T3:** patata un momento a la sartén, huevo 14:50, cuajar 15:00, sale ~15:10
+- [ ] 13:35 · _Templar la **patata de las tortillas** en el horno (tapada, ~150 °C); fuera a las 14:10 y tapada_
+- [ ] **Tortillas, de una en una** (28 dic): patata al huevo 5–10 min antes → cuajar (1 padrenuestro por lado) → 5 min de reposo → cortar en 12. **T1:** huevo 14:15, cuajar 14:25, sale ~14:40 · **T2:** huevo 14:35, cuajar 14:45, sale ~14:55 · **T3:** patata un momento a la sartén, huevo 14:50, cuajar 15:00, sale ~15:10
 - [ ] 13:30 · **Salar el lomo alto** → nevera
-- [ ] **12:05–13:30** · **Arroz de sushi** (2 tandas de 250 g seguidas; olla a las 12:45 y a las 13:05): lavar, remojo, olla → abrir en caliente → aliñar → paño húmedo en la encimera. Se usa a las 15:50, con ~2 h de reposo. **Que no se seque (propuesto, 29 dic):** paño bien húmedo pegado al arroz + film o tapa encima; rehumedecer el paño a las 14:20
-- [ ] ~13:30 · **Cortar (5 min) y tostar el pan del coronation**: 180–200 °C, ~5–8 min, y enfriar. El horno queda libre entre la patata de la tortilla y el mac n cheese
+- [ ] **12:30–13:55** · **Arroz de sushi** (2 tandas de 250 g seguidas; olla a las 13:10 y a las 13:30): lavar, remojo, olla → abrir en caliente → aliñar → paño húmedo en la encimera. Se usa a las 15:50, con ~2 h de reposo. **Que no se seque (propuesto, 29 dic):** paño bien húmedo pegado al arroz + film o tapa encima; rehumedecer el paño a las 14:40
+- [ ] ~13:15 · **Cortar (5 min) y tostar el pan del coronation**: 180–200 °C, ~5–8 min, y enfriar. Va antes que la patata de la tortilla
 - [ ] 13:50 · Sacar el mac n cheese de la nevera
 - [ ] _Cortar los tomates en cuartos (al momento de servir) · sacar las gildas 20 min antes_
 - [ ] _Cortar muy fino el **lomo ibérico de Esther y Javi** → bandeja tapada; fuera de la nevera 20–30 min antes_
@@ -80,9 +86,10 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 | Hora | Anfitrión | Ayudantes |
 |---|---|---|
 | 14:00 | Caldo a copitas | _Gildas · lomo ibérico de Esther y Javi · copitas de caldo_ |
-| 14:15 | **Freír croquetas** (170–180 °C) · **ese aceite se tira** después | _Tortilla 1 sobre la tosta · croquetas a las bandejas_ |
+| 14:15 | **Freír croquetas** (170–180 °C) · **ese aceite se tira** después | _Croquetas a las bandejas · patata al huevo, tortilla 1_ |
 | 14:20 | **Mac n cheese al horno** (25–30 min) | |
-| ~14:35 | **Cuajar la tortilla 2** (14:50, patata de la 3 al huevo y **salmonete fuera de la nevera**) | _Ensaladilla sobre corteza + sal de anchoa · coronation sobre el pan de semillas tostado, con piparra_ |
+| 14:25 | **Cuajar la tortilla 1** (sale ~14:40) | |
+| 14:45 | **Cuajar la tortilla 2** (14:50, patata de la 3 al huevo y **salmonete fuera de la nevera**) | _Tortilla 1 sobre la tosta (14:40) · ensaladilla sobre corteza + sal de anchoa · coronation sobre el pan de semillas tostado, con piparra_ |
 | 14:55 | **Mac n cheese fuera** → reposo | |
 | **15:00** | **Cuajar la tortilla 3** | _Mac n cheese de los niños, en platos_ |
 | **~15:10** | **Nigiris: empezar a bolear** (~80 piezas, 45–50 min; solo él) | |
