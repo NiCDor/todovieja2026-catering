@@ -2,7 +2,7 @@
 
 🖨️ **Hoja gráfica para la pared (4 A4: mañana, comida en dos partes, cena):** [`plan/imprimibles/Todovieja-jueves-31.pdf`](../plan/imprimibles/Todovieja-jueves-31.pdf) · [versión editable](https://claude.ai/artifact/PCBo3Ky7HTRv3dMGgX4rkn). Si las horas no coinciden, manda la hoja gráfica.
 
-Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de cocina y soplete, el que más controla · **2** = segundo ayudante de cocina · **3** = emplata y sirve: saca, pasa, repone y recoge bandejas. Nombres (29 dic): 1 = **Luisfer** · 2 = **Juan** · 3 = ________
+Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de cocina y soplete, el que más controla · **2** = monta los platos **desde el otro lado**, entrando y saliendo (3 dentro de la cocina van justos) · **3** = emplata y sirve: saca, pasa, repone y recoge bandejas. Nombres (29 dic): 1 = **Luisfer** · 2 = **Juan** · 3 = ________
 
 **Reglas**
 - Todo se come **de pie y con la mano**. Un bocado por persona.
@@ -24,12 +24,12 @@ Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de co
 | 12:05 | A | **Tartar:** picar muy fino cebolla roja y pepinillo agridulce (5 min) → escurrir → táper cerrado, nevera |
 | 12:15 | A | Salmonete: secar, cortar en diagonal (cada tira en 2), cortes superficiales en la piel → nevera, piel arriba. Wagyu: 8 piezas por filete → nevera |
 | 12:05 | 2 | **Lomo ibérico:** quitar la tripa y cortar **muy fino, casi transparente** (que A enseñe una loncha de muestra) → bandeja tapada con film |
-| 13:30 | 2 | Patata de la tortilla al horno, tapada, 150 °C |
-| 14:05 | 2 | Sacar la patata del horno y dejarla tapada; subir el horno a 190 °C |
+| 13:30 | 1 | Patata de la tortilla al horno, tapada, 150 °C |
+| 14:05 | 1 | Sacar la patata del horno y dejarla tapada; subir el horno a 190 °C |
 | 14:05 | A | Tortilla 1: un cuarto de la patata al huevo → cuajar a las 14:15 → reposo de 5 min |
 | 14:10 | A | Aceite de las croquetas al fuego, 170–180 °C |
 | 12:30 → 13:55 | A | Arroz, 2 tandas de 250 g: lavar y escurrir 12:30 · remojo 12:45 y 13:10 · olla 13:10 y 13:30 · aliñar 13:30 y 13:55 → paño húmedo pegado y film, en la encimera; rehumedecer a las 14:40 (cambio del 29 dic: se secaba) |
-| 13:05 | 2 | Cortar el pan de semillas en ~40 porciones y tostarlo desde las 13:15: 180–200 °C, 5–8 min → enfriar |
+| 13:05 | 2 corta, 1 tuesta | Cortar el pan de semillas en ~40 porciones y tostarlo desde las 13:15: 180–200 °C, 5–8 min → enfriar |
 | 13:40 | 1 | Caldo a hervir · gildas y lomo ibérico fuera de la nevera |
 | 13:50 | 1 | Mac n cheese fuera de la nevera |
 
@@ -59,7 +59,7 @@ Corteza de trigo → cucharada pequeña → **sal de anchoa** por encima.
 Tosta fría → cucharada de coronation (~20 g) → **piparra. Nada más.**
 
 ### ⚠️ 15:10 → 15:50 · El rato más apretado
-**A** está solo con los nigiris. **Dos en cocina y uno emplatando y sirviendo** (dicho por el anfitrión, 29 dic; tareas propuestas). **2:** tomate (15:15) y langostino (15:30). **1:** nori con salmón (15:30) y después soplete y salsas del salmonete (~15:40). **3:** saca y recoge las bandejas, y pasa los nigiris a la madera.
+**A** está solo con los nigiris. **Luisfer dentro de la cocina, Juan montando al otro lado y un tercero emplatando y sirviendo** (dicho por el anfitrión, 29 dic; tareas propuestas). **2:** tomate (15:15) y langostino (15:30). **1:** nori con salmón (15:30) y después soplete y salsas del salmonete (~15:40). **3:** saca y recoge las bandejas, y pasa los nigiris a la madera.
 
 ### 15:15 · Tomate · 2 · ~36
 Cortar en 4 al momento → aceite de albahaca → sal en escamas → **un palillo en cada cuarto**.
@@ -120,7 +120,7 @@ Mantequilla fuera a la 1:30. Pan, pavo, emmental, pan → mantequilla por fuera 
 ---
 
 ## ❗ Lo que falta por concretar
-- [ ] **Tercer ayudante** (emplata y sirve): sin decidir. Luisfer (1, cocina y soplete) y Juan (2, cocina), dichos el 29 dic. [ ] A qué hora llega cada uno
+- [ ] **Tercer ayudante** (emplata y sirve): sin decidir. Luisfer (1, cocina y soplete) y Juan (2, monta al otro lado), dichos el 29 dic. [ ] A qué hora llega cada uno
 - [x] **Alergias o intolerancias:** no hay (confirmado por el anfitrión, 28 dic)
 - [ ] **Copitas:** ¿hay ~25 para el caldo y ~30 vasos de chupito para la crema?
 - [ ] **Limones** (mar 29). La sal en escamas ya está comprada (28 dic)
