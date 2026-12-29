@@ -5,7 +5,7 @@
 | Estado | ✅ Receta del anfitrión |
 | Cuándo | Encurtidos el **vie 18** (ruta Cárnico → Hermanos Ortiz → Típicos Market) · boquerones (Mercadona) y montaje, el **lun 28** (decidido el 27 dic) |
 | ¿Congela? | No |
-| Cantidad 35 pax | **39 uds** (29 dic; antes ~100), una por persona |
+| Cantidad 35 pax | **52 uds** (29 dic; antes ~100), una por persona y ~17 de más |
 | Delegable | Sí (montaje el 28 si te sobra una mano) |
 
 Solo un tipo: **gilda de boquerón**.
@@ -30,7 +30,7 @@ Solo un tipo: **gilda de boquerón**.
 
 ## Aprendizajes (29 dic, montándolas)
 - 🫒 **Aceitunas: La Española**, la mejor: más gorda y con mejor textura. **Las de Mercadona también valen** (dicho por el anfitrión, 18:01; ya no es «solo La Española»).
-- **Cantidad real: 39 gildas** (3 paquetes de 13 boquerones), no 100: más ocuparían mucho en la nevera. Una por persona, justas. Había 6 paquetes; sobran 3.
+- **Cantidad real: 52 gildas** (4 paquetes de 13 boquerones), no 100: más ocuparían mucho en la nevera. Una por persona y sobran ~17. Había 6 paquetes; sobran 2.
 - **Piparra sin rabito** (bonito, pero incómodo de comer): una grande o dos pequeñas.
 - **Aceite:** bañadas en el aceite del boquerón y el de la piparra, sin el agua de las aceitunas. Escurrir bien antes de servir, para que no manchen.
-- **2 aceitunas por gilda** (confirmado, 29 dic). Cada bote trae unas 30 → para 39 gildas, 78 aceitunas: **menos de 3 botes**.
+- **2 aceitunas por gilda** (confirmado, 29 dic). Cada bote trae unas 30 → para 52 gildas, 104 aceitunas: **unos 4 botes**.
