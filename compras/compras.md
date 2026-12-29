@@ -113,7 +113,7 @@
 > - [ ] **Ferretería:** soplete de cartucho + 2 cartuchos
 > - [ ] **Covirán:** hielo, 1 bolsa
 > - [ ] **Si aparece:** goma xantana (ponzu) · ~~patata Agria 1 kg~~ · **puré de patata en copos, 1 caja** (carrilleras; con los huevos y el hielo, dicho a las 11:16)
-> - [ ] **Clara:** tostas sin gluten de Mercadona (~50 si son 4 tortillas) · servilletas, palillos, papel, film, aluminio, bolsas de basura, chuches · lo de sus postres
+> - [ ] **Clara:** tostas sin gluten de Mercadona (**~50**: son 4 tortillas) · servilletas, palillos, papel, film, aluminio, bolsas de basura, chuches · lo de sus postres
 > - [ ] **Mié 30:** pan de molde en Panic · hielo, 2 bolsas
 
 **Covirán** (10 min)

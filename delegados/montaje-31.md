@@ -15,7 +15,7 @@ Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de co
 
 ## Antes de las 14:00
 
-**12:00 · 10 min con A:** repasar esta hoja entera y ver dónde está cada cosa. **14:00 · 5 min:** repaso rápido. **De 15:10 a 15:50, A solo hace nigiris:** no se le interrumpe; todo lo demás lo sacan 1 y 2.
+**12:00 · 10 min con A:** repasar esta hoja entera y ver dónde está cada cosa. **14:00 · 5 min:** repaso rápido. **De 14:10 a 15:10, A solo hace tortillas y croquetas. De 15:10 a 15:50, A solo hace nigiris:** no se le interrumpe; todo lo demás lo sacan 1 y 2.
 | Hora | Quién | Qué |
 |---|---|---|
 | 9:00 | A | Paseo de Laika: Cárnico a las 9:00, Panic a la vuelta. Al llegar, la carne a la nevera y salar el lomo alto |
@@ -23,10 +23,10 @@ Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de co
 | 12:05 | A | **Tartar:** picar muy fino cebolla roja y pepinillo agridulce (5 min) → escurrir → táper cerrado, nevera |
 | 12:15 | A | Salmonete: secar, cortar en diagonal (tira gruesa en 3, fina en 2), cortes superficiales en la piel → nevera, piel arriba. Wagyu: 8 piezas por filete → nevera |
 | 12:05 | 1 | **Lomo ibérico:** quitar la tripa y cortar **muy fino, casi transparente** (que A enseñe una loncha de muestra) → bandeja tapada con film |
-| 13:35 | 1 | Patata de la tortilla al horno, tapada, 150 °C |
-| 14:10 | 1 | Sacar la patata del horno y dejarla tapada; subir el horno a 190 °C |
-| 14:10 | 1 | Tortilla 1: un tercio de la patata al huevo → A cuaja a las 14:20 → reposo de 5 min |
-| 14:10 | 2 | Aceite de las croquetas al fuego, 170–180 °C |
+| 13:30 | 1 | Patata de la tortilla al horno, tapada, 150 °C |
+| 14:05 | 1 | Sacar la patata del horno y dejarla tapada; subir el horno a 190 °C |
+| 14:05 | A | Tortilla 1: un cuarto de la patata al huevo → cuajar a las 14:15 → reposo de 5 min |
+| 14:10 | A | Aceite de las croquetas al fuego, 170–180 °C |
 | 12:30 → 13:55 | A | Arroz, 2 tandas de 250 g: lavar y escurrir 12:30 · remojo 12:45 y 13:10 · olla 13:10 y 13:30 · aliñar 13:30 y 13:55 → paño húmedo pegado y film, en la encimera; rehumedecer a las 14:40 (cambio del 29 dic: se secaba) |
 | 13:05 | 1 | Cortar el pan de semillas en ~40 porciones y tostarlo desde las 13:15: 180–200 °C, 5–8 min → enfriar |
 | 13:40 | 2 | Caldo a hervir · gildas y lomo ibérico fuera de la nevera |
@@ -42,13 +42,13 @@ Del táper a la bandeja. Ya están montadas.
 ### 14:00 · Lomo ibérico de Esther y Javi · 2 · 1–2 lonchas por persona
 Ya cortado → bandeja. Decir de quién es.
 
-### 14:35, 14:55 y 15:10 · Tortilla · 1 · 12 cuadrados cada vez
-A cuaja de una en una (14:20, 14:45 y 15:00). Cortar en 12 (3 × 4). Tosta sin gluten → cuadrado de tortilla encima. Los niños, los primeros.
+### 14:25, 14:40, 14:55 y 15:05 · Tortilla · A cuaja, corta y emplata; 1 y 2 pasan las bandejas · 12 cuadrados cada vez
+A cuaja de una en una (14:15, 14:30, 14:45 y 15:00). Cortar en 12 (3 × 4). Tosta sin gluten → cuadrado de tortilla encima. Los niños, los primeros.
 
-### 14:25 · Croquetas · 2 (A está con las tortillas) · 50
+### 14:20 y 14:35 · Croquetas · A fríe, en dos tandas de 25; 2 las pasa · 50
 Aceite a 170–180 °C, tandas pequeñas → papel → bandeja. **Este aceite se tira.**
 
-### 14:20 → 15:00 · Mac n cheese · A y 2 · ~10 niños
+### 14:20 → 15:00 · Mac n cheese · 2 · ~10 niños
 Panko, mantequilla y parmesano por encima → horno 190–200 °C, 25–30 min (tapado los 15 primeros) → fuera a las 14:55 → cortar → **platos** a las 15:00 en punto.
 
 ### 14:45 · Ensaladilla · 1 · 35
