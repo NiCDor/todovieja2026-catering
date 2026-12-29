@@ -6,8 +6,8 @@
 | Papel | **Plato aparte de reserva**, no es de los principales. Se deja hecho por si alguien se queda con hambre |
 | Cuándo | Guisadas el **dom 20** en la exprés (ver abajo) · antes previstas el **sáb 19**, a la vez que el rabo (comparten sofrito y vino) · a bolsas el **dom 20**. Ya están **congeladas en crudo**: pasarlas a la nevera la noche del **jue 17** (1,5 kg tarda 36–48 h en descongelarse). Una vez guisadas se pueden volver a congelar sin problema |
 | ¿Congela? | Sí, con su salsa, en bolsas planas (~2 L). **Partidas en cuartos** (20 dic), ya frías, y bien cubiertas de salsa, sin aire. No se desmigan |
-| Servicio | **En plato, no en totopo**, para quien se quede con hambre: **¼ de carrillera por ración**, con su salsa, **sobre parmentier** (decidido el 20 dic) |
-| Parmentier | **Se hace el mié 30** (no se congela: la patata queda arenosa y suelta agua) → nevera con **film pegado al puré** → el 31 calentar a fuego bajo con un chorrito de leche o nata, removiendo. ~10–12 raciones: **~1 kg de patata**, mantequilla, leche/nata |
+| Servicio | **En plato, no en totopo**, para quien se quede con hambre: **¼ de carrillera por ración**, con su salsa y **pan** (29 dic; antes, sobre parmentier) |
+| Parmentier | ❌ **No se hace** (29 dic). Como estaba pensado: el mié 30 (no se congela: la patata queda arenosa y suelta agua) → nevera con **film pegado al puré** → el 31 calentar a fuego bajo con un chorrito de leche o nata, removiendo. ~10–12 raciones: **~1 kg de patata**, mantequilla, leche/nata |
 | Cantidad | 1,5 kg en crudo ≈ 4–5 piezas → **~10–12 raciones de picoteo** si se cortan |
 | Delegable | — |
 
@@ -46,5 +46,5 @@
 - Exprés **~40 min desde que sube la válvula** (+5 min por un corte de luz). **Se quedaron poco melosas** → cocción extra con la olla abierta y agua (~19:00–19:55) → **más tiernas** ✅ → ❄️.
 
 ## Si hacen falta el 31
-- ✅ **Decidido (29 dic): salen a la nevera la noche del mar 29, con el rabo.** [ ] Falta decidir si llevan parmentier o solo pan.
+- ✅ **Decidido (29 dic): salen a la nevera la noche del mar 29, con el rabo.** **Solo con pan, sin parmentier** (decidido el 29).
 - Calentar tapadas hasta que hiervan. Se pueden servir cortadas en trozos con su salsa y pan, o deshilachadas sobre pan o nachos.

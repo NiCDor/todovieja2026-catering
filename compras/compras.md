@@ -112,7 +112,7 @@
 > - [ ] **San Miguel:** Kennebec 2,5 kg (por si son 4 tortillas) · patatas de cocer (6 medianas o 4 grandes) · zanahorias 2–4 · huevos 30 + los de Clara · cogollos 3 × 6 ya lavados · tomates Raf 10–11 · naranjas 2 · limones 3 · cebollas 3 · ajo · cebolla roja 1–2
 > - [ ] **Ferretería:** soplete de cartucho + 2 cartuchos
 > - [ ] **Covirán:** hielo, 1 bolsa
-> - [ ] **Si aparece:** goma xantana (ponzu) · patata Agria 1 kg, solo si salen las carrilleras
+> - [ ] **Si aparece:** goma xantana (ponzu) · ~~patata Agria 1 kg~~ (sin puré: las carrilleras van con pan)
 > - [ ] **Clara:** tostas sin gluten de Mercadona (~50 si son 4 tortillas) · servilletas, palillos, papel, film, aluminio, bolsas de basura, chuches · lo de sus postres
 > - [ ] **Mié 30:** pan de molde en Panic · hielo, 2 bolsas
 
