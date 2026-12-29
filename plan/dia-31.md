@@ -8,6 +8,7 @@
 > 🔄 **29 dic, 11:20 · Tortillas y arroz (manda sobre la hoja impresa; corregirla a boli).** El anfitrión no quiere cuajar la primera tortilla antes de que haya gente. Horas propuestas:
 > - **Tortilla 1:** patata al huevo 14:10 · cuajar 14:20 · sale ~14:35 (dicho por el anfitrión: a partir de las 14:10 o 14:20; antes están el caldo, las gildas y el lomo). **Tortilla 2:** 14:35 · 14:45 · ~14:55. **Tortilla 3:** igual (14:50 · 15:00 · ~15:10).
 > - **14:10–15:10, la hora de las tortillas; de 15:10 a 15:50, solo nigiris, nada más** (dicho por el anfitrión, 11:23). **Si son 4 tortillas**, caben: cuajar a las 14:15, 14:30, 14:45 y 15:00 (patata al huevo 10 min antes; la primera, a las 14:05).
+> - **Ayuda con el langostino y el nori con salmón mientras hace los nigiris** (pedido por el anfitrión): los monta el ayudante 1; propuesto, un tercero de 15:10 a 15:50.
 > - **Explicar a los ayudantes** (dicho por el anfitrión). Propuesto: 10 min a las 12:00, con la hoja de montaje, y repaso de 5 min a las 14:00, antes de la primera tortilla.
 > - **Para que sea así, propuesto:** croquetas, paño del arroz (14:40), salmonete fuera (14:50) y corte de la última tortilla, de los ayudantes.
 > - **Croquetas: freír a las 14:25** (ayudante 2, propuesto); salen con la tortilla. El aceite, al fuego a las 14:10.

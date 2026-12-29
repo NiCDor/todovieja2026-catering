@@ -57,14 +57,17 @@ Corteza de trigo → cucharada pequeña → **sal de anchoa** por encima.
 ### 14:45 · Coronation · 1 · 35–40
 Tosta fría → cucharada de coronation (~20 g) → **piparra. Nada más.**
 
+### ⚠️ 15:10 → 15:50 · El rato más apretado
+A está solo con los nigiris (dicho por él: necesita ayuda con el langostino y el nori con salmón). **1:** tomate, langostino y nori con salmón. **2:** sacar bandejas y, desde ~15:25, el soplete. **Propuesto: un tercero de 15:10 a 15:50** (un invitado de confianza) para los crackers de nori y pasar bandejas: 3 = ________
+
 ### 15:15 · Tomate · 1 · ~36
 Cortar en 4 al momento → aceite de albahaca → sal en escamas → **un palillo en cada cuarto**.
 
 ### 15:30 · Langostino crudo · 1 · ~35
 Bandeja fría, sobre hielo → hilo de aceite → ralladura de limón (**sin zumo**) → sal en escamas. Se coge por la cola.
 
-### 15:35 · Cracker de nori con salmón · 1 · 40
-Cracker → trozo de salmón ahumado → furikake.
+### 15:35 · Cracker de nori con salmón · 1 (y 3) · 40
+El salmón ya está cortado desde el miércoles. En dos tandas de 20, para que el cracker no se ablande. Cracker → trozo de salmón ahumado → furikake.
 
 ### 15:10 → 15:50 · Nigiris, los dos a la vez · solo A · 40 + 40
 1. Bolear 80 bolitas de 13 g; taparlas con paño húmedo.
