@@ -667,4 +667,4 @@ Registro de sesiones de trabajo con Claude.
 - [ ] Segundos de soplete en la prueba · cuántas tablas de madera hay · espesante del ponzu
 - [ ] Clara: ~50 tostas sin gluten; quedan 11 huevos libres para sus postres
 - **13:41 · Caldo, crema, relleno y costilla, en la nevera ✅** (dicho por el anfitrión). Los caldos van en una bandeja y un poco de pie, porque no cabían; le preocupa que goteen fuera. Propuesto: doble bolsa (zip de 3 L) mientras siguen duros y mirarlos a media tarde, antes del evento y a la vuelta.
-- **13:42 · Segunda bolsa de relleno: fuera del congelador**, «en su sitio» (se entiende: en la nevera, con la otra). Canelones más generosos, ~30 g si caben. **Caldos:** ve bien la doble bolsa zip de 3 L; si gotea, se corta una esquina y se vierte a la olla, sin perder nada. [ ] Hecho.
+- **13:42 · Segunda bolsa de relleno: fuera del congelador**, en la nevera, con la otra (confirmado). Canelones más generosos, ~30 g si caben. **Caldos:** ve bien la doble bolsa zip de 3 L; si gotea, se corta una esquina y se vierte a la olla, sin perder nada. [ ] Hecho.
