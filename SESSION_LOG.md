@@ -619,3 +619,4 @@ Registro de sesiones de trabajo con Claude.
 - **11:14 · Relleno del canelón: aparece la segunda bolsa** (dicho por el anfitrión). Son 2, como decían las notas. Con los 750 g de la primera salen los 40. **Propuesto:** dejar la segunda congelada, de reserva. [ ] Confirmar si se queda en el congelador.
 - **11:15 · Carrilleras: a la nevera esta noche, igual que el rabo** (dicho por el anfitrión). [ ] Decidir si llevan parmentier (~1 kg de patata Agria, mié 30) o solo pan.
 - **11:16 · Carrilleras solo con pan** (dicho por el anfitrión): fuera el parmentier del mié 30 y la patata Agria de la compra. En la hoja impresa del repaso, tachar «Puré» en la fila R.
+- **11:16 · Carrilleras, cambio: puré en copos** (dicho por el anfitrión), que compra ahora con los huevos y el hielo; se hace al momento el 31. Anula lo de solo pan; el pan queda como alternativa. **Huevos y hielo aún sin comprar** → los huevos van al roner al volver.

@@ -246,7 +246,7 @@
 - [ ] **Ensaladilla, 2ª parte (10 min):** mayonesa de huevo pasteurizado y mezclar, todo frío → táper tapado, ≤ 4 °C
 - [ ] **Freír las cortezas de trigo** → **enfriar del todo** sobre papel → bolsa zip bien cerrada o táper hermético
 - [ ] **Salsa de los gnocchi** ×1 (40 gnocchi): hacerla hoy entera hasta triturar, **sin nata** → nevera; el 31 se calienta y se añade la nata. Con lo aprendido en Guadalajara (cambio del 22 dic: ya no se congela)
-- ~~Parmentier de las carrilleras~~ → **no se hace**: van solo con pan (decidido el 29 dic)
+- ~~Parmentier de las carrilleras~~ → el mié 30 **no se hace nada**: puré en copos, al momento, el 31 y solo si salen las carrilleras (29 dic); si no, con pan
 
 **Tarde**
 - [ ] ~~Croquetas en Cárnico~~ (se recogen el 31 con el resto, decidido el 18 dic) · **pan de molde de Panic** (recena; el de semillas y los bastones, el 31)
