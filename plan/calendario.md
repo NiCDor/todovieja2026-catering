@@ -234,9 +234,9 @@
 - [x] ✅ _(1,236 kg → 40 tostas de ~30 g; comprobar que está en la nevera)_ **Coronation** (en cuanto la base esté fría, sin esperar a la tarde): con la base ya fría, mezclarla con mayonesa de bote, yogur y el pollo (pasa del 30 al 29) → nevera
 - [ ] **Saam** (propuesto el 29: al roner a las **16:45** y ~1 h, porque la costilla ha salido hoy y seguirá medio congelada): bolsas al roner (~60 °C) → sacar el jugo → clarificar y reducir → nevera · deshuesar la costilla · mayonesa de chipotle **con mayonesa comercial** (ya hay)
 - [ ] **Por la tarde: ~~100~~ 52 gildas** (4 paquetes de boquerones; más ocuparían mucho en la nevera, dicho a las 18:02) (decidido por el anfitrión, 29 dic, 14:13; la sal de anchoa pasa al mié 30 por la noche; hora propuesta: 16:45–17:45, mientras la costilla está en el roner): apartar antes 1 bote de aceitunas y ~40 piparras
-- [ ] **Las dos vinagretas** del cogollo → frascos, nevera (pasan del 30 al 29, 27 dic)
-- [ ] **Antes de salir al evento, hacia las 20:00** (29 dic: vuelve hacia la 1:00): pasar a la nevera el **rabo** y las **2 bolsas de carrilleras** (las dos cosas a la vez, dicho por el anfitrión, 29 dic)
-- [ ] **Antes de salir al evento:** pasar a la nevera el **aceite de albahaca** (el salmonete, mejor el 30 a las 9:00) (⚠️ está en el congelador desde el 21 dic, en bote de cristal: **no olvidar sacarlo**)
+- [ ] ⏭️ **Las dos vinagretas** del cogollo → frascos, nevera: no se hicieron el 29 → **mié 30, hora propuesta 13:00**
+- [x] ✅ _(en la nevera, dicho el 30 a las 0:50)_ **Antes de salir al evento, hacia las 20:00** (29 dic: vuelve hacia la 1:00): pasar a la nevera el **rabo** y las **2 bolsas de carrilleras** (las dos cosas a la vez, dicho por el anfitrión, 29 dic)
+- [x] ✅ _(en la nevera, dicho el 30 a las 0:50)_ **Antes de salir al evento:** pasar a la nevera el **aceite de albahaca** (el salmonete, mejor el 30 a las 9:00) (⚠️ está en el congelador desde el 21 dic, en bote de cristal: **no olvidar sacarlo**)
 
 ### Mié 30 · Mañana y tarde · la víspera
 **Mañana**
@@ -259,6 +259,7 @@
 - [ ] _Opcional:_ con el relleno que sobre, **fuente de canelones para la medianoche** → tapada, nevera
 - [ ] **Mac n cheese**: montar en la bandeja → nevera
 - [ ] ⚠️ **Antes de las 12:15: comprar soja sin gluten** (nigiris, ponzu y tartar especial, 29 dic)
+- [ ] **~13:00 (propuesto) · Las dos vinagretas del cogollo** → frascos con su nombre, nevera (vienen del 29)
 - [ ] **12:15 · Ponzu espeso, con soja sin gluten,** para el salmonete → manga pequeña → nevera
 - [ ] **Abrir y cortar el salmón ahumado** (~19:30, no antes) → film pegado al salmón, bien cerrado → lo más frío de la nevera (≤ 4 °C)
 - [ ] **Tartar**: preparar el aliño seco (Dijon, Worcestershire, Tabasco). El picado, el **jueves por la mañana** (decidido el 22 dic, 21:23)
