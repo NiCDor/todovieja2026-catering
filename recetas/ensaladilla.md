@@ -11,6 +11,8 @@
 ## Notas técnicas y de planificación
 Patata enfriada rápido antes de mezclarla. Mayonesa con huevo pasteurizado. Nevera ≤ 4 °C y tandas pequeñas en la mesa (regla de 2 h).
 
+> 🥔 **Tanda real para el 31 (29 dic, dicho por el anfitrión):** 5 patatas medianas · **3 huevos duros** · 2–3 zanahorias (propuesto). Se cuece el 29; los huevos, enteros y con cáscara en la nevera hasta el 30, cuando se mezcla todo.
+
 ## Ingredientes (tanda base del anfitrión)
 - Patatas: 3 medianas o 2 grandes
 - Zanahorias: 1–2, según tamaño

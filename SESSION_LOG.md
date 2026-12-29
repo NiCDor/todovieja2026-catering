@@ -637,3 +637,4 @@ Registro de sesiones de trabajo con Claude.
 - **12:29 · Patata para las 4 tortillas: quedan 2,4 kg** (dicho por el anfitrión), aparte de las 5 de la ensaladilla. Hacen falta ~1,92 kg sin pelar: 600 g por tortilla de tope, sobra ~480 g. Con 5 patatas y no 6 en la ensaladilla por espacio en la nevera y por comodidad al mezclar.
 - **12:31 · Puré en copos: olvidado en Covirán** (dicho por el anfitrión); sigue pendiente, puesto en la compra y en el checklist del mié 30 a las 16:45. **Tortillas:** más patata para que corten mejor, ~540 g cada una (propuesto y aceptado, «sí, sí»); quizá toda la que hay (600 g). Ningún otro plato necesita patata.
 - **12:31 · Tortillas: fríe toda la patata, 2,4 kg = 600 g por tortilla** (dicho por el anfitrión). Repasadas todas las fichas: nada más necesita patata cruda.
+- **12:34 · Ensaladilla: 3 huevos duros**, no 5 (dicho por el anfitrión). Hielo en casa ✅. Huevos: 36 − 22 del roner − 3 = **11 libres** para Clara.
