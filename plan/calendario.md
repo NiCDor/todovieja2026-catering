@@ -221,7 +221,7 @@
 - [x] ~~Noche: pasar a la nevera la **costilla del saam**~~ → salió del congelador el **mar 29 a las ~11:09**, 3 bolsas (sin abrirlas)
 
 ### Mar 29 · Mañana y tarde
-🖨️ **Hojas para la pared, mar 29 y mié 30** → [`imprimibles/Todovieja-martes-29-y-miercoles-30.pdf`](imprimibles/Todovieja-martes-29-y-miercoles-30.pdf). **Mandan sobre las horas de esta lista** (28 dic).
+🖨️ **Hojas para la pared, mar 29 y mié 30** → [`imprimibles/Todovieja-martes-29-y-miercoles-30.pdf`](imprimibles/Todovieja-martes-29-y-miercoles-30.pdf). **Mandan sobre las horas de esta lista** (28 dic). **Al día el 29 dic, 14:20: en lila, lo que cambia respecto a las impresas.**
 - [x] ✅ _(13:41: las 6, en la nevera, en una bandeja y algo de pie, porque no cabían; **mirar si gotean** a media tarde, antes de salir y a la 1:00. Le parece buena idea meter cada una en otra bolsa zip de 3 L mientras estén duras)_ **10:00 · Caldo a la nevera, cada bolsa dentro de un bol o táper.** **Nunca metiendo la bolsa en agua**: van muy llenas y se pueden romper (preocupa al anfitrión: recordárselo). Lento, en nevera, hasta el 31
 - [x] ✅ _(en la nevera, 13:41)_ **10:00 · Todos los tarros (3 o 4) de crema de calabaza a la nevera.** Son de cristal: nada de agua caliente
 - [x] ✅ _(en la nevera, 13:41; 1 bolsa de 750 g → 40 canelones de ~18 g; la segunda ha aparecido y también está fuera del congelador)_ **10:00 · Relleno del canelón a la nevera** (2 bolsas): se monta el mié 30 por la tarde (decidido el 27 dic)
