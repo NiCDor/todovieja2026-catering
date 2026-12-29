@@ -33,4 +33,4 @@ Solo un tipo: **gilda de boquerón**.
 - **Cantidad real: 78 gildas**, no 100. Manda el boquerón: 6 paquetes de 13. Le parece perfecto así.
 - **Piparra sin rabito** (bonito, pero incómodo de comer): una grande o dos pequeñas.
 - **Aceite:** bañadas en el aceite del boquerón y el de la piparra, sin el agua de las aceitunas. Escurrir bien antes de servir, para que no manchen.
-- Cada bote trae unas 30 aceitunas.
+- **2 aceitunas por gilda** (confirmado, 29 dic). Cada bote trae unas 30 → para 78 gildas, 156 aceitunas: **5 botes y pico, contar 6**.
