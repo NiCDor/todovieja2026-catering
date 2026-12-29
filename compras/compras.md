@@ -111,8 +111,8 @@
 > 📌 **Lista viva del 29 dic (manda sobre todo lo demás del archivo: las casillas sin marcar de fechas anteriores son antiguas).**
 > - [x] 🟢 _(«he comprado todo», 11:17; **36 huevos**. Falta el tique)_ **San Miguel:** Kennebec 2,5 kg (por si son 4 tortillas) · patatas de cocer (6 medianas o 4 grandes) · zanahorias 2–4 · huevos 30 + los de Clara · cogollos 3 × 6 ya lavados · tomates Raf 10–11 · naranjas 2 · limones 3 · cebollas 3 · ajo · cebolla roja 1–2
 > - [ ] **Ferretería:** soplete de cartucho + 2 cartuchos
-> - [ ] **Covirán:** hielo, 1 bolsa
-> - [ ] **Si aparece:** goma xantana (ponzu) · ~~patata Agria 1 kg~~ · ⚠️ **FALTA: puré de patata en copos, 1 caja** (carrilleras). Se le olvidó en Covirán el 29; comprarlo antes del 31
+> - [x] 🟢 **Covirán:** hielo, 1 bolsa
+> - [ ] **Si aparece:** goma xantana (ponzu) · ~~patata Agria 1 kg~~ · 🟢 puré de patata en copos, natural (Covirán, 29 dic)
 > - [ ] **Clara:** tostas sin gluten de Mercadona (**~50**: son 4 tortillas) · servilletas, palillos, papel, film, aluminio, bolsas de basura, chuches · lo de sus postres
 > - [ ] **Mié 30:** pan de molde en Panic · hielo, 2 bolsas
 

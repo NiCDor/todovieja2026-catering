@@ -28,5 +28,6 @@
 | 28 dic | Tienda sin apuntar | Salmón ahumado para los 40 crackers de nori | 50,00 € | Dicho por el anfitrión, sin tique |
 | 28 dic | Mercadona | Nata para montar ×3 6,75 · emmental en lonchas ×4 8,00 · preparado crujiente 1,60 · emmental rallado 1,60 · pollo asado troceado 7,56 · cheddar ×2 5,90 · pechuga de pavo en lonchas ×4 9,80 · Grana Padano 3,58 | 44,79 € | Tique |
 | 28 dic | Lidl (c/ Fuencarral, 101) | Boquerones ×6 19,74 · bonito del norte 7,29 · comté 203 g 4,65 + 210 g 4,81 · anchoas 4,99 · mozzarella rallada 1,95 · mantequilla 1,89 · girasol 1,84 · mostaza 0,99 | 48,15 € | Tique de 50,44 €; no cuenta un desodorante personal (2,29) |
+| 29 dic | Covirán | Puré de patata en copos, natural · caldo de pollo Aneto, 1 brick | 5,79 € | Dicho por el anfitrión, sin tique |
 
-**Total:** 658,17 €
+**Total:** 663,96 €
