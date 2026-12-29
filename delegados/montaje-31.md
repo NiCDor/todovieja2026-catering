@@ -18,8 +18,8 @@ Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de co
 - **Si preguntan y no lo sabes, no lo adivines:** pregunta a A.
 - **Ensaladilla y coronation, celíacas:** en tosta sin gluten, montadas aparte y con cuchara limpia. La ensaladilla, **sin sal de anchoa** (lleva pan rallado).
 - **Tartar:** la Perrins lleva **pescado y gluten**. Con la tosta sin gluten no basta.
-- **Salmonete:** la soja blanca y el ponzu llevan trigo. **Wagyu:** va junto al salmonete.
-- **Sin versión sin gluten:** croquetas, mac n cheese, canelón, gnocchi.
+- **Nigiris:** la soja blanca y el ponzu del salmonete llevan trigo, y el wagyu va al lado. **Se hace uno 100 % sin gluten a quien lo pida:** solo con sal, antes de abrir la soja, y en plato aparte.
+- **Sin versión sin gluten:** croquetas (de jamón), mac n cheese, canelón, bizcocho, gnocchi. La tarta de queso lleva una pizca de harina.
 
 ## Antes de las 14:00
 
@@ -104,7 +104,7 @@ Ya están en sus cucharitas → emmental y parmesano → horno 180 °C, tapado a
 **20:45 · 1:** crema y salsa de los gnocchi al fuego (la nata de la salsa, al calentarla). **21:00 · A:** lomo al horno, 120 °C, con sonda, de la nevera al horno.
 
 ## Cena · ~30 personas
-### 22:00 · Cogollo de manzana y mostaza · 2 · ~30 cuartos
+### 22:00 · Cogollo con mostaza a la antigua · 2 · ~30 cuartos
 Vinagreta (agitar antes) → parmesano en lascas.
 
 ### 22:05 · Crema de calabaza · 1 · ~30 chupitos

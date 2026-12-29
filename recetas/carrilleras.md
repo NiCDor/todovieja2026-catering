@@ -13,6 +13,8 @@
 
 **Fuentes:** [ternera con PX (diegodoal)](fuentes/carrilleras-ternera-diegodoal.md) (base, pensada justo para 1–1,5 kg) · [cerdo vs. ternera (avozmechef)](fuentes/carrilleras-cerdo-vs-ternera-avozmechef.md) (tiempos y salsa triturada).
 
+> 🌾 **Sin harina** (dicho por el anfitrión, 29 dic): el guiso no lleva gluten. Con pan, sí; el puré en copos, mirar la etiqueta.
+
 ## Ingredientes (1,5 kg)
 | Ingrediente | Cantidad |
 |---|---|

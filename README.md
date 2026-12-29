@@ -30,7 +30,7 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | 10 | 🌙 [Crema calabaza y zanahoria](recetas/crema-calabaza-zanahoria.md) | **19 dic ✅** + tanda 3 el **23 dic ✅** | **Sí** (sin nata) | **1 chupito** × ~30 personas en la cena → ~1,5 L (cubierto con la tanda 3) | ❄️ |
 | 11 | [Nigiri de salmonete](recetas/nigiri-salmonete.md) · [base sushi](recetas/sushi-base.md) | Cortar en tiras y congelar **el 22** · nevera el 30 · montaje 31 | Pescado sí (obligatorio) | 40 uds → **3 bolsas de 6 tiras** (hay 8 bolsas, 44 tiras) | ✅ técnica |
 | 12 | [Nigiri de Wagyu](recetas/nigiri-wagyu.md) | Fileteado en Cárnico, recoger el 31 por la mañana (con el tartar) · montaje 31 | No | ~40 uds (**½ kg limpio**, japonés de importación, láminas ~10 g) · shari 13 g | ✅ técnica |
-| 13 | [Cogollo](recetas/cogollo.md) · comida (miso y naranja) **+ 🌙 cena** (manzana y mostaza) | Vinagretas el 29, cortar y aliñar al momento el 31 | No | 35 cuartos en cada servicio → ~9 + ~9 cogollos (+ hojas del saam) | ✅ |
+| 13 | [Cogollo](recetas/cogollo.md) · comida (miso y naranja) **+ 🌙 cena** (mostaza a la antigua; con **vinagre** de manzana, sin manzana) | Vinagretas el 29, cortar y aliñar al momento el 31 | No | 35 cuartos en cada servicio → ~9 + ~9 cogollos (+ hojas del saam) | ✅ |
 | 14 | 🌙 [Gnocchi](recetas/gnocchi.md) | **21 dic ✅** | ✅ Sí (2 fases) | **1 gnocchi por persona** (en cucharita) · hechos **80** (~7,5–8 g): **40 Todovieja** + 20 Nochebuena + 20 Navidad | ❄️ |
 | 15 | [Canelón](recetas/canelon.md) | Relleno **21 ✅**; montaje 30 | ✅ Relleno sí | 35 uds (Ruscalleda al ~52 %) | ✅ |
 | 16 | 🌙 [Patatas fritas](recetas/patatas-fritas.md) | Método Diego Doal: día 1 **hecho el 18** → ❄️ · fritura el 31 (cena) | ✅ Sí | En fuentes, se cogen con la mano → **2 kg** de Agria, ~7–8 bolsas de 250 g | ❄️ |
@@ -39,8 +39,8 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | 21 | [Tomate de invierno](recetas/tomate.md) (comida) | Aceite de albahaca el 19 → ❄️ · tomate 29–30 · cortar el 31 | Aceite sí | 1 cuarto por persona → ~9 tomates pequeños tipo Raf | ✅ |
 | 22 | [Cracker de nori con salmón](recetas/cracker-nori-salmon.md) | Salmón el 29 · montar al momento el 31 | No | 40 crackers (4 paquetes de 10) + 2 paquetes de salmón ahumado | ✅ |
 | 20 | 🌙 [Lomo alto](recetas/lomo-alto.md) | 31 (sellado inverso, horno a 120 °C) | No | 2–3 piezas de ~0,5 kg | ✅ |
-| P1 | **Bizcocho de chocolate de Clara** (postre de la comida) | Lo hace Clara **el 30** (horno compartido con la tarta de queso de Toti) | — | 35 porciones | ✅ delegado |
-| P2 | 🌙 **Tarta de queso de Toti** (postre de la cena) | **La hace Clara, con su receta** · noche del 30 (el 31 por la mañana el horno está ocupado) | — | 35 porciones | ✅ |
+| P1 | **Bizcocho de chocolate de Clara** (postre de la comida; lleva bastante harina y huevos) | Lo hace Clara **el 30** (horno compartido con la tarta de queso de Toti) | — | 35 porciones | ✅ delegado |
+| P2 | 🌙 **Tarta de queso de Toti** (postre de la cena; huevos, lácteos y una pizca de harina) | **La hace Clara, con su receta** · noche del 30 (el 31 por la mañana el horno está ocupado) | — | 35 porciones | ✅ |
 | P3 | **Chuches** (todo el día) | Comprar con los secos | — | Boles a mano | 🔲 comprar |
 | N | 🌙 [Recena: sándwich de pavo y emmental + hornazo](recetas/recena.md) | Pan de Panic el **30** · cocinar el 1, **2:00–3:00** | No | 20 personas: 1 molde → 5 sándwiches en 4 = 20 trozos · 2 hornazos (2,250 kg) | ✅ |
 | R | [Carrilleras (reserva)](recetas/carrilleras.md) | **sáb 19** (con el rabo) | ✅ Sí | 1,5 kg de ternera (plato aparte) | ✅ |

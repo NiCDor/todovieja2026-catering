@@ -36,7 +36,9 @@ Proporción de partida (~250 ml, para 6 cogollos):
 - **Sésamo tostado con cuidado:** es mucho más potente que el aceite de oliva. Usado como aceite principal tapa la naranja y el miso. Mejor una base de aceite neutro y el sésamo tostado como aroma.
 - Batir primero el miso con el zumo hasta que no queden grumos, luego el vinagre y por último los aceites.
 
-## Cena · vinagreta suave de manzana y mostaza a la antigua
+## Cena · vinagreta suave de mostaza a la antigua
+> ⚠️ **No lleva manzana** (aclarado por el anfitrión, 29 dic): lo que lleva es **vinagre de manzana**.
+
 Proporción de partida (~180 ml, para 4 cogollos):
 | Ingrediente | Cantidad |
 |---|---|

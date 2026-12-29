@@ -12,7 +12,7 @@
 
 ## Rabo
 **Misma receta que las [carrilleras](carrilleras.md), con vino tinto**: sellar, sofrito, tomate concentrado, PX, vino tinto, caldo hasta cubrir y cocción larga. Diferencias:
-- Pedir el rabo cortado en rodajas por las juntas. Enharinarlo ligeramente antes de sellar (ayuda a ligar la salsa).
+- Pedir el rabo cortado en rodajas por las juntas. ~~Enharinarlo ligeramente antes de sellar~~ → **sin harina** (dicho por el anfitrión, 29 dic): el guiso no lleva gluten.
 - **Cocción: 3–4 h** a fuego mínimo y tapado (más que la carrillera), hasta que la carne se separe sola del hueso. En exprés: ~50–60 min.
 - Enfriar en la salsa toda la noche → al día siguiente quitar la grasa cuajada, deshuesar y desmigar (con cuidado con los cartílagos).
 - Triturar la verdura con el líquido, colar y **reducir bastante**: la carne tiene que quedar **jugosa pero no caldosa**, para que no ablande el totopo.

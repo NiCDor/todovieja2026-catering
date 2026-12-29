@@ -12,7 +12,7 @@
 - [x] ¿Cuántas croquetas trae cada bandeja? → **10** (23 dic)
 - [x] Son **frescas**
 - [x] ¿Hay que encargarlas para Nochevieja? → ✅ **Encargadas** (23 dic), se recogen el 31 por la mañana
-- [ ] ¿De qué sabores las tienen?
+- [x] ¿De qué sabor? → **de jamón**; llevan gluten (dicho por el anfitrión, 29 dic)
 
 ## Cuándo comprarlas
 - **Si son frescas:** o se compran el **29–30** y se guardan en la nevera (fríen mejor), o se compran antes del 23 y se congelan al llegar a casa, en bandeja separadas (fase 1) y luego en bolsa (~2 L de congelador).
