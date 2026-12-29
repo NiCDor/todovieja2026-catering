@@ -1,5 +1,7 @@
 # Recena · sándwich de pavo y emmental + hornazo
 
+> 🌙 **Opcional (29 dic, idea del anfitrión): fuente de canelones** con el relleno que sobra, si hay antojo a medianoche. Ver [canelón](canelon.md).
+
 | Planificación | |
 |---|---|
 | Estado | ✅ Decidido (17 dic) |

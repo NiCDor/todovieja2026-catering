@@ -255,6 +255,7 @@
 **Tarde**
 - [ ] ~~Croquetas en Cárnico~~ (se recogen el 31 con el resto, decidido el 18 dic) · **pan de molde de Panic** (recena; el de semillas y los bastones, el 31)
 - [ ] **Canelones** (se montan hoy y no el 29: así la placa no se ablanda ni la bechamel se espesa tanto): placas + bechamel → **cada canelón en su cucharita**, en la bandeja del horno → film → nevera
+- [ ] _Opcional:_ con el relleno que sobre, **fuente de canelones para la medianoche** → tapada, nevera
 - [ ] **Mac n cheese**: montar en la bandeja → nevera
 - [ ] **12:15 · Ponzu espeso** para el salmonete → manga pequeña → nevera
 - [ ] **Abrir y cortar el salmón ahumado** (~19:30, no antes) → film pegado al salmón, bien cerrado → lo más frío de la nevera (≤ 4 °C)
