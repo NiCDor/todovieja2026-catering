@@ -39,7 +39,7 @@
 | **14:00** | 1 · Bienvenida y picoteo | **Caldo** en copita · **gildas** · **lomo ibérico de Esther y Javi** 🎁 | Algo caliente y bebible para abrir, y el ácido de la gilda despierta el apetito. Lomo regalo de Esther y Javi. Los tres aguantan a los rezagados |
 | ~14:35 | 2 · Tortilla y croqueta | **Tortilla** (4 × 12 cuadrados) · **croqueta** | **Para todos a la vez**, niños incluidos: abren boca a medida que llegan. Y la tortilla te la quitas de encima |
 | **15:00 en punto** | 👧 Niños | **Mac n cheese** en bandeja, cortado y en platos | **Solo para los niños** (~10), en paralelo a lo que toque a los adultos. A las 15:00, para que lleguen también los rezagados |
-| ~14:45 | 3 · Las dos ensaladillas | **Ensaladilla** · **coronation** | Frías, desde la nevera y en bandejas pequeñas (regla de 2 h) |
+| ~14:45 | 3 · Las dos ensaladillas | **Ensaladilla** · **coronation** (⚠️ puede quedarse corto: tapas austeras) | Frías, desde la nevera y en bandejas pequeñas (regla de 2 h) |
 | ~15:15 | 🍅 Limpia | **Tomate** con aceite de albahaca | Fresco y limpio antes del pescado |
 | ~15:30 | 4 · Pescados | **Langostino crudo** → **cracker de nori con salmón** | De lo más delicado (langostino con limón) a lo más ahumado |
 | ~15:50 | 5 · Nigiris, de golpe | **Salmonete + wagyu**, los dos a la vez | Un solo pase: el wagyu hace de puente del pescado a la carne |

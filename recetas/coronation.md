@@ -21,6 +21,10 @@
 
 > 🧪 **Tanda real del 29 dic:** 1 pollo entero de Mercadona (2 muslos y 2 pechugas, en 4 bolsas; confirma que no hace dos, porque sobraría) · cebolla pochada hasta tostar · 1½ cdas soperas de concentrado · 3 cdtas de curry y 1½ de pimentón picante, **de café** · 80 ml de vino blanco · 250 ml de caldo Aneto · **el jugo de las 4 bolsas del pollo, echado a la base para que se concentre** (va salado: probar antes de salar). En la vitro, a 6–6,5.
 
+> 🥣 **Salsa de la tanda real (29 dic, ~14:05), con las cucharadas de Diego Doal:** 4 cdas de mayonesa · 3 cdas de yogur griego · 2 cdas de mermelada · 1 cdta **de café** de Dijon. Ya está bastante húmedo; falta añadir el concentrado, que se está enfriando.
+
+> ⚠️ **Puede quedarse corta la mezcla** (dicho por el anfitrión, 29 dic) → **tapas más austeras**: menos coronation en cada tosta. Propuesto: pesar la mezcla y dividir entre 35 antes de montar.
+
 ## Ingredientes ×4
 | | Original | **×4** |
 |---|---|---|

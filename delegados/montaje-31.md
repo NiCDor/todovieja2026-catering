@@ -56,7 +56,8 @@ Panko, mantequilla y parmesano por encima → horno 190–200 °C, 25–30 min (
 Corteza de trigo → cucharada pequeña → **sal de anchoa** por encima.
 
 ### 14:45 · Coronation · 1 · 35–40
-Tosta fría → cucharada de coronation (~20 g) → **piparra. Nada más.**
+Tosta fría → cucharada de coronation (~20 g como mucho) → **piparra. Nada más.**
+⚠️ **Puede quedarse corto: tapas austeras**, con poca cantidad en cada una, para que llegue a todos (dicho por el anfitrión, 29 dic).
 
 ### ⚠️ 15:10 → 15:50 · El rato más apretado
 **A** está solo con los nigiris. **Luisfer dentro de la cocina, Juan montando al otro lado y un tercero emplatando y sirviendo** (dicho por el anfitrión, 29 dic; tareas propuestas). **2:** tomate (15:15) y langostino (15:30). **1:** nori con salmón (15:30) y después soplete y salsas del salmonete (~15:40). **3:** saca y recoge las bandejas, y pasa los nigiris a la madera.
