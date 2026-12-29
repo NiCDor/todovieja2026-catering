@@ -2,7 +2,7 @@
 
 🖨️ **Hoja gráfica para la pared (3 A4: mañana, comida, cena):** [`plan/imprimibles/Todovieja-jueves-31.pdf`](../plan/imprimibles/Todovieja-jueves-31.pdf) · [versión editable](https://claude.ai/artifact/PCBo3Ky7HTRv3dMGgX4rkn). Si las horas no coinciden, manda la hoja gráfica.
 
-Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de cocina, el más intensivo, codo con codo con A · **2** = ayudante de servicio (saca los platos, repone, lava y calienta). **3** = tercer ayudante (nori con salmón, pasar y recoger bandejas; en lo demás, apoya al 2). Nombres: 1 = ________ · 2 = ________ · 3 = ________
+Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de cocina, el más intensivo, codo con codo con A · **2** = segundo ayudante de cocina (calienta, hornea, soplete) · **3** = emplata y sirve: saca, pasa, repone y recoge bandejas. Nombres: 1 = ________ · 2 = ________ · 3 = ________
 
 **Reglas**
 - Todo se come **de pie y con la mano**. Un bocado por persona.
@@ -15,13 +15,14 @@ Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de co
 
 ## Antes de las 14:00
 
-**12:00 · 10 min con A:** repasar esta hoja entera y ver dónde está cada cosa. **14:00 · 5 min:** repaso rápido. **De 14:10 a 15:10, A solo hace tortillas y croquetas. De 15:10 a 15:50, A solo hace nigiris:** no se le interrumpe; todo lo demás lo sacan 1 y 2.
+**12:00 · 10 min con A:** repasar esta hoja entera y ver dónde está cada cosa. **14:00 · 5 min:** repaso rápido. **De 14:10 a 15:10, A solo hace tortillas y croquetas. De 15:10 a 15:50, A solo hace nigiris:** no se le interrumpe; todo lo demás es de 1, 2 y 3.
+
 | Hora | Quién | Qué |
 |---|---|---|
 | 9:00 | A | Paseo de Laika: Cárnico a las 9:00, Panic a la vuelta. Al llegar, la carne a la nevera y salar el lomo alto |
 | 11:30 | A | **Langostinos:** quitar la cabeza, pelar dejando la cola, quitar la tripa → nevera, sobre hielo. **No se delega** |
 | 12:05 | A | **Tartar:** picar muy fino cebolla roja y pepinillo agridulce (5 min) → escurrir → táper cerrado, nevera |
-| 12:15 | A | Salmonete: secar, cortar en diagonal (tira gruesa en 3, fina en 2), cortes superficiales en la piel → nevera, piel arriba. Wagyu: 8 piezas por filete → nevera |
+| 12:15 | A | Salmonete: secar, cortar en diagonal (cada tira en 2), cortes superficiales en la piel → nevera, piel arriba. Wagyu: 8 piezas por filete → nevera |
 | 12:05 | 1 | **Lomo ibérico:** quitar la tripa y cortar **muy fino, casi transparente** (que A enseñe una loncha de muestra) → bandeja tapada con film |
 | 13:30 | 1 | Patata de la tortilla al horno, tapada, 150 °C |
 | 14:05 | 1 | Sacar la patata del horno y dejarla tapada; subir el horno a 190 °C |
@@ -33,19 +34,19 @@ Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de co
 | 13:50 | 2 | Mac n cheese fuera de la nevera |
 
 ## Comida
-### 14:00 · Caldo · A y 2 · ~25 copitas
+### 14:00 · Caldo · A y 3 · ~25 copitas
 Hervir → fuera del fuego → fino (~4 cl por ½ L, probar) → copitas con jarra o termo. **Un termo aparte sin fino.** Los niños no toman.
 
-### 14:00 · Gildas · 2 · ~100
+### 14:00 · Gildas · 3 · ~100
 Del táper a la bandeja. Ya están montadas.
 
-### 14:00 · Lomo ibérico de Esther y Javi · 2 · 1–2 lonchas por persona
+### 14:00 · Lomo ibérico de Esther y Javi · 3 · 1–2 lonchas por persona
 Ya cortado → bandeja. Decir de quién es.
 
-### 14:25, 14:40, 14:55 y 15:05 · Tortilla · A cuaja, corta y emplata; 1 y 2 pasan las bandejas · 12 cuadrados cada vez
+### 14:25, 14:40, 14:55 y 15:05 · Tortilla · A cuaja, corta y emplata; 3 pasa las bandejas · 12 cuadrados cada vez
 A cuaja de una en una (14:15, 14:30, 14:45 y 15:00). Cortar en 12 (3 × 4). Tosta sin gluten → cuadrado de tortilla encima. Los niños, los primeros.
 
-### 14:20 y 14:35 · Croquetas · A fríe, en dos tandas de 25; 2 las pasa · 50
+### 14:20 y 14:35 · Croquetas · A fríe, en dos tandas de 25; 3 las pasa · 50
 Aceite a 170–180 °C, tandas pequeñas → papel → bandeja. **Este aceite se tira.**
 
 ### 14:20 → 15:00 · Mac n cheese · 2 · ~10 niños
@@ -54,11 +55,11 @@ Panko, mantequilla y parmesano por encima → horno 190–200 °C, 25–30 min (
 ### 14:45 · Ensaladilla · 1 · 35
 Corteza de trigo → cucharada pequeña → **sal de anchoa** por encima.
 
-### 14:45 · Coronation · 1 · 35–40
+### 14:45 · Coronation · 2 · 35–40
 Tosta fría → cucharada de coronation (~20 g) → **piparra. Nada más.**
 
 ### ⚠️ 15:10 → 15:50 · El rato más apretado
-**A** está solo con los nigiris. **Son 3 ayudantes** (dicho por el anfitrión; reparto propuesto): **1:** tomate (15:15) y langostino (15:30). **2:** soplete y salsas del salmonete, desde ~15:25. **3:** nori con salmón (15:35) y pasar y recoger bandejas.
+**A** está solo con los nigiris. **Dos en cocina y uno emplatando y sirviendo** (dicho por el anfitrión, 29 dic; tareas propuestas). **1:** tomate (15:15) y langostino (15:30). **2:** nori con salmón (15:30) y después soplete y salsas del salmonete (~15:40). **3:** saca y recoge las bandejas, y pasa los nigiris a la madera.
 
 ### 15:15 · Tomate · 1 · ~36
 Cortar en 4 al momento → aceite de albahaca → sal en escamas → **un palillo en cada cuarto**.
@@ -66,7 +67,7 @@ Cortar en 4 al momento → aceite de albahaca → sal en escamas → **un palill
 ### 15:30 · Langostino crudo · 1 · ~35
 Bandeja fría, sobre hielo → hilo de aceite → ralladura de limón (**sin zumo**) → sal en escamas. Se coge por la cola.
 
-### 15:35 · Cracker de nori con salmón · 3 · 40
+### 15:35 · Cracker de nori con salmón · 2 · 40
 El salmón ya está cortado desde el miércoles. En dos tandas de 20, para que el cracker no se ablande. Cracker → trozo de salmón ahumado → furikake.
 
 ### 15:10 → 15:50 · Nigiris, los dos a la vez · solo A · 40 + 40
@@ -87,10 +88,10 @@ Rabo a hervir → totopo → cucharada → rodaja de jalapeño. **Sacar cada ban
 ### 16:20 → 16:50 · Canelón · A y 2 · 35–40
 Ya están en sus cucharitas → emmental y parmesano → horno 180 °C, tapado al principio, ~15 min o más (centro > 75 °C) → grill → **3–4 min de reposo**: las cucharas queman.
 
-### 17:30 · Bizcocho de chocolate de Clara · 2
+### 17:30 · Bizcocho de chocolate de Clara · 3
 
 ## Descanso de A: 18:00–20:30
-**1 y 2:** recoger · **lavar y secar las ~40 cucharitas** (son las de los gnocchi) · sacar la basura · preparar bandejas de la cena.
+**1, 2 y 3:** recoger · **lavar y secar las ~40 cucharitas** (son las de los gnocchi) · sacar la basura · preparar bandejas de la cena.
 **20:45 · 2:** crema y salsa de los gnocchi al fuego (la nata de la salsa, al calentarla). **21:00 · A:** lomo al horno, 120 °C, con sonda, de la nevera al horno.
 
 ## Cena · ~30 personas
@@ -103,14 +104,14 @@ Batir si se ha separado → hervir → jarra → chupitos de ~5 cl.
 ### 22:15 · Gnocchi · A cuece, 1 emplata · 40
 Del congelador al agua con sal, hervor suave → flotan → 20–30 s → a la salsa → **uno por cucharita** → parmesano y pimienta.
 
-### 22:30 · Lomo alto con patatas · A corta y fríe, 2 saca
+### 22:30 · Lomo alto con patatas · A corta y fríe, 3 saca
 1. Lomo a 40 °C dentro → sellar 30 s por lado a fuego máximo → reposo 5 min → **cortar muy fino** → plato caliente.
 2. A la vez, patatas **congeladas** a aceite limpio a 200 °C, 3 min 30 s, bolsa a bolsa → sal → fuente. **1** corta los bastones de pan.
 
 ### 22:50 · Saam de costilla · 1 y 2 · 35
 Costilla en bocados, glaseada con su reducción y bien caliente (horno que deja libre el lomo; soplete para caramelizar). Hoja de cogollo **seca** → costilla → punto de mayonesa de chipotle → cebolla encurtida **escurrida**.
 
-### 23:10 · Tarta de queso de Toti (la hace Clara) · 2
+### 23:10 · Tarta de queso de Toti (la hace Clara) · 3
 **Terminada a las 23:30.** Uvas.
 
 ## Recena · 1 de enero, 2:00
@@ -119,7 +120,7 @@ Mantequilla fuera a la 1:30. Pan, pavo, emmental, pan → mantequilla por fuera 
 ---
 
 ## ❗ Lo que falta por concretar
-- [ ] **Nombres de los dos ayudantes:** se deciden en los días previos, cuando se sepa quién viene. Serán dos
+- [ ] **Nombres de los tres ayudantes** (29 dic: dos en cocina y uno emplatando y sirviendo)
 - [x] **Alergias o intolerancias:** no hay (confirmado por el anfitrión, 28 dic)
 - [ ] **Copitas:** ¿hay ~25 para el caldo y ~30 vasos de chupito para la crema?
 - [ ] **Limones** (mar 29). La sal en escamas ya está comprada (28 dic)
