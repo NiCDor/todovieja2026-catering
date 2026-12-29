@@ -6,7 +6,7 @@ Lo que ha funcionado, lo que no y lo que cambiar cuando se repita cada plato, se
 ## Plato a plato
 
 ### [Gildas](recetas/gildas.md)
-- Aceitunas: **solo La Española**. La mejor: más gorda y con mejor textura.
+- Aceitunas: **La Española**, la mejor: más gorda y con mejor textura. Las **de Mercadona** también valen.
 - El boquerón marca la cantidad: 13 por paquete. **2 aceitunas por gilda**; cada bote trae unas 30, así que da para 15 gildas.
 - Piparra **sin rabito**: una grande o dos pequeñas.
 - Bañarlas en el aceite del boquerón y el de la piparra, sin el agua de las aceitunas. Escurrir antes de servir.

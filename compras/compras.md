@@ -6,7 +6,7 @@
 | Tienda | Qué |
 |---|---|
 | **Cárnico** (c/ Eloy Gonzalo) | **Toda la carne** y las croquetas |
-| **Hermanos Ortiz** (encurtidos, c/ Fernando el Católico, junto al Mercado de Vallehermoso) | Aceitunas rellenas de anchoa (**solo La Española**, 29 dic) y piparras dulces |
+| **Hermanos Ortiz** (encurtidos, c/ Fernando el Católico, junto al Mercado de Vallehermoso) | Aceitunas rellenas de anchoa (**La Española**; las de Mercadona también valen, 29 dic) y piparras dulces |
 | **Típicos Market** (c/ Galileo) | Totopos, aceite de sésamo tostado, **crackers de alga nori** (desde el 22 dic) (+ lo que surja) |
 | **Black Pepper Co** (c/ Meléndez Valdés, junto a Típicos Market) | Furikake, sésamo umeboshi |
 | **Tienda china junto al Mercado de los Mostenses** | Crackers de alga nori (mié 23) |
