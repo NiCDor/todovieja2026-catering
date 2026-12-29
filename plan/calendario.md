@@ -260,6 +260,7 @@
 - [ ] **Mac n cheese**: montar en la bandeja → nevera
 - [ ] ⚠️ **Antes de las 12:15: comprar soja sin gluten** (nigiris, ponzu y tartar especial, 29 dic)
 - [ ] **~13:00 (propuesto) · Las dos vinagretas del cogollo** → frascos con su nombre, nevera (vienen del 29)
+- [ ] **~13:10 (propuesto) · Mayonesa de chipotle** del saam, con mayonesa comercial → nevera (viene del 29)
 - [ ] **12:15 · Ponzu espeso, con soja sin gluten,** para el salmonete → manga pequeña → nevera
 - [ ] **Abrir y cortar el salmón ahumado** (~19:30, no antes) → film pegado al salmón, bien cerrado → lo más frío de la nevera (≤ 4 °C)
 - [ ] **Tartar**: preparar el aliño seco (Dijon, Worcestershire, Tabasco). El picado, el **jueves por la mañana** (decidido el 22 dic, 21:23)
