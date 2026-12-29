@@ -272,6 +272,7 @@ _Sigue en el congelador:_
 - [ ] Gnocchi · [ ] patatas fritas · [ ] hornazos (salen a las 20:00)
 
 _¿Está comprado?_
+- [ ] ⚠️ **Puré de patata en copos** (Covirán; se olvidó el 29)
 - [ ] **Bases:** crackers de maíz (40) · crackers de nori (40) · totopos · pan pergamino · cortezas de trigo
 - [ ] **Fresco:** cogollos · tomates (10–11) · limones · cebolla roja · salmón ahumado · huevos con P (9 de la tortilla y 5 del tartar)
 - [ ] **Lácteos:** nata (salsa de los gnocchi: 150–200 ml, y bechamel: 750 ml) · leche · mantequilla (bechamel, mac n cheese y recena) · comté · parmesano · emmental rallado y en lonchas · pavo

@@ -19,7 +19,7 @@
 - **3 huevos** (los de siempre, medianos-grandes)
 - AOVE para freír y sal
 
-Para 4 tortillas: **~1,92 kg de patata sin pelar y 12 huevos**.
+Para 4 tortillas: **~1,92 kg de patata sin pelar y 12 huevos**. **29 dic:** hay 2,4 kg y quiere más patata, para que quede más consistente y se corte mejor: propuesto ~540 g por tortilla (2,2 kg); usándola toda, 600 g.
 
 ## 🧪 Prueba del 19 dic (comida con los padres, 3 huevos pasteurizados)
 - **Muy jugosa**, pero **demasiado líquida**: no se echó toda la patata (de 479 g sin pelar → 217 g frita).
