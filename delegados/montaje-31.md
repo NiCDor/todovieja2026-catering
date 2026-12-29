@@ -2,7 +2,7 @@
 
 🖨️ **Hoja gráfica para la pared (3 A4: mañana, comida, cena):** [`plan/imprimibles/Todovieja-jueves-31.pdf`](../plan/imprimibles/Todovieja-jueves-31.pdf) · [versión editable](https://claude.ai/artifact/PCBo3Ky7HTRv3dMGgX4rkn). Si las horas no coinciden, manda la hoja gráfica.
 
-Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de cocina, el más intensivo, codo con codo con A · **2** = ayudante de servicio (saca los platos, repone, lava y calienta). Nombres: 1 = ________ · 2 = ________
+Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de cocina, el más intensivo, codo con codo con A · **2** = ayudante de servicio (saca los platos, repone, lava y calienta). **3** = tercer ayudante (nori con salmón, pasar y recoger bandejas; en lo demás, apoya al 2). Nombres: 1 = ________ · 2 = ________ · 3 = ________
 
 **Reglas**
 - Todo se come **de pie y con la mano**. Un bocado por persona.
@@ -58,7 +58,7 @@ Corteza de trigo → cucharada pequeña → **sal de anchoa** por encima.
 Tosta fría → cucharada de coronation (~20 g) → **piparra. Nada más.**
 
 ### ⚠️ 15:10 → 15:50 · El rato más apretado
-A está solo con los nigiris (dicho por él: necesita ayuda con el langostino y el nori con salmón). **1:** tomate, langostino y nori con salmón. **2:** sacar bandejas y, desde ~15:25, el soplete. **Propuesto: un tercero de 15:10 a 15:50** (un invitado de confianza) para los crackers de nori y pasar bandejas: 3 = ________
+**A** está solo con los nigiris. **Son 3 ayudantes** (dicho por el anfitrión; reparto propuesto): **1:** tomate (15:15) y langostino (15:30). **2:** soplete y salsas del salmonete, desde ~15:25. **3:** nori con salmón (15:35) y pasar y recoger bandejas.
 
 ### 15:15 · Tomate · 1 · ~36
 Cortar en 4 al momento → aceite de albahaca → sal en escamas → **un palillo en cada cuarto**.
@@ -66,7 +66,7 @@ Cortar en 4 al momento → aceite de albahaca → sal en escamas → **un palill
 ### 15:30 · Langostino crudo · 1 · ~35
 Bandeja fría, sobre hielo → hilo de aceite → ralladura de limón (**sin zumo**) → sal en escamas. Se coge por la cola.
 
-### 15:35 · Cracker de nori con salmón · 1 (y 3) · 40
+### 15:35 · Cracker de nori con salmón · 3 · 40
 El salmón ya está cortado desde el miércoles. En dos tandas de 20, para que el cracker no se ablande. Cracker → trozo de salmón ahumado → furikake.
 
 ### 15:10 → 15:50 · Nigiris, los dos a la vez · solo A · 40 + 40

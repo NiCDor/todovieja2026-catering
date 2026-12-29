@@ -13,7 +13,7 @@
 >   - **14:45 cuajar T3** · 14:55 cortar T3
 >   - **15:00 cuajar T4** · 15:05 cortar y emplatar T4 → **15:10 nigiris**
 > - **De los ayudantes:** mac n cheese (14:20 al horno, 14:55 fuera), las dos ensaladillas (14:45), paño del arroz (14:40) y salmonete fuera (14:50).
-> - **Ayuda con el langostino y el nori con salmón durante los nigiris** (pedido por el anfitrión): los monta el ayudante 1; propuesto, un tercero de 15:10 a 15:50.
+> - **Ayuda con el langostino y el nori con salmón durante los nigiris** (pedido por el anfitrión): **serán 3 ayudantes** (29 dic): el 1 monta tomate y langostino; el 2, soplete y salsas de los nigiris; el 3, nori con salmón y bandejas (reparto propuesto).
 > - **Explicar a los ayudantes** (dicho por el anfitrión). Propuesto: 10 min a las 12:00, con la hoja de montaje, y repaso de 5 min a las 14:00.
 > - **Pan del coronation al horno a las 13:15**; **patata de la tortilla, de 13:30 a 14:05**, tapada, a 150 °C → 14:20 mac n cheese.
 > - **Arroz, 25 min más tarde:** lavar 12:30 · remojo 12:45 y 13:10 · olla 13:10 y 13:30 · aliñar 13:30 y 13:55. Al servir (15:50): 2 h 20 y 1 h 55 de reposo. Rehumedecer el paño a las 14:40.

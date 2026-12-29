@@ -11,7 +11,7 @@
 | Estado | ✅ Receta del anfitrión (su plato estrella) · logística nueva por probar |
 | Cuándo | Huevos pasteurizados **el 29** (decidido el 27 dic) y patata frita **el 30** · cuajar **el 31** · se sirve en la **comida** |
 | ¿Congela? | No |
-| Cantidad 35 pax | **3 tortillas pequeñas × 12 trozos = 36 bocados** |
+| Cantidad 35 pax | **4 tortillas pequeñas × 12 trozos = 48 bocados** (29 dic) |
 | Delegable | Cortar y emplatar: sí |
 
 ## Ingredientes (por tortilla)
@@ -19,7 +19,7 @@
 - **3 huevos** (los de siempre, medianos-grandes)
 - AOVE para freír y sal
 
-Para 3 tortillas: **~1,45 kg de patata sin pelar y 9 huevos** (+ margen: comprar ~2 kg y 12 huevos).
+Para 4 tortillas: **~1,92 kg de patata sin pelar y 12 huevos**.
 
 ## 🧪 Prueba del 19 dic (comida con los padres, 3 huevos pasteurizados)
 - **Muy jugosa**, pero **demasiado líquida**: no se echó toda la patata (de 479 g sin pelar → 217 g frita).
