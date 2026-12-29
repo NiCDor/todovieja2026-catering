@@ -68,7 +68,7 @@ Cracker → trozo de salmón ahumado → furikake.
 1. Bolear 80 bolitas de 13 g; taparlas con paño húmedo.
 2. **Salmonete** (fuera de la nevera a las 14:50, tapado): A monta: punto de wasabi → pescado con la **piel arriba**. **Ayudante 2:** soplete en la piel, bastante → soja blanca con pincel → 2–3 bolitas de ponzu → Maldon.
 3. **Wagyu:** **sartén a tope, ~20 s por un lado, antes de montar** (28 dic: el soplete, solo para el salmonete) → lámina encima → **sal en escamas**. Siempre marcado, nunca crudo.
-4. Montar en las bandejas de metal, con una tabla debajo para el soplete.
+4. Montar en las bandejas de metal, con una tabla debajo para el soplete. **Servir en madera húmeda** (29 dic): tras el soplete, pasar los nigiris a la tabla; la soja, el ponzu y la Maldon, ya en la madera. Nunca el soplete sobre la madera.
 
 ### 16:15 · Cogollo de miso y naranja · 1 · 36 cuartos
 **~16:00: cortar en cuartos** (ya vienen lavados). Empapar 5 min en la vinagreta (agitar antes) → bandeja → comté en lascas → sésamo umeboshi.
