@@ -224,7 +224,7 @@
 🖨️ **Hojas para la pared, mar 29 y mié 30** → [`imprimibles/Todovieja-martes-29-y-miercoles-30.pdf`](imprimibles/Todovieja-martes-29-y-miercoles-30.pdf). **Mandan sobre las horas de esta lista** (28 dic).
 - [ ] ⚠️ _(11:09: 5 bolsas fuera del congelador ✅; confirmar que cada una está en su bol, en la nevera)_ **10:00 · Caldo a la nevera, cada bolsa dentro de un bol o táper.** **Nunca metiendo la bolsa en agua**: van muy llenas y se pueden romper (preocupa al anfitrión: recordárselo). Lento, en nevera, hasta el 31
 - [ ] _(11:09: toda fuera del congelador ✅; confirmar nevera)_ **10:00 · Todos los tarros (3 o 4) de crema de calabaza a la nevera.** Son de cristal: nada de agua caliente
-- [ ] _(11:09: fuera 1 bolsa; el anfitrión cree que no hay más: se cuenta con 1 y se pesa)_ **10:00 · Relleno del canelón a la nevera** (2 bolsas): se monta el mié 30 por la tarde (decidido el 27 dic)
+- [ ] _(11:09: fuera 1 bolsa; el anfitrión cree que no hay más: se cuenta con 1, de 750 g → 40 canelones de ~18 g)_ **10:00 · Relleno del canelón a la nevera** (2 bolsas): se monta el mié 30 por la tarde (decidido el 27 dic)
 - [ ] **Ferretería**: soplete de cartucho y 2 cartuchos
 - [ ] **Covirán**: hielo, 1 bolsa (las tostas de la tortilla las compra Clara)
 - [ ] Mañana · **compra fresca**: Frutería San Miguel (patatas Kennebec para la tortilla, patatas y zanahoria de la ensaladilla, cogollos, **30 huevos**, **tomates Raf**, limones, naranjas, cebolla, cebolla roja y ajo; ~~salmón ahumado~~ ya comprado). **Patata Kennebec: 2,5 kg**, por si son 4 tortillas (el pollo asado se compra el lun 28)
