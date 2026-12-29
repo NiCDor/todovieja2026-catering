@@ -11,7 +11,7 @@
 6. **Etiqueta cada bolsa** con plato, cantidad y fecha, **antes de llenarla** (vacía y seca: luego no se escribe bien; el anfitrión pide que se le recuerde siempre). Rotulador permanente **sobre cinta de carrocero** (directo en la bolsa se borra con la escarcha: pasó el 20 dic con los caldos). **22 dic, 20:56:** la cinta de carrocero **se despega** en el congelador → el anfitrión prueba con las **bolsas zip nuevas y el rotulador nuevo**, que pinta mejor. Ver el mié 23 cómo han aguantado.
 
 ## 📤 Sacado el mar 29 a las ~11:09 (dicho por el anfitrión)
-- **Caldo Chris Young: 5 bolsas de 1 L**, muy llenas (las notas decían 6; hacen falta ~3,75 L, así que llega).
+- **Caldo Chris Young: 5 bolsas de 1 L**, muy llenas. El anfitrión cree que no había más → **cuenta buena: 5** (las notas suman 2 + 2 + 2 = 6; sin aclarar dónde fue la otra). Hacen falta ~3,75 L: llega. Si alguna gelifica al descongelar, es del caldo de huesos.
 - **Crema de calabaza: toda.**
 - **Relleno del canelón: 1 bolsa** (cree que solo hay una; las notas del 21 y 22 dicen 2 llenas). [ ] Buscar la otra.
 - **Costilla: 3 bolsas.**
