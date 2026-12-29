@@ -230,7 +230,7 @@
 - [x] ✅ Mañana · **compra fresca** (66 €): Frutería San Miguel (patatas Kennebec para la tortilla, patatas y zanahoria de la ensaladilla, cogollos, **30 huevos**, **tomates Raf**, limones, naranjas, cebolla, cebolla roja y ajo; ~~salmón ahumado~~ ya comprado). **Patata Kennebec: 2,5 kg**, por si son 4 tortillas (el pollo asado se compra el lun 28)
 - [x] ✅ _(hecho; 1,236 kg, 14:28)_ **Coronation**: desmenuzar el pollo asado de Mercadona (ya no se asa en casa) + base de curry reducida → nevera
 - [x] ✅ (22, al hielo hacia las 13:00) **Al volver de la compra (~10:30)** · **Huevos pasteurizados en el roner**: 57 °C, 75 min, con cáscara → agua con hielo → nevera (**22**, por si son 4 tortillas: 12 + 5 yemas del tartar + 2 de la mayonesa de la ensaladilla + margen). **Primero los huevos y por la tarde la costilla**: mismo roner
-- [x] ✅ (cocido; comprobar que está en la nevera) **Ensaladilla, 1ª parte:** cocer patata, zanahoria y huevos duros → enfriar rápido → nevera, tapado (se mezcla el mié 30)
+- [x] ✅ _(en la nevera, 18:03; patata, zanahoria, un pelín de vinagre y el bote de aceitunas, ya mezclados)_ **Ensaladilla, 1ª parte:** cocer patata, zanahoria y huevos duros → enfriar rápido → nevera, tapado (se mezcla el mié 30)
 - [x] ✅ _(1,236 kg → 40 tostas de ~30 g; comprobar que está en la nevera)_ **Coronation** (en cuanto la base esté fría, sin esperar a la tarde): con la base ya fría, mezclarla con mayonesa de bote, yogur y el pollo (pasa del 30 al 29) → nevera
 - [ ] **Saam** (propuesto el 29: al roner a las **16:45** y ~1 h, porque la costilla ha salido hoy y seguirá medio congelada): bolsas al roner (~60 °C) → sacar el jugo → clarificar y reducir → nevera · deshuesar la costilla · mayonesa de chipotle **con mayonesa comercial** (ya hay)
 - [ ] **Por la tarde: ~~100~~ 52 gildas** (4 paquetes de boquerones; más ocuparían mucho en la nevera, dicho a las 18:02) (decidido por el anfitrión, 29 dic, 14:13; la sal de anchoa pasa al mié 30 por la noche; hora propuesta: 16:45–17:45, mientras la costilla está en el roner): apartar antes 1 bote de aceitunas y ~40 piparras
@@ -242,7 +242,7 @@
 **Mañana**
 - [ ] 9:00 · Pasar los **langostinos** y **4 bolsas de salmonete (3 de 6 y 1 de 5)** a la nevera (24 h; se sirven crudos, así que no antes). El salmonete, sobre rejilla y papel
 - [ ] Mientras: **patata de la tortilla: toda, 2,4 kg, para 4 tortillas** (pesarla ya frita y repartir en 4; ~245 g fritos por tortilla, propuesto) (pelador, AOVE a 180 °C, casi sin dorar) → táper con su aceite → nevera
-- [ ] **Ensaladilla, 2ª parte (10 min):** 3 huevos duros (bolsa amarilla) · mayonesa **sin vinagre** en principio (la patata ya lleva; probar) con huevo pasteurizado (cartón con P) y mezclar, todo frío → táper tapado, ≤ 4 °C
+- [ ] **Ensaladilla, 2ª parte (10 min; las aceitunas ya están echadas):** bonito escurrido (guardar su aceite para la mayonesa) · 3 huevos duros (bolsa amarilla) · mayonesa **sin vinagre** en principio (la patata ya lleva; probar) con huevo pasteurizado (cartón con P) y mezclar, todo frío → táper tapado, ≤ 4 °C
 - [ ] **Freír las cortezas de trigo, siempre después de la patata de la tortilla** (celíacas, 29 dic: ese aceite ya no vale para nada sin gluten) → **enfriar del todo** sobre papel → bolsa zip bien cerrada o táper hermético
 - [ ] 🖨️ **Imprimir las 4 hojas nuevas del jueves** (`imprimibles/Todovieja-jueves-31.pdf`), al ir a por el pan, y tirar las viejas
 - [ ] ⚠️ **Vino blanco:** queda muy poco (había ~100 ml y el coronation lleva 80) → comprar para la salsa de los gnocchi

@@ -14,6 +14,8 @@
 Patata enfriada rápido antes de mezclarla. Mayonesa con huevo pasteurizado. Nevera ≤ 4 °C y tandas pequeñas en la mesa (regla de 2 h).
 
 > 🥔 **Tanda real para el 31 (29 dic, dicho por el anfitrión):** 5 patatas medianas · **3 huevos duros** · 2–3 zanahorias (propuesto). Se cuece el 29; los huevos, enteros y con cáscara en la nevera hasta el 30, cuando se mezcla todo. Patata cocida **sin sal en el agua**; en templado, una pizca de sal y un chorrito de vinagre → **menos vinagre en la mayonesa** del 30, y probar antes de salar. Huevos, 12 min (no le gusta la yema cremosa). **📍 Los 3 huevos duros están en la nevera, en una bolsa zip amarilla, etiquetada con cinta de carrocero y con cáscara.** El huevo de la mayonesa, del cartón marcado con P.
+>
+> ✅ **29 dic, 18:03: patata, zanahoria, un pelín de vinagre y aceitunas, mezclados y en la nevera** (dicho por el anfitrión). **Falta el mié 30:** huevo duro, bonito y mayonesa. Probar antes de poner sal o vinagre.
 
 ## Ingredientes (tanda base del anfitrión)
 - Patatas: 3 medianas o 2 grandes
