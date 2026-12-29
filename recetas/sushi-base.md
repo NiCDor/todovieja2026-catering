@@ -81,7 +81,7 @@ Receta base (~200 ml), suficiente para los 80 nigiris:
 > Aguanta 1–2 semanas y mejora a las 24 h → **hacer el 30** (o el 22 antes de irte, si sobra tiempo).
 
 ## Estación de trabajo (día 31)
-> 🍚 **29 dic, dicho por el anfitrión sobre el arroz de ayer:** «está un poco demasiado seco ya». [ ] Confirmar si habla del momento de montar (2 h 45 de reposo previstas) o del que ha sobrado. **Propuesto para el 31:** paño bien húmedo pegado al arroz + film o tapa por encima, volver a humedecer el paño a las 14:20, y bolear primero la tanda 1 (la que más reposa). La fórmula no se cambia.
+> 🍚 **29 dic, dicho por el anfitrión sobre el arroz de ayer:** «está un poco demasiado seco ya». Se refiere al reposo largo (~2 h 45 previstas). **Reposo real el 31:** tanda 1, aliñada a las 13:05 → se bolea a las 15:10 (2 h 05) y se sirve a las 15:50 (2 h 45); tanda 2, aliñada a las 13:30 → 1 h 40 al empezar a bolear y 2 h 20 al servir. El 19 dic, 2 h con paño húmedo salió perfecto. **Propuesto para el 31:** paño bien húmedo pegado al arroz + film o tapa por encima, volver a humedecer el paño a las 14:20, y bolear primero la tanda 1 (la que más reposa). La fórmula no se cambia.
 >
 > 🧪 **28 dic, práctica:** el anfitrión tuvo que aplastar bastante las bolas para que no se desmoronaran; buen resultado, pero irregulares. En la bandeja de acero **se pegan un poco**. Propuesto, sin probar:
 > - **Formado:** bola sobre el primer tramo de los dedos (pegado a la palma), dedos juntos; 2–3 presiones firmes con índice y corazón, girando media vuelta. Plan B: film.
