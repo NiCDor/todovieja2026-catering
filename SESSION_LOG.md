@@ -666,3 +666,4 @@ Registro de sesiones de trabajo con Claude.
 - [ ] ¿Hojas nuevas del jueves? Las impresas 1 y 2 tienen horas antiguas de arroz, tortillas, croquetas y horno, y 3 tortillas en vez de 4
 - [ ] Segundos de soplete en la prueba · cuántas tablas de madera hay · espesante del ponzu
 - [ ] Clara: ~50 tostas sin gluten; quedan 11 huevos libres para sus postres
+- **13:41 · Caldo, crema, relleno y costilla, en la nevera ✅** (dicho por el anfitrión). Los caldos van en una bandeja y un poco de pie, porque no cabían; le preocupa que goteen fuera. Propuesto: doble bolsa (zip de 3 L) mientras siguen duros y mirarlos a media tarde, antes del evento y a la vuelta.
