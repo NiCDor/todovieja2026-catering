@@ -211,9 +211,9 @@
 - [x] **Bienvenuti in Italia** (Blasco de Garay, 26): pan pergamino ✅ y pasta del mac n cheese ✅
 - [x] ✅ **Mercadona:** todo lo pendiente, mañana (dicho por el anfitrión, 27 dic), con los **boquerones** (~50 filetes) para las gildas. También el **pollo asado** del coronation (al vacío: cerrado en la nevera hasta usarlo; mirar la fecha). **A Hermanos Ortiz ya no se va** (27 dic)
 - [ ] **Gildas** (100) → táper en nevera, **con un poco de su jugo** (pasan al 28; dicho por el anfitrión)
-- [ ] ⏭️ **Gildas:** esta noche si da tiempo; si no, el **mar 29 a las 12:45** (28 dic)
+- [ ] ⏭️ **Gildas:** no se hicieron el 28 → **mar 29 por la mañana**, mientras van el roner y la olla (dicho por el anfitrión, 11:11)
 - ~~**Nikiri**~~: ya no se hace; el salmonete lleva soja blanca y ponzu (28 dic)
-- [ ] **Sal de anchoa** → táper seco, fuera de la nevera
+- [ ] **Sal de anchoa** → táper seco, fuera de la nevera → no se hizo el 28: **mar 29 por la mañana**, con las gildas
 - [x] ✅ 🌙 **Prueba del salmonete y práctica de nigiri: en la cena** (dicho por el anfitrión, 28 dic). El arroz, aliñado **2 h 45 antes de cenar**, como la 1ª tanda del 31 (aliñada 13:05, servida 15:50). Cena 21:00–21:30 (dicho por el anfitrión): en Mercadona a las 17:24, se retrasa: remojo 18:00 · olla 18:25 · aliñar 18:45 · bolear 20:50 · cenar 21:30 → 2 h 45 de reposo, como la 1ª tanda del 31
 - [x] ✅ **Práctica de nigiri** (**250 g de arroz: una tanda exacta del 31**, 28 dic; agua 250 g · vinagre de ume 44 g · sal 6 g · azúcar 6 g, formado de 13 g, con pescado barato o atún congelado apto para crudo) · 🧪 **prueba del nigiri de salmonete** (primera vez): la **bolsa de 4 tiras** (**a la nevera el mismo 28 a primera hora**) · **sin arroz**: solo el lomo, cortes en la piel + soplete · **soplete listo**
 - [x] **Panic:** ✅ confirmado (27 dic): el molde de la recena (se recoge el 30) y el pan de semillas + 2 bastones (se recogen el 31)
