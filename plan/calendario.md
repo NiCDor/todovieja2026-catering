@@ -218,13 +218,13 @@
 - [x] ✅ **Práctica de nigiri** (**250 g de arroz: una tanda exacta del 31**, 28 dic; agua 250 g · vinagre de ume 44 g · sal 6 g · azúcar 6 g, formado de 13 g, con pescado barato o atún congelado apto para crudo) · 🧪 **prueba del nigiri de salmonete** (primera vez): la **bolsa de 4 tiras** (**a la nevera el mismo 28 a primera hora**) · **sin arroz**: solo el lomo, cortes en la piel + soplete · **soplete listo**
 - [x] **Panic:** ✅ confirmado (27 dic): el molde de la recena (se recoge el 30) y el pan de semillas + 2 bastones (se recogen el 31)
 - [x] Cárnico: ✅ **encargado (23 dic) y confirmado (27 dic): el 31 a las 9:00 se recoge todo**: croquetas, **lomo alto y wagyu fileteado** y **el tartar cortado a cuchillo**, en el paseo de Laika
-- [ ] Noche: pasar a la nevera la **costilla del saam** (sin abrir la bolsa)
+- [x] ~~Noche: pasar a la nevera la **costilla del saam**~~ → salió del congelador el **mar 29 a las ~11:09**, 3 bolsas (sin abrirlas)
 
 ### Mar 29 · Mañana y tarde
 🖨️ **Hojas para la pared, mar 29 y mié 30** → [`imprimibles/Todovieja-martes-29-y-miercoles-30.pdf`](imprimibles/Todovieja-martes-29-y-miercoles-30.pdf). **Mandan sobre las horas de esta lista** (28 dic).
-- [ ] ⚠️ **10:00 · Caldo a la nevera, cada bolsa dentro de un bol o táper.** **Nunca metiendo la bolsa en agua**: van muy llenas y se pueden romper (preocupa al anfitrión: recordárselo). Lento, en nevera, hasta el 31
-- [ ] **10:00 · Todos los tarros (3 o 4) de crema de calabaza a la nevera.** Son de cristal: nada de agua caliente
-- [ ] **10:00 · Relleno del canelón a la nevera** (2 bolsas): se monta el mié 30 por la tarde (decidido el 27 dic)
+- [ ] ⚠️ _(11:09: 5 bolsas fuera del congelador ✅; confirmar que cada una está en su bol, en la nevera)_ **10:00 · Caldo a la nevera, cada bolsa dentro de un bol o táper.** **Nunca metiendo la bolsa en agua**: van muy llenas y se pueden romper (preocupa al anfitrión: recordárselo). Lento, en nevera, hasta el 31
+- [ ] _(11:09: toda fuera del congelador ✅; confirmar nevera)_ **10:00 · Todos los tarros (3 o 4) de crema de calabaza a la nevera.** Son de cristal: nada de agua caliente
+- [ ] _(11:09: fuera 1 bolsa; las notas dicen 2, buscar la otra)_ **10:00 · Relleno del canelón a la nevera** (2 bolsas): se monta el mié 30 por la tarde (decidido el 27 dic)
 - [ ] **Ferretería**: soplete de cartucho y 2 cartuchos
 - [ ] **Covirán**: hielo, 1 bolsa (las tostas de la tortilla las compra Clara)
 - [ ] Mañana · **compra fresca**: Frutería San Miguel (patatas Kennebec para la tortilla, patatas y zanahoria de la ensaladilla, cogollos, **30 huevos**, **tomates Raf**, limones, naranjas, cebolla, cebolla roja y ajo; ~~salmón ahumado~~ ya comprado). **Patata Kennebec: 2,5 kg**, por si son 4 tortillas (el pollo asado se compra el lun 28)
@@ -232,7 +232,7 @@
 - [ ] **Al volver de la compra (~10:30)** · **Huevos pasteurizados en el roner**: 57 °C, 75 min, con cáscara → agua con hielo → nevera (**22**, por si son 4 tortillas: 12 + 5 yemas del tartar + 2 de la mayonesa de la ensaladilla + margen). **Primero los huevos y por la tarde la costilla**: mismo roner
 - [ ] **Ensaladilla, 1ª parte:** cocer patata, zanahoria y huevos duros → enfriar rápido → nevera, tapado (se mezcla el mié 30)
 - [ ] **Coronation**: con la base ya fría, mezclarla con mayonesa de bote, yogur y el pollo (pasa del 30 al 29) → nevera
-- [ ] **Saam**: bolsas al roner (~60 °C) → sacar el jugo → clarificar y reducir → nevera · deshuesar la costilla · mayonesa de chipotle **con mayonesa comercial** (ya hay)
+- [ ] **Saam** (propuesto el 29: al roner a las **16:45** y ~1 h, porque la costilla ha salido hoy y seguirá medio congelada): bolsas al roner (~60 °C) → sacar el jugo → clarificar y reducir → nevera · deshuesar la costilla · mayonesa de chipotle **con mayonesa comercial** (ya hay)
 - [ ] **Las dos vinagretas** del cogollo → frascos, nevera (pasan del 30 al 29, 27 dic)
 - [ ] **Preparar la estación del 31**: copitas, cucharitas, palillos, bandejas, tabla del lomo, termo del caldo. Dejar cada bandeja con una nota de qué va en ella
 - [ ] **Chequeo de herramientas y utensilios del 31**: repasar receta por receta lo que hace falta (olla exprés, roner, termómetro, soplete, báscula, pelador, cebollero afilado, mangas, espátula del arroz, bol del tezu, cucharones, **abanico (pedírselo a Clara)**, papel, film, guantes…) y dejarlo a mano y localizado

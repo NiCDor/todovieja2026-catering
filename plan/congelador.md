@@ -10,6 +10,12 @@
 5. **Nunca meter algo caliente.** Primero se enfría en nevera o con baño de hielo (ver `../seguridad.md`). Mete poco cada vez para no subir la temperatura de lo que ya está congelado.
 6. **Etiqueta cada bolsa** con plato, cantidad y fecha, **antes de llenarla** (vacía y seca: luego no se escribe bien; el anfitrión pide que se le recuerde siempre). Rotulador permanente **sobre cinta de carrocero** (directo en la bolsa se borra con la escarcha: pasó el 20 dic con los caldos). **22 dic, 20:56:** la cinta de carrocero **se despega** en el congelador → el anfitrión prueba con las **bolsas zip nuevas y el rotulador nuevo**, que pinta mejor. Ver el mié 23 cómo han aguantado.
 
+## 📤 Sacado el mar 29 a las ~11:09 (dicho por el anfitrión)
+- **Caldo Chris Young: 5 bolsas de 1 L**, muy llenas (las notas decían 6; hacen falta ~3,75 L, así que llega).
+- **Crema de calabaza: toda.**
+- **Relleno del canelón: 1 bolsa** (cree que solo hay una; las notas del 21 y 22 dicen 2 llenas). [ ] Buscar la otra.
+- **Costilla: 3 bolsas.**
+
 ## 🎛️ Panel del Haier (22 dic)
 - ✅ **Puesto el mar 22 a las ~15:40:** congelador a −20 °C y Super Freeze encendido (visto en foto; Eco y Holiday apagados). Se apagará solo hacia las **17:40 del jue 24** y seguirá a −20 °C. **23 dic, 23:01:** hace ruido y el anfitrión se va 4 días; recomendado **dejarlo puesto**, que se apaga solo.
 - **Modelo: Haier HDPW7620ANPK** (2D 60 Series 7 Pro, No Frost, Wi-Fi).
