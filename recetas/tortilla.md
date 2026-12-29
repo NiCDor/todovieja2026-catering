@@ -14,6 +14,8 @@
 | Cantidad 35 pax | **4 tortillas pequeñas × 12 trozos = 48 bocados** (29 dic) |
 | Delegable | Cortar y emplatar: sí |
 
+> 📍 **Huevos pasteurizados (29 dic): 22, sin fisuras**, en su cartón marcado «P · 29» (la P va en el cartón, no en los huevos). En ese cartón, ninguno más.
+
 ## Ingredientes (por tortilla)
 - Patata: **objetivo ~480 g sin pelar** (decidido el 19 dic; antes 600–700 g). **Kennebec** (la favorita: es la que menos dora y queda más clara); si no hay, **Spunta**
 - **3 huevos** (los de siempre, medianos-grandes)
