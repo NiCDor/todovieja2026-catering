@@ -46,5 +46,5 @@
 - Exprés **~40 min desde que sube la válvula** (+5 min por un corte de luz). **Se quedaron poco melosas** → cocción extra con la olla abierta y agua (~19:00–19:55) → **más tiernas** ✅ → ❄️.
 
 ## Si hacen falta el 31
-- Decidir el **29**: si hay pinta de necesitarlas, pasar a la nevera (24–36 h).
+- ✅ **Decidido (29 dic): salen a la nevera la noche del mar 29, con el rabo.** [ ] Falta decidir si llevan parmentier o solo pan.
 - Calentar tapadas hasta que hiervan. Se pueden servir cortadas en trozos con su salsa y pan, o deshilachadas sobre pan o nachos.

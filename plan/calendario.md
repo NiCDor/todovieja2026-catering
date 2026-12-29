@@ -236,6 +236,7 @@
 - [ ] **Las dos vinagretas** del cogollo → frascos, nevera (pasan del 30 al 29, 27 dic)
 - [ ] **Preparar la estación del 31**: copitas, cucharitas, palillos, bandejas, tabla del lomo, termo del caldo. Dejar cada bandeja con una nota de qué va en ella
 - [ ] **Chequeo de herramientas y utensilios del 31**: repasar receta por receta lo que hace falta (olla exprés, roner, termómetro, soplete, báscula, pelador, cebollero afilado, mangas, espátula del arroz, bol del tezu, cucharones, **abanico (pedírselo a Clara)**, papel, film, guantes…) y dejarlo a mano y localizado
+- [ ] Noche: pasar a la nevera el **rabo** y las **2 bolsas de carrilleras** (las dos cosas a la vez, dicho por el anfitrión, 29 dic)
 - [ ] Noche: pasar a la nevera el **aceite de albahaca** (el salmonete, mejor el 30 a las 9:00) (⚠️ está en el congelador desde el 21 dic, en bote de cristal: **no olvidar sacarlo**)
 
 ### Mié 30 · Mañana y tarde · la víspera
@@ -245,7 +246,7 @@
 - [ ] **Ensaladilla, 2ª parte (10 min):** mayonesa de huevo pasteurizado y mezclar, todo frío → táper tapado, ≤ 4 °C
 - [ ] **Freír las cortezas de trigo** → **enfriar del todo** sobre papel → bolsa zip bien cerrada o táper hermético
 - [ ] **Salsa de los gnocchi** ×1 (40 gnocchi): hacerla hoy entera hasta triturar, **sin nata** → nevera; el 31 se calienta y se añade la nata. Con lo aprendido en Guadalajara (cambio del 22 dic: ya no se congela)
-- [ ] **Parmentier de las carrilleras** (~1 kg de patata) → nevera con film pegado al puré · carrilleras: pasarlas a la nevera la noche del 29 (solo si se prevé que hagan falta)
+- [ ] **Parmentier de las carrilleras** (~1 kg de patata) → nevera con film pegado al puré · carrilleras: a la nevera la noche del 29, con el rabo (decidido). El puré es opcional: sin él, van con pan
 
 **Tarde**
 - [ ] ~~Croquetas en Cárnico~~ (se recogen el 31 con el resto, decidido el 18 dic) · **pan de molde de Panic** (recena; el de semillas y los bastones, el 31)

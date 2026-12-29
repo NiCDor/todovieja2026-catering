@@ -39,7 +39,7 @@
 | Caldo (tanda 1 + tanda 2 + Chris Young; **no más tandas**) | tanda 2: 4,5 bolsas de 1 L + tanda 1 + Chris Young | ~6 L | 17, 18 | 29 (nevera) |
 | Huesos crudos de la tanda 2 (temporal) | bolsas | ~4 L | 16 | 17 (nevera) → se liberan el 18 |
 | Rabo deshuesado + jugo (1 kg en crudo) | 1 bolsa plana | 1 L | 18 | 29 noche |
-| Carrilleras de ternera (reserva) | 2 bolsas | 2 L | 18 | 30 (solo si se prevé que hagan falta) |
+| Carrilleras de ternera (reserva) | 2 bolsas | 2 L | 18 | **29 noche**, con el rabo (decidido el 29) |
 | Crema calabaza (**chupitos**) | **2 tarros grandes de aceitunas** + tanda 3 (1 o 2 tarros) | ~1,5 L o algo más | 19 ✅ · 23 ✅ (falta saber si 1 o 2 tarros) | **29 a las 10:00** (nevera) |
 | Patatas fritas (triple cocción) | ❄️ **5 bolsas de ~236 g** (~1,2 kg; 2 kg en crudo) | ~2,5 L | 18 ✅ | **No**: se fríen congeladas |
 | Gnocchi (**80**: 40 Todovieja + 20 Nochebuena + 20 Navidad) | 2 bolsas zip de 40 | 1 L | **21 ✅** | **No**: se cuecen congelados |
