@@ -13,7 +13,7 @@
 ## 📤 Sacado el mar 29 a las ~11:09 (dicho por el anfitrión)
 - **Caldo Chris Young: 6 bolsas de 1 L**, muy llenas: 5 y otra que apareció después (de caldo). Cuadra con las notas. Hacen falta ~3,75 L: sobra. Quedan otras 2 bolsas, de los otros caldos. Si alguna gelifica al descongelar, es de huesos.
 - **Crema de calabaza: toda.**
-- **Relleno del canelón: 1 bolsa de 750 g**, que da para 40 canelones de ~18 g. **La segunda ha aparecido** (11:14): eran 2, como decían las notas. Propuesto: dejarla congelada, de reserva.
+- **Relleno del canelón: 1 bolsa de 750 g**, que da para 40 canelones de ~18 g. **La segunda ha aparecido** (11:14): eran 2, como decían las notas. **13:42: ya no está en el congelador, «está en su sitio»** → se entiende que en la nevera, con la otra.
 - **Costilla: 3 bolsas.**
 
 ## 🎛️ Panel del Haier (22 dic)
