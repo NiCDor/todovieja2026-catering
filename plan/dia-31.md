@@ -131,7 +131,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 | 2 | | _Crema en chupitos_ |
 | 3 | **Gnocchi**: cocer congelados en tandas → a la salsa | _A las cucharitas_ |
 | 4 | **Lomo alto**: sellar 30 s por lado → reposo 5 min → cortar fino · **patatas fritas** (3 min 30 s, congeladas) → a fuentes | _Plato caliente y servir al momento_ |
-| 5 | **Saam** | _Montar en hoja de cogollo con mayonesa de chipotle y cebolla encurtida_ |
+| 5 | **Saam** | _Hoja de cogollo → costilla templada → 1 cucharadita de salsa templada → cebolla encurtida escurrida → punto de chipotle_ |
 | 6 | | _Tarta de queso de Toti, antes de las 23:30_ |
 
 ### Recena (1 de enero, 2:00–3:00)

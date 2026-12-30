@@ -11,8 +11,9 @@
 | Delegable | **Montaje sí** (hoja + costilla + mayo + cebolla encurtida) |
 
 > 🔄 **30 dic, 21:12 · Más salsa y costilla tostada** (dicho por el anfitrión; quedó muy poca salsa) · **manda sobre lo de abajo.**
-> - **Esta noche:** mezclar la reducción que hay con **~600 ml de caldo de huesos** (ya descongelado), colado, y reducir en cazo ancho hasta que nape (~100–150 ml, estimado). **Sin sal hasta el final.** Frasco → nevera.
+> - **Esta noche:** mezclar la reducción que hay con **~600 ml de caldo de huesos** (ya descongelado), colado, y reducir en cazo ancho hasta que nape ligeramente (~200–250 ml). **Sin sal hasta el final.** Frasco → nevera.
 > - **El 31:** la costilla **no se guarda dentro de la salsa**: se calienta, se **tuesta en la plancha** y se **glasea al final**, con la reducción caliente, 2–3 manos.
+> - ✅ **Montaje (dicho por el anfitrión, 21:13):** hoja de cogollo → costilla templada → **una cucharadita de salsa templada**, nunca caliente, que mustia la hoja → **cebolla encurtida** bien escurrida → punto de chipotle arriba. Con 35 cucharaditas (~175 ml) más el glaseado, dejar **~200–250 ml** de salsa, no menos (calculado). Mantenerla al baño maría suave: fría, se gelifica.
 > - Orden propuesto: 22:00 horno a 180 °C, tapada y sin salsa → ~22:45, plancha del lomo, bien caliente, ~1 min por lado, en piezas grandes → pintar fuera del fuego → cortar → montar. El soplete, solo si hace falta.
 
 ## Montaje del bocado
