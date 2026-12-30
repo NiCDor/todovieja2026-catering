@@ -255,7 +255,7 @@
 > | **20:00–21:30** | **Laika y compra: soja sin gluten (más), wasabi sin gluten (el de casa es muy antiguo), 2 bolsas de hielo** |
 > | 21:30 | Cambiar el papel del salmonete y los langostinos, y secar la piel · **cena hasta las 23:00** |
 > | 23:00 | **Canelones** (placas, bechamel y montaje) · bandejas y herramientas: hoy si da tiempo; si no, el jueves de 10:30 a 11:30 (propuesto) |
-> | 23:00 | ~~Cortar el salmón ahumado~~ ✅ ya cortado (dicho a las 18:25) · aliño del tartar |
+> | 23:00 | ~~Cortar el salmón ahumado~~ ✅ viene cortado en lomitos y al vacío: no se abre hasta servir · aliño del tartar |
 > | Antes de las 23:30 | Langostinos: probar a quitar la cabeza a uno; si sale la tripa, a todos → basura |
 > | 23:30 | Sal de anchoa · hornazos a la nevera |
 > | 00:15 | Checklist 2 y repasar las hojas del jueves · a dormir a la 1:00 como tarde |
@@ -283,7 +283,7 @@
 - [ ] **~13:00 (propuesto) · Las dos vinagretas del cogollo** → frascos con su nombre, nevera (vienen del 29)
 - [ ] **~13:10 (propuesto) · Mayonesa de chipotle** del saam, con mayonesa comercial → nevera (viene del 29)
 - [x] ~~12:15 · Ponzu espeso~~ → **no se hace** (10:05): el ponzu que tiene ya es espeso y va tal cual. [ ] Mirar si lleva trigo
-- [x] ✅ _(ya cortado, dicho el 30 a las 18:25)_ **Abrir y cortar el salmón ahumado** (~19:30, no antes) → film pegado al salmón, bien cerrado → lo más frío de la nevera (≤ 4 °C)
+- [x] ✅ _(viene cortado en lomitos y al vacío; no se abre hasta el 31)_ **Abrir y cortar el salmón ahumado** (~19:30, no antes) → film pegado al salmón, bien cerrado → lo más frío de la nevera (≤ 4 °C)
 - [ ] **Tartar**: preparar el aliño seco (Dijon, Worcestershire, Tabasco). El picado, el **jueves por la mañana** (decidido el 22 dic, 21:23)
 - [ ] **Hielo: 2 bolsas** para el 31 (langostino y tartar)
 - [ ] **Noche: sal de anchoa** (dicho por el anfitrión, 29 dic; hora propuesta: ~20:00) → **enfriar del todo** → bote bien cerrado, seco, fuera de la nevera
@@ -318,7 +318,7 @@ _¿Está comprado?_
 - _El 31 se recoge:_ Cárnico (croquetas, tartar, wagyu, lomo alto) y Panic (pan de semillas y 2 barras). No tienen que estar en casa.
 
 ### Jue 31 · Servicio
-- **9:00–10:30 · Laika, Cárnico y Panic** (30 dic; Panic cree que entrega desde las 10:00) → 10:30 carne a la nevera y salar el lomo alto
+- **9:00–10:30 · Laika, Cárnico y Panic** (30 dic; Panic cree que entrega desde las 10:00) → 10:30 carne a la nevera y salar el lomo alto → **salón y audio, hasta las 11:30** (~1 h, pedida por el anfitrión; hora propuesta)
 
 → ver [`dia-31.md`](dia-31.md)
 
