@@ -56,7 +56,8 @@
 ### Fuera de la web
 | | Pescado | Marisco | Gluten | Carne | Huevo | Aviso |
 |---|---|---|---|---|---|---|
-| Recena: sándwich de pavo y emmental, hornazo | no | no | **SÍ** | **SÍ** | ❓ | Sin versión sin gluten prevista |
+| Recena: hornazo | no | no | **SÍ** | **SÍ** | **SÍ** | Sin versión sin gluten prevista |
+| Recena: sándwich de pavo y emmental | no | no | **SÍ** | **SÍ** | no | Sin versión sin gluten prevista |
 | Carrilleras (reserva) con puré en copos | no | no | ❓ | **SÍ** | no | El guiso no lleva harina (29 dic). Mirar la etiqueta del puré. Con pan, lleva gluten |
 | Pan de la carne (cena) | no | no | **SÍ** | no | no | En bandeja aparte de la carne |
 | Chuches | ❓ | ❓ | ❓ | ❓ | ❓ | Mirar bolsas (trigo y gelatina) |
