@@ -17,7 +17,7 @@
 
 > 🔄 **Salsa, decidido el 22 dic (21:00) · manda sobre el resto de la ficha:** no se congela. **1)** ×1 en Guadalajara, en la cocina de la suegra, para los 40 gnocchi de la familia: es la prueba. **2)** ×1 para los 40 del 31, el **mié 30**, sin nata → nevera; la nata, el 31 al calentarla. **×1** = 1 cebolla pequeña, 1 diente de ajo, 2 cdas de tomate concentrado, 60–80 ml de vino, 50–60 ml de agua, 150–200 ml de nata.
 
-> 🍅 **Salsa del 30 (en marcha a las ~17:00) · manda sobre lo anterior:** la de Guadalajara le supo **demasiado intensa**. Hoy: 1 cebolla **roja**, 2 dientes de ajo pequeños, **cero sal** (se ajusta el 31, con la nata), 1½ cdas de concentrado en vez de 2 (propuesto), ~60 ml de vino bien reducido y **~60 ml de caldo Aneto en lugar de agua**, a la baja. Triturar → nevera. [ ] Confirmar cómo ha quedado.
+> 🍅 **Salsa del 30 (en marcha a las ~17:00) · manda sobre lo anterior:** la de Guadalajara le supo **demasiado intensa**. Hoy: 1 cebolla **roja**, 2 dientes de ajo pequeños, **cero sal** (se ajusta el 31, con la nata), 1½ cdas de concentrado en vez de 2 (propuesto), ~60 ml de vino bien reducido y **~60 ml de caldo Aneto en lugar de agua**, a la baja. Triturar → nevera. **Real:** 100 ml de vino y 100 ml de Aneto (la de la prueba quedó muy sólida), ~3 min a fuego tras el caldo. Se deja templar antes de triturar. [ ] Triturar y a la nevera.
 
 > 🧮 **Tanda del sáb 19 (18 dic): receta ×1,6 → ~80 gnocchi.** Puré asado ~535 g (~215 g calabaza-zanahoria + ~320 g patata) → en crudo **~350 g de calabaza+zanahoria y ~450 g de patata harinosa**; harina ~155–160 g (+ extra para la encimera); **2 yemas** pequeñas (o 1 grande); parmesano de casa, sal y nuez moscada al gusto.
 

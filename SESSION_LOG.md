@@ -719,3 +719,6 @@ Registro de sesiones de trabajo con Claude.
 - **17:12 (mié 30) · Hecho y en la nevera:** ensaladilla (~2 kg), salmonete (4 capas) y langostinos (rejilla, sin hielo; etiqueta comprobada). **Cortezas:** ~53, en 2 bolsas. **En marcha:** salsa de los gnocchi, más suave que la de Guadalajara (menos concentrado, Aneto en vez de agua, sin sal). **Mayonesa de chipotle:** casera. Detalle en cada ficha.
 - **Vinagretas del cogollo:** calculadas las cantidades para el 31 (~375 ml la de miso, ~320 ml la de mostaza). Sin hacer todavía.
 - **Huevos pasteurizados:** 22, menos 1 de la ensaladilla y 1 del chipotle = 20; para el 31 hacen falta 12 de tortilla y hasta 5 de tartar.
+- **18:05 (mié 30) · Hecho:** vinagreta de miso y mayonesa de chipotle (muy picante: poca cantidad). **En marcha:** vinagreta de mostaza y salsa de los gnocchi, pendiente de triturar. **Quedan:** mac and cheese y canelones.
+- **Biberones del 31** (decidido por el anfitrión): pequeño, ponzu · mediano, aceite de albahaca (sacarlo de la nevera un rato antes) · grande, mayonesa de chipotle.
+- **Basura:** según la búsqueda hecha por voz, no hay recogida la noche del 31 ni el 1 por la mañana y por la tarde; vuelve la noche del 1. La última es la de hoy, a las 23:30.

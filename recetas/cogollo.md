@@ -18,6 +18,9 @@
 > - **Comida, 36 cuartos (9 cogollos), ~375 ml:** miso 4–5 cdas · zumo 9 cdas (~135 ml, unas 2 naranjas) · vinagre de arroz 3–4 cdas · girasol 7–8 cdas (~110 ml) · sésamo tostado 2 cdtas, probando.
 > - **Cena, 30 cuartos (7–8 cogollos), ~320 ml:** vinagre de manzana 5 cdas · mostaza a la antigua 2 cdas · miel 2–3 cdtas · agua 3–4 cdas · AOVE suave 10 cdas (~150 ml) · sal y pimienta.
 
+> ✅ **Miso, hecha el 30:** algo menos de medio litro, en tarro de 65 cl. 4 soperas de miso, el zumo de naranja y media, **6 de vinagre de arroz** (4 y luego 2 más, a su gusto), 8 de girasol y el sésamo tostado. Sabe bastante a sésamo; le gusta.
+> ⏳ **Mostaza (30 dic, en marcha):** con vinagre de manzana sin filtrar y AOVE arbequina, en otro tarro de 65 cl.
+
 ## Comida · vinagreta fina de miso, naranja y sésamo
 > ✅ **Prueba del 19 dic (comida con los padres): un éxito.** Aprendizajes:
 > - **Vinagre: un buen chorro, generoso** (más que las 1–2 cdas de la tabla). Ajustar probando.

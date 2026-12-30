@@ -42,7 +42,7 @@ Decidido: **se congela todo junto** (carne + jugo en la misma bolsa) y el jugo s
 - (Si no se hizo el 30) deshuesar → porcionar en bocados → glasear con la reducción → **soplete o grill** para caramelizar. Servir templado.
 
 ## Mayonesa de chipotle (si da tiempo)
-- 🔄 **30 dic: la hace casera** (dicho por el anfitrión), con 1 huevo pasteurizado del cartón con P y girasol, no con la de bote.
+- 🔄 **30 dic: la hace casera** (dicho por el anfitrión), con 1 huevo pasteurizado del cartón con P y girasol, no con la de bote. **Hecha:** muy espesa (foto), **muy picante** (previstos 2 chipotles) → un punto pequeño en cada saam; algo sosa, a falta de ajustar la sal. Va en el **biberón grande** → nevera.
 - Mayonesa (comercial o con huevo pasteurizado) + **chipotle seco puro** (29 dic: no es en adobo) → propuesto: quitar rabo y semillas, 20–30 min en agua caliente, escurrir y triturar fino; empezar con 1 por cada 150 g de mayo y probar + unas gotas de lima o limón. Se hace el **30** y se guarda en manga o biberón en la nevera.
 
 ## Punto fresco · encurtido de cebolla roja ✅
