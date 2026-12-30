@@ -1,6 +1,6 @@
 # Base de sushi: arroz (shari), salsa nikiri y estación
 
-> 🌾 **29 dic: en los nigiris, solo soja sin gluten** (el ponzu es comprado: a las celíacas, no; 30 dic). La shiro shoyu y la uzukuchi llevan trigo: no se usan el 31.
+> 🌾 **29 dic: en los nigiris, solo soja sin gluten** (el «ponzu» es yuzu con azúcar, sin gluten; 30 dic). La shiro shoyu y la uzukuchi llevan trigo: no se usan el 31.
 
 Común a los dos nigiris: [salmonete](nigiri-salmonete.md) y [wagyu](nigiri-wagyu.md).
 

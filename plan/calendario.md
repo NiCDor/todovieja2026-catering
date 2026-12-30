@@ -282,7 +282,7 @@
 - [x] ✅ _(10:04: hay ~100 ml en casa, sin gluten seguro; compra más en el paseo de las 20:00, con el wasabi sin gluten)_ **Soja sin gluten** (nigiris, ponzu y tartar especial, 29 dic)
 - [ ] **~13:00 (propuesto) · Las dos vinagretas del cogollo** → frascos con su nombre, nevera (vienen del 29)
 - [ ] **~13:10 (propuesto) · Mayonesa de chipotle** del saam, con mayonesa comercial → nevera (viene del 29)
-- [x] ~~12:15 · Ponzu espeso~~ → **no se hace** (10:05): el ponzu que tiene ya es espeso y va tal cual. [ ] Mirar si lleva trigo
+- [x] ~~12:15 · Ponzu espeso~~ → **no se hace** (10:05): el ponzu que tiene ya es espeso y va tal cual. [x] Es yuzu con sirope de azúcar, sin trigo
 - [x] ✅ _(viene cortado en lomitos y al vacío; no se abre hasta el 31)_ **Abrir y cortar el salmón ahumado** (~19:30, no antes) → film pegado al salmón, bien cerrado → lo más frío de la nevera (≤ 4 °C)
 - [ ] **Tartar**: preparar el aliño: Dijon, **soja sin gluten (sin Perrins)**, Tabasco y las 5 yemas pasteurizadas → nevera. El picado, el **jueves por la mañana** (decidido el 22 dic, 21:23)
 - [ ] **Hielo: 2 bolsas** para el 31 (langostino y tartar)
