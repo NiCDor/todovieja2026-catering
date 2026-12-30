@@ -249,7 +249,7 @@
 > | ✅ | Cortezas de trigo: 2 bolsas, ~53 |
 > | ✅ | Ensaladilla, ~2 kg → nevera |
 > | ⏳ ~17:00 | Salsa de los gnocchi, sin nata |
-> | Después | 2 vinagretas · mayonesa de chipotle (casera) |
+> | ✅ 18:20 | 2 vinagretas · mayonesa de chipotle (casera) → nevera |
 > | **14:30–16:00** | **Comer y descansar** |
 > | 16:00 | Mac and cheese |
 > | 17:00 | Placas y bechamel |
