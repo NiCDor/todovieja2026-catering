@@ -248,16 +248,13 @@
 > | ✅ | Salmonete, en 4 capas; langostinos, sobre rejilla · ~~separar en 2 capas con papel · langostinos: mirar el papel~~ |
 > | ✅ | Cortezas de trigo: 2 bolsas, ~53 |
 > | ✅ | Ensaladilla, ~2 kg → nevera |
-> | ⏳ ~17:00 | Salsa de los gnocchi, sin nata |
+> | ✅ | Salsa de los gnocchi, triturada → nevera |
 > | ✅ 18:20 | 2 vinagretas · mayonesa de chipotle (casera) → nevera |
 > | **14:30–16:00** | **Comer y descansar** |
-> | 16:00 | Mac and cheese |
-> | 17:00 | Placas y bechamel |
-> | 17:45 | Montar los canelones |
-> | 18:30 | Bandejas del 31 y chequeo de herramientas |
-> | 19:30 | Checklist 1 |
+> | **18:24** | 🔄 **Reorganizado:** Mercadona (~30 min) y **mac and cheese** antes de las 20:00 |
 > | **20:00–21:30** | **Laika y compra: soja sin gluten (más), wasabi sin gluten (el de casa es muy antiguo), 2 bolsas de hielo** |
 > | 21:30 | Cambiar el papel del salmonete y los langostinos, y secar la piel · **cena hasta las 23:00** |
+> | 23:00 | **Canelones** (placas, bechamel y montaje) · bandejas y herramientas: hoy si da tiempo; si no, el jueves de 10:30 a 11:30 (propuesto) |
 > | 23:00 | Cortar el salmón ahumado · aliño del tartar |
 > | Antes de las 23:30 | Langostinos: probar a quitar la cabeza a uno; si sale la tripa, a todos → basura |
 > | 23:30 | Sal de anchoa · hornazos a la nevera |
