@@ -18,6 +18,7 @@
 - [ ] Por confirmar: si se mantienen los 5 sándwiches o se hacen menos.
 
 ## Ingredientes
+- ✅ **30 dic, 10:15: recogidos los 2 moldes de Panic. No se congelan** (no caben, y lo prefiere fresco): en una **fresquera, dentro de un armario**. Otras veces le ha durado una semana así. No meterlos en la nevera (se endurecen antes); cortar el pan al usarlo si viene entero.
 - **Pan de molde de Panic: 1 molde** (hacen falta 10 rebanadas) · miércoles o viernes → recoger el **30** (el de semillas, el 31)
 - **Queso emmental en lonchas: ~10 lonchas (~200 g)**, 2 por sándwich
 - **Pavo en lonchas: ~10–15 lonchas (~150 g)**, 2–3 por sándwich

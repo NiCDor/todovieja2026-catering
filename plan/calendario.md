@@ -243,7 +243,7 @@
 >
 > | Hora | Qué |
 > |---|---|
-> | Al salir a imprimir | Pan de molde en Panic (2), si puede ser |
+> | ✅ 10:15 | Pan de molde de Panic, 2 moldes, recogidos → fresquera, en un armario (no se congelan) |
 > | 11:00 | Patata de las 4 tortillas |
 > | 12:00 | Salmonete: separar en 2 capas con papel · langostinos: mirar el papel |
 > | 12:15 | Cortezas de trigo (siempre después de la patata) |

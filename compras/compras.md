@@ -115,7 +115,7 @@
 > - [ ] **Si aparece:** goma xantana (ponzu) · ~~patata Agria 1 kg~~ · 🟢 puré de patata en copos, natural (Covirán, 29 dic)
 > - [ ] **Clara:** tostas sin gluten de Mercadona (**~50**: son 4 tortillas; propuesto el 29 dic: **~60**, para las celíacas en ensaladilla, coronation y tartar) · servilletas, palillos, papel, film, aluminio, bolsas de basura, chuches · lo de sus postres
 > - [ ] **Mié 30, paseo de las 20:00:** **soja sin gluten**, más (hay ~100 ml) · **wasabi sin gluten**, nuevo · hielo, 2 bolsas
-> - [ ] **Mié 30:** ~~vino blanco~~ ✅ hay de sobra · pan de molde en Panic
+> - [ ] **Mié 30:** ~~vino blanco~~ ✅ hay de sobra · ~~pan de molde en Panic~~ ✅ 2 moldes, recogidos (falta el tique)
 
 **Covirán** (10 min)
 - ~~Crackers de maíz~~ → tostas sin gluten de Mercadona, las compra Clara
@@ -142,7 +142,7 @@
 - [ ] Pollo del coronation → **Mercadona, el lun 28: pollo ya asado, en 4 trozos, 1 pollo entero** (cambio del 21 dic: ya no de Cárnico; si se llegó a encargar allí, anularlo)
 
 ## Mié 30 · Recoger (tarde)
-- [ ] **Panic**: **pan de molde para la recena** (el 30 es miércoles: hay). El **pan de semillas y los 2 bastones, el 31**
+- [x] ✅ **Panic**: **pan de molde para la recena** (el 30 es miércoles: hay). El **pan de semillas y los 2 bastones, el 31**
 
 **Cárnico**
 - [ ] ~~Croquetas~~ → se recogen el 31 con lomo alto, wagyu y tartar
