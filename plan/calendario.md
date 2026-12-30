@@ -318,7 +318,7 @@ _¿Está comprado?_
 - _El 31 se recoge:_ Cárnico (croquetas, tartar, wagyu, lomo alto) y Panic (pan de semillas y 2 barras). No tienen que estar en casa.
 
 ### Jue 31 · Servicio
-- **9:00–10:30 · Laika, Cárnico y Panic** (30 dic; Panic cree que entrega desde las 10:00) → 10:30 carne a la nevera y salar el lomo alto → **salón y audio, hasta las 11:30** (~1 h, pedida por el anfitrión; hora propuesta)
+- **9:00–10:30 · Laika, Cárnico y Panic** · 🍋 **8 limas** (30 dic; Panic cree que entrega desde las 10:00) → 10:30 carne a la nevera y salar el lomo alto → **salón y audio, hasta las 11:30** (~1 h, pedida por el anfitrión; hora propuesta)
 
 → ver [`dia-31.md`](dia-31.md)
 

@@ -1,5 +1,7 @@
 # Mac n cheese (medio kilo de queso)
 
+> ⏳ **30 dic, 20:34 · En marcha:** salsa hecha con todo el queso ya fundido; pasta (riccioli nº 54, 7 min en el paquete) cociéndose 5 min y directa a la salsa, sin aceite ni mantequilla. Todo el queso va en la salsa, sin capas. La costra (crujiente, 40 g de grana y mantequilla) se mezcla el 31, antes del horno. [ ] A la bandeja, templar, film y nevera.
+
 > 👧 **16 dic: el mac n cheese es SOLO para los niños (~10).** No va en bocados: **en bandeja grande, cortado y servido en platos. Los niños comen a las 15:00 en punto** (hay niños que llegan tarde). Horario: **13:50** fuera de la nevera → **14:20** al horno (190–200 °C, 25–30 min, tapado los primeros 15, gratinar) → **14:55** fuera, 5 min de reposo → **15:00** a comer. Es su plato (con tortilla y croqueta antes). Cantidad: ración de comida para ~10 niños → **~700 g de pasta seca** (~70 g por niño), como estaba calculado.
 
 > 🔄 **28 dic: se hacen 800 g de pasta, en UNA bandeja · manda sobre las cantidades de abajo.** El anfitrión prefiere que sobre, por si alguien más quiere probar.

@@ -115,6 +115,7 @@
 > - [ ] **Si aparece:** goma xantana (ponzu) · ~~patata Agria 1 kg~~ · 🟢 puré de patata en copos, natural (Covirán, 29 dic)
 > - [ ] **Clara:** tostas sin gluten de Mercadona (**~50**: son 4 tortillas; propuesto el 29 dic: **~60**, para las celíacas en ensaladilla, coronation y tartar) · servilletas, palillos, papel, film, aluminio, bolsas de basura, chuches · lo de sus postres
 > - [x] ✅ **Mié 30, Mercadona (19:17):** soja sin gluten, bolsas zip de 1 L, crackers sin gluten, cervezas y 2 bolsas de hielo
+> - [ ] **Jue 31, 9:00–10:30, con Laika y Cárnico:** 8 limas
 > - [ ] ⚠️ **Wasabi sin gluten:** no había en Mercadona → Típicos, en el paseo de las 20:00 (mirar si está abierto)
 > - [ ] **Mié 30:** ~~vino blanco~~ ✅ hay de sobra · ~~pan de molde en Panic~~ ✅ 2 moldes, recogidos (11 €)
 
