@@ -734,3 +734,4 @@ Registro de sesiones de trabajo con Claude.
 - **18:42 (mié 30) · Compra:** se añaden crackers sin gluten a la lista del Mercadona (dicho por el anfitrión).
 - **18:55 (mié 30) · Hielo:** Clara ya ha comprado; él coge solo 2 bolsas. **Cervezas:** las compra ahora. [ ] Tiques, también el del hielo de Clara.
 - **19:17 (mié 30) · Mercadona, 50 €** (dicho por el anfitrión): comprado todo menos el **wasabi sin gluten**, que no había. Total de gastos: **800,96 €**. [ ] Wasabi en Típicos; si no aparece, los nigiris de las celíacas van sin wasabi, montados los primeros (propuesto).
+- **Wasabi (mié 30, dicho por el anfitrión):** el de casa está caducado, hay que comprar para todos. En Típicos, uno sin gluten; si no hay, uno normal, y los de las celíacas sin wasabi, los primeros (decidido).
