@@ -61,3 +61,4 @@ Lo que ha funcionado, lo que no y lo que cambiar cuando se repita cada plato, se
 
 ## Después del 31
 - [ ] Repasar plato a plato: qué gustó más, qué sobró, qué faltó y qué no se repetiría.
+- **Pasta que va luego al horno:** el tiempo que se le quita es proporcional. Con una de 7 min, 1 min menos, no 2 (mac and cheese, 30 dic).
