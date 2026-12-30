@@ -710,7 +710,7 @@ Registro de sesiones de trabajo con Claude.
 **Para retomar en un chat nuevo (mié 30, 10:27)**
 - **Lo siguiente:** patata de la tortilla a las 11:00. El horario de hoy está en `plan/calendario.md` → «Mié 30», y manda. Hojas impresas: `plan/imprimibles/Todovieja-desde-hoy-miercoles-y-jueves.pdf`.
 - **En la nevera, descongelándose:** 23 tiras de salmonete y los langostinos. Recordatorios pedidos en el móvil a las 12:00 y a las 21:00; el segundo pilla en el paseo → hacerlo a las 21:30.
-- [ ] **Web (repo `claraynico`):** la ficha del salmonete dice que el ponzu lleva soja sin gluten. Preguntado al anfitrión si se corrige; sin respuesta.
+- [x] **Web (repo `claraynico`), corregida en la v1.70:** la ficha del salmonete dice que el ponzu lleva soja sin gluten. Preguntado al anfitrión si se corrige; sin respuesta.
 - [x] Etiqueta del ponzu: es yuzu con sirope de azúcar, sin trigo (18:30).
 - [ ] **Paseo de las 20:00:** soja sin gluten, wasabi sin gluten y 2 bolsas de hielo.
 - [ ] Sin confirmar: gildas terminadas (52) · número de tostas sin gluten de Clara (~60 propuestas) · tercer ayudante y hora de llegada de cada uno.
@@ -727,5 +727,6 @@ Registro de sesiones de trabajo con Claude.
 - **18:25 (mié 30) · Salmón ahumado: ya cortado** (dicho por el anfitrión). **Salón:** quiere ~1 h para recogerlo y dejarlo a su gusto, con el audio. [ ] Hora sin decidir (propuesto: jueves, 10:30–11:30).
 - **18:26 (mié 30) · Salmón ahumado:** viene al vacío y cortado en lomitos; no se abre hasta montarlo el 31. **Salón y audio:** jueves, 10:30–11:30 (provisional).
 - **18:27 (mié 30) · Salmón:** los trozos salen tal cual vengan, sin partirlos (decidido por el anfitrión). **Tartar:** el aliño se deja hecho esta noche con las yemas pasteurizadas.
-- **18:28 (mié 30) · Tartar: uno solo para todos, sin Perrins** y con soja sin gluten (decidido por el anfitrión); se acaba el especial. Celíacas, en tosta sin gluten. [ ] Las hojas impresas y la web todavía dicen que lleva Perrins.
+- **18:28 (mié 30) · Tartar: uno solo para todos, sin Perrins** y con soja sin gluten (decidido por el anfitrión); se acaba el especial. Celíacas, en tosta sin gluten. [ ] Las hojas impresas todavía dicen que lleva Perrins.
 - **18:30 (mié 30) · El «ponzu» es yuzu con sirope de azúcar** (etiqueta leída por el anfitrión): sin soja, trigo ni pescado. El salmonete va igual para todos; ya no hace falta la versión con limón para las celíacas. Biberón pequeño: yuzu.
+- **18:33 (mié 30) · Web v1.70 publicada** (pedido por el anfitrión): sirope de yuzu en vez de ponzu, tartar sin Perrins y sin aviso de pescado, y gnocchi con aviso de carne, porque la salsa de hoy lleva caldo de pollo Aneto.

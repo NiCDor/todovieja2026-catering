@@ -47,7 +47,7 @@
 |---|---|---|---|---|---|---|---|
 | Cogollo con mostaza antigua | no | no | no | no | no | Cogollo, mostaza en grano, vinagre de manzana, miel, aceite de oliva y parmesano | — |
 | Crema de calabaza | no | no | no | **SÍ** | no | Calabaza, zanahoria, puerro, ajo, aceite de oliva y caldo de pollo | Parece vegetal, pero el caldo es de pollo. |
-| Gnocchi de calabaza | no | no | **SÍ** | no | **SÍ** | Patata, calabaza, zanahoria, harina de trigo, yema de huevo, parmesano, nuez moscada, cebolla, ajo, tomate, vino y nata | Llevan harina de trigo y no hay versión sin gluten. |
+| Gnocchi de calabaza | no | no | **SÍ** | **SÍ** | **SÍ** | Patata, calabaza, zanahoria, harina de trigo, yema de huevo, parmesano, nuez moscada, cebolla, ajo, tomate, vino, **caldo de pollo (30 dic)** y nata | Llevan harina de trigo y no hay versión sin gluten. La salsa lleva un poco de caldo de pollo. |
 | Lomo alto | no | no | no | **SÍ** | no | Lomo alto de vacuno y sal. Se acompaña con pan | La carne no lleva gluten; el pan que la acompaña, sí. |
 | Patatas fritas | no | no | no | no | no | Patata Agria, un poco de vinagre, aceite y sal | Se fríen en aceite limpio, distinto del de las croquetas. |
 | Saam de costilla con chipotle | no | no | no | **SÍ** | **SÍ** | Costilla de cerdo Duroc, su salsa reducida, mayonesa de chipotle, cebolla roja encurtida y hoja de cogollo | La salsa no lleva soja. El huevo es el de la mayonesa. |
@@ -65,7 +65,7 @@
 ## Qué pueden comer (según lo confirmado hasta hoy)
 - **Alergia a pescado y marisco, evitar:** gildas, ensaladilla, langostino, nori con salmón, salmonete y **cogollo de miso con el sésamo rosa** (uno sin él, sí). **Wagyu:** montado aparte.
 - **Celíacas, sin cambios:** caldo, gildas, lomo ibérico, tortilla, tomate, langostino, cogollo con mostaza antigua, crema, lomo alto (sin el pan), patatas fritas. **En tosta sin gluten:** ensaladilla (sin sal de anchoa) y coronation. **También:** los dos nigiris (con soja sin gluten), cogollo de miso, nacho y saam. **No:** croquetas, nori con salmón, mac n cheese, canelón, bizcocho y gnocchi. **Tarta de queso:** lleva solo una pizca de harina; no es apta para celíacas, y quien solo evita el gluten decide. **Tartar:** el de todos (sin Perrins, 30 dic), en tosta sin gluten.
-- **Come pescado y huevos, pero no carne:** gildas, tortilla, ensaladilla, tomate, mac n cheese, langostino, nori, salmonete, los dos cogollos, gnocchi, patatas fritas y postres. **Croquetas no:** son de jamón.
+- **Come pescado y huevos, pero no carne:** gildas, tortilla, ensaladilla, tomate, mac n cheese, langostino, nori, salmonete, los dos cogollos, ~~gnocchi~~ (llevan caldo de pollo), patatas fritas y postres. **Croquetas no:** son de jamón.
 
 ## Pasos propuestos (sin confirmar por el anfitrión)
 - [ ] **Tostas sin gluten: ~60, no 50.** Las 4 tortillas gastan 48, y hacen falta para la ensaladilla, el coronation y el tartar de las celíacas.
