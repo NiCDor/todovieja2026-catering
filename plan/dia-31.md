@@ -3,6 +3,7 @@
 > 🖨️ **Cambios respecto a las hojas impresas** (30 dic, 21:09; no se reimprimen, dicho por el anfitrión). **Esto manda.**
 > - **Hoja 1:** la ruta suma **8 limas y wasabi** (Típicos, 10:30) · en casa a las **10:45**, no a las 10:30: carne a la nevera y salar el lomo · **salón y audio hasta las 11:45** · langostinos a las **11:45**, no a las 11:30.
 > - **Hoja 3, salmonete:** no es ponzu, es **sirope de yuzu** (biberón pequeño), gotita pequeña. **Igual para todos**; fuera lo de «sin ponzu, con ralladura de limón». Solo si el wasabi nuevo lleva gluten: los de las celíacas sin wasabi, los primeros y aparte.
+> - **Hojas 1 y 3, wagyu:** no se corta a las 12:10, sino al momento, justo antes de la sartén.
 > - **Hoja 3, tartar:** **uno solo para todos, sin Perrins**; el aliño ya lleva las yemas y la soja. Celíacas: en tosta sin gluten. Ya no hay «tartar especial».
 > - **Hoja 3, salmón del nori:** al vacío y cortado; se abre a las ~15:15 y va tal cual.
 > - **Hoja 4, gnocchi:** la salsa está **sin sal**: probar y ajustar al echar la nata. **Saam:** la mayonesa pica mucho, un punto pequeño. **Costilla:** a las 21:00 no se pinta con la salsa; va a la plancha a las ~22:45 y se glasea al final.
@@ -87,7 +88,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 - [ ] **Tartar**: al volver de Cárnico, picar cebolla roja y pepinillo agridulce (5 min) → escurrir → táper en la nevera
 - [ ] **Langostinos** (~11:45, **los limpia el anfitrión, no se delegan**): sin cabeza ni tripa, con la cola → nevera sobre hielo
 - [ ] **Salmonete**: secar, cortar en diagonal: **cada tira en 2** (decidido en la prueba del 28), incisiones en la piel → nevera, piel hacia arriba
-- [ ] **Wagyu**: cortar las láminas al tamaño de cada nigiri → nevera
+- [ ] ~~**Wagyu**: cortar por la mañana~~ → **se corta en el momento, al servirlo** (dicho por el anfitrión, 30 dic, 21:19). 5 filetes en 8 trozos, muy frío, recién salido de la nevera, tras formar las bolitas de arroz (~15:35, propuesto; ~5 min)
 - [ ] _**Rabo**: calentar a las 16:00 hasta que hierva (no desde la mañana: se reseca)_
 - [ ] **Caldo**: calentar hasta que hierva → fuera del fuego, el fino (~4 cl por ½ L); un termo aparte sin fino
 - [ ] 13:30 · _Templar la **patata de las tortillas** en el horno (tapada, ~150 °C); fuera a las 14:05 y tapada_

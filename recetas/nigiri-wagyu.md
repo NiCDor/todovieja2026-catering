@@ -1,5 +1,7 @@
 # Nigiri de Wagyu
 
+> 🔪 **30 dic, 21:19:** el wagyu se corta **en el momento de servirlo**, no por la mañana (dicho por el anfitrión). Directo de la nevera, que frío se corta mejor.
+
 > ⚠️ **Alérgenos:** si se le pone soja, **soja sin gluten** (29 dic). Cuidado al montarlo junto al salmonete (pescado). Ver [`alergenos.md`](../alergenos.md).
 
 | Planificación | |

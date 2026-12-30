@@ -741,3 +741,4 @@ Registro de sesiones de trabajo con Claude.
 - **21:09 (mié 30) · Plan de la noche y del jueves al día** en `plan/calendario.md` y `plan/dia-31.md`. **No se reimprimen las hojas** (dicho por el anfitrión): las diferencias están al principio de `dia-31.md`.
 - **21:12 (mié 30) · Costilla del saam:** quedó poca salsa → esta noche se reduce junto con ~600 ml de caldo de huesos; el 31, plancha y glaseado, no guardada dentro de la salsa (decidido por el anfitrión).
 - **21:13 (mié 30) · Montaje del saam** (dicho por el anfitrión): hoja, costilla, una cucharada de salsa templada, cebolla encurtida (ya hecha) y chipotle arriba.
+- **21:19 (mié 30) · Wagyu:** se corta al servirlo, no a las 12:10 (dicho por el anfitrión).
