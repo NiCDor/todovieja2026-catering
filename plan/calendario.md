@@ -259,7 +259,7 @@
 > | Antes de las 23:30 | Langostinos: probar a quitar la cabeza a uno; si sale la tripa, a todos → basura |
 > | Mientras los canelones | **Salsa de la costilla:** la reducción que hay + ~600 ml de caldo de huesos, a reducir hasta que nape → nevera |
 > | 23:30 | **Basura: última recogida hasta la noche del 1** |
-> | Después | Sal de anchoa · aliño del tartar (5 yemas, Dijon, soja sin gluten, Tabasco) · hornazos a la nevera |
+> | Después | Sal de anchoa · aliño del tartar (5 yemas, Dijon, soja sin gluten, Tabasco) · ~~hornazos a la nevera~~ → jueves: 13:00 al balcón, 19:00 a la nevera |
 > | Si da tiempo | Bandejas con su nota y chequeo de herramientas; si no, el jueves |
 > | 00:15 | Checklist 2 y repasar las hojas del jueves · a dormir a la 1:00 como tarde |
 

@@ -8,6 +8,8 @@
 | Cantidad 35 pax | **~40 canelones → ~60 % de la receta original** |
 | Delegable | Emplatar: sí |
 
+> 🔄 **31 dic, 00:27: se hacen 34** (dicho por el anfitrión), uno por cucharita.
+
 **Fuente:** [receta original completa](fuentes/canelon-ruscalleda.md) ([vídeo](https://youtu.be/7ksoHXcrKdQ)).
 
 > 🔄 **21 dic: se hace la MITAD del relleno** (al anfitrión siempre le sobra): pollo ~0,5 kg (comprado 1,06) · cerdo en tacos 0,58 kg · añojo en tacos 0,486 kg · verduras a la mitad (1–2 cebollas moradas, 1 zanahoria, 1 puerro, trocito de apio, ½ cabeza de ajo, 2 tomates) · miga ~40 g · nata ~50 ml. Bechamel y placas, igual (35).

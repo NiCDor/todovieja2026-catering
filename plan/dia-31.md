@@ -7,6 +7,8 @@
 > - **Hoja 3, tartar:** **uno solo para todos, sin Perrins**; el aliño ya lleva las yemas y la soja. Celíacas: en tosta sin gluten. Ya no hay «tartar especial».
 > - **Hoja 3, salmón del nori:** al vacío y cortado; se abre a las ~15:15 y va tal cual.
 > - **Hoja 4, gnocchi:** la salsa está **sin sal**: probar y ajustar al echar la nata. **Saam:** la mayonesa pica mucho, un punto pequeño. **Costilla:** a las 21:00 no se pinta con la salsa; va a la plancha a las ~22:45 y se glasea al final.
+> - **Hornazos:** del congelador al balcón, a la sombra, a las **13:00**; a la nevera a las **19:00** (dicho por el anfitrión, 31 dic).
+> - **Canelones: 34**, no 40 (dicho por el anfitrión, 31 dic).
 > - **Sigue igual:** wagyu aparte para la alergia al pescado y cogollo sin sésamo rosa · ensaladilla y coronation de las celíacas.
 
 
