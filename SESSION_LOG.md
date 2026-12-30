@@ -714,3 +714,4 @@ Registro de sesiones de trabajo con Claude.
 - [ ] Etiqueta del ponzu: ¿lleva trigo?
 - [ ] **Paseo de las 20:00:** soja sin gluten, wasabi sin gluten y 2 bolsas de hielo.
 - [ ] Sin confirmar: gildas terminadas (52) · número de tostas sin gluten de Clara (~60 propuestas) · tercer ayudante y hora de llegada de cada uno.
+- **13:19 (mié 30) · Patata de la tortilla frita:** 4 bolsas de ~180 g, sin aceite; quiere añadirles un poco del que quedó en los platos. [ ] Es poca para 3 huevos por tortilla (la prueba, con 217 g, quedó líquida): freír más o hacer 3 tortillas, sin decidir.
