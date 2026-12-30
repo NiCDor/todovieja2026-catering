@@ -114,7 +114,7 @@
 > - [x] 🟢 **Covirán:** hielo, 1 bolsa
 > - [ ] **Si aparece:** goma xantana (ponzu) · ~~patata Agria 1 kg~~ · 🟢 puré de patata en copos, natural (Covirán, 29 dic)
 > - [ ] **Clara:** tostas sin gluten de Mercadona (**~50**: son 4 tortillas; propuesto el 29 dic: **~60**, para las celíacas en ensaladilla, coronation y tartar) · servilletas, palillos, papel, film, aluminio, bolsas de basura, chuches · lo de sus postres
-> - [ ] **Mié 30, paseo de las 20:00:** **soja sin gluten**, más (hay ~100 ml) · **wasabi sin gluten**, nuevo (primero, Mercadona; si no hay, Típicos; que ponga «sin gluten») · **bolsas zip de 1 L** (Mercadona) · **crackers sin gluten** (Mercadona) · hielo, **4 bolsas**
+> - [ ] **Mié 30, paseo de las 20:00:** **soja sin gluten**, más (hay ~100 ml) · **wasabi sin gluten**, nuevo (primero, Mercadona; si no hay, Típicos; que ponga «sin gluten») · **bolsas zip de 1 L** (Mercadona) · **crackers sin gluten** (Mercadona) · hielo, **2 bolsas** (Clara ya ha comprado más) · **cervezas**
 > - [ ] **Mié 30:** ~~vino blanco~~ ✅ hay de sobra · ~~pan de molde en Panic~~ ✅ 2 moldes, recogidos (11 €)
 
 **Covirán** (10 min)
