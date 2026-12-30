@@ -251,13 +251,15 @@
 > | ✅ | Salsa de los gnocchi, triturada → nevera |
 > | ✅ 18:20 | 2 vinagretas · mayonesa de chipotle (casera) → nevera |
 > | **14:30–16:00** | **Comer y descansar** |
-> | **18:24** | 🔄 **Reorganizado:** Mercadona (~30 min) y **mac and cheese** antes de las 20:00 |
-> | **20:00–21:30** | **Laika y compra: soja sin gluten (más), wasabi sin gluten (el de casa es muy antiguo), lo que falte del Mercadona, y **2 bolsas de hielo** (Clara ya tiene más)** |
-> | 21:30 | Cambiar el papel del salmonete y los langostinos, y secar la piel · **cena hasta las 23:00** |
-> | 23:00 | **Canelones** (placas, bechamel y montaje) · bandejas y herramientas: hoy si da tiempo; si no, el jueves de 10:30 a 11:30 (propuesto) |
-> | 23:00 | ~~Cortar el salmón ahumado~~ ✅ viene cortado en lomitos y al vacío: no se abre hasta servir · aliño del tartar |
+> | ✅ 19:17 | Mercadona, 50 €: todo menos el wasabi · 2 bolsas de hielo |
+> | ✅ ~21:00 | Mac and cheese, templando en el balcón |
+> | **~21:00–22:00** | **Paseo con Laika** (salió más tarde de lo previsto) |
+> | Al volver | Mac and cheese: film pegado y nevera · salmonete y langostinos: cambiar el papel, secar la piel y rotar las capas · **cena hasta las 23:00** |
+> | 23:00 | **Canelones** (~1 h 30): agua a hervir, bechamel mientras, placas y montaje en las cucharitas |
 > | Antes de las 23:30 | Langostinos: probar a quitar la cabeza a uno; si sale la tripa, a todos → basura |
-> | 23:30 | Sal de anchoa · hornazos a la nevera |
+> | 23:30 | **Basura: última recogida hasta la noche del 1** |
+> | Después | Sal de anchoa · aliño del tartar (5 yemas, Dijon, soja sin gluten, Tabasco) · hornazos a la nevera |
+> | Si da tiempo | Bandejas con su nota y chequeo de herramientas; si no, el jueves |
 > | 00:15 | Checklist 2 y repasar las hojas del jueves · a dormir a la 1:00 como tarde |
 
 **Mañana**

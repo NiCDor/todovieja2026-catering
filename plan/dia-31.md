@@ -1,5 +1,14 @@
 # Día 31 · estructura y minuto a minuto (BORRADOR)
 
+> 🖨️ **Cambios respecto a las hojas impresas** (30 dic, 21:09; no se reimprimen, dicho por el anfitrión). **Esto manda.**
+> - **Hoja 1:** la ruta suma **8 limas y wasabi** (Típicos, 10:30) · en casa a las **10:45**, no a las 10:30: carne a la nevera y salar el lomo · **salón y audio hasta las 11:45** · langostinos a las **11:45**, no a las 11:30.
+> - **Hoja 3, salmonete:** no es ponzu, es **sirope de yuzu** (biberón pequeño), gotita pequeña. **Igual para todos**; fuera lo de «sin ponzu, con ralladura de limón». Solo si el wasabi nuevo lleva gluten: los de las celíacas sin wasabi, los primeros y aparte.
+> - **Hoja 3, tartar:** **uno solo para todos, sin Perrins**; el aliño ya lleva las yemas y la soja. Celíacas: en tosta sin gluten. Ya no hay «tartar especial».
+> - **Hoja 3, salmón del nori:** al vacío y cortado; se abre a las ~15:15 y va tal cual.
+> - **Hoja 4, gnocchi:** la salsa está **sin sal**: probar y ajustar al echar la nata. **Saam:** la mayonesa pica mucho, un punto pequeño.
+> - **Sigue igual:** wagyu aparte para la alergia al pescado y cogollo sin sésamo rosa · ensaladilla y coronation de las celíacas.
+
+
 > 🚨 **MUY IMPORTANTE · olla exprés (28 dic, dicho por el anfitrión):** en cada cocción, **pendiente solo de la olla**, sin distraerse con nada más. Al apagar: **3 minutos, no más → sacar el vapor que quede a mano, poco a poco → abrir, aún caliente** (así lo ha hecho siempre él). Cara y manos lejos del chorro; si sale espuma, parar y esperar. Abrir solo con el indicador abajo del todo. Si se enfría cerrada, hace vacío y se bloquea (pasó el 20 dic).
 > El 31 son dos cocciones: tanda 1, 13:10–13:30 · tanda 2, 13:30–13:55 (29 dic). Las tortillas ya no coinciden (28 dic).
 
@@ -76,7 +85,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 - [ ] **9:00–10:30 · Paseo de Laika → Cárnico → Panic** (reservado así el 30 dic: Panic cree que entrega desde las 10:00; Cárnico, a partir de las 9:00) (pan de semillas y 2 bastones) (va el anfitrión; hora confirmada el 27 dic. Llevar bolsa isotérmica con acumulador: la carne del tartar pasa por Panic antes de llegar a casa): recoger la carne del tartar (picaña de ternera) cortada a cuchillo, **el wagyu (5 filetes muy finos), el lomo alto (3 filetes muy gordos) y las croquetas (5 bandejas de 10)** → directa a la nevera, en lo más frío
 - [ ] 🍋 **Ruta (30 dic, 21:06): Cárnico (9:00) → 8 limas → Panic (10:00) → Típicos (abre a las 10:30): wasabi** → casa ~10:45. El wasabi hace falta sí o sí, porque el de casa está caducado: si Típicos no encaja, en cualquier súper de la ruta, aunque sea normal. Si lleva gluten, las celíacas sin wasabi. Bolsa isotérmica con hielo
 - [ ] **Tartar**: al volver de Cárnico, picar cebolla roja y pepinillo agridulce (5 min) → escurrir → táper en la nevera
-- [ ] **Langostinos** (~11:30, **los limpia el anfitrión, no se delegan**): sin cabeza ni tripa, con la cola → nevera sobre hielo
+- [ ] **Langostinos** (~11:45, **los limpia el anfitrión, no se delegan**): sin cabeza ni tripa, con la cola → nevera sobre hielo
 - [ ] **Salmonete**: secar, cortar en diagonal: **cada tira en 2** (decidido en la prueba del 28), incisiones en la piel → nevera, piel hacia arriba
 - [ ] **Wagyu**: cortar las láminas al tamaño de cada nigiri → nevera
 - [ ] _**Rabo**: calentar a las 16:00 hasta que hierva (no desde la mañana: se reseca)_
