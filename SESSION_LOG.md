@@ -727,3 +727,4 @@ Registro de sesiones de trabajo con Claude.
 - **18:25 (mié 30) · Salmón ahumado: ya cortado** (dicho por el anfitrión). **Salón:** quiere ~1 h para recogerlo y dejarlo a su gusto, con el audio. [ ] Hora sin decidir (propuesto: jueves, 10:30–11:30).
 - **18:26 (mié 30) · Salmón ahumado:** viene al vacío y cortado en lomitos; no se abre hasta montarlo el 31. **Salón y audio:** jueves, 10:30–11:30 (provisional).
 - **18:27 (mié 30) · Salmón:** los trozos salen tal cual vengan, sin partirlos (decidido por el anfitrión). **Tartar:** el aliño se deja hecho esta noche con las yemas pasteurizadas.
+- **18:28 (mié 30) · Tartar: uno solo para todos, sin Perrins** y con soja sin gluten (decidido por el anfitrión); se acaba el especial. Celíacas, en tosta sin gluten. [ ] Las hojas impresas y la web todavía dicen que lleva Perrins.

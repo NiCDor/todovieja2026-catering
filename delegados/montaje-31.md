@@ -17,7 +17,7 @@ Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de co
 **Una persona alérgica al pescado y al marisco, y un par de celíacas.** Tabla completa: [`alergenos.md`](../alergenos.md).
 - **Si preguntan y no lo sabes, no lo adivines:** pregunta a A.
 - **Ensaladilla y coronation, celíacas:** en tosta sin gluten, montadas aparte y con cuchara limpia. La ensaladilla, **sin sal de anchoa** (lleva pan rallado).
-- **Tartar:** la Perrins lleva **pescado y gluten**. **Hay uno especial** para las celíacas y la persona alérgica: soja sin gluten en vez de Perrins, en tosta sin gluten, en plato aparte. A lo aliña primero, con cuchara y bol limpios.
+- **Tartar: uno solo para todos, sin Perrins** (30 dic), con soja sin gluten. Las celíacas, en **tosta sin gluten**: las primeras, en plato aparte y con cuchara limpia.
 - **Nigiris: solo soja sin gluten.** El ponzu es comprado y puede llevar trigo: a las celíacas, sin ponzu y con ralladura de limón (30 dic). La blanca y la uzukuchi, guardadas: llevan trigo. El wagyu de la persona alérgica al pescado, montado aparte.
 - **Cogollo de miso: el sésamo rosa lleva anchoa.** Apartar uno sin él para la persona alérgica al pescado.
 - **Nori con salmón:** no es para celíacas (el furikake suele llevar trigo).

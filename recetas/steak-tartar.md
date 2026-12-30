@@ -1,8 +1,10 @@
 # Steak tartar (montadito)
 
-> 🥚 **30 dic, 18:27 · Aliño con la yema ya dentro, hecho esta noche** (idea del anfitrión): vale porque los huevos están pasteurizados → bote cerrado, en lo más frío de la nevera (≤ 4 °C); remover el 31 antes de mezclar. El especial, sin Perrins y con soja sin gluten, en bote aparte.
+> 🥚 **30 dic, 18:27 · Aliño con la yema ya dentro, hecho esta noche** (idea del anfitrión): vale porque los huevos están pasteurizados → bote cerrado, en lo más frío de la nevera (≤ 4 °C); remover el 31 antes de mezclar.
 
-> ⚠️ **Alérgenos:** la salsa Perrins lleva pescado (anchoa) y gluten (cebada). ✅ **Se hace otro sin gluten y sin anchoa** (confirmado, 29 dic): **soja sin gluten en lugar de Perrins**, en tosta sin gluten. El aliño del mié 30 lleva Perrins: **para el especial, no usarlo**; mezclar aparte Dijon, Tabasco y soja sin gluten. Ver [`alergenos.md`](../alergenos.md).
+> ✅ **30 dic, 18:28 · UN SOLO TARTAR para todos, sin Perrins** (decidido por el anfitrión) · **manda sobre todo lo de abajo.** Aliño: 5 yemas pasteurizadas, 5 cdtas de Dijon, Tabasco y **soja sin gluten en lugar de Perrins** (propuesto: 2 cdas y probar; sala más que la Perrins). Celíacas: del mismo tartar, en **tosta sin gluten**, montadas las primeras, en plato aparte y con cuchara limpia. [ ] Mirar en la etiqueta el gluten y el pescado de la Dijon, el Tabasco y el pepinillo.
+
+> ~~⚠️ Dos tartares~~ (anterior) · **Alérgenos:** la salsa Perrins lleva pescado (anchoa) y gluten (cebada). ✅ **Se hace otro sin gluten y sin anchoa** (confirmado, 29 dic): **soja sin gluten en lugar de Perrins**, en tosta sin gluten. El aliño del mié 30 lleva Perrins: **para el especial, no usarlo**; mezclar aparte Dijon, Tabasco y soja sin gluten. Ver [`alergenos.md`](../alergenos.md).
 
 | Planificación | |
 |---|---|
