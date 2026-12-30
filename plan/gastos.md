@@ -31,7 +31,9 @@
 | 28 dic | Lidl (c/ Fuencarral, 101) | Boquerones ×6 19,74 · bonito del norte 7,29 · comté 203 g 4,65 + 210 g 4,81 · anchoas 4,99 · mozzarella rallada 1,95 · mantequilla 1,89 · girasol 1,84 · mostaza 0,99 | 48,15 € | Tique de 50,44 €; no cuenta un desodorante personal (2,29) |
 | 29 dic | Frutería San Miguel | Compra fresca: patatas, zanahorias, 36 huevos, cogollos, tomates, cítricos, cebollas y ajo (según la lista; sin desglose) | 66,00 € | Dicho por el anfitrión, sin tique |
 | 29 dic | Covirán | Puré de patata en copos, natural · caldo de pollo Aneto, 1 brick | 5,79 € | Dicho por el anfitrión, sin tique |
+| 30 dic | Imprenta (sin apuntar cuál) | Impresión de las hojas de hoy y del jueves | 10,00 € | Dicho por el anfitrión, sin tique |
+| 30 dic | Panic | 2 panes de molde (recena) | 11,00 € | Dicho por el anfitrión, sin tique |
 
-**Total:** 729,96 €
+**Total:** 750,96 €
 
 **Previsión (29 dic, dicha por el anfitrión):** ~1.000 € de comida, con la bebida aparte. Entre 35 personas, ~29 € por cabeza. Falta sumar el encargo de Cárnico, Panic, lo que compre Clara, el hielo y los tiques de Típicos y Black Pepper Co del 23.

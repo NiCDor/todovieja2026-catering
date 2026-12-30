@@ -704,4 +704,13 @@ Registro de sesiones de trabajo con Claude.
 - **Soja y vino (mié 30):** hay ~100 ml de soja sin gluten y vino blanco de sobra. **Ponzu:** el que tiene ya es espeso; va tal cual, una gotita sobre la pincelada de soja. **Celíacas:** sin ponzu, con ralladura de limón. [ ] Etiqueta del ponzu: se trata como con trigo. [ ] La web todavía dice que la soja del ponzu es sin gluten (repo `claraynico`, sin tocar).
 - **Salmonete (mié 30):** 23 tiras a la nevera en táper cerrado con papel, sin rejilla; se separan en 2 capas a las 12:00.
 - **Hojas (pedido por el anfitrión):** nuevo `Todovieja-desde-hoy-miercoles-y-jueves.pdf` (7 A4) y rehechos los otros tres PDF y la versión editable. Añadidos los avisos de celíacas y alergia al pescado en las hojas 2 y 3 del jueves. `tareas.json` y `Todovieja-hojas-diarias.pdf`, antiguos, sin cambiar.
-- **10:15 (mié 30) · Pan de molde de Panic, recogido: 2 moldes** (dicho por el anfitrión). No se congela, porque no cabe y lo prefiere fresco: a una fresquera, en un armario, donde otras veces le ha durado una semana. [ ] Tique para los gastos.
+- **10:15 (mié 30) · Pan de molde de Panic, recogido: 2 moldes** (dicho por el anfitrión). No se congela, porque no cabe y lo prefiere fresco: a una fresquera, en un armario, donde otras veces le ha durado una semana.
+- **10:27 (mié 30) · Gastos** (dicho por el anfitrión): impresión, 10 €, y 2 panes de molde de Panic, 11 €. Total de gastos: **750,96 €**.
+
+**Para retomar en un chat nuevo (mié 30, 10:27)**
+- **Lo siguiente:** patata de la tortilla a las 11:00. El horario de hoy está en `plan/calendario.md` → «Mié 30», y manda. Hojas impresas: `plan/imprimibles/Todovieja-desde-hoy-miercoles-y-jueves.pdf`.
+- **En la nevera, descongelándose:** 23 tiras de salmonete y los langostinos. Recordatorios pedidos en el móvil a las 12:00 y a las 21:00; el segundo pilla en el paseo → hacerlo a las 21:30.
+- [ ] **Web (repo `claraynico`):** la ficha del salmonete dice que el ponzu lleva soja sin gluten. Preguntado al anfitrión si se corrige; sin respuesta.
+- [ ] Etiqueta del ponzu: ¿lleva trigo?
+- [ ] **Paseo de las 20:00:** soja sin gluten, wasabi sin gluten y 2 bolsas de hielo.
+- [ ] Sin confirmar: gildas terminadas (52) · número de tostas sin gluten de Clara (~60 propuestas) · tercer ayudante y hora de llegada de cada uno.
