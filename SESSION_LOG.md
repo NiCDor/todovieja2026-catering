@@ -739,3 +739,4 @@ Registro de sesiones de trabajo con Claude.
 - **20:58 (mié 30) · Mac and cheese hecho**, templando en el balcón. [ ] Film y nevera. **Wasabi:** no llega a Típicos hoy → jueves, a la vuelta de Cárnico (dicho por el anfitrión).
 - **21:06 (mié 30) · Ruta del jueves:** Típicos abre a las 10:30 (dicho por el anfitrión), así que va al final: Cárnico, limas, Panic y Típicos. En casa, ~10:45; el salón, hasta las 11:45, y los langostinos justo después (propuesto).
 - **21:09 (mié 30) · Plan de la noche y del jueves al día** en `plan/calendario.md` y `plan/dia-31.md`. **No se reimprimen las hojas** (dicho por el anfitrión): las diferencias están al principio de `dia-31.md`.
+- **21:12 (mié 30) · Costilla del saam:** quedó poca salsa → esta noche se reduce junto con ~600 ml de caldo de huesos; el 31, plancha y glaseado, no guardada dentro de la salsa (decidido por el anfitrión).

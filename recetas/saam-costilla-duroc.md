@@ -10,6 +10,11 @@
 | Cantidad 35 pax | 35 bocados de **~12 g** de carne. ⚠️ Son **840 g, no los 1,5 kg previstos**: quitando hueso y merma quedan ~400–450 g (estimación) → da para 35 bocados muy pequeños, **sin margen** |
 | Delegable | **Montaje sí** (hoja + costilla + mayo + cebolla encurtida) |
 
+> 🔄 **30 dic, 21:12 · Más salsa y costilla tostada** (dicho por el anfitrión; quedó muy poca salsa) · **manda sobre lo de abajo.**
+> - **Esta noche:** mezclar la reducción que hay con **~600 ml de caldo de huesos** (ya descongelado), colado, y reducir en cazo ancho hasta que nape (~100–150 ml, estimado). **Sin sal hasta el final.** Frasco → nevera.
+> - **El 31:** la costilla **no se guarda dentro de la salsa**: se calienta, se **tuesta en la plancha** y se **glasea al final**, con la reducción caliente, 2–3 manos.
+> - Orden propuesto: 22:00 horno a 180 °C, tapada y sin salsa → ~22:45, plancha del lomo, bien caliente, ~1 min por lado, en piezas grandes → pintar fuera del fuego → cortar → montar. El soplete, solo si hace falta.
+
 ## Montaje del bocado
 **Una hoja de cogollo** (de las exteriores, ver [cogollo](cogollo.md)) + costilla glaseada con su reducción + punto de **mayonesa de chipotle** + **cebolla roja encurtida**.
 

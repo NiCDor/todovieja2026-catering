@@ -5,7 +5,7 @@
 > - **Hoja 3, salmonete:** no es ponzu, es **sirope de yuzu** (biberón pequeño), gotita pequeña. **Igual para todos**; fuera lo de «sin ponzu, con ralladura de limón». Solo si el wasabi nuevo lleva gluten: los de las celíacas sin wasabi, los primeros y aparte.
 > - **Hoja 3, tartar:** **uno solo para todos, sin Perrins**; el aliño ya lleva las yemas y la soja. Celíacas: en tosta sin gluten. Ya no hay «tartar especial».
 > - **Hoja 3, salmón del nori:** al vacío y cortado; se abre a las ~15:15 y va tal cual.
-> - **Hoja 4, gnocchi:** la salsa está **sin sal**: probar y ajustar al echar la nata. **Saam:** la mayonesa pica mucho, un punto pequeño.
+> - **Hoja 4, gnocchi:** la salsa está **sin sal**: probar y ajustar al echar la nata. **Saam:** la mayonesa pica mucho, un punto pequeño. **Costilla:** a las 21:00 no se pinta con la salsa; va a la plancha a las ~22:45 y se glasea al final.
 > - **Sigue igual:** wagyu aparte para la alergia al pescado y cogollo sin sésamo rosa · ensaladilla y coronation de las celíacas.
 
 
@@ -120,7 +120,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 ### Tarde (18:00–21:30)
 - [ ] _Recoger y lavar el menaje_ · **lavar y secar las ~40 cucharitas** (son las de los gnocchi)
 - [ ] _Calentar la crema hasta que hierva_ · _calentar la salsa de los gnocchi_
-- [ ] **Saam**: regenerar la costilla y glasear con la reducción
+- [ ] **Saam**: calentar la costilla tapada y sin salsa (22:00) → plancha (~22:45) → glasear con la reducción caliente → cortar (30 dic)
 - [ ] 21:00 · **Lomo alto** al horno a 120 °C con sonda, **directo de la nevera** (sin atemperar) (meter dentro la tabla o los platos al final para que se calienten)
 - [ ] **Aceite limpio** (no el de las croquetas) a 200 °C para las patatas fritas de la cena, que acompañan a la carne
 

@@ -257,6 +257,7 @@
 > | Al volver | Mac and cheese: film pegado y nevera · salmonete y langostinos: cambiar el papel, secar la piel y rotar las capas · **cena hasta las 23:00** |
 > | 23:00 | **Canelones** (~1 h 30): agua a hervir, bechamel mientras, placas y montaje en las cucharitas |
 > | Antes de las 23:30 | Langostinos: probar a quitar la cabeza a uno; si sale la tripa, a todos → basura |
+> | Mientras los canelones | **Salsa de la costilla:** la reducción que hay + ~600 ml de caldo de huesos, a reducir hasta que nape → nevera |
 > | 23:30 | **Basura: última recogida hasta la noche del 1** |
 > | Después | Sal de anchoa · aliño del tartar (5 yemas, Dijon, soja sin gluten, Tabasco) · hornazos a la nevera |
 > | Si da tiempo | Bandejas con su nota y chequeo de herramientas; si no, el jueves |
