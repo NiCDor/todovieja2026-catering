@@ -239,13 +239,36 @@
 - [x] ✅ _(en la nevera, dicho el 30 a las 0:50)_ **Antes de salir al evento:** pasar a la nevera el **aceite de albahaca** (el salmonete, mejor el 30 a las 9:00) (⚠️ está en el congelador desde el 21 dic, en bote de cristal: **no olvidar sacarlo**)
 
 ### Mié 30 · Mañana y tarde · la víspera
+> 🕒 **Horario de hoy, rehecho a las 10:15 (dicho por el anfitrión). Manda sobre las horas de abajo.** Come y descansa de 14:30 a 16:00 · Laika de 20:00 a 21:30 · cena de 21:30 a 23:00 · puede trabajar de 23:00 a 1:00. El reparto de tareas es propuesto. Hojas: [`Todovieja-desde-hoy-miercoles-y-jueves.pdf`](imprimibles/Todovieja-desde-hoy-miercoles-y-jueves.pdf).
+>
+> | Hora | Qué |
+> |---|---|
+> | Al salir a imprimir | Pan de molde en Panic (2), si puede ser |
+> | 11:00 | Patata de las 4 tortillas |
+> | 12:00 | Salmonete: separar en 2 capas con papel · langostinos: mirar el papel |
+> | 12:15 | Cortezas de trigo (siempre después de la patata) |
+> | 12:45 | Mayonesa y ensaladilla |
+> | 13:15 | Salsa de los gnocchi, sin nata |
+> | 14:00 | 2 vinagretas · mayonesa de chipotle |
+> | **14:30–16:00** | **Comer y descansar** |
+> | 16:00 | Mac and cheese |
+> | 17:00 | Placas y bechamel |
+> | 17:45 | Montar los canelones |
+> | 18:30 | Bandejas del 31 y chequeo de herramientas |
+> | 19:30 | Checklist 1 |
+> | **20:00–21:30** | **Laika y compra: soja sin gluten (más), wasabi sin gluten (el de casa es muy antiguo), 2 bolsas de hielo** |
+> | 21:30 | Cambiar el papel del salmonete y los langostinos, y secar la piel · **cena hasta las 23:00** |
+> | 23:00 | Cortar el salmón ahumado · aliño del tartar |
+> | 23:30 | Sal de anchoa · hornazos a la nevera |
+> | 00:15 | Checklist 2 y repasar las hojas del jueves · a dormir a la 1:00 como tarde |
+
 **Mañana**
-- [ ] 9:00 · Pasar los **langostinos** y **4 bolsas de salmonete (3 de 6 y 1 de 5)** a la nevera (24 h; se sirven crudos, así que no antes). El salmonete, sobre rejilla y papel
+- [ ] _(en marcha a las 9:55: 3 bolsas de 6 y 1 de 5; al táper cerrado con papel, en 2 capas cuando cedan, porque no cabe la rejilla)_ 9:00 · Pasar los **langostinos** y **4 bolsas de salmonete (3 de 6 y 1 de 5)** a la nevera (24 h; se sirven crudos, así que no antes). El salmonete, sobre rejilla y papel
 - [ ] Mientras: **patata de la tortilla: toda, 2,4 kg, para 4 tortillas** (pesarla ya frita y repartir en 4; ~245 g fritos por tortilla, propuesto) (pelador, AOVE a 180 °C, casi sin dorar) → táper con su aceite → nevera
 - [ ] **Ensaladilla, 2ª parte (10 min; las aceitunas ya están echadas):** bonito escurrido (guardar su aceite para la mayonesa) · 3 huevos duros (bolsa amarilla) · mayonesa **sin vinagre** en principio (la patata ya lleva; probar) con huevo pasteurizado (cartón con P) y mezclar, todo frío → táper tapado, ≤ 4 °C
 - [ ] **Freír las cortezas de trigo, siempre después de la patata de la tortilla** (celíacas, 29 dic: ese aceite ya no vale para nada sin gluten) → **enfriar del todo** sobre papel → bolsa zip bien cerrada o táper hermético
 - [ ] 🖨️ **Imprimir las 4 hojas nuevas del jueves** (`imprimibles/Todovieja-jueves-31.pdf`), al ir a por el pan, y tirar las viejas
-- [ ] ⚠️ **Vino blanco:** queda muy poco (había ~100 ml y el coronation lleva 80) → comprar para la salsa de los gnocchi
+- [x] ✅ _(10:06: tiene de sobra en casa)_ **Vino blanco:** queda muy poco (había ~100 ml y el coronation lleva 80) → comprar para la salsa de los gnocchi
 - [ ] **Salsa de los gnocchi** ×1 (40 gnocchi): hacerla hoy entera hasta triturar, **sin nata** → nevera; el 31 se calienta y se añade la nata. Con lo aprendido en Guadalajara (cambio del 22 dic: ya no se congela)
 - ~~Parmentier de las carrilleras~~ → el mié 30 **no se hace nada**: puré en copos, al momento, el 31 y solo si salen las carrilleras (29 dic); si no, con pan
 - _Pasa del mar 29 al mié 30 (dicho por el anfitrión, 29 dic). Hora propuesta: 12:30, cuando acabe el ponzu:_
@@ -258,10 +281,10 @@
 - [ ] **Canelones** (se montan hoy y no el 29: así la placa no se ablanda ni la bechamel se espesa tanto): placas + bechamel → **cada canelón en su cucharita**, en la bandeja del horno → film → nevera
 - [ ] _Opcional:_ con el relleno que sobre, **fuente de canelones para la medianoche** → tapada, nevera
 - [ ] **Mac n cheese**: montar en la bandeja → nevera
-- [ ] ⚠️ **Antes de las 12:15: comprar soja sin gluten** (nigiris, ponzu y tartar especial, 29 dic)
+- [x] ✅ _(10:04: hay ~100 ml en casa, sin gluten seguro; compra más en el paseo de las 20:00, con el wasabi sin gluten)_ **Soja sin gluten** (nigiris, ponzu y tartar especial, 29 dic)
 - [ ] **~13:00 (propuesto) · Las dos vinagretas del cogollo** → frascos con su nombre, nevera (vienen del 29)
 - [ ] **~13:10 (propuesto) · Mayonesa de chipotle** del saam, con mayonesa comercial → nevera (viene del 29)
-- [ ] **12:15 · Ponzu espeso, con soja sin gluten,** para el salmonete → manga pequeña → nevera
+- [x] ~~12:15 · Ponzu espeso~~ → **no se hace** (10:05): el ponzu que tiene ya es espeso y va tal cual. [ ] Mirar si lleva trigo
 - [ ] **Abrir y cortar el salmón ahumado** (~19:30, no antes) → film pegado al salmón, bien cerrado → lo más frío de la nevera (≤ 4 °C)
 - [ ] **Tartar**: preparar el aliño seco (Dijon, Worcestershire, Tabasco). El picado, el **jueves por la mañana** (decidido el 22 dic, 21:23)
 - [ ] **Hielo: 2 bolsas** para el 31 (langostino y tartar)
@@ -272,7 +295,7 @@
 - [ ] Repasar `dia-31.md` con los ayudantes
 
 #### ✅ Checklist del mié 30 (pedido por el anfitrión, 28 dic)
-**16:45 · Antes de salir a Panic: compra y descongelación** (lo que falte se compra en esa misma salida)
+**19:30 · Antes del paseo (antes, 16:45): compra y descongelación** (lo que falte se compra en esa misma salida)
 
 _¿Se está descongelando en la nevera?_ Tocar cada cosa: si algo sigue como una piedra, a la balda menos fría de la nevera, nunca a la encimera.
 - [ ] Caldo (en boles) · [ ] crema (tarros) · [ ] relleno del canelón (**tiene que estar blando: se monta hoy**) · [ ] rabo · [ ] aceite de albahaca · [ ] langostinos · [ ] 4 bolsas de salmonete
@@ -289,13 +312,15 @@ _¿Está comprado?_
 - [ ] **Aceite:** AOVE, y para freír dos aceites (croquetas y patatas)
 - [ ] **Material:** hielo (2 bolsas) · palillos · servilletas · papel de cocina y de horno · film · aluminio · bolsas de basura · chuches · gas del soplete
 
-**20:00 · Al acabar: ¿está todo hecho y en la nevera?**
-- [ ] Gildas · [ ] patata de la tortilla con su aceite · [ ] ensaladilla · [ ] coronation · [ ] mac n cheese · [ ] canelones · [ ] **salmón cortado** · [ ] salsa de los gnocchi · [ ] costilla deshuesada y su salsa · [ ] mayonesa de chipotle · [ ] 2 vinagretas · [ ] cebolla encurtida · [ ] ponzu en manga · [ ] aliño del tartar
+**00:15 · Al acabar (antes, 20:00): ¿está todo hecho y en la nevera?**
+- [ ] Gildas · [ ] patata de la tortilla con su aceite · [ ] ensaladilla · [ ] coronation · [ ] mac n cheese · [ ] canelones · [ ] **salmón cortado** · [ ] salsa de los gnocchi · [ ] costilla deshuesada y su salsa · [ ] mayonesa de chipotle · [ ] 2 vinagretas · [ ] cebolla encurtida · [ ] aliño del tartar
 - [ ] Fuera de la nevera: sal de anchoa · cortezas fritas · tomates
 - [ ] Postres de Clara: hechos, o en marcha
 - _El 31 se recoge:_ Cárnico (croquetas, tartar, wagyu, lomo alto) y Panic (pan de semillas y 2 barras). No tienen que estar en casa.
 
 ### Jue 31 · Servicio
+- **9:00–10:30 · Laika, Cárnico y Panic** (30 dic; Panic cree que entrega desde las 10:00) → 10:30 carne a la nevera y salar el lomo alto
+
 → ver [`dia-31.md`](dia-31.md)
 
 ---

@@ -14,7 +14,9 @@
 >
 > ✅ **Decidido (28 dic) · manda sobre lo de abajo:** salmonete fuera de la nevera a las **14:50**, tapado → wasabi, piel arriba → **soplete, bastante** (delegado, con soplete de cartucho) → **soja blanca (shiro shoyu), bien, con pincel** → **2–3 bolitas de ponzu** con manga pequeña → quizá **escamas de Maldon** (probar una pieza antes: soja y ponzu ya llevan sal). **Ya no lleva nikiri.**
 > **Bolsas:** a 2 piezas por tira, 40 nigiris son 20 tiras; 3 bolsas de 6 dan solo 36 → el mié 30 sacar **4 bolsas: 3 de 6 y 1 de 5** (23 tiras, 46 piezas).
-> **Ponzu espeso** (hacerlo el mié 30, 12:15; ~60 ml para 40, estimado): 4 cdas de shiro shoyu + 2 cdtas de agua + ½–1 cdta de puré de yuzu, espesado para que la bolita no se corra. [ ] Falta decidir el espesante (goma xantana o maicena) y probarlo.
+> 🔄 **30 dic, 10:05 · manda sobre lo anterior** (dicho por el anfitrión): **pincelada de soja sin gluten y una gotita de ponzu tal cual**; el ponzu ya es espeso, no se mezcla ni se espesa. **Celíacas:** sin ponzu, con **ralladura fina de limón** después del soplete. Compra wasabi nuevo sin gluten (el de casa es muy antiguo). [ ] Mirar si el ponzu lleva trigo.
+> **Descongelar (30 dic):** fuera del vacío, en táper cerrado: papel, capa con la piel arriba, papel, capa, papel. Cambiar el papel y secar la piel la noche del 30.
+> ~~**Ponzu espeso**~~ (ya no se hace; era: hacerlo el mié 30, 12:15; ~60 ml para 40, estimado): 4 cdas de shiro shoyu + 2 cdtas de agua + ½–1 cdta de puré de yuzu, espesado para que la bolita no se corra. [ ] Falta decidir el espesante (goma xantana o maicena) y probarlo.
 
 | Planificación | |
 |---|---|

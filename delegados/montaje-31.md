@@ -18,7 +18,7 @@ Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de co
 - **Si preguntan y no lo sabes, no lo adivines:** pregunta a A.
 - **Ensaladilla y coronation, celíacas:** en tosta sin gluten, montadas aparte y con cuchara limpia. La ensaladilla, **sin sal de anchoa** (lleva pan rallado).
 - **Tartar:** la Perrins lleva **pescado y gluten**. **Hay uno especial** para las celíacas y la persona alérgica: soja sin gluten en vez de Perrins, en tosta sin gluten, en plato aparte. A lo aliña primero, con cuchara y bol limpios.
-- **Nigiris: solo soja sin gluten**, también en el ponzu. La blanca y la uzukuchi, guardadas: llevan trigo. El wagyu de la persona alérgica al pescado, montado aparte.
+- **Nigiris: solo soja sin gluten.** El ponzu es comprado y puede llevar trigo: a las celíacas, sin ponzu y con ralladura de limón (30 dic). La blanca y la uzukuchi, guardadas: llevan trigo. El wagyu de la persona alérgica al pescado, montado aparte.
 - **Cogollo de miso: el sésamo rosa lleva anchoa.** Apartar uno sin él para la persona alérgica al pescado.
 - **Nori con salmón:** no es para celíacas (el furikake suele llevar trigo).
 - **Sin versión sin gluten:** croquetas (de jamón), mac n cheese, canelón, bizcocho, gnocchi. La tarta de queso lleva una pizca de harina.
@@ -83,7 +83,7 @@ El salmón ya está cortado desde el miércoles. En dos tandas de 20, para que e
 
 ### 15:10 → 15:50 · Nigiris, los dos a la vez · solo A · 40 + 40
 1. Bolear 80 bolitas de 13 g; taparlas con paño húmedo.
-2. **Salmonete** (fuera de la nevera a las 14:50, tapado): A monta: punto de wasabi → pescado con la **piel arriba**. **Ayudante 1:** soplete en la piel, bastante → soja sin gluten con pincel → 2–3 bolitas de ponzu → Maldon.
+2. **Salmonete** (fuera de la nevera a las 14:50, tapado): A monta: punto de wasabi → pescado con la **piel arriba**. **Ayudante 1:** soplete en la piel, bastante → soja sin gluten con pincel → una gotita de ponzu → Maldon. **Celíacas, los primeros:** pincel limpio, sin ponzu, ralladura de limón, plato aparte.
 3. **Wagyu:** **sartén a tope, ~20 s por un lado, antes de montar** (28 dic: el soplete, solo para el salmonete) → lámina encima → **sal en escamas**. Siempre marcado, nunca crudo.
 4. Montar en las bandejas de metal, con una tabla debajo para el soplete. **Servir en madera húmeda** (29 dic): tras el soplete, pasar los nigiris a la tabla; la soja, el ponzu y la Maldon, ya en la madera. Nunca el soplete sobre la madera.
 
