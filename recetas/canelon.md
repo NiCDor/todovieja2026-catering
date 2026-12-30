@@ -8,7 +8,7 @@
 | Cantidad 35 pax | **~40 canelones → ~60 % de la receta original** |
 | Delegable | Emplatar: sí |
 
-> 🔄 **31 dic, 00:27: se hacen 34** (dicho por el anfitrión), uno por cucharita.
+> 🔄 **31 dic, 00:27: se hacen 34** (dicho por el anfitrión), uno por cucharita. Un paquete trae **12 placas** y de cada una salen **2** (dicho por él): 17 placas; cocer 20 por si se rompe alguna (propuesto).
 
 **Fuente:** [receta original completa](fuentes/canelon-ruscalleda.md) ([vídeo](https://youtu.be/7ksoHXcrKdQ)).
 
