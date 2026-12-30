@@ -742,3 +742,4 @@ Registro de sesiones de trabajo con Claude.
 - **21:12 (mié 30) · Costilla del saam:** quedó poca salsa → esta noche se reduce junto con ~600 ml de caldo de huesos; el 31, plancha y glaseado, no guardada dentro de la salsa (decidido por el anfitrión).
 - **21:13 (mié 30) · Montaje del saam** (dicho por el anfitrión): hoja, costilla, una cucharada de salsa templada, cebolla encurtida (ya hecha) y chipotle arriba.
 - **21:19 (mié 30) · Wagyu:** se corta al servirlo, no a las 12:10 (dicho por el anfitrión).
+- **23:01 (mié 30) · Web v1.70: sigue sin publicarse.** GitHub ha tenido hoy incidencias en Actions; relanzada a las 22:57 y todavía en cola. Se ve la v1.69, que no avisa del caldo de pollo de los gnocchi. [ ] Comprobar el jueves a las 8:45.
