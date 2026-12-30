@@ -724,3 +724,4 @@ Registro de sesiones de trabajo con Claude.
 - **Basura:** según la búsqueda hecha por voz, no hay recogida la noche del 31 ni el 1 por la mañana y por la tarde; vuelve la noche del 1. La última es la de hoy, a las 23:30.
 - **18:20 (mié 30) · En la nevera** (dicho por el anfitrión): las 2 vinagretas y la mayonesa de chipotle. Salsa de los gnocchi: triturada y en la nevera.
 - **18:24 (mié 30) · Cambio de orden** (dicho por el anfitrión): ahora Mercadona y mac and cheese; los canelones, después de cenar. El hielo, en el paseo de las 20:00.
+- **18:25 (mié 30) · Salmón ahumado: ya cortado** (dicho por el anfitrión). **Salón:** quiere ~1 h para recogerlo y dejarlo a su gusto, con el audio. [ ] Hora sin decidir (propuesto: jueves, 10:30–11:30).
