@@ -10,6 +10,12 @@
 
 > 🔄 **31 dic, 00:27: se hacen 34** (dicho por el anfitrión), uno por cucharita. Un paquete trae **12 placas** y de cada una salen **2** (dicho por él): 17 placas; cocer 20 por si se rompe alguna (propuesto).
 
+> 🔄 **31 dic, noche · Bechamel y placas, como se hicieron** (dicho por el anfitrión en la llamada):
+> - **La bechamel de Ruscalleda sale demasiado líquida para la cucharita.** Media receta (375 ml de leche, 375 ml de nata, 25 g de mantequilla, 16 g de harina) y arreglada con otro roux, propuesto de **40 g de mantequilla y 45 g de harina**, echándole encima la primera: «está quedando bastante espesa». **Próxima vez, para cucharitas:** empezar ya con ~65 g de mantequilla y ~60 g de harina para 750 ml (propuesto).
+> - Fino en lugar de Jerez seco. Sin colar.
+> - **Placas:** no se cuecen; 20 min en agua muy caliente del grifo, como dice el paquete y como lo ha hecho siempre. 20 placas.
+> - **El queso se pone ya esta noche** (decidido por él), no el 31.
+
 **Fuente:** [receta original completa](fuentes/canelon-ruscalleda.md) ([vídeo](https://youtu.be/7ksoHXcrKdQ)).
 
 > 🔄 **21 dic: se hace la MITAD del relleno** (al anfitrión siempre le sobra): pollo ~0,5 kg (comprado 1,06) · cerdo en tacos 0,58 kg · añojo en tacos 0,486 kg · verduras a la mitad (1–2 cebollas moradas, 1 zanahoria, 1 puerro, trocito de apio, ½ cabeza de ajo, 2 tomates) · miga ~40 g · nata ~50 ml. Bechamel y placas, igual (35).
