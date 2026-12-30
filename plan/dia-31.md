@@ -74,7 +74,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 ### Mañana (9:00–13:45)
 - [ ] Al volver del paseo · Repaso: sacar a la vista la lista de bandejas del 30
 - [ ] **9:00–10:30 · Paseo de Laika → Cárnico → Panic** (reservado así el 30 dic: Panic cree que entrega desde las 10:00; Cárnico, a partir de las 9:00) (pan de semillas y 2 bastones) (va el anfitrión; hora confirmada el 27 dic. Llevar bolsa isotérmica con acumulador: la carne del tartar pasa por Panic antes de llegar a casa): recoger la carne del tartar (picaña de ternera) cortada a cuchillo, **el wagyu (5 filetes muy finos), el lomo alto (3 filetes muy gordos) y las croquetas (5 bandejas de 10)** → directa a la nevera, en lo más frío
-- [ ] 🍋 **En ese paseo: 8 limas y, a la vuelta de Cárnico, wasabi en Típicos** (para todos: el de casa está caducado; mejor sin gluten. Si no hay, uno normal, y las celíacas sin wasabi)
+- [ ] 🍋 **Ruta (30 dic, 21:06): Cárnico (9:00) → 8 limas → Panic (10:00) → Típicos (abre a las 10:30): wasabi** → casa ~10:45. El wasabi hace falta sí o sí, porque el de casa está caducado: si Típicos no encaja, en cualquier súper de la ruta, aunque sea normal. Si lleva gluten, las celíacas sin wasabi. Bolsa isotérmica con hielo
 - [ ] **Tartar**: al volver de Cárnico, picar cebolla roja y pepinillo agridulce (5 min) → escurrir → táper en la nevera
 - [ ] **Langostinos** (~11:30, **los limpia el anfitrión, no se delegan**): sin cabeza ni tripa, con la cola → nevera sobre hielo
 - [ ] **Salmonete**: secar, cortar en diagonal: **cada tira en 2** (decidido en la prueba del 28), incisiones en la piel → nevera, piel hacia arriba
@@ -83,7 +83,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 - [ ] **Caldo**: calentar hasta que hierva → fuera del fuego, el fino (~4 cl por ½ L); un termo aparte sin fino
 - [ ] 13:30 · _Templar la **patata de las tortillas** en el horno (tapada, ~150 °C); fuera a las 14:05 y tapada_
 - [ ] **Tortillas, de una en una** (28 dic): patata al huevo 5–10 min antes → cuajar (1 padrenuestro por lado) → 5 min de reposo → cortar en 12. **4 tortillas:** cuajar a las 14:15, 14:30, 14:45 y 15:00; patata al huevo 10 min antes (ver el cuadro de arriba)
-- [ ] **10:30, al volver** · **Salar el lomo alto** → nevera (al horno a las 21:00)
+- [ ] **10:45, al volver** · **Salar el lomo alto** → nevera (al horno a las 21:00)
 - [ ] **12:30–13:55** · **Arroz de sushi** (2 tandas de 250 g seguidas; olla a las 13:10 y a las 13:30): lavar, remojo, olla → abrir en caliente → aliñar → paño húmedo en la encimera. Se usa a las 15:50, con ~2 h de reposo. **Que no se seque (propuesto, 29 dic):** paño bien húmedo pegado al arroz + film o tapa encima; rehumedecer el paño a las 14:40
 - [ ] ~13:15 · **Cortar (5 min) y tostar el pan del coronation**: 180–200 °C, ~5–8 min, y enfriar. Va antes que la patata de la tortilla
 - [ ] 13:50 · Sacar el mac n cheese de la nevera

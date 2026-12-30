@@ -116,7 +116,7 @@
 > - [ ] **Clara:** tostas sin gluten de Mercadona (**~50**: son 4 tortillas; propuesto el 29 dic: **~60**, para las celíacas en ensaladilla, coronation y tartar) · servilletas, palillos, papel, film, aluminio, bolsas de basura, chuches · lo de sus postres
 > - [x] ✅ **Mié 30, Mercadona (19:17):** soja sin gluten, bolsas zip de 1 L, crackers sin gluten, cervezas y 2 bolsas de hielo
 > - [ ] **Jue 31, 9:00–10:30, con Laika y Cárnico:** 8 limas
-> - [ ] ⚠️ **Wasabi (mejor sin gluten):** no había en Mercadona, y Típicos cierra a las 21:00 → **jue 31, a la vuelta de Cárnico**
+> - [ ] ⚠️ **Wasabi (mejor sin gluten):** no había en Mercadona, y Típicos ya había cerrado → **jue 31, 10:30, al final de la ruta**; si no, en cualquier súper
 > - [ ] **Mié 30:** ~~vino blanco~~ ✅ hay de sobra · ~~pan de molde en Panic~~ ✅ 2 moldes, recogidos (11 €)
 
 **Covirán** (10 min)
