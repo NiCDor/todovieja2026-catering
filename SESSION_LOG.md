@@ -731,3 +731,4 @@ Registro de sesiones de trabajo con Claude.
 - **18:30 (mié 30) · El «ponzu» es yuzu con sirope de azúcar** (etiqueta leída por el anfitrión): sin soja, trigo ni pescado. El salmonete va igual para todos; ya no hace falta la versión con limón para las celíacas. Biberón pequeño: yuzu.
 - **18:33 (mié 30) · Web v1.70 subida a `main`** (pedido por el anfitrión; a las 18:40 la publicación seguía en cola en GitHub: [ ] comprobar que se ve): sirope de yuzu en vez de ponzu, tartar sin Perrins y sin aviso de pescado, y gnocchi con aviso de carne, porque la salsa de hoy lleva caldo de pollo Aneto.
 - **18:32 (mié 30) · Hielo: 4 bolsas**, no 2; caben en el congelador (dicho por el anfitrión). **Compra:** soja y wasabi sin gluten en Mercadona o, si no, en Típicos; bolsas zip de 1 L. **Yuzu:** en el biberón pequeño, etiquetado.
+- **18:42 (mié 30) · Compra:** se añaden crackers sin gluten a la lista del Mercadona (dicho por el anfitrión).
