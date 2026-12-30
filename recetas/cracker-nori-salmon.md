@@ -1,6 +1,6 @@
 # Cracker de nori con salmón ahumado
 
-> 🐟 **30 dic, 18:26 · manda sobre lo de cortarlo la víspera:** el salmón se compró **al vacío y ya cortado en lomitos**: abrir y servir. En la nevera, cerrado, hasta el 31; abrirlo justo antes de montar (~15:15, propuesto). [ ] Contar que salgan ~40 trozos.
+> 🐟 **30 dic, 18:26 · manda sobre lo de cortarlo la víspera:** el salmón se compró **al vacío y ya cortado en lomitos**: abrir y servir. En la nevera, cerrado, hasta el 31; abrirlo justo antes de montar (~15:15, propuesto). **Los trozos van tal cual vengan, sin contarlos ni partirlos** (decidido por el anfitrión, 18:27).
 
 | Planificación | |
 |---|---|

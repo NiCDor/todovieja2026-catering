@@ -726,3 +726,4 @@ Registro de sesiones de trabajo con Claude.
 - **18:24 (mié 30) · Cambio de orden** (dicho por el anfitrión): ahora Mercadona y mac and cheese; los canelones, después de cenar. El hielo, en el paseo de las 20:00.
 - **18:25 (mié 30) · Salmón ahumado: ya cortado** (dicho por el anfitrión). **Salón:** quiere ~1 h para recogerlo y dejarlo a su gusto, con el audio. [ ] Hora sin decidir (propuesto: jueves, 10:30–11:30).
 - **18:26 (mié 30) · Salmón ahumado:** viene al vacío y cortado en lomitos; no se abre hasta montarlo el 31. **Salón y audio:** jueves, 10:30–11:30 (provisional).
+- **18:27 (mié 30) · Salmón:** los trozos salen tal cual vengan, sin partirlos (decidido por el anfitrión). **Tartar:** el aliño se deja hecho esta noche con las yemas pasteurizadas.

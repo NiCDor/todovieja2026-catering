@@ -1,5 +1,7 @@
 # Steak tartar (montadito)
 
+> 🥚 **30 dic, 18:27 · Aliño con la yema ya dentro, hecho esta noche** (idea del anfitrión): vale porque los huevos están pasteurizados → bote cerrado, en lo más frío de la nevera (≤ 4 °C); remover el 31 antes de mezclar. El especial, sin Perrins y con soja sin gluten, en bote aparte.
+
 > ⚠️ **Alérgenos:** la salsa Perrins lleva pescado (anchoa) y gluten (cebada). ✅ **Se hace otro sin gluten y sin anchoa** (confirmado, 29 dic): **soja sin gluten en lugar de Perrins**, en tosta sin gluten. El aliño del mié 30 lleva Perrins: **para el especial, no usarlo**; mezclar aparte Dijon, Tabasco y soja sin gluten. Ver [`alergenos.md`](../alergenos.md).
 
 | Planificación | |
