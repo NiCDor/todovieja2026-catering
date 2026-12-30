@@ -23,7 +23,7 @@
 
 Para 4 tortillas: **~1,92 kg de patata sin pelar y 12 huevos**. **29 dic:** hay 2,4 kg y quiere más patata, para que quede más consistente y se corte mejor: **se fríe toda: 600 g por tortilla** (decidido por él, 12:31; se había propuesto 540 g).
 
-> 🥔 **30 dic, 13:19 · Patata frita: 4 bolsas de ~180 g, sin aceite** (dicho por el anfitrión). Su idea: añadir a cada bolsa un poco del aceite que ha quedado en los platos. ⚠️ Son menos que los 217 g de la prueba del 19 dic, que quedó demasiado líquida con 3 huevos. [ ] Decidir (propuesto): freír más hasta ~240 g por bolsa, o hacer 3 tortillas de ~240 g.
+> 🥔 **30 dic, 13:22 · Patata frita: 4 bolsas de 185–190 g, ya con un poco de aceite** (dicho por el anfitrión). ✅ **Decidido: 4 tortillas de 3 huevos; no se fríe más.** Es más que en la prueba del 19 dic (allí se apartaron ~100 g o más de los 217 g fritos: entraron ~120 g) y algo menos que el objetivo de ~217 g. **Echar toda la bolsa** y dejar los 10 min enteros de reposo en el huevo.
 
 ## 🧪 Prueba del 19 dic (comida con los padres, 3 huevos pasteurizados)
 - **Muy jugosa**, pero **demasiado líquida**: no se echó toda la patata (de 479 g sin pelar → 217 g frita).

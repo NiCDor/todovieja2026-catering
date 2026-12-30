@@ -244,7 +244,7 @@
 > | Hora | Qué |
 > |---|---|
 > | ✅ 10:15 | Pan de molde de Panic, 2 moldes, recogidos → fresquera, en un armario (no se congelan) |
-> | 11:00 | Patata de las 4 tortillas |
+> | ✅ 13:22 | Patata de las 4 tortillas: 4 bolsas de 185–190 g → nevera |
 > | 12:00 | Salmonete: separar en 2 capas con papel · langostinos: mirar el papel |
 > | 12:15 | Cortezas de trigo (siempre después de la patata) |
 > | 12:45 | Mayonesa y ensaladilla |
