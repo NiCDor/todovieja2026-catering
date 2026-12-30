@@ -733,3 +733,4 @@ Registro de sesiones de trabajo con Claude.
 - **18:32 (mié 30) · Hielo: 4 bolsas**, no 2; caben en el congelador (dicho por el anfitrión). **Compra:** soja y wasabi sin gluten en Mercadona o, si no, en Típicos; bolsas zip de 1 L. **Yuzu:** en el biberón pequeño, etiquetado.
 - **18:42 (mié 30) · Compra:** se añaden crackers sin gluten a la lista del Mercadona (dicho por el anfitrión).
 - **18:55 (mié 30) · Hielo:** Clara ya ha comprado; él coge solo 2 bolsas. **Cervezas:** las compra ahora. [ ] Tiques, también el del hielo de Clara.
+- **19:17 (mié 30) · Mercadona, 50 €** (dicho por el anfitrión): comprado todo menos el **wasabi sin gluten**, que no había. Total de gastos: **800,96 €**. [ ] Wasabi en Típicos; si no aparece, los nigiris de las celíacas van sin wasabi, montados los primeros (propuesto).
