@@ -14,6 +14,10 @@
 - **Saam:** se usa **una sola hoja** de cogollo como base (ver [saam](saam-costilla-duroc.md)).
 - **Aprovechamiento:** las 2–3 hojas exteriores de cada cogollo (más grandes y abiertas) son las mejores para el saam, y el corazón queda más compacto para los cuartos. Separarlas el 31 (20:30).
 
+> 🧮 **Cantidades para el 31, calculadas el 30 (propuesto):**
+> - **Comida, 36 cuartos (9 cogollos), ~375 ml:** miso 4–5 cdas · zumo 9 cdas (~135 ml, unas 2 naranjas) · vinagre de arroz 3–4 cdas · girasol 7–8 cdas (~110 ml) · sésamo tostado 2 cdtas, probando.
+> - **Cena, 30 cuartos (7–8 cogollos), ~320 ml:** vinagre de manzana 5 cdas · mostaza a la antigua 2 cdas · miel 2–3 cdtas · agua 3–4 cdas · AOVE suave 10 cdas (~150 ml) · sal y pimienta.
+
 ## Comida · vinagreta fina de miso, naranja y sésamo
 > ✅ **Prueba del 19 dic (comida con los padres): un éxito.** Aprendizajes:
 > - **Vinagre: un buen chorro, generoso** (más que las 1–2 cdas de la tabla). Ajustar probando.

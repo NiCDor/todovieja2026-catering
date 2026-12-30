@@ -716,3 +716,6 @@ Registro de sesiones de trabajo con Claude.
 - [ ] Sin confirmar: gildas terminadas (52) · número de tostas sin gluten de Clara (~60 propuestas) · tercer ayudante y hora de llegada de cada uno.
 - **13:19 (mié 30) · Patata de la tortilla frita:** 4 bolsas de ~180 g, sin aceite; quiere añadirles un poco del que quedó en los platos. ~~Es poca para 3 huevos~~ (corregido: en la prueba solo entraron ~120 g).
 - **13:22 · Decidido: 4 tortillas de 3 huevos**, con 185–190 g de patata con aceite cada una; no se fríe más (dicho por el anfitrión).
+- **17:12 (mié 30) · Hecho y en la nevera:** ensaladilla (~2 kg), salmonete (4 capas) y langostinos (rejilla, sin hielo; etiqueta comprobada). **Cortezas:** ~53, en 2 bolsas. **En marcha:** salsa de los gnocchi, más suave que la de Guadalajara (menos concentrado, Aneto en vez de agua, sin sal). **Mayonesa de chipotle:** casera. Detalle en cada ficha.
+- **Vinagretas del cogollo:** calculadas las cantidades para el 31 (~375 ml la de miso, ~320 ml la de mostaza). Sin hacer todavía.
+- **Huevos pasteurizados:** 22, menos 1 de la ensaladilla y 1 del chipotle = 20; para el 31 hacen falta 12 de tortilla y hasta 5 de tartar.

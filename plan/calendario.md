@@ -245,11 +245,11 @@
 > |---|---|
 > | ✅ 10:15 | Pan de molde de Panic, 2 moldes, recogidos → fresquera, en un armario (no se congelan) |
 > | ✅ 13:22 | Patata de las 4 tortillas: 4 bolsas de 185–190 g → nevera |
-> | 12:00 | Salmonete: separar en 2 capas con papel · langostinos: mirar el papel |
-> | 12:15 | Cortezas de trigo (siempre después de la patata) |
-> | 12:45 | Mayonesa y ensaladilla |
-> | 13:15 | Salsa de los gnocchi, sin nata |
-> | 14:00 | 2 vinagretas · mayonesa de chipotle |
+> | ✅ | Salmonete, en 4 capas; langostinos, sobre rejilla · ~~separar en 2 capas con papel · langostinos: mirar el papel~~ |
+> | ✅ | Cortezas de trigo: 2 bolsas, ~53 |
+> | ✅ | Ensaladilla, ~2 kg → nevera |
+> | ⏳ ~17:00 | Salsa de los gnocchi, sin nata |
+> | Después | 2 vinagretas · mayonesa de chipotle (casera) |
 > | **14:30–16:00** | **Comer y descansar** |
 > | 16:00 | Mac and cheese |
 > | 17:00 | Placas y bechamel |
@@ -259,6 +259,7 @@
 > | **20:00–21:30** | **Laika y compra: soja sin gluten (más), wasabi sin gluten (el de casa es muy antiguo), 2 bolsas de hielo** |
 > | 21:30 | Cambiar el papel del salmonete y los langostinos, y secar la piel · **cena hasta las 23:00** |
 > | 23:00 | Cortar el salmón ahumado · aliño del tartar |
+> | Antes de las 23:30 | Langostinos: probar a quitar la cabeza a uno; si sale la tripa, a todos → basura |
 > | 23:30 | Sal de anchoa · hornazos a la nevera |
 > | 00:15 | Checklist 2 y repasar las hojas del jueves · a dormir a la 1:00 como tarde |
 
@@ -291,6 +292,7 @@
 - [ ] **Noche: sal de anchoa** (dicho por el anfitrión, 29 dic; hora propuesta: ~20:00) → **enfriar del todo** → bote bien cerrado, seco, fuera de la nevera
 - [ ] Noche: **hornazos a la nevera** (recena)
 - [ ] **Tarta de queso de Toti (la hace Clara): esta noche** (el 31 por la mañana el horno está ocupado)
+- ⏰ **Horno:** el 31, a partir de las 13:00, es del anfitrión
 - [ ] **Bizcocho de chocolate de Clara** (lo hace ella hoy; turnarse el horno con la tarta de queso)
 - [ ] Repasar `dia-31.md` con los ayudantes
 

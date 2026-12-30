@@ -17,6 +17,9 @@ Patata enfriada rápido antes de mezclarla. Mayonesa con huevo pasteurizado. Nev
 >
 > ✅ **29 dic, 18:03: patata, zanahoria, un pelín de vinagre y aceitunas, mezclados y en la nevera** (dicho por el anfitrión). **Falta el mié 30:** huevo duro, bonito y mayonesa. Probar antes de poner sal o vinagre.
 
+> ✅ **30 dic: terminada y en la nevera, ~2 kg** (2,1 kg con el táper). Mayonesa con **1 huevo pasteurizado** (no 2), el aceite del bonito, un resto de aceite de otra lata y girasol, ~300 ml en total; pizca de sal y un pelín de vinagre. Quedó un pelín más líquida de lo que quería, y admite algo de sal, pero **no se añade: ya la pone la sal de anchoa**.
+> ✅ **Cortezas fritas: 2 bolsas de 3 L, 26–27 en cada una (~53)**, cerradas con aire para que no se rompan, fuera de la nevera. No fríe más.
+
 ## Ingredientes (tanda base del anfitrión)
 - Patatas: 3 medianas o 2 grandes
 - Zanahorias: 1–2, según tamaño

@@ -11,6 +11,9 @@
 | ¿Congela? | Ya está congelado |
 | Delegable | Emplatar sí. **Limpiarlos no: lo hace el anfitrión** (28 dic), sin cabeza ni tripa, con la cola |
 
+> 📦 **30 dic (etiqueta vista):** La Sirena, langostino mediterráneo ultracongelado (*Penaeus kerathurus*), 750 g, congelado el 08/05/2026, consumo preferente 07/05/2028. Lleva sulfitos; trazas de pescado y moluscos. **En la nevera sobre rejilla**, papel debajo y film, en una capa y ya sin hielo.
+> **Limpieza:** esta noche prueba a quitar la cabeza a uno; si la tripa sale con ella, a todos, y las cabezas a la basura de las 23:30. Si no, todo el 31 a las 11:30. La cáscara, siempre el 31.
+
 ## Aliño
 - **Ralladura muy fina de limón**, solo la corteza (la lima no: lo verde sobre la gamba no queda bien). Sin zumo: el ácido "cuece" la carne y la vuelve opaca.
 - Un hilo de aceite de oliva virgen extra.
