@@ -252,7 +252,7 @@
 > | ✅ 18:20 | 2 vinagretas · mayonesa de chipotle (casera) → nevera |
 > | **14:30–16:00** | **Comer y descansar** |
 > | **18:24** | 🔄 **Reorganizado:** Mercadona (~30 min) y **mac and cheese** antes de las 20:00 |
-> | **20:00–21:30** | **Laika y compra: soja sin gluten (más), wasabi sin gluten (el de casa es muy antiguo), 2 bolsas de hielo** |
+> | **20:00–21:30** | **Laika y compra: soja sin gluten (más), wasabi sin gluten (el de casa es muy antiguo), lo que falte del Mercadona, y **4 bolsas de hielo**** |
 > | 21:30 | Cambiar el papel del salmonete y los langostinos, y secar la piel · **cena hasta las 23:00** |
 > | 23:00 | **Canelones** (placas, bechamel y montaje) · bandejas y herramientas: hoy si da tiempo; si no, el jueves de 10:30 a 11:30 (propuesto) |
 > | 23:00 | ~~Cortar el salmón ahumado~~ ✅ viene cortado en lomitos y al vacío: no se abre hasta servir · aliño del tartar |
@@ -285,7 +285,7 @@
 - [x] ~~12:15 · Ponzu espeso~~ → **no se hace** (10:05): el ponzu que tiene ya es espeso y va tal cual. [x] Es yuzu con sirope de azúcar, sin trigo
 - [x] ✅ _(viene cortado en lomitos y al vacío; no se abre hasta el 31)_ **Abrir y cortar el salmón ahumado** (~19:30, no antes) → film pegado al salmón, bien cerrado → lo más frío de la nevera (≤ 4 °C)
 - [ ] **Tartar**: preparar el aliño: Dijon, **soja sin gluten (sin Perrins)**, Tabasco y las 5 yemas pasteurizadas → nevera. El picado, el **jueves por la mañana** (decidido el 22 dic, 21:23)
-- [ ] **Hielo: 2 bolsas** para el 31 (langostino y tartar)
+- [ ] **Hielo: 4 bolsas** (caben en el congelador, 30 dic) para el 31 (langostino y tartar)
 - [ ] **Noche: sal de anchoa** (dicho por el anfitrión, 29 dic; hora propuesta: ~20:00) → **enfriar del todo** → bote bien cerrado, seco, fuera de la nevera
 - [ ] Noche: **hornazos a la nevera** (recena)
 - [ ] **Tarta de queso de Toti (la hace Clara): esta noche** (el 31 por la mañana el horno está ocupado)
