@@ -16,6 +16,8 @@
 > - ✅ **Montaje (dicho por el anfitrión, 21:13):** hoja de cogollo → costilla templada → **una cucharadita de salsa templada**, nunca caliente, que mustia la hoja → **cebolla encurtida** bien escurrida → punto de chipotle arriba. Con 35 cucharaditas (~175 ml) más el glaseado, dejar **~200–250 ml** de salsa, no menos (calculado). Mantenerla al baño maría suave: fría, se gelifica.
 > - Orden propuesto: 22:00 horno a 180 °C, tapada y sin salsa → ~22:45, plancha del lomo, bien caliente, ~1 min por lado, en piezas grandes → pintar fuera del fuego → cortar → montar. El soplete, solo si hace falta.
 
+> ✅ **31 dic, ~2:30 · Salsa hecha:** reducida con el caldo de huesos, más densa y con casi la misma cantidad que antes; recuperado lo pegado al cazo con un chorrito de agua. Lleva la grasa de la costilla: **levantar la capa cuajada antes de templarla** (propuesto). Al tostar la costilla: muy poco aceite, bajar el fuego, unas cucharadas de salsa templada en la misma sartén, rascar y bañarla.
+
 ## Montaje del bocado
 **Una hoja de cogollo** (de las exteriores, ver [cogollo](cogollo.md)) + costilla glaseada con su reducción + punto de **mayonesa de chipotle** + **cebolla roja encurtida**.
 

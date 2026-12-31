@@ -1,5 +1,7 @@
 # Mac n cheese (medio kilo de queso)
 
+> ⚠️ **31 dic, 02:57 · Ha estado unas 6 h fuera de la nevera, con un paño** (dicho por el anfitrión). [ ] **Sin confirmar si todo ese tiempo en el balcón (~7 °C) o parte dentro de casa.** Propuesto: solo se sirve si ha estado siempre en el balcón y el centro marca ≤ 10 °C; si ha pasado más de 2 h dentro, no se da a los niños (el horno no elimina las toxinas). Superficie algo seca: chorrito de leche antes de hornear, tapado los primeros 15 min.
+
 > ✅ **30 dic, ~21:00 · Hecho, en la bandeja Le Creuset**, templando en el balcón con un paño → film pegado y nevera al volver del paseo. Todo el queso fundido en la salsa, sin capas (Diego Doal monta en capas y pone pimentón: aquí no). Pasta riccioli nº 54 (7 min en el paquete): a los 5 min estaba dura; se dejó algo más. Aligerado con casi una taza de agua de cocción. Queda un dedo libre para la costra, que se mezcla el 31.
 > 📝 **Próxima vez:** el tiempo que se le quita a la pasta es proporcional: con una de 7 min, solo 1 min menos.
 

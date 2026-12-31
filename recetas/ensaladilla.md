@@ -31,6 +31,8 @@ Patata enfriada rápido antes de mezclarla. Mayonesa con huevo pasteurizado. Nev
 ### Sal de anchoa (topping nuevo)
 Anchoas derretidas en sartén a fuego medio + pan rallado, tostado hasta que quede suelto y crujiente. Muy potente: por encima, en el último momento.
 
+✅ **Hecha el 31 dic, ~2:00:** anchoas solas, escurridas, al 3 de la vitro; pan rallado poco a poco hasta que quede suelto y dorado; a un plato sin papel, y fría, a un bote en la despensa. Muy potente: **una pizca por bocado, como si fuera sal**. Lleva algún trocito.
+
 ### Base: corteza de trigo
 Corteza de trigo (tipo Bocabit) comprada seca y en tamaño bocado. Se fríe en AOVE (unos 200 °C, como las patatas; a 180 °C también suflan y el AOVE no humea), se escurre bien y aguanta en bolsas de un día para otro.
 
