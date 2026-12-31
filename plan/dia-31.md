@@ -2,7 +2,7 @@
 
 > 🖨️ **Cambios respecto a las hojas impresas** (30 dic, 21:09; no se reimprimen, dicho por el anfitrión). **Esto manda.**
 > - **Hoja 1:** la ruta suma **8 limas y wasabi** (Típicos, 10:30) · en casa a las **10:45**, no a las 10:30: carne a la nevera y salar el lomo · **salón y audio hasta las 11:45** · langostinos a las **11:45**, no a las 11:30.
-> - **Hoja 3, salmonete:** no es ponzu, es **sirope de yuzu** (biberón pequeño), gotita pequeña. **Igual para todos**; fuera lo de «sin ponzu, con ralladura de limón». Solo si el wasabi nuevo lleva gluten: los de las celíacas sin wasabi, los primeros y aparte.
+> - **Hoja 3, salmonete:** no es ponzu, es **sirope de yuzu** (biberón pequeño), gotita pequeña. **Igual para todos**; fuera lo de «sin ponzu, con ralladura de limón». **Wasabi: comprado, en polvo**, sin trigo declarado en lo visible de la etiqueta → igual para todos; avisar a las celíacas. Mezclar hacia las 15:00 con muy poca agua fría, pasta firme, reposo de 1 min y tapado.
 > - **Hojas 1 y 3, wagyu:** no se corta a las 12:10, sino al momento. **Con soplete en lugar de sartén** (idea del anfitrión, 31 dic), ya montado sobre el arroz y en bandeja de metal. El de la persona alérgica al pescado, primero y aparte.
 > - **Hoja 3, tartar:** **uno solo para todos, sin Perrins**; el aliño ya lleva las yemas y la soja. Celíacas: en tosta sin gluten. Ya no hay «tartar especial».
 > - **Hoja 3, salmón del nori:** al vacío y cortado; se abre a las ~15:15 y va tal cual.

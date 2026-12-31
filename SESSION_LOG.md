@@ -763,7 +763,7 @@ Registro de sesiones de trabajo con Claude.
 
 **Queda hoy, en orden**
 - [ ] Al llegar: carne a la nevera, **salar el ojo de bife**, Super Cool
-- [ ] 8 limas · Panic (pan de semillas y 2 bastones) · wasabi: sin confirmar si ya están
+- [ ] 8 limas · Panic (pan de semillas y 2 bastones): sin confirmar si ya están · wasabi ✅
 - [ ] Salón y audio (~1 h)
 - [ ] Langostinos: confirmar si quedó alguno sin limpiar
 - [ ] 12:00 explicar el plan a los ayudantes (10 min); decirles que **el wagyu va al soplete**, porque su hoja pone sartén
@@ -776,13 +776,14 @@ Registro de sesiones de trabajo con Claude.
 
 **Sin confirmar**
 - [ ] Tercer ayudante, y a qué hora llega cada uno
-- [ ] Wasabi: si lleva gluten, los nigiris de las celíacas sin wasabi, los primeros
+- [x] Wasabi: en polvo, comprado (11:18). Wasabi en polvo (lata de 35 g, EMB Food): en la parte visible de la etiqueta no se declara trigo ni trazas; sin certificado «sin gluten». Va para todos; avisar a las celíacas y, si alguna es muy estricta, el suyo sin wasabi.
 - [ ] Cuántas tostas sin gluten hay (Clara)
 - [ ] Gluten y pescado en las etiquetas de la Dijon, el Tabasco y el pepinillo
 - [ ] Gildas: que estén las 52
 - [ ] Copitas (~25) y vasos de chupito (~30)
 
-**Gastos:** 1.047,95 €, unos 30 € por persona entre 35. Faltan Panic de hoy, wasabi, limas, lo que haya comprado Clara (hielo incluido) y los tiques del 23 de Típicos y Black Pepper Co.
+**Gastos:** 1.050,45 €, unos 30 € por persona entre 35. Faltan Panic de hoy, limas, lo que haya comprado Clara (hielo incluido) y los tiques del 23 de Típicos y Black Pepper Co.
 
 **Después:** basura, no hay recogida hasta la noche del 1; las cáscaras de langostino están en una bolsa «basura» en el congelador · repasar plato a plato para `aprendizajes.md`.
 - **11:14 (jue 31):** el anfitrión corrige a boli las hojas impresas; se le ha dado la lista de cambios por el chat. Coincide con el bloque de arriba de `plan/dia-31.md`.
+- **11:18 (jue 31) · Wasabi en polvo, 2,50 €** (dicho por el anfitrión). Descartado el de tubo: «puede contener trigo». Total de gastos: **1.050,45 €**.
