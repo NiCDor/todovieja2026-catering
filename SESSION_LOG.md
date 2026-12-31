@@ -752,4 +752,5 @@ Registro de sesiones de trabajo con Claude.
 - **02:57 (jue 31) · Hecho** (dicho por el anfitrión): sal de anchoa (bote, despensa) · salsa de la costilla reducida · salmonete con papel nuevo, firme y seco. **Langostinos:** descongelados, huelen bien; empezó a limpiarlos esta noche en vez de a las 11:45 ([ ] confirmar que están todos). **Queda para el jueves:** aliño del tartar y pepinillo.
 - **02:57 · ⚠️ Mac and cheese:** unas 6 h fuera de la nevera con un paño. ✅ 03:00: 10 °C en el centro (dicho por el anfitrión) → a la nevera; el 31, más de 75 °C en el centro. Ver ficha.
 - **08:45 (jue 31) · Web comprobada:** se ve la v1.72, que incluye los avisos de la 1.70 y la recena.
-- **11:04 (jue 31) · Cárnico: 246 €** (dicho por el anfitrión). Total de gastos: **1.046,96 €**. [ ] Tique.
+- **11:04 (jue 31) · Cárnico: 246,99 €** (tique, 11:10). Total de gastos: **1.047,95 €**.
+- **11:10 (jue 31) · Wagyu con soplete en vez de sartén** (idea del anfitrión). Ficha y cambios del día 31 al día.

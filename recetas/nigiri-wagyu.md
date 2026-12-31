@@ -2,6 +2,9 @@
 
 > 🔪 **30 dic, 21:19:** el wagyu se corta **en el momento de servirlo**, no por la mañana (dicho por el anfitrión). Directo de la nevera, que frío se corta mejor.
 
+> 🔥 **31 dic, 11:10 · Soplete en lugar de sartén** (idea del anfitrión: el soplete es muy bueno y es más sencillo). Propuesto: ya montado sobre el arroz, en la bandeja de metal, nunca sobre la madera; llama en movimiento, unos segundos, hasta que toda la cara de arriba esté tostada y la grasa brille. La etiqueta de la prueba decía «para cocinar»: que no quede crudo. Probar con uno; si no convence, sartén ~20 s por un lado. El de la persona alérgica al pescado, primero y en bandeja aparte.
+> 🧾 **Comprado: 460 g** (tique) → ~11,5 g por nigiri si salen 40.
+
 > ⚠️ **Alérgenos:** si se le pone soja, **soja sin gluten** (29 dic). Cuidado al montarlo junto al salmonete (pescado). Ver [`alergenos.md`](../alergenos.md).
 
 | Planificación | |

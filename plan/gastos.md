@@ -34,8 +34,8 @@
 | 30 dic | Imprenta (sin apuntar cuál) | Impresión de las hojas de hoy y del jueves | 10,00 € | Dicho por el anfitrión, sin tique |
 | 30 dic | Panic | 2 panes de molde (recena) | 11,00 € | Dicho por el anfitrión, sin tique |
 | 30 dic | Mercadona | Soja sin gluten, bolsas zip de 1 L, crackers sin gluten, cervezas y 2 bolsas de hielo (según la lista) | 50,00 € | Dicho por el anfitrión, sin tique; incluye las cervezas |
-| 31 dic | Cárnico | Encargo del 31: picaña del tartar, wagyu, lomo alto y croquetas (según el encargo; sin desglose) | 246,00 € | Dicho por el anfitrión, sin tique |
+| 31 dic | Cárnico (Eloy Gonzalo, 33) | Ojo de bife Hereford 1,105 kg a 55,99 €/kg 61,87 (lomo alto) · picaña de añojo 1,070 kg a 23,95 €/kg 25,63 (tartar) · lomo bajo de wagyu 0,460 kg a 269 €/kg 123,74 · croquetas de jamón ibérico, 5 bandejas (5 × 7,15) 35,75 | 246,99 € | Tique |
 
-**Total:** 1.046,96 €
+**Total:** 1.047,95 €
 
 **Previsión (29 dic, dicha por el anfitrión):** ~1.000 € de comida, con la bebida aparte. Entre 35 personas, ~29 € por cabeza. Falta sumar el pan de Panic del 31, el wasabi y las limas, lo que compre Clara, el hielo y los tiques de Típicos y Black Pepper Co del 23.
