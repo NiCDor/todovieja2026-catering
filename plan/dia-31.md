@@ -9,6 +9,10 @@
 > - **Hoja 4, gnocchi:** la salsa está **sin sal**: probar y ajustar al echar la nata. **Saam:** la mayonesa pica mucho, un punto pequeño. **Costilla:** a las 21:00 no se pinta con la salsa; va a la plancha a las ~22:45 y se glasea al final.
 > - **Hornazos:** del congelador al balcón, a la sombra, a las **13:00**; a la nevera a las **19:00** (dicho por el anfitrión, 31 dic).
 > - **Canelones: 37** (las cucharillas que hay), ya con el queso puesto (dicho por el anfitrión, 31 dic).
+> - **Aliño del tartar: sin hacer** (pasa al jueves). Hora propuesta: 12:05, con la cebolla y el pepinillo: 5 yemas pasteurizadas, 5 cdtas de Dijon, soja sin gluten, Tabasco.
+> - **Mac and cheese:** sale de la nevera justo antes del horno, no a las 13:50. Chorrito de leche, costra, 14:20 al horno, **más de 75 °C en el centro** (propuesto).
+> - **Salsa de la costilla:** quitar la capa de grasa cuajada antes de templarla (propuesto).
+> - **Langostinos:** empezó a limpiarlos de noche; mirar si queda alguno para las 11:45.
 > - **Sigue igual:** wagyu aparte para la alergia al pescado y cogollo sin sésamo rosa · ensaladilla y coronation de las celíacas.
 
 
