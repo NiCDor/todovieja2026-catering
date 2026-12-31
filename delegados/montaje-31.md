@@ -42,7 +42,7 @@ Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de co
 | 13:05 | 2 corta, 1 tuesta | Cortar el pan de semillas en ~40 porciones y tostarlo desde las 13:15: 180–200 °C, 5–8 min → enfriar |
 | 13:40 | 1 | Caldo a hervir · gildas y lomo ibérico fuera de la nevera |
 | 13:00 | A | **Hornazos** al balcón, a la sombra (a la nevera a las 19:00) |
-| 14:20 | 1 | Mac n cheese: de la nevera **directo** al horno (31 dic, propuesto) |
+| 13:45 | 1 | Mac n cheese: de la nevera **directo** al horno, tapado, a 150 °C con la patata |
 
 ## Comida
 ### 14:00 · Caldo · A y 3 · ~25 copitas
@@ -60,8 +60,8 @@ A cuaja de una en una (14:15, 14:30, 14:45 y 15:00). Cortar en 12 (3 × 4). Tost
 ### 14:20 y 14:35 · Croquetas · A fríe, en dos tandas de 25; 3 las pasa · 50
 Aceite a 170–180 °C, tandas pequeñas → papel → bandeja. **Este aceite se tira.**
 
-### 14:20 → 15:00 · Mac n cheese · 1 · ~10 niños
-Chorrito de leche → panko, mantequilla y grana por encima → horno 190–200 °C, 25–30 min o algo más (tapado los 15 primeros) → **centro a más de 75 °C, con termómetro** → fuera a las 14:55 → cortar → **platos** a las 15:00 en punto.
+### 13:45 → 15:00 · Mac n cheese · 1 · ~10 niños
+Chorrito de leche → panko, mantequilla y grana por encima → aluminio → **13:45 al horno a 150 °C, tapado con aluminio, con la patata de la tortilla, en otra altura → 14:05 el horno sube a 190 °C → 14:40 destapar y dorar → 14:55 fuera, con el centro a más de 75 °C** → cortar → **platos** a las 15:00 en punto.
 
 ### 14:45 · Ensaladilla · 2 · 35
 Corteza de trigo → cucharada pequeña → **una pizca de sal de anchoa, como si fuera sal** (muy potente). Bote en la despensa.

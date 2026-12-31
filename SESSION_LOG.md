@@ -770,7 +770,7 @@ Registro de sesiones de trabajo con Claude.
 - [ ] ~12:10 tartar: cebolla, pepinillo **y el aliño** (sin hacer) · salmonete: cortar y marcar la piel
 - [ ] Quitar la grasa cuajada de la salsa de la costilla
 - [ ] 12:30 arroz · 13:00 **hornazos al balcón**, a la sombra · 13:15 pan del coronation · 13:30 patata al horno
-- [ ] 14:20 mac and cheese, directo de la nevera al horno, con un chorrito de leche: **más de 75 °C en el centro** (anoche pasó ~6 h fuera; 10 °C en el centro a las 3:00)
+- [ ] **13:45** mac and cheese, directo de la nevera al horno con la patata, tapado y con un chorrito de leche (más horno por la bandeja Le Creuset): **más de 75 °C en el centro** (anoche pasó ~6 h fuera; 10 °C en el centro a las 3:00)
 - [ ] Caldo: **8 cl de fino por litro**, fuera del fuego; un termo sin fino
 - [ ] 19:00 hornazos a la nevera · 21:00 ojo de bife al horno · recena a las 2:00
 
@@ -785,3 +785,4 @@ Registro de sesiones de trabajo con Claude.
 **Gastos:** 1.047,95 €, unos 30 € por persona entre 35. Faltan Panic de hoy, wasabi, limas, lo que haya comprado Clara (hielo incluido) y los tiques del 23 de Típicos y Black Pepper Co.
 
 **Después:** basura, no hay recogida hasta la noche del 1; las cáscaras de langostino están en una bolsa «basura» en el congelador · repasar plato a plato para `aprendizajes.md`.
+- **11:14 (jue 31):** el anfitrión corrige a boli las hojas impresas; se le ha dado la lista de cambios por el chat. Coincide con el bloque de arriba de `plan/dia-31.md`.

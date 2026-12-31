@@ -1,5 +1,7 @@
 # Mac n cheese (medio kilo de queso)
 
+> 🔥 **31 dic, 11:14 · Más horno, porque la bandeja Le Creuset es gruesa** (dicho por el anfitrión). Unos 70 min en total (propuesto): **13:45 al horno a 150 °C, tapado con aluminio, con la patata de la tortilla, en otra altura → 14:05 el horno sube a 190 °C → 14:40 destapar y dorar → 14:55 fuera, con el centro a más de 75 °C**. Manda sobre los tiempos de abajo.
+
 > ⚠️ **31 dic, 02:57 · Ha estado unas 6 h fuera de la nevera, con un paño** (dicho por el anfitrión). ✅ **03:00: 10 °C en el centro** (dicho por el anfitrión) → film pegado y nevera; el 31, horno hasta **más de 75 °C en el centro**, comprobado con termómetro. _Antes de medir:_ sin confirmar si todo ese tiempo en el balcón (~7 °C) o parte dentro de casa.** Propuesto: solo se sirve si ha estado siempre en el balcón y el centro marca ≤ 10 °C; si ha pasado más de 2 h dentro, no se da a los niños (el horno no elimina las toxinas). Superficie algo seca: chorrito de leche antes de hornear, tapado los primeros 15 min.
 
 > ✅ **30 dic, ~21:00 · Hecho, en la bandeja Le Creuset**, templando en el balcón con un paño → film pegado y nevera al volver del paseo. Todo el queso fundido en la salsa, sin capas (Diego Doal monta en capas y pone pimentón: aquí no). Pasta riccioli nº 54 (7 min en el paquete): a los 5 min estaba dura; se dejó algo más. Aligerado con casi una taza de agua de cocción. Queda un dedo libre para la costra, que se mezcla el 31.

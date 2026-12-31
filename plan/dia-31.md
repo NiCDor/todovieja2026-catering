@@ -10,7 +10,7 @@
 > - **Hornazos:** del congelador al balcón, a la sombra, a las **13:00**; a la nevera a las **19:00** (dicho por el anfitrión, 31 dic).
 > - **Canelones: 37** (las cucharillas que hay), ya con el queso puesto (dicho por el anfitrión, 31 dic).
 > - **Aliño del tartar: sin hacer** (pasa al jueves). Hora propuesta: 12:05, con la cebolla y el pepinillo: 5 yemas pasteurizadas, 5 cdtas de Dijon, soja sin gluten, Tabasco.
-> - **Mac and cheese:** sale de la nevera justo antes del horno, no a las 13:50. Chorrito de leche, costra, 14:20 al horno, **más de 75 °C en el centro** (propuesto).
+> - **Mac and cheese, más horno** (Le Creuset, gruesa, y fría de la nevera; pedido por el anfitrión, 31 dic, 11:14; horas propuestas): de la nevera directo, con un chorrito de leche y la costra → **13:45 al horno a 150 °C, tapado con aluminio, con la patata de la tortilla, en otra altura → 14:05 el horno sube a 190 °C → 14:40 destapar y dorar → 14:55 fuera, con el centro a más de 75 °C**, medido con termómetro. Si no llega, más horno: los niños esperan con tortilla y croquetas.
 > - **Salsa de la costilla:** quitar la capa de grasa cuajada antes de templarla (propuesto).
 > - **Langostinos:** empezó a limpiarlos de noche; mirar si queda alguno para las 11:45.
 > - **Sigue igual:** wagyu aparte para la alergia al pescado y cogollo sin sésamo rosa · ensaladilla y coronation de las celíacas.
@@ -102,7 +102,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 - [ ] **10:45, al volver** · **Salar el lomo alto** → nevera (al horno a las 21:00)
 - [ ] **12:30–13:55** · **Arroz de sushi** (2 tandas de 250 g seguidas; olla a las 13:10 y a las 13:30): lavar, remojo, olla → abrir en caliente → aliñar → paño húmedo en la encimera. Se usa a las 15:50, con ~2 h de reposo. **Que no se seque (propuesto, 29 dic):** paño bien húmedo pegado al arroz + film o tapa encima; rehumedecer el paño a las 14:40
 - [ ] ~13:15 · **Cortar (5 min) y tostar el pan del coronation**: 180–200 °C, ~5–8 min, y enfriar. Va antes que la patata de la tortilla
-- [ ] 14:20 · Mac n cheese, de la nevera **directo** al horno
+- [ ] 13:45 · Mac n cheese, de la nevera **directo** al horno, tapado, a 150 °C con la patata
 - [ ] _Cortar los tomates en cuartos (al momento de servir) · sacar las gildas 20 min antes_
 - [ ] _Cortar muy fino el **lomo ibérico de Esther y Javi** → bandeja tapada; fuera de la nevera 20–30 min antes_
 
@@ -111,7 +111,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 |---|---|---|
 | 14:00 | Caldo a copitas | _Gildas · lomo ibérico de Esther y Javi · copitas de caldo_ |
 | 14:05 | Patata al huevo, T1 · 14:10 aceite al fuego | |
-| 14:15 | **Cuajar T1** → 14:20 croquetas (25) → 14:25 cortar y emplatar T1 | _14:20 mac n cheese al horno (25–30 min) · pasar tortilla y croquetas_ |
+| 14:15 | **Cuajar T1** → 14:20 croquetas (25) → 14:25 cortar y emplatar T1 | _Mac n cheese, en el horno desde las 13:45; a 190 °C desde las 14:05 y destapado a las 14:40 · pasar tortilla y croquetas_ |
 | 14:30 | **Cuajar T2** → 14:35 croquetas (25; ese aceite se tira) → 14:40 cortar T2 | _14:40 mojar el paño del arroz_ |
 | 14:45 | **Cuajar T3** → 14:55 cortar T3 | _Ensaladilla sobre corteza + sal de anchoa · coronation sobre el pan de semillas tostado, con piparra · 14:50 salmonete fuera de la nevera · 14:55 mac n cheese fuera_ |
 | **15:00** | **Cuajar T4** → 15:05 cortar T4 | _Mac n cheese de los niños, en platos_ |
