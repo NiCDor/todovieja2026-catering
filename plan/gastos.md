@@ -34,7 +34,8 @@
 | 30 dic | Imprenta (sin apuntar cuál) | Impresión de las hojas de hoy y del jueves | 10,00 € | Dicho por el anfitrión, sin tique |
 | 30 dic | Panic | 2 panes de molde (recena) | 11,00 € | Dicho por el anfitrión, sin tique |
 | 30 dic | Mercadona | Soja sin gluten, bolsas zip de 1 L, crackers sin gluten, cervezas y 2 bolsas de hielo (según la lista) | 50,00 € | Dicho por el anfitrión, sin tique; incluye las cervezas |
+| 31 dic | Cárnico | Encargo del 31: picaña del tartar, wagyu, lomo alto y croquetas (según el encargo; sin desglose) | 246,00 € | Dicho por el anfitrión, sin tique |
 
-**Total:** 800,96 €
+**Total:** 1.046,96 €
 
-**Previsión (29 dic, dicha por el anfitrión):** ~1.000 € de comida, con la bebida aparte. Entre 35 personas, ~29 € por cabeza. Falta sumar el encargo de Cárnico, Panic, lo que compre Clara, el hielo y los tiques de Típicos y Black Pepper Co del 23.
+**Previsión (29 dic, dicha por el anfitrión):** ~1.000 € de comida, con la bebida aparte. Entre 35 personas, ~29 € por cabeza. Falta sumar el pan de Panic del 31, el wasabi y las limas, lo que compre Clara, el hielo y los tiques de Típicos y Black Pepper Co del 23.
