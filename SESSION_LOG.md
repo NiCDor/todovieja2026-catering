@@ -763,7 +763,7 @@ Registro de sesiones de trabajo con Claude.
 
 **Queda hoy, en orden**
 - [ ] Al llegar: carne a la nevera, **salar el ojo de bife**, Super Cool
-- [ ] 8 limas · Panic (pan de semillas y 2 bastones): sin confirmar si ya están · wasabi ✅
+- [ ] 8 limas: sin confirmar · Panic ✅ · wasabi ✅
 - [ ] Salón y audio (~1 h)
 - [ ] Langostinos: confirmar si quedó alguno sin limpiar
 - [ ] 12:00 explicar el plan a los ayudantes (10 min); decirles que **el wagyu va al soplete**, porque su hoja pone sartén
@@ -782,8 +782,9 @@ Registro de sesiones de trabajo con Claude.
 - [ ] Gildas: que estén las 52
 - [ ] Copitas (~25) y vasos de chupito (~30)
 
-**Gastos:** 1.050,45 €, unos 30 € por persona entre 35. Faltan Panic de hoy, limas, lo que haya comprado Clara (hielo incluido) y los tiques del 23 de Típicos y Black Pepper Co.
+**Gastos:** 1.060,45 €, unos 30 € por persona entre 35. Faltan limas, lo que haya comprado Clara (hielo incluido) y los tiques del 23 de Típicos y Black Pepper Co.
 
 **Después:** basura, no hay recogida hasta la noche del 1; las cáscaras de langostino están en una bolsa «basura» en el congelador · repasar plato a plato para `aprendizajes.md`.
 - **11:14 (jue 31):** el anfitrión corrige a boli las hojas impresas; se le ha dado la lista de cambios por el chat. Coincide con el bloque de arriba de `plan/dia-31.md`.
 - **11:18 (jue 31) · Wasabi en polvo, 2,50 €** (dicho por el anfitrión). Descartado el de tubo: «puede contener trigo». Total de gastos: **1.050,45 €**.
+- **11:40 (jue 31) · Panic, 10 €** (dicho por el anfitrión). Total de gastos: **1.060,45 €**. Se cierra este chat; seguir por «Estado al cerrar (jue 31)».
