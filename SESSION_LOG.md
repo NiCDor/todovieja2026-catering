@@ -2,7 +2,7 @@
 
 Registro de sesiones de trabajo con Claude.
 
-**Para retomar en un chat nuevo**, pegar: *"Lee el repo NiCDor/todovieja2026-catering: empieza por CLAUDE.md y SESSION_LOG.md, y después README.md y plan/calendario.md. Seguimos con lo pendiente."*
+**Para retomar en un chat nuevo**, pegar: *"Lee el repo NiCDor/todovieja2026-catering: empieza por CLAUDE.md y SESSION_LOG.md (lo último: «Estado al cerrar, jue 31»), y después plan/dia-31.md y delegados/montaje-31.md. Seguimos con lo pendiente."*
 
 ---
 
@@ -754,3 +754,34 @@ Registro de sesiones de trabajo con Claude.
 - **08:45 (jue 31) · Web comprobada:** se ve la v1.72, que incluye los avisos de la 1.70 y la recena.
 - **11:04 (jue 31) · Cárnico: 246,99 €** (tique, 11:10). Total de gastos: **1.047,95 €**.
 - **11:10 (jue 31) · Wagyu con soplete en vez de sartén** (idea del anfitrión). Ficha y cambios del día 31 al día.
+- **11:12 (jue 31) · Web v1.73** (pedido por el anfitrión): la carne de la cena es **ojo de bife Hereford de Cárnico**; el wagyu, **al soplete** y no a la sartén. También, según el tique y lo hecho anoche: tartar de picaña de añojo, toque de fino en la bechamel del canelón y caldo de huesos en la salsa del saam. Repo cambiado igual: fichas, `alergenos.md`, README, `plan/dia-31.md` y `delegados/montaje-31.md`.
+
+## Estado al cerrar (jue 31, 11:20) · se retoma en un chat nuevo
+**Para leer primero:** `plan/dia-31.md` (el bloque de arriba manda sobre las hojas impresas, que no se reimprimen) y `delegados/montaje-31.md`, ya al día.
+
+**Hecho y guardado:** canelones (37, con queso) · mac and cheese · salsa de la costilla · mayonesa de chipotle · 2 vinagretas · ensaladilla · coronation · patata de las tortillas (4 bolsas) · salsa de los gnocchi (**sin sal**) · cebolla encurtida · salmonete · sal de anchoa y cortezas (fuera de la nevera) · encargo de Cárnico recogido.
+
+**Queda hoy, en orden**
+- [ ] Al llegar: carne a la nevera, **salar el ojo de bife**, Super Cool
+- [ ] 8 limas · Panic (pan de semillas y 2 bastones) · wasabi: sin confirmar si ya están
+- [ ] Salón y audio (~1 h)
+- [ ] Langostinos: confirmar si quedó alguno sin limpiar
+- [ ] 12:00 explicar el plan a los ayudantes (10 min); decirles que **el wagyu va al soplete**, porque su hoja pone sartén
+- [ ] ~12:10 tartar: cebolla, pepinillo **y el aliño** (sin hacer) · salmonete: cortar y marcar la piel
+- [ ] Quitar la grasa cuajada de la salsa de la costilla
+- [ ] 12:30 arroz · 13:00 **hornazos al balcón**, a la sombra · 13:15 pan del coronation · 13:30 patata al horno
+- [ ] 14:20 mac and cheese, directo de la nevera al horno, con un chorrito de leche: **más de 75 °C en el centro** (anoche pasó ~6 h fuera; 10 °C en el centro a las 3:00)
+- [ ] Caldo: **8 cl de fino por litro**, fuera del fuego; un termo sin fino
+- [ ] 19:00 hornazos a la nevera · 21:00 ojo de bife al horno · recena a las 2:00
+
+**Sin confirmar**
+- [ ] Tercer ayudante, y a qué hora llega cada uno
+- [ ] Wasabi: si lleva gluten, los nigiris de las celíacas sin wasabi, los primeros
+- [ ] Cuántas tostas sin gluten hay (Clara)
+- [ ] Gluten y pescado en las etiquetas de la Dijon, el Tabasco y el pepinillo
+- [ ] Gildas: que estén las 52
+- [ ] Copitas (~25) y vasos de chupito (~30)
+
+**Gastos:** 1.047,95 €, unos 30 € por persona entre 35. Faltan Panic de hoy, wasabi, limas, lo que haya comprado Clara (hielo incluido) y los tiques del 23 de Típicos y Black Pepper Co.
+
+**Después:** basura, no hay recogida hasta la noche del 1; las cáscaras de langostino están en una bolsa «basura» en el congelador · repasar plato a plato para `aprendizajes.md`.

@@ -1,5 +1,8 @@
 # Steak tartar (montadito)
 
+> 🥩 **31 dic · Comprado en Cárnico:** picaña de **añojo**, 1,070 kg a 23,95 €/kg (tique).
+> ⚠️ **Aliño sin hacer** la noche del 30: se hace el 31, hacia las 12:10, con la cebolla y el pepinillo.
+
 > 🥚 **30 dic, 18:27 · Aliño con la yema ya dentro, hecho esta noche** (idea del anfitrión): vale porque los huevos están pasteurizados → bote cerrado, en lo más frío de la nevera (≤ 4 °C); remover el 31 antes de mezclar.
 
 > ✅ **30 dic, 18:28 · UN SOLO TARTAR para todos, sin Perrins** (decidido por el anfitrión) · **manda sobre todo lo de abajo.** Aliño: 5 yemas pasteurizadas, 5 cdtas de Dijon, Tabasco y **soja sin gluten en lugar de Perrins** (propuesto: 2 cdas y probar; sala más que la Perrins). Celíacas: del mismo tartar, en **tosta sin gluten**, montadas las primeras, en plato aparte y con cuchara limpia. [ ] Mirar en la etiqueta el gluten y el pescado de la Dijon, el Tabasco y el pepinillo.

@@ -4,7 +4,7 @@
 
 | Planificación | |
 |---|---|
-| Estado | ✅ Decidido (17 dic) |
+| Estado | ✅ Decidido (17 dic) · en la web desde la v1.71 (31 dic) |
 | Cuándo | **Comprar el pan el mié 30** en Panic (el pan de molde solo lo hay **miércoles y viernes**) · cocinar **el 1 de enero, de 2:00 a 3:00** |
 | ¿Congela? | Los sándwiches, no. Los **hornazos, sí: congelados el dom 27** ✅ |
 | Cantidad | **~20 personas** → **5 sándwiches cortados en 4 = 20 trozos** (1 por persona) |

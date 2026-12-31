@@ -1,4 +1,6 @@
-# Lomo alto
+# Lomo alto · ojo de bife Hereford
+
+> 🥩 **31 dic · Comprado en Cárnico:** ojo de bife **Hereford**, 1,105 kg a 55,99 €/kg, 61,87 € (tique). Salar al llegar a casa → nevera → horno a 120 °C a las 21:00.
 
 | Planificación | |
 |---|---|

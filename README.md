@@ -34,13 +34,13 @@ Leyenda: 🔲 pendiente · 🧪 en prueba · ✅ receta cerrada · ❄️ hecho 
 | 12 | [Nigiri de Wagyu](recetas/nigiri-wagyu.md) | Fileteado en Cárnico, recoger el 31 por la mañana (con el tartar) · montaje 31 | No | ~40 uds (**½ kg limpio**, japonés de importación, láminas ~10 g) · shari 13 g | ✅ técnica |
 | 13 | [Cogollo](recetas/cogollo.md) · comida (miso y naranja) **+ 🌙 cena** (mostaza a la antigua; con **vinagre** de manzana, sin manzana) | Vinagretas el 29, cortar y aliñar al momento el 31 | No | 35 cuartos en cada servicio → ~9 + ~9 cogollos (+ hojas del saam) | ✅ |
 | 14 | 🌙 [Gnocchi](recetas/gnocchi.md) | **21 dic ✅** | ✅ Sí (2 fases) | **1 gnocchi por persona** (en cucharita) · hechos **80** (~7,5–8 g): **40 Todovieja** + 20 Nochebuena + 20 Navidad | ❄️ |
-| 15 | [Canelón](recetas/canelon.md) | Relleno **21 ✅**; montaje 30 | ✅ Relleno sí | 35 uds (Ruscalleda al ~52 %) | ✅ |
+| 15 | [Canelón](recetas/canelon.md) | Relleno **21 ✅**; montaje **30 ✅** | ✅ Relleno sí | 37 uds, con su queso | 🍽️ listo para el horno |
 | 16 | 🌙 [Patatas fritas](recetas/patatas-fritas.md) | Método Diego Doal: día 1 **hecho el 18** → ❄️ · fritura el 31 (cena) | ✅ Sí | En fuentes, se cogen con la mano → **2 kg** de Agria, ~7–8 bolsas de 250 g | ❄️ |
 | 18 | [Tortilla](recetas/tortilla.md) | Huevos pasteurizados el 29, patata el 30 · cuajar el 31 | No | **4 tortillas × 12 cuadrados** | ✅ |
 | 19 | 🌙 [Saam de costilla Duroc](recetas/saam-costilla-duroc.md) | Baja temperatura (**65 °C, 18 h**) el 22–23 → ❄️ | ✅ Sí, al vacío | 35 hojas → **840 g** de costilla (comprada; bocados de ~12 g) | ✅ |
 | 21 | [Tomate de invierno](recetas/tomate.md) (comida) | Aceite de albahaca el 19 → ❄️ · tomate 29–30 · cortar el 31 | Aceite sí | 1 cuarto por persona → ~9 tomates pequeños tipo Raf | ✅ |
 | 22 | [Cracker de nori con salmón](recetas/cracker-nori-salmon.md) | Salmón el 29 · montar al momento el 31 | No | 40 crackers (4 paquetes de 10) + 2 paquetes de salmón ahumado | ✅ |
-| 20 | 🌙 [Lomo alto](recetas/lomo-alto.md) | 31 (sellado inverso, horno a 120 °C) | No | 2–3 piezas de ~0,5 kg | ✅ |
+| 20 | 🌙 [Lomo alto: ojo de bife Hereford](recetas/lomo-alto.md) | 31 (sellado inverso, horno a 120 °C) | No | 1,105 kg, de Cárnico | ✅ comprado |
 | P1 | **Bizcocho de chocolate de Clara** (postre de la comida; lleva bastante harina y huevos) | Lo hace Clara **el 30** (horno compartido con la tarta de queso de Toti) | — | 35 porciones | ✅ delegado |
 | P2 | 🌙 **Tarta de queso de Toti** (postre de la cena; huevos, lácteos y una pizca de harina) | **La hace Clara, con su receta** · noche del 30 (el 31 por la mañana el horno está ocupado) | — | 35 porciones | ✅ |
 | P3 | **Chuches** (todo el día) | Comprar con los secos | — | Boles a mano | 🔲 comprar |

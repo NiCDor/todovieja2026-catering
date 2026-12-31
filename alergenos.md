@@ -37,9 +37,9 @@
 | Nigiri de salmonete al soplete | **SÍ** | no | no | no | no | Salmonete, arroz de sushi, vinagre de arroz, wasabi, soja sin gluten, yuzu con sirope de azúcar y sal en escamas | La soja es sin gluten. |
 | Nigiri de wagyu | no | no | no | **SÍ** | no | Wagyu japonés A5, arroz de sushi, vinagre de arroz y sal en escamas | Se le puede poner soja, y es sin gluten. No lleva pescado, pero se monta al lado del salmonete: si tienes alergia, avisa antes en cocina. |
 | Cogollo de miso y naranja | **SÍ** | no | no | no | no | Cogollo, miso blanco, naranja, vinagre de arroz, aceite de girasol y de sésamo, queso comté y sésamo umeboshi | Ojo: el sésamo umeboshi, el rosa de encima, lleva salsa de anchoa. Con alergia al pescado, no lo cojas de la bandeja: pide en cocina uno sin ese sésamo. |
-| Steak tartar | no | no | **SÍ** | **SÍ** | **SÍ** | Ternera cruda, cebolla roja, pepinillo agridulce, yema pasteurizada, mostaza de Dijon, soja sin gluten, Tabasco, aceite de oliva y pan pergamino | Sin Perrins. El gluten está solo en el pan: si eres celíaca, pide el tuyo en tosta sin gluten. |
+| Steak tartar | no | no | **SÍ** | **SÍ** | **SÍ** | Picaña de añojo cruda, cebolla roja, pepinillo agridulce, yema pasteurizada, mostaza de Dijon, soja sin gluten, Tabasco, aceite de oliva y pan pergamino | Sin Perrins. El gluten está solo en el pan: si eres celíaca, pide el tuyo en tosta sin gluten. |
 | Nacho con rabo de toro | no | no | no | **SÍ** | no | Rabo de toro, verduras, tomate, vino tinto, caldo, mantequilla, totopo de maíz y jalapeño | El totopo es de maíz y el guiso no lleva harina. |
-| Canelón | no | no | **SÍ** | **SÍ** | no | Pollo, cerdo y ternera asados, verduras, miga de pan, nata, leche, harina, mantequilla, placa de canelón, emmental y parmesano | Lleva gluten y no hay versión sin él. La cucharita sale caliente: cuidado. |
+| Canelón | no | no | **SÍ** | **SÍ** | no | Pollo, cerdo y ternera asados, verduras, miga de pan, nata, leche, harina, mantequilla, un toque de vino fino (31 dic), placa de canelón, emmental y parmesano | Lleva gluten y no hay versión sin él. La cucharita sale caliente: cuidado. |
 | Bizcocho de chocolate de Clara | no | no | **SÍ** | no | **SÍ** | Chocolate, huevos y harina de trigo, entre otras cosas que solo sabe Clara | Lleva bastante harina: si eres celíaca, este no. |
 
 ### 🌙 Cena
@@ -48,9 +48,9 @@
 | Cogollo con mostaza antigua | no | no | no | no | no | Cogollo, mostaza en grano, vinagre de manzana, miel, aceite de oliva y parmesano | — |
 | Crema de calabaza | no | no | no | **SÍ** | no | Calabaza, zanahoria, puerro, ajo, aceite de oliva y caldo de pollo | Parece vegetal, pero el caldo es de pollo. |
 | Gnocchi de calabaza | no | no | **SÍ** | **SÍ** | **SÍ** | Patata, calabaza, zanahoria, harina de trigo, yema de huevo, parmesano, nuez moscada, cebolla, ajo, tomate, vino, **caldo de pollo (30 dic)** y nata | Llevan harina de trigo y no hay versión sin gluten. La salsa lleva un poco de caldo de pollo. |
-| Lomo alto | no | no | no | **SÍ** | no | Lomo alto de vacuno y sal. Se acompaña con pan | La carne no lleva gluten; el pan que la acompaña, sí. |
+| Ojo de bife Hereford (lomo alto) | no | no | no | **SÍ** | no | Ojo de bife Hereford de Cárnico y sal. Se acompaña con pan | La carne no lleva gluten; el pan que la acompaña, sí. |
 | Patatas fritas | no | no | no | no | no | Patata Agria, un poco de vinagre, aceite y sal | Se fríen en aceite limpio, distinto del de las croquetas. |
-| Saam de costilla con chipotle | no | no | no | **SÍ** | **SÍ** | Costilla de cerdo Duroc, su salsa reducida, mayonesa de chipotle, cebolla roja encurtida y hoja de cogollo | La salsa no lleva soja. El huevo es el de la mayonesa. |
+| Saam de costilla con chipotle | no | no | no | **SÍ** | **SÍ** | Costilla de cerdo Duroc, su salsa reducida con caldo de huesos (31 dic), mayonesa de chipotle, cebolla roja encurtida y hoja de cogollo | La salsa no lleva soja. El huevo es el de la mayonesa. |
 | Tarta de queso de Toti | no | no | **SÍ** | no | **SÍ** | Queso y otros lácteos, huevos y una pizca de harina | Solo lleva una pizca de harina de trigo, pero la lleva. Si eres celíaca, no es apta; si solo evitas el gluten, tú decides. |
 
 ### Fuera de la web

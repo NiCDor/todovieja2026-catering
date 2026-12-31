@@ -30,9 +30,9 @@ Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de co
 | Hora | Quién | Qué |
 |---|---|---|
 | 9:00 | A | Paseo de Laika: Cárnico a las 9:00, Panic a la vuelta. Al llegar, la carne a la nevera y salar el lomo alto |
-| 11:30 | A | **Langostinos:** quitar la cabeza, pelar dejando la cola, quitar la tripa → nevera, sobre hielo. **No se delega** |
-| 12:05 | A | **Tartar:** picar muy fino cebolla roja y pepinillo agridulce (5 min) → escurrir → táper cerrado, nevera |
-| 12:15 | A | Salmonete: secar, cortar en diagonal (cada tira en 2), cortes superficiales en la piel → nevera, piel arriba. Wagyu: 8 piezas por filete → nevera |
+| 11:45 | A | **Langostinos** (los que queden: empezó de noche): quitar la cabeza, pelar dejando la cola, quitar la tripa → nevera, sobre hielo. **No se delega** |
+| 12:05 | A | **Tartar:** picar muy fino cebolla roja y pepinillo agridulce (5 min) → escurrir → táper cerrado, nevera. **Y el aliño**, sin hacer desde ayer: 5 yemas pasteurizadas, 5 cdtas de Dijon, soja sin gluten, Tabasco |
+| 12:15 | A | Salmonete: secar, cortar en diagonal (cada tira en 2), cortes superficiales en la piel → nevera, piel arriba. El wagyu no se corta ahora: al momento (30 dic) |
 | 12:05 | 2 | **Lomo ibérico:** quitar la tripa y cortar **muy fino, casi transparente** (que A enseñe una loncha de muestra) → bandeja tapada con film |
 | 13:30 | 1 | Patata de la tortilla al horno, tapada, 150 °C |
 | 14:05 | 1 | Sacar la patata del horno y dejarla tapada; subir el horno a 190 °C |
@@ -41,7 +41,8 @@ Para imprimir y pegar en la cocina. **A** = anfitrión · **1** = ayudante de co
 | 12:30 → 13:55 | A | Arroz, 2 tandas de 250 g: lavar y escurrir 12:30 · remojo 12:45 y 13:10 · olla 13:10 y 13:30 · aliñar 13:30 y 13:55 → paño húmedo pegado y film, en la encimera; rehumedecer a las 14:40 (cambio del 29 dic: se secaba) |
 | 13:05 | 2 corta, 1 tuesta | Cortar el pan de semillas en ~40 porciones y tostarlo desde las 13:15: 180–200 °C, 5–8 min → enfriar |
 | 13:40 | 1 | Caldo a hervir · gildas y lomo ibérico fuera de la nevera |
-| 13:50 | 1 | Mac n cheese fuera de la nevera |
+| 13:00 | A | **Hornazos** al balcón, a la sombra (a la nevera a las 19:00) |
+| 14:20 | 1 | Mac n cheese: de la nevera **directo** al horno (31 dic, propuesto) |
 
 ## Comida
 ### 14:00 · Caldo · A y 3 · ~25 copitas
@@ -60,10 +61,10 @@ A cuaja de una en una (14:15, 14:30, 14:45 y 15:00). Cortar en 12 (3 × 4). Tost
 Aceite a 170–180 °C, tandas pequeñas → papel → bandeja. **Este aceite se tira.**
 
 ### 14:20 → 15:00 · Mac n cheese · 1 · ~10 niños
-Panko, mantequilla y parmesano por encima → horno 190–200 °C, 25–30 min (tapado los 15 primeros) → fuera a las 14:55 → cortar → **platos** a las 15:00 en punto.
+Chorrito de leche → panko, mantequilla y grana por encima → horno 190–200 °C, 25–30 min o algo más (tapado los 15 primeros) → **centro a más de 75 °C, con termómetro** → fuera a las 14:55 → cortar → **platos** a las 15:00 en punto.
 
 ### 14:45 · Ensaladilla · 2 · 35
-Corteza de trigo → cucharada pequeña → **sal de anchoa** por encima.
+Corteza de trigo → cucharada pequeña → **una pizca de sal de anchoa, como si fuera sal** (muy potente). Bote en la despensa.
 
 ### 14:45 · Coronation · 1 · 35–40
 Tosta fría → cucharada de coronation (**~30 g**) → **piparra. Nada más.**
@@ -84,7 +85,7 @@ El salmón ya está cortado desde el miércoles. En dos tandas de 20, para que e
 ### 15:10 → 15:50 · Nigiris, los dos a la vez · solo A · 40 + 40
 1. Bolear 80 bolitas de 13 g; taparlas con paño húmedo.
 2. **Salmonete** (fuera de la nevera a las 14:50, tapado): A monta: punto de wasabi → pescado con la **piel arriba**. **Ayudante 1:** soplete en la piel, bastante → soja sin gluten con pincel → una gotita de yuzu (biberón pequeño) → Maldon. Igual para todos.
-3. **Wagyu:** **sartén a tope, ~20 s por un lado, antes de montar** (28 dic: el soplete, solo para el salmonete) → lámina encima → **sal en escamas**. Siempre marcado, nunca crudo.
+3. **Wagyu:** **cortar al momento, muy frío (8 piezas por filete) → lámina sobre el arroz, en la bandeja de metal → soplete a unos centímetros, sin pararse, hasta tostar toda la cara** (31 dic, dicho por el anfitrión; antes, sartén) → **sal en escamas**. El de la persona alérgica al pescado, primero y en bandeja aparte. Siempre marcado, nunca crudo.
 4. Montar en las bandejas de metal, con una tabla debajo para el soplete. **Servir en madera húmeda** (29 dic): tras el soplete, pasar los nigiris a la tabla; la soja, el ponzu y la Maldon, ya en la madera. Nunca el soplete sobre la madera.
 
 ### 16:15 · Cogollo de miso y naranja · 2 · 36 cuartos
@@ -97,7 +98,7 @@ Carne + cebolla roja y pepinillo (escurridos) + sal, pimienta y aceite → yemas
 Rabo a hervir → totopo → cucharada → rodaja de jalapeño. **Sacar cada bandeja al minuto.**
 
 ### 16:20 → 16:50 · Canelón · A y 1 · 35–40
-Ya están en sus cucharitas → emmental y parmesano → horno 180 °C, tapado al principio, ~15 min o más (centro > 75 °C) → grill → **3–4 min de reposo**: las cucharas queman.
+Ya están en sus cucharitas **y con el queso puesto** (37) → quitar el film → horno 180 °C, tapado al principio, ~15 min o más (centro > 75 °C) → grill → **3–4 min de reposo**: las cucharas queman.
 
 ### 17:30 · Bizcocho de chocolate de Clara · 3
 
@@ -120,7 +121,7 @@ Del congelador al agua con sal, hervor suave → flotan → 20–30 s → a la s
 2. A la vez, patatas **congeladas** a aceite limpio a 200 °C, 3 min 30 s, bolsa a bolsa → sal → fuente. **2** corta los bastones de pan.
 
 ### 22:50 · Saam de costilla · 1 y 2 · 35
-Costilla en bocados, glaseada con su reducción y bien caliente (horno que deja libre el lomo; soplete para caramelizar). Hoja de cogollo **seca** → costilla → punto de mayonesa de chipotle → cebolla encurtida **escurrida**.
+22:00, costilla al horno a 180 °C, tapada y sin salsa. Salsa: quitar la grasa cuajada y templar. ~22:45, plancha muy caliente con unas gotas de aceite → bajar el fuego, unas cucharadas de salsa, rascar y bañarla → cortar. Hoja de cogollo **seca** → costilla → 1 cucharadita de salsa **templada** → cebolla encurtida **escurrida** → punto pequeño de chipotle (pica mucho).
 
 ### 23:10 · Tarta de queso de Toti (la hace Clara) · 3
 **Terminada a las 23:30.** Uvas.
@@ -135,5 +136,5 @@ Mantequilla fuera a la 1:30. Pan, pavo, emmental, pan → mantequilla por fuera 
 - [ ] **Alergias:** sí las hay (29 dic); ver el aviso de arriba y [`alergenos.md`](../alergenos.md). Faltan etiquetas por mirar
 - [ ] **Copitas:** ¿hay ~25 para el caldo y ~30 vasos de chupito para la crema?
 - [ ] **Limones** (mar 29). La sal en escamas ya está comprada (28 dic)
-- [ ] **Soplete** con gas, probado el 28
-- [ ] **Hielo** para el langostino el 31
+- [ ] **Soplete** con gas: probado y suficiente para salmonete y wagyu
+- [x] **Hielo**: comprado (Clara y 2 bolsas más, 30 dic)

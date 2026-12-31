@@ -102,7 +102,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 - [ ] **10:45, al volver** · **Salar el lomo alto** → nevera (al horno a las 21:00)
 - [ ] **12:30–13:55** · **Arroz de sushi** (2 tandas de 250 g seguidas; olla a las 13:10 y a las 13:30): lavar, remojo, olla → abrir en caliente → aliñar → paño húmedo en la encimera. Se usa a las 15:50, con ~2 h de reposo. **Que no se seque (propuesto, 29 dic):** paño bien húmedo pegado al arroz + film o tapa encima; rehumedecer el paño a las 14:40
 - [ ] ~13:15 · **Cortar (5 min) y tostar el pan del coronation**: 180–200 °C, ~5–8 min, y enfriar. Va antes que la patata de la tortilla
-- [ ] 13:50 · Sacar el mac n cheese de la nevera
+- [ ] 14:20 · Mac n cheese, de la nevera **directo** al horno
 - [ ] _Cortar los tomates en cuartos (al momento de servir) · sacar las gildas 20 min antes_
 - [ ] _Cortar muy fino el **lomo ibérico de Esther y Javi** → bandeja tapada; fuera de la nevera 20–30 min antes_
 
@@ -118,7 +118,7 @@ Todo lo demás está hecho del 28 al 30. **En negrita, lo que hace el anfitrión
 | **~15:10** | **Nigiris: empezar a bolear** (~80 piezas, 45–50 min; solo él) | |
 | 15:15 | | _Tomate con aceite de albahaca y sal, un palillo por cuarto_ |
 | 15:30 | (sigue con los nigiris) | _Langostino crudo con limón, AOVE y Maldon · crackers de nori al momento_ |
-| 15:50 | **Nigiris, de golpe**: salmonete montado y wagyu a la sartén | _Soplete al salmonete, soja sin gluten, gotita de yuzu, Maldon. Igual para todos_ |
+| 15:50 | **Nigiris, de golpe**: salmonete montado y wagyu sobre el arroz, los dos al soplete | _Soplete al salmonete, soja sin gluten, gotita de yuzu, Maldon. Igual para todos_ |
 | 16:15 | **Steak tartar**: aliñar la carne ya cortada, justo antes de servir (antes estaba a las 15:30 y chocaba con los nigiris) | _Cogollo de miso y naranja (aliñar al momento)_ |
 | 16:20 | **Canelones al horno** en sus cucharas (vigilar desde los 15 min) | _Steak tartar en pan pergamino · nachos con rabo_ |
 | ~16:45 | **Canelones fuera**, 3–4 min de reposo | _Canelones a la mesa_ |
@@ -154,6 +154,6 @@ Ficha: [recena](../recetas/recena.md).
 
 ## Servicio con bandejas (17 dic)
 - **5–6 bandejas de metal tipo catering (~50 × 30 cm)**: ahí salen casi todos los aperitivos y se montan (y se dan de soplete) los nigiris.
-- **Nigiris, servir en madera** (confirmado el 29 dic): montar y soplete en acero húmedo → pasar a **tabla de madera humedecida** → soja, ponzu y Maldon ya en la madera. El soplete, nunca sobre la madera. El wagyu, de la sartén a la madera.
+- **Nigiris, servir en madera** (confirmado el 29 dic): montar y soplete en acero húmedo → pasar a **tabla de madera humedecida** → soja, ponzu y Maldon ya en la madera. El soplete, nunca sobre la madera. El wagyu, igual (31 dic).
 - Las bandejas **se dan a los invitados**, se las pasan de pie y comen con la mano; vuelve vacía → el pinche la lava → siguiente plato.
 - 1–2 pinches como mucho, sobre todo para emplatar.
