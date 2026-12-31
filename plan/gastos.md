@@ -38,6 +38,6 @@
 | 31 dic | Típicos Market | Wasabi en polvo EMB Food, lata de 35 g | 2,50 € | Dicho por el anfitrión, sin tique |
 | 31 dic | Panic | Pan de semillas y 2 bastones (según el encargo) | 10,00 € | Dicho por el anfitrión, sin tique |
 
-**Total:** 1.060,45 €
+**Total:** 1.060,45 € · ✅ **Presupuesto cerrado** (dicho por el anfitrión, 31 dic, 11:40) · 30,30 € por persona entre 35. Sin incluir: limas, lo que haya comprado Clara y los tiques del 23 de Típicos y Black Pepper Co.
 
 **Previsión (29 dic, dicha por el anfitrión):** ~1.000 € de comida, con la bebida aparte. Entre 35 personas, ~29 € por cabeza. Falta sumar las limas, lo que compre Clara, el hielo y los tiques de Típicos y Black Pepper Co del 23.

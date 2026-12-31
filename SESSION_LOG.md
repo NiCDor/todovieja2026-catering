@@ -788,3 +788,4 @@ Registro de sesiones de trabajo con Claude.
 - **11:14 (jue 31):** el anfitrión corrige a boli las hojas impresas; se le ha dado la lista de cambios por el chat. Coincide con el bloque de arriba de `plan/dia-31.md`.
 - **11:18 (jue 31) · Wasabi en polvo, 2,50 €** (dicho por el anfitrión). Descartado el de tubo: «puede contener trigo». Total de gastos: **1.050,45 €**.
 - **11:40 (jue 31) · Panic, 10 €** (dicho por el anfitrión). Total de gastos: **1.060,45 €**. Se cierra este chat; seguir por «Estado al cerrar (jue 31)».
+- **11:40 (jue 31) · Presupuesto cerrado en 1.060,45 €** (dicho por el anfitrión): 30,30 € por persona entre 35.
