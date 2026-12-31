@@ -14,7 +14,8 @@
 > - **La bechamel de Ruscalleda sale demasiado líquida para la cucharita.** Media receta (375 ml de leche, 375 ml de nata, 25 g de mantequilla, 16 g de harina) y arreglada con otro roux, propuesto de **40 g de mantequilla y 45 g de harina**, echándole encima la primera: «está quedando bastante espesa». **Próxima vez, para cucharitas:** empezar ya con ~65 g de mantequilla y ~60 g de harina para 750 ml (propuesto).
 > - Fino en lugar de Jerez seco. Sin colar.
 > - **Placas:** no se cuecen; 20 min en agua muy caliente del grifo, como dice el paquete y como lo ha hecho siempre. 20 placas.
-> - **El queso se pone ya esta noche** (decidido por él), no el 31.
+> - ✅ **Hechos, con el queso puesto** (jue 31, ~1:45): **37** previstos, uno por cucharilla, porque hay 37; ~20 g de relleno; 200 g de emmental y un velo de parmesano. Film y nevera.
+> - La segunda bechamel quedó muy espesa: aflojada con leche hasta que cae en hilo continuo. Con manga, dejarla templar antes: caliente se escapa. No sobró nada.
 
 **Fuente:** [receta original completa](fuentes/canelon-ruscalleda.md) ([vídeo](https://youtu.be/7ksoHXcrKdQ)).
 
