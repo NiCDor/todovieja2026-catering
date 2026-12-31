@@ -31,5 +31,6 @@ Plato muy fácil y muy importante: un **tomate muy bueno**, tipo **Raf de invier
 4. **Colar** con colador fino (o mejor **con un filtro de café**, sin apretar, para que salga limpio; filtros en la lista de Mercadona).
 5. **Congelar en porciones pequeñas** (cubitera o bolsitas) → ❄️. Congelado conserva el color y el aroma.
 6. **30 dic:** pasar a la nevera. El 31, sacarlo un rato antes, para que se vuelva líquido.
+   - **Si sigue sólido, es normal** (31 dic): el aceite de oliva se solidifica con el frío de la nevera, aunque ya no esté congelado. Bote cerrado en agua templada (30–40 °C), 10–15 min, como mucho 2 h antes de servir. Nunca agua hirviendo ni microondas: el bote de cristal puede romperse y se pierde aroma.
 
 ⚠️ **Seguridad:** el aceite con hierba fresca **no se guarda nunca a temperatura ambiente** (riesgo de botulismo). Va siempre en la nevera o en el congelador, y una vez descongelado se gasta en pocos días.

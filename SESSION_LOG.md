@@ -789,3 +789,4 @@ Registro de sesiones de trabajo con Claude.
 - **11:18 (jue 31) · Wasabi en polvo, 2,50 €** (dicho por el anfitrión). Descartado el de tubo: «puede contener trigo». Total de gastos: **1.050,45 €**.
 - **11:40 (jue 31) · Panic, 10 €** (dicho por el anfitrión). Total de gastos: **1.060,45 €**. Se cierra este chat; seguir por «Estado al cerrar (jue 31)».
 - **11:40 (jue 31) · Presupuesto cerrado en 1.060,45 €** (dicho por el anfitrión): 30,30 € por persona entre 35.
+- **12:06 (jue 31) · Aceite de albahaca aún sólido** (dicho por el anfitrión): en la nevera desde la noche del 29; es el frío de la nevera, no un fallo. Propuesto: 13:45, bote en agua templada 10–15 min → biberón mediano → encimera hasta las 15:15. Ficha del tomate y `plan/dia-31.md` al día.

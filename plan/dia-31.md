@@ -13,6 +13,7 @@
 > - **Mac and cheese, más horno** (Le Creuset, gruesa, y fría de la nevera; pedido por el anfitrión, 31 dic, 11:14; horas propuestas): de la nevera directo, con un chorrito de leche y la costra → **13:45 al horno a 150 °C, tapado con aluminio, con la patata de la tortilla, en otra altura → 14:05 el horno sube a 190 °C → 14:40 destapar y dorar → 14:55 fuera, con el centro a más de 75 °C**, medido con termómetro. Si no llega, más horno: los niños esperan con tortilla y croquetas.
 > - **Salsa de la costilla:** quitar la capa de grasa cuajada antes de templarla (propuesto).
 > - **Langostinos:** empezó a limpiarlos de noche; mirar si queda alguno para las 11:45.
+> - **Aceite de albahaca** (hora propuesta, 31 dic, 12:06): sigue sólido por el frío de la nevera, es normal. **13:45** bote cerrado en un bol de agua templada (30–40 °C), 10–15 min → biberón mediano, sin agitar y dejando el poso → encimera hasta las 15:15. No volver a la nevera antes de servir: se solidifica otra vez.
 > - **Sigue igual:** wagyu aparte para la alergia al pescado y cogollo sin sésamo rosa · ensaladilla y coronation de las celíacas.
 
 

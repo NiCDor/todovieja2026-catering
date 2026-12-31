@@ -63,3 +63,4 @@ Lo que ha funcionado, lo que no y lo que cambiar cuando se repita cada plato, se
 - [ ] Repasar plato a plato: qué gustó más, qué sobró, qué faltó y qué no se repetiría.
 - **Pasta que va luego al horno:** el tiempo que se le quita es proporcional. Con una de 7 min, 1 min menos, no 2 (mac and cheese, 30 dic).
 - **Canelón en cucharita:** la bechamel de Ruscalleda (32 g de harina para 1,5 L) es para fuente; en cucharita se escurre. Hacerla más espesa desde el principio (31 dic).
+- **Aceite aromatizado:** en la nevera se queda sólido aunque esté descongelado. 10–15 min en agua templada antes de servir (albahaca, 31 dic).
