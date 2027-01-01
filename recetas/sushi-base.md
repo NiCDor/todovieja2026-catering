@@ -2,6 +2,8 @@
 
 > 🌾 **29 dic: en los nigiris, solo soja sin gluten** (el «ponzu» es yuzu con azúcar, sin gluten; 30 dic). La shiro shoyu y la uzukuchi llevan trigo: no se usan el 31.
 
+> 🏁 **31 dic, resultado:** nigiris pequeños, «muy elegantes y finos», pero los **500 g de arroz en seco se quedaron un poco cortos**. El tamaño (13 g) se mantiene. Próxima vez (propuesto): 3 tandas de 250 g.
+
 Común a los dos nigiris: [salmonete](nigiri-salmonete.md) y [wagyu](nigiri-wagyu.md).
 
 **Fuentes:** serie *Aprendiendo Sushi* de avozmechef. [1 · Arroz](fuentes/sushi-1-arroz-avozmechef.md) · [2 · Nikiri](fuentes/sushi-2-nikiri-avozmechef.md) · [3 · Cortes y nigiri](fuentes/sushi-3-cortes-nigiri-avozmechef.md) · [4 · Flujo de servicio](fuentes/sushi-4-flujo-servicio-avozmechef.md)

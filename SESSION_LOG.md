@@ -792,3 +792,9 @@ Registro de sesiones de trabajo con Claude.
 - **12:06 (jue 31) · Aceite de albahaca aún sólido** (dicho por el anfitrión): en la nevera desde la noche del 29; es el frío de la nevera, no un fallo. Propuesto: 13:45, bote en agua templada 10–15 min → biberón mediano → encimera hasta las 15:15. Ficha del tomate y `plan/dia-31.md` al día.
 - **13:00–14:00 (jue 31) · Horno y arroz** (por voz): patata tapada con una bandeja de acero boca abajo, porque quedaba un solo trozo de aluminio, que fue para el mac and cheese; este entró unos minutos tarde. Costra: ~100 ml de nata en vez de leche (propuesto), crujiente de copos de maíz y pan rallado en vez de panko, daditos de mantequilla y grana. Arroz, tanda 1: bien, se pegó poco. Aluminio para la costilla de la cena: reutilizar o comprar.
 - **20:06 (jue 31) · Comida: «todo guay»** (dicho por el anfitrión). Empieza la cena. [ ] Detalle plato a plato para `aprendizajes.md`, después.
+
+## 2027-01-01 · 🏁 Cierre
+- **12:58 · «Todo salió perfecto»** (dicho por el anfitrión). El arroz, un poco corto, pero con nigiris pequeños cuadró muy bien: «muy elegantes y finos».
+- **Repaso del registro y las fichas** → `aprendizajes.md` completo: plan que funcionó, ajustes por plato, organización y gasto. README, CLAUDE y ficha del arroz, al día. Las casillas que siguen sin marcar en otros archivos quedan como histórico.
+- **Web v1.74** (pedido por el anfitrión; repo `claraynico`): fuera «Confirma asistencia»; pantalla final «1.000.000 de gracias», con logros y bonus; botón verde «Sube tus fotos», con «¡NUEVO!».
+- **Sin apuntar:** qué sobró y qué plato gustó más · si se sacaron las carrilleras · tiques del 23 de Típicos y Black Pepper Co, limas y compras de Clara.

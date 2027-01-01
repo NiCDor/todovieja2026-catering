@@ -2,6 +2,8 @@
 
 Proyecto: comida/cena de Nochevieja 2026 ("Todovieja 2026") para 30–40 amigos en Madrid.
 
+> 🏁 **Cerrado el 1 ene 2027.** La fiesta ya fue: este repo es un archivo para repetir platos. Las casillas sin marcar del calendario, las compras y el registro son históricas, no tareas pendientes. Empezar por `aprendizajes.md`.
+
 ## Contexto fijo
 - Cocina todo el anfitrión. El día 31 hay **3 ayudantes** (29 dic): dos en cocina y uno emplatando y sirviendo. La cocina es pequeña.
 - Disponibilidad (actualizada el 16 dic): franjas reales en `plan/calendario.md`. Mañanas de 9 a 13 y tardes de 17 a 20; **no trabaja por la noche** (excepción: el mié 30, de 23:00 a 1:00). Fuera del **jue 24 al dom 27 por la mañana**; el dom 20 está en casa (confirmado el 17). Vacaciones y días enteros: tarde del 27, y del 28 al 30.
