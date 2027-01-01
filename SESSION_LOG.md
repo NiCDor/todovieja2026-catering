@@ -798,3 +798,4 @@ Registro de sesiones de trabajo con Claude.
 - **Repaso del registro y las fichas** → `aprendizajes.md` completo: plan que funcionó, ajustes por plato, organización y gasto. README, CLAUDE y ficha del arroz, al día. Las casillas que siguen sin marcar en otros archivos quedan como histórico.
 - **Web v1.74** (pedido por el anfitrión; repo `claraynico`): fuera «Confirma asistencia»; pantalla final «1.000.000 de gracias», con logros y bonus; botón verde «Sube tus fotos», con «¡NUEVO!».
 - **Sin apuntar:** qué sobró y qué plato gustó más · si se sacaron las carrilleras · tiques del 23 de Típicos y Black Pepper Co, limas y compras de Clara.
+- **Web v1.75** (pedido por el anfitrión): miniatura al compartir con «¡Gracias por todo!».
