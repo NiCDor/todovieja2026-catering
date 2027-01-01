@@ -799,3 +799,4 @@ Registro de sesiones de trabajo con Claude.
 - **Web v1.74** (pedido por el anfitrión; repo `claraynico`): fuera «Confirma asistencia»; pantalla final «1.000.000 de gracias», con logros y bonus; botón verde «Sube tus fotos», con «¡NUEVO!».
 - **Sin apuntar:** qué sobró y qué plato gustó más · si se sacaron las carrilleras · tiques del 23 de Típicos y Black Pepper Co, limas y compras de Clara.
 - **Web v1.75** (pedido por el anfitrión): miniatura al compartir con «¡Gracias por todo!».
+- **Web v1.76** (elegido por el anfitrión): la frase de gracias pasa a «la noche más épica de 2026. La resaca ya es de 2027».
