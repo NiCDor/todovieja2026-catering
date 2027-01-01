@@ -800,3 +800,4 @@ Registro de sesiones de trabajo con Claude.
 - **Sin apuntar:** qué sobró y qué plato gustó más · si se sacaron las carrilleras · tiques del 23 de Típicos y Black Pepper Co, limas y compras de Clara.
 - **Web v1.75** (pedido por el anfitrión): miniatura al compartir con «¡Gracias por todo!».
 - **Web v1.76** (elegido por el anfitrión): la frase de gracias pasa a «la noche más épica de 2026. La resaca ya es de 2027».
+- **Web v2.0** (pedido por el anfitrión): «por hacer de esta la noche más épica de 2026. La resaca ya es de 2027».
