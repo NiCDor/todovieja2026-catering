@@ -801,3 +801,4 @@ Registro de sesiones de trabajo con Claude.
 - **Web v1.75** (pedido por el anfitrión): miniatura al compartir con «¡Gracias por todo!».
 - **Web v1.76** (elegido por el anfitrión): la frase de gracias pasa a «la noche más épica de 2026. La resaca ya es de 2027».
 - **Web v2.0** (pedido por el anfitrión): «por hacer de esta la noche más épica de 2026. La resaca ya es de 2027».
+- **Web v2.1** (pedido por el anfitrión): «por convertir esta noche en la más épica de 2026. La resaca ya es de 2027».
